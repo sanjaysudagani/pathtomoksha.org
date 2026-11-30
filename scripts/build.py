@@ -28,21 +28,23 @@ def public_url(path):
 def document(path, title, body, *, indexable=True):
     if indexable:
         description = ('An open Hindu scripture library with the original Sanskrit Mahābhārata, a Bhagavad Gītā index, and reading tools.'
-                       if not path else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
+                       if not path else 'Progress and review status for the Rāmāyaṇa, Mahāpurāṇas and Garuḍa Purāṇa projects at Path to Moksha.'
+                       if path == 'works-in-progress' else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
         discovery = (f'<link rel="canonical" href="{escape(public_url(path), quote=True)}">'
                      f'<meta name="description" content="{escape(description, quote=True)}">')
     else:
         discovery = '<meta name="robots" content="noindex, nofollow, noarchive">'
     library_current = ' aria-current="page"' if path == '' else ''
     source_current = ' aria-current="page"' if path == 'sources' else ''
+    progress_current = ' aria-current="page"' if path == 'works-in-progress' else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><script src="/reader.js" defer></script></head>
 <body><a class="skip" href="#reading">Skip to main content</a><header class="site-header"><div class="frame masthead">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✧</span><span>Path to Moksha</span></a>
-<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
+<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
 </div></header><main id="reading" class="frame" tabindex="-1">{body}</main>
-<footer class="site-footer"><div class="frame"><a href="/">Path to Moksha</a><span>An open Hindu scripture library</span><a href="/sources/">Sources &amp; method</a></div></footer>
+<footer class="site-footer"><div class="frame"><a href="/">Path to Moksha</a><span>An open Hindu scripture library</span><a href="/works-in-progress/">Works in progress</a><a href="/sources/">Sources &amp; method</a></div></footer>
 </body></html>'''
 
 def build():

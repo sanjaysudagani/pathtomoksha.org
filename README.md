@@ -1,6 +1,6 @@
 # Path to Moksha
 
-An open Hindu scripture library, starting with the SARIT Kumbhakonam Mahābhārata. The Bhagavad Gītā index points to the eighteen chapters within Bhīṣma Parva. The original Sanskrit is provided as static HTML, with stable source links and optional automatic Roman transliteration. Essential reading works without JavaScript, accounts, or a database.
+An open Hindu scripture library, starting with the SARIT Kumbhakonam Mahābhārata. The Bhagavad Gītā index points to the eighteen chapters within Bhīṣma Parva. Source preparation is underway for the Rāmāyaṇa, Mahāpurāṇas and Garuḍa Purāṇa; their progress and review status are summarized at `/works-in-progress/`. Those drafts are not part of the public reader. Upapurāṇas, Vedas and Upaniṣads remain planned. The original Sanskrit reader is provided as static HTML, with stable source links and optional automatic Roman transliteration. Essential reading works without JavaScript, accounts, or a database.
 
 ## Build and verify
 

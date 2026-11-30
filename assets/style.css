@@ -243,3 +243,16 @@ main footer { margin-block: 1.7rem 2.5rem; color: var(--muted); font-size: .83re
 @media (max-width: 360px) {
   .reader-tool-font select { width: 100%; }
 }
+
+
+/* Public project status page. */
+.progress-notice { margin-top: 1.25rem; padding: .85rem 1rem; border-inline-start: 3px solid var(--gold); background: var(--surface); }
+.progress-projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.progress-projects > h2 { grid-column: 1 / -1; margin-bottom: .15rem; }
+.progress-project { padding: clamp(.9rem, 2.2vw, 1.3rem); background: var(--surface); border: 1px solid var(--line); border-top: .2rem solid var(--control-line); }
+.progress-project h3 { font: 600 clamp(1.2rem, 2vw, 1.55rem)/1.15 var(--serif); }
+.progress-project p:not(.eyebrow) { color: var(--muted); font-size: .9rem; }
+.progress-method { margin-top: 1.8rem; }
+.roadmap-entry a.book { height: 100%; }
+.roadmap-entry a.book:hover .book-title { color: var(--accent); }
+@media (max-width: 650px) { .progress-projects { grid-template-columns: 1fr; } .progress-projects > h2 { grid-column: auto; } }

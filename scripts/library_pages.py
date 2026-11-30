@@ -9,8 +9,8 @@ WORKS = (
     ('gita', 'Bhagavad Gītā', 'भगवद्गीता', 'A passage within the Mahābhārata', '18 chapters', GITA),
 )
 ROADMAP = (
-    ('ramayana', 'Rāmāyaṇa', 'रामायणम्', 'Epic · Kāṇḍas to be indexed'),
-    ('puranas', 'Mahāpurāṇas', 'महापुराणानि', 'Collection · 18 major Purāṇas'),
+    ('ramayana', 'Rāmāyaṇa', 'रामायणम्', 'Epic · Seven kāṇḍas indexed for review'),
+    ('puranas', 'Mahāpurāṇas', 'महापुराणानि', '18 source collections assembled for review'),
     ('upapuranas', 'Upapurāṇas', 'उपपुराणानि', 'Collection · 18 minor Purāṇas'),
     ('vedas', 'Vedas & Upaniṣads', 'वेदाः · उपनिषदः', 'Vedic texts and philosophical works'),
 )
@@ -28,17 +28,22 @@ def shelves():
         f'<span class="status status--readable">{count} <span aria-hidden="true">↗</span></span></a></li>'
         for theme, title, script, meta, count, url in WORKS
     )
-    planned = ''.join(
-        f'<li><article class="book">{cover(theme, title, script, "Collection roadmap")}'
-        f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
-        '<span class="status">Planned</span></article></li>'
-        for theme, title, script, meta in ROADMAP
-    )
+    planned = ''
+    for theme, title, script, meta in ROADMAP:
+        active = theme in ('ramayana', 'puranas')
+        status = 'Research underway' if active else 'Planned'
+        content = (f'{cover(theme, title, script, "Source preparation")}'
+                   f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
+                   f'<span class="status">{status}</span>')
+        if active:
+            planned += f'<li><a class="book" href="/works-in-progress/">{content}<span class="book-cta">Project status →</span></a></li>'
+        else:
+            planned += f'<li><article class="book">{content}</article></li>'
     return f'''<section class="shelf-section" aria-labelledby="catalog-title" id="library">
       <div class="section-title"><div><p class="eyebrow">The collection</p><h2 id="catalog-title">Browse the library</h2></div>
-      <p>Open a text to read, or see what’s planned for the collection.</p></div>
+      <p>Open a text to read, or follow source projects as they progress.</p></div>
       <div class="books"><section class="books-available" aria-labelledby="available-title"><h3 class="shelf-label" id="available-title">Available to read</h3>
-      <ul class="book-grid">{published}</ul></section><section class="books-planned" aria-labelledby="planned-title"><h3 class="shelf-label" id="planned-title">Planned collections</h3>
+      <ul class="book-grid">{published}</ul></section><section class="books-planned" aria-labelledby="planned-title"><h3 class="shelf-label" id="planned-title">In progress &amp; planned</h3>
       <ul class="book-grid">{planned}</ul></section></div></section>'''
 
 def home(book_count, chapter_count, line_count):
@@ -76,3 +81,26 @@ def source_page(book_count, chapter_count, line_count, draft_count, sha):
       <section><h2>What the build checks</h2><p>The build checks the decompressed source against a pinned hash. The release tests compare the Sanskrit line groups to that source in order. Independent collation with a separate witness is still pending.</p><details><summary>Source SHA-256</summary><code>{escape(sha)}</code></details></section>
       <section><h2>What’s in the library</h2><p>{book_count} parvas, {chapter_count:,} direct chapter divisions and {line_count:,} Sanskrit line groups. The Gītā index links to chapters already included in those counts.</p></section>
       <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in this build. No independent editorial approval is recorded. Roman transliteration is generated automatically.</p></section></div>'''
+
+
+
+def works_in_progress_page():
+    return '''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Works in progress</span></nav>
+      <section class="page-intro"><p class="eyebrow">Research, source work &amp; review</p>
+      <h1>Works in progress</h1><p>Substantial source gathering and indexing is underway beyond the published Mahābhārata reader. This page reports that progress without presenting unreviewed drafts as finished editions.</p>
+      <p class="progress-notice"><strong>Reading status:</strong> these materials are not available as public reading editions. Sanskrit source coverage, edition attribution, reuse permissions and translation quality still need collection-specific review.</p></section>
+      <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Active source projects</h2>
+      <article class="progress-project"><p class="eyebrow">Itihāsa · Independent draft</p><h3>Vālmīki Rāmāyaṇa</h3>
+      <p>Seven kāṇḍas have been organized across 606 sargas, with 18,761 passage units in a first-pass manuscript. The supplied source identifies a digital text associated with the Baroda Critical Edition; edition attribution and reuse terms still require independent verification.</p>
+      <p><span class="status">Indexed · translation review pending</span></p></article>
+      <article class="progress-project"><p class="eyebrow">Purāṇa · Source inventory</p><h3>Mahāpurāṇas</h3>
+      <p>An 18-collection Sanskrit source inventory contains 6,257 indexed records and 357,846 numbered-block candidates. These are source-corpus counts, not confirmed chapter or verse totals. The source manifest records unresolved sequence warnings, edition questions and scan flags; independent collation and permissions review remain in progress.</p>
+      <p><span class="status">Inventory assembled · not publication-ready</span></p></article>
+      <article class="progress-project"><p class="eyebrow">Purāṇa · Independent draft</p><h3>Garuḍa Purāṇa</h3>
+      <p>First-pass work covers three sections, 318 chapter labels and 13,054 passage units. The materials preserve source irregularities and include a separate witness supplement. Structural validation is recorded, but it is not a scholarly accuracy audit; specialist proofreading and publication permissions remain pending.</p>
+      <p><span class="status">First pass assembled · review pending</span></p></article>
+      </section>
+      <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>Preparation is not publication.</h2>
+      <p>Counts describe the supplied project manifests. They do not certify completeness, textual accuracy or permission to redistribute. Draft translations and recovered readings remain separate from the public scripture reader until their sources, licenses and editorial review are ready.</p>
+      <a href="/sources/">Read the library’s source and verification notes →</a></section>'''

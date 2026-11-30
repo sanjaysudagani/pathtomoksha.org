@@ -7,7 +7,7 @@ import gzip
 import json
 from study import NOTES, study_html
 import xml.etree.ElementTree as ET
-from library_pages import gita_page, home, source_page
+from library_pages import gita_page, home, source_page, works_in_progress_page
 from source_locators import UNIT_TAGS, XML_ID as ID, unit_locator
 
 SOURCE = Path('sources/mahabharata-devanagari.xml.gz')
@@ -148,6 +148,7 @@ def build_corpus(page, study_link=True):
         page('', 'Hindu scripture library', home(len(books), chapter_count, counts['lg']))
         page('bhagavad-gita', 'Bhagavad Gītā', gita_page(gita_chapters))
         page('sources', 'Sources & method', source_page(len(books), chapter_count, counts['lg'], len(NOTES), HASH))
+        page('works-in-progress', 'Works in progress', works_in_progress_page())
         page('mahabharata', 'Mahābhārata',
              '<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span><span aria-current="page">Mahābhārata</span></nav>'
              '<div class="page-intro"><p class="eyebrow">Itihāsa · Kumbhakonam edition</p><h1>Mahābhārata</h1><p class="native-title" lang="sa">महाभारतम्</p>'
