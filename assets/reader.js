@@ -235,7 +235,7 @@
       inputs.forEach((input, index) => { input.checked = saved[keys[index]]; });
     const save = () => writeLocal('path-to-moksha:ramayana-layers:1',
       Object.fromEntries(inputs.map((input, index) => [keys[index], input.checked])));
-    inputs.forEach(input => input.addEventListener('change', () => {
+    if (!inputs.some(input => input.checked)) {\n      inputs[3].checked = true;\n      if (status) status.textContent = 'English has been turned back on so the passage remains visible.';\n      save();\n    }\n    inputs.forEach(input => input.addEventListener('change', () => {
       if (!inputs.some(item => item.checked)) {
         inputs[3].checked = true;
         if (status) status.textContent = 'Keep one reading layer visible. English has been turned back on.';
