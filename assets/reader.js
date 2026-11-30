@@ -4,6 +4,7 @@
 
   const SETTINGS_KEY = 'path-to-moksha:reader-settings:1';
   const BOOKMARK_KEY = 'path-to-moksha:bookmark:1';
+  const RAMAYANA_LAYERS_KEY = 'path-to-moksha:ramayana-layers:1';
   const sizes = ['standard', 'large', 'extra-large'];
   const labels = ['Standard', 'Large', 'Extra large'];
   const chapterPath = /^\/mahabharata\/sarit\/(?:[1-9]|1[0-8])\/section-[1-9]\d*\/$/;
@@ -61,6 +62,8 @@
     const name = single ? '' : section?.querySelector('h2')?.textContent?.trim() || '';
     const entryType = /sarga/i.test(name) ? 'sarga' : 'chapter';
     const numberOf = value => value.match(new RegExp(`^(?:${entryType}\\s+)?0*([1-9]\\d*)$`))?.[1];
+    const chapterNumbers = entries.map((entry, index) =>
+      numberOf(normalize(entry.querySelector('a > span:first-child')?.textContent || titles[index])));
     const field = element('input', {
       id: filterID, type: 'search', spellcheck: 'false', autocomplete: 'off',
       placeholder: 'e.g. 25', class: 'chapter-filter-input', 'aria-describedby': statusID,
@@ -79,7 +82,7 @@
       const chapter = numberOf(query);
       let shown = 0;
       entries.forEach((entry, index) => {
-        const number = numberOf(titles[index]);
+        const number = chapterNumbers[index];
         const match = !query || (chapter !== undefined
           ? (number === chapter || (number === undefined && titles[index].includes(query)))
           : titles[index].includes(query));
@@ -126,6 +129,81 @@
     });
   }
 
+  function passageFinder(reader, switches) {
+    const finder = element('div', {
+      class: 'chapter-filter passage-finder', role: 'search', 'aria-label': 'In this chapter',
+    });
+    const field = element('input', {
+      id: 'passage-query', type: 'search', maxlength: '100', autocomplete: 'off',
+      spellcheck: 'false', class: 'chapter-filter-input', placeholder: 'e.g. 1 or dharma',
+      'aria-describedby': 'passage-help passage-status',
+    });
+    const help = element('p', { id: 'passage-help' }, 'Find verse groups in this chapter by ID, number, Sanskrit, transliteration or available English.');
+    const status = element('p', { id: 'passage-status', role: 'status' });
+    const results = element('ol', { class: 'passage-results', hidden: '' });
+    finder.append(element('label', { for: field.id }, 'Find a passage'), field, help, status, results);
+
+    let index;
+    function passages() {
+      if (index) return index;
+      index = Array.from(reader.querySelectorAll('.reading-text article.verse[id]'), node => ({
+        id: node.id,
+        layers: [
+          ['sa', 'Sanskrit', node.querySelector(':scope > .sanskrit')],
+          ['iast', 'Transliteration', node.querySelector(':scope > .iast')],
+          ['english', 'English draft', node.querySelector(':scope > .study h3:last-of-type + p')],
+        ].map(([key, label, content]) => [key, label, normalize(content?.textContent || '')]),
+      }));
+      return index;
+    }
+    function update() {
+      const query = normalize(field.value);
+      results.replaceChildren();
+      results.hidden = true;
+      const number = /^\d+$/.test(query) ? String(Number(query)) : null;
+      if (!query || (number === null && query.length < 2)) {
+        status.textContent = query ? 'Enter at least two characters.' : '';
+        return;
+      }
+      const entries = passages();
+      const exact = entries.find(passage => passage.id.toLowerCase() === query);
+      let count = 0;
+      for (const passage of exact ? [exact] : entries) {
+        const referenceMatch = number !== null ? passage.id.split('-').at(-1) === number
+          : normalize(passage.id).includes(query);
+        const layer = number === null && passage.layers.find(([, , value]) => value.includes(query));
+        if (!referenceMatch && !layer) continue;
+        count++;
+        if (count > 12) continue;
+        const link = element('a', { href: '#' + encodeURIComponent(passage.id) }, passage.id);
+        const item = element('li');
+        item.append(link);
+        if (layer && !referenceMatch) item.append(' · ' + layer[1]);
+        results.append(item);
+        link.addEventListener('click', () => {
+          if (layer && switches[layer[0]]) switches[layer[0]].checked = true;
+          const target = document.getElementById(passage.id);
+          if (!target) return;
+          target.tabIndex = -1;
+          requestAnimationFrame(() => target.focus({ preventScroll: true }));
+        });
+      }
+      results.hidden = count === 0;
+      status.textContent = count === 0 ? 'No passages match.'
+        : count > 12 ? 'Showing 12 of ' + count + ' matching passages. Refine your search for more.'
+        : count + (count === 1 ? ' matching passage.' : ' matching passages.');
+    }
+    field.addEventListener('input', update);
+    field.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && field.value) {
+        event.preventDefault();
+        field.value = '';
+        update();
+      }
+    });
+    return finder;
+  }
+
   function enhanceReader() {
     const reader = document.querySelector('.chapter-reader');
     const layers = reader?.querySelector('.layers');
@@ -158,7 +236,11 @@
     });
     fontControl.append(font);
     toolbar.append(fontControl, save, copy, status, fallback);
-    layers.after(toolbar);
+    const drawer = element('details', { class: 'reader-tools-drawer' });
+    const drawerLabel = element('summary', {}, 'Reading tools');
+    drawerLabel.append(element('span', {}, 'Find, text size, save and share'));
+    drawer.append(drawerLabel, toolbar, passageFinder(reader, switches));
+    layers.after(drawer);
     font.value = currentSize;
     reader.dataset.textSize = currentSize;
     const currentURL = () => location.pathname + location.hash;
@@ -225,27 +307,33 @@
   }
 
   function enhanceRamayanaLayers() {
-    const root = document.querySelector('.ramayana-reader');
-    if (!root) return;
-    const keys = ['sa', 'iast', 'glosses', 'english'];
-    const inputs = keys.map(key => root.querySelector('#show-' + key));
-    const status = root.querySelector('.reader-layer-status');
-    const saved = readLocal('path-to-moksha:ramayana-layers:1');
-    if (saved && keys.every(key => typeof saved[key] === 'boolean'))
-      inputs.forEach((input, index) => { input.checked = saved[keys[index]]; });
-    const save = () => writeLocal('path-to-moksha:ramayana-layers:1',
-      Object.fromEntries(inputs.map((input, index) => [keys[index], input.checked])));
-    if (!inputs.some(input => input.checked)) {\n      inputs[3].checked = true;\n      if (status) status.textContent = 'English has been turned back on so the passage remains visible.';\n      save();\n    }\n    inputs.forEach(input => input.addEventListener('change', () => {
-      if (!inputs.some(item => item.checked)) {
-        inputs[3].checked = true;
-        if (status) status.textContent = 'Keep one reading layer visible. English has been turned back on.';
-      } else if (status) status.textContent = '';
-      save();
+    const reader = document.querySelector('.ramayana-reader');
+    if (!reader) return;
+    const controls = ['sa', 'iast', 'glosses', 'english']
+      .map(key => reader.querySelector('#show-' + key));
+    if (controls.some(control => !control)) return;
+    const status = reader.querySelector('.reader-layer-status');
+    const saved = readLocal(RAMAYANA_LAYERS_KEY);
+    if (saved && controls.every((_, index) => typeof saved[['sa', 'iast', 'glosses', 'english'][index]] === 'boolean')) {
+      controls.forEach((control, index) => { control.checked = saved[['sa', 'iast', 'glosses', 'english'][index]]; });
+    }
+    const store = () => writeLocal(RAMAYANA_LAYERS_KEY, Object.fromEntries(
+      controls.map((control, index) => [['sa', 'iast', 'glosses', 'english'][index], control.checked]),
+    ));
+    controls.forEach(control => control.addEventListener('change', () => {
+      if (!controls.some(item => item.checked)) {
+        controls[3].checked = true;
+        if (status) status.textContent = 'Keep at least one reading layer visible. English has been turned back on.';
+      } else if (status) {
+        status.textContent = '';
+      }
+      store();
     }));
   }
 
   const chapterGrids = document.querySelectorAll('.chapter-grid');
   chapterGrids.forEach((grid, index) => enhanceChapterIndex(grid, index, chapterGrids.length === 1));
   enhanceHomepage();
+  enhanceRamayanaLayers();
   enhanceReader();
 })();

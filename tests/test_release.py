@@ -103,7 +103,7 @@ class ReleaseTests(unittest.TestCase):
                 self.assertIn('English translation is pending', html, chapter)
                 self.assertNotIn('id="show-words"', html, chapter)
             else:
-                self.assertIn('id="show-sa">', html, chapter)
+                self.assertIn('id="show-sa" checked', html, chapter)
                 self.assertIn('id="show-words"', html, chapter)
 
     def test_gita_uses_attested_chapters_in_the_same_edition(self):

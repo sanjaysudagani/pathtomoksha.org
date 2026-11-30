@@ -21,12 +21,10 @@ from sarit import HASH as SARIT_HASH, PARVAS
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = ROOT / 'content/packages'
 PURANA_PACKAGE = PACKAGES / 'puranas-source-input.zip'
-PURANA_PACKAGE_PARTS = sorted(PACKAGES.glob('puranas-source-input.part-*'))
 PURANA_PACKAGE_SHA256 = PACKAGES / 'puranas-source-input.sha256'
 EPICS_PACKAGE = PACKAGES / 'epics-reading-input.zip'
 MAHABHARATA_PACKAGE = PACKAGES / 'mahabharata-import-manifest.json.gz'
 MAHABHARATA_BATCHES = PACKAGES / 'mahabharata-source-batches.zip'
-MAHABHARATA_BATCH_PARTS = sorted(PACKAGES.glob('mahabharata-source-batches.part-*'))
 MAHABHARATA_BATCH_SHA256 = PACKAGES / 'mahabharata-source-batches.sha256'
 PURANA_BASE = 'puranas'
 GARUDA_BASE = 'garuda-purana'
@@ -45,12 +43,9 @@ def build_puranas(page):
     # imports build.document. Keeping that dependency out of module import avoids
     # a build.py <-> public_collections import cycle.
     from pending_puranas import NAMES as PURANA_NAMES, CATEGORIES, range_label, checked_records
-    if PURANA_PACKAGE.is_file():
-        package_bytes = PURANA_PACKAGE.read_bytes()
-    elif PURANA_PACKAGE_PARTS:
-        package_bytes = b''.join(part.read_bytes() for part in PURANA_PACKAGE_PARTS)
-    else:
+    if not PURANA_PACKAGE.is_file():
         raise ValueError(f'Missing source package: {PURANA_PACKAGE}')
+    package_bytes = PURANA_PACKAGE.read_bytes()
     if PURANA_PACKAGE_SHA256.is_file() and digest(package_bytes) != PURANA_PACKAGE_SHA256.read_text().split()[0]:
         raise ValueError('Purāṇa source package checksum mismatch')
     with ZipFile(BytesIO(package_bytes)) as package:
@@ -295,12 +290,9 @@ def build_mahabharata_translation_index(page):
 
 def install_downloads(destination):
     destination.mkdir(parents=True, exist_ok=True)
-    if MAHABHARATA_BATCHES.is_file():
-        data = MAHABHARATA_BATCHES.read_bytes()
-    elif MAHABHARATA_BATCH_PARTS:
-        data = b''.join(part.read_bytes() for part in MAHABHARATA_BATCH_PARTS)
-    else:
+    if not MAHABHARATA_BATCHES.is_file():
         raise ValueError(f'Missing Mahābhārata source batches: {MAHABHARATA_BATCHES}')
+    data = MAHABHARATA_BATCHES.read_bytes()
     if MAHABHARATA_BATCH_SHA256.is_file() and digest(data) != MAHABHARATA_BATCH_SHA256.read_text().split()[0]:
         raise ValueError('Mahābhārata source-batch archive checksum mismatch')
     (destination / 'mahabharata-source-batches.zip').write_bytes(data)

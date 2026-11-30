@@ -130,7 +130,7 @@ def build_corpus(page, study_link=True, translations=None):
                 options.append(('words', 'Word meanings'))
             controls = '<fieldset class="layers"><legend>Reading options</legend>' + ''.join(
                 f'<label><input type="checkbox" id="show-{key}"'
-                + (' checked' if key == 'sa' and not translated else '')
+                + (' checked' if key == 'sa' else '')
                 + f'> <span>{name}</span></label>' for key, name in options
             ) + '</fieldset>'
             page(f'{path}/{route}', f'{label}: {title}',
