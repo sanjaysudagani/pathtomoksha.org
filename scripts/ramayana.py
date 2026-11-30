@@ -1,24 +1,24 @@
-"""Build the public, translation-only Vālmīki Rāmāyaṇa reader."""
+"""Build the public, layered Vālmīki Rāmāyaṇa reader."""
 from html import escape
 import gzip
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 
 DATA_DIR = Path(__file__).resolve().parents[1] / 'assets/ramayana'
 DATA_FILES = (
-    ('bala', '7546ee13bc95d4f9b2bf2f364cff5350dd12166c8a586a08bc733877758a0fdd'),
-    ('ayodhya', 'e6b6314cbfad6a02c5f9a1c660b40919e6f2fef64eb68ce3e1aa31d153160db5'),
-    ('aranya', '24e85d24b9e12315a7befc1397d5af3f0ee3a30a103221e9d14fdebc34c61570'),
-    ('kishkindha', '31ffd25b1e7b70ba549eace1ecbcad642f3ecdb2ddde2aa75847c19ab118f86a'),
-    ('sundara', '353b6d3ce6616d048636be63207285662060278c563c22edd3627a582ed29915'),
-    ('yuddha', '7b4a116ae68409eb88ec76add85ab4c6a6059cd1d4597fe4c2c2402554792a0a'),
-    ('uttara', '0fb20463335674fdb1bef0baa9e4881bb8696782cddd748930e1b703fc46dc7c'),
+    ('bala', '0c992677d3e197b8a1a2cec514cbf50c7f7b7d94051ec6581867e415caadb32b'),
+    ('ayodhya', '89b65e672c3a609e923eddb2c4d5fef3b58d73e13c0996015590070b3d69224d'),
+    ('aranya', 'dc87544998c6a20bf9827d185a22be4128eb65ae7fb00f8275bbe263e8733143'),
+    ('kishkindha', 'f968e829f2904c844fddf543f2043c88a671d39dcce548f8939e5395d222a0c1'),
+    ('sundara', 'b47b7dd87b4dcdcd2e4fd324d7057d9c15510087afa1a56f91fcceeb7dba7539'),
+    ('yuddha', '828a792dd1ffca13076feaa6f4d4ef98538eac0ec0e3768e6a9fa669f279d455'),
+    ('uttara', '248c0306b1b2fec70e73bb5f8897ed65fd013714bf0d1884a0679eb08b2014a3'),
 )
-SOURCE_NOTE = ('English translation by Sanjay Sudagani, published as a first-pass draft. '
-               'It follows the Baroda Critical Edition electronic text identified in the supplied manuscript. '
-               'The Sanskrit transcription and Roman transliteration are omitted here while their redistribution terms are verified. '
-               'The translation has not had independent specialist review.')
+SOURCE_NOTE = ('English translation by Sanjay Sudagani, presented as a first-pass draft without independent specialist review. '
+               'Sanskrit and Roman transliteration follow the electronic Baroda Critical Edition text identified in the supplied manuscript '
+               'as the Tokunaga/Smith text; the supplied transcription has not been independently corrected.')
 
 
 def load():
@@ -33,7 +33,7 @@ def load():
             raise ValueError(f'Rāmāyaṇa translation checksum mismatch for {slug}')
         with gzip.open(source, 'rt', encoding='utf-8') as stream:
             segment = json.load(stream)
-        if segment.get('format') != 1:
+        if segment.get('format') != 2:
             raise ValueError(f'Unexpected Rāmāyaṇa translation format for {slug}')
         book = segment.get('book', {})
         if book.get('slug') != slug or len(book.get('sargas', [])) != expected_sargas:
@@ -44,9 +44,10 @@ def load():
                 raise ValueError(f'Unexpected sarga ordering in {slug}')
             for passage in sarga['passages']:
                 locator = passage.get('locator', '')
+                layers = ('source', 'iast', 'glosses', 'english')
                 if (not locator.startswith(f'{slug}-{book["number"]}-{number}-')
-                        or locator in locators or not passage.get('english', '').strip()):
-                    raise ValueError(f'Invalid or duplicate passage locator in {slug} Sarga {number}')
+                        or locator in locators or not all(passage.get(key, '').strip() for key in layers)):
+                    raise ValueError(f'Invalid locator or incomplete passage layer in {slug} Sarga {number}')
                 locators.add(locator)
         if len(locators) != book.get('passage_count'):
             raise ValueError(f'Rāmāyaṇa passage count mismatch for {slug}')
@@ -57,6 +58,23 @@ def load():
     if data['sarga_count'] != 606 or data['passage_count'] != 18761:
         raise ValueError('Rāmāyaṇa translation totals mismatch')
     return data
+
+
+def lines(value):
+    return '<br>'.join(escape(line) for line in value.splitlines())
+
+
+def gloss_markup(value):
+    return re.sub(r'\*([^*\n]+)\*', r'<i>\1</i>', escape(value))
+
+
+def layer_controls():
+    choices = (('sa', 'Sanskrit'), ('iast', 'Sanskrit in English letters'),
+               ('glosses', 'Word-to-word meanings'), ('english', 'English translation'))
+    checks = ''.join(f'<label><input type="checkbox" id="show-{key}"'
+                     + (' checked' if key == 'english' else '')
+                     + f'> <span>{label}</span></label>' for key, label in choices)
+    return '<fieldset class="layers"><legend>Choose reading layers</legend>' + checks + '</fieldset>'
 
 
 def build_ramayana(page):
@@ -81,7 +99,13 @@ def build_ramayana(page):
         for i, sarga in enumerate(book['sargas']):
             passages = ''.join(
                 f'<article class="ramayana-passage" id="{escape(unit["locator"], quote=True)}">'
-                f'<small>{escape(unit["locator"])}</small><p>{escape(unit["english"])}</p></article>'
+                f'<small>{escape(unit["locator"])} · {escape(unit["kind"])}</small>'
+                f'<div class="ramayana-layer ramayana-layer--sa" lang="sa">{lines(unit["source"])}</div>'
+                f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn">{lines(unit["iast"])}</div>'
+                f'<div class="ramayana-layer ramayana-layer--glosses"><h3>Word-to-word meanings</h3>'
+                f'<p>{gloss_markup(unit["glosses"])}</p></div>'
+                f'<div class="ramayana-layer ramayana-layer--english"><h3>English translation</h3>'
+                f'<p>{escape(unit["english"])}</p></div></article>'
                 for unit in sarga['passages'])
             previous = book['sargas'][i - 1] if i else None
             next_ = book['sargas'][i + 1] if i + 1 < len(book['sargas']) else None
@@ -97,10 +121,10 @@ def build_ramayana(page):
                  f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
                  f'<a href="/ramayana/">Rāmāyaṇa</a><span aria-hidden="true">/</span><a href="/ramayana/{book["slug"]}/">{escape(title)}</a>'
                  f'<span aria-hidden="true">/</span><span aria-current="page">Sarga {sarga["number"]}</span></nav>'
-                 f'<div class="reader-title"><p class="eyebrow">Vālmīki Rāmāyaṇa · {escape(title)}</p>'
+                 f'<div class="ramayana-reader"><div class="reader-title"><p class="eyebrow">Vālmīki Rāmāyaṇa · {escape(title)}</p>'
                  f'<h1>Sarga {sarga["number"]}</h1><p class="reader-note">English translation · first-pass draft</p></div>'
-                 f'{pagenav}<div class="reading-text ramayana-text">{passages}</div>{pagenav}'
-                 f'<aside class="edition-panel"><h2>About this translation</h2><p>{escape(SOURCE_NOTE)}</p></aside>')
+                 f'{pagenav}{layer_controls()}<div class="reading-text ramayana-text">{passages}</div>{pagenav}'
+                 f'<aside class="edition-panel"><h2>About this edition</h2><p>{escape(SOURCE_NOTE)}</p></aside></div>')
     books = ''.join(
         f'<li><a href="/ramayana/{book["slug"]}/"><span class="parva-number">{book["number"]:02}</span>'
         f'<span><strong>{escape(book["title"])}</strong><small>{len(book["sargas"])} sargas · {book["passage_count"]:,} passages</small></span>'
@@ -111,11 +135,11 @@ def build_ramayana(page):
          '<span aria-current="page">Rāmāyaṇa</span></nav>'
          '<section class="page-intro ramayana-hero"><p class="eyebrow">Itihāsa · Seven kāṇḍas</p>'
          '<h1>Vālmīki Rāmāyaṇa</h1><p class="native-title" lang="sa">रामायणम्</p>'
-         '<p>A complete English translation across all seven kāṇḍas, presented sarga by sarga with stable passage references.</p>'
+         '<p>The complete first-pass translation across all seven kāṇḍas. Choose Sanskrit, Roman transliteration, word meanings, and English independently in each sarga.</p>'
          '<p><strong>606 sargas · 18,761 passage translations</strong></p>'
          f'<a class="primary" href="/ramayana/bala/sarga-001/">Begin with Bāla Kāṇḍa, Sarga 1 <span aria-hidden="true">→</span></a></section>'
          '<section class="section-block" aria-labelledby="ramayana-kandas"><h2 id="ramayana-kandas">The seven kāṇḍas</h2>'
          f'<ol class="parva-grid" role="list">{books}</ol></section>'
          f'<aside class="edition-panel"><p class="eyebrow">Translation &amp; source notes</p><h2>Read with context.</h2>'
-         f'<p>{escape(SOURCE_NOTE)}</p><p>Structural checks confirm source coverage and preserve repeated source markers where present. They do not certify translation accuracy.</p>'
+         f'<p>{escape(SOURCE_NOTE)}</p><p>Structural checks confirm all 606 sargas and 18,761 passage records and preserve repeated source markers where present. They do not certify translation accuracy.</p>'
          '<a href="/sources/">Sources &amp; method →</a></aside>')

@@ -1,81 +1,157 @@
-"""Original library presentation; published cards link only to attested content."""
+"""Make the first public reading paths clear without implying future coverage."""
+
 from html import escape
 
 OPENING = '/mahabharata/sarit/1/section-4/#adi-1-1-0'
 GITA = '/bhagavad-gita/'
 GITA_BOOK = '/mahabharata/sarit/6/'
 WORKS = (
-    ('mahabharata', 'Mahābhārata', 'महाभारतम्', 'Epics · Kumbhakonam edition', '18 parvas', '/mahabharata/'),
-    ('gita', 'Bhagavad Gītā', 'भगवद्गीता', 'A passage within the Mahābhārata', '18 chapters', GITA),
+    (
+        'mahabharata', 'Mahābhārata', 'महाभारतम्', '/vyasa-ganesha.jpg', 533, 800, 'Epic · Kumbhakonam edition',
+        'Read the eighteen parvas in the original Sanskrit. Follow the story in source order, with Roman transliteration and English study notes where available.',
+        '18 parvas', '/mahabharata/',
+    ),
+    (
+        'gita', 'Bhagavad Gītā', 'भगवद्गीता', '/mahabharata.jpg', 520, 780, 'Dialogue · Within the Mahābhārata',
+        'Follow the dialogue between Arjuna and Kṛṣṇa across its eighteen chapters, presented here as part of Bhīṣma Parva.',
+        '18 chapters', GITA,
+    ),
+)
+RAMAYANA_BOOKS = (
+    ('Bāla Kāṇḍa', 'bala'), ('Ayodhyā Kāṇḍa', 'ayodhya'), ('Araṇya Kāṇḍa', 'aranya'),
+    ('Kiṣkindhā Kāṇḍa', 'kishkindha'), ('Sundara Kāṇḍa', 'sundara'),
+    ('Yuddha Kāṇḍa', 'yuddha'), ('Uttara Kāṇḍa', 'uttara'),
 )
 ROADMAP = (
     ('puranas', 'Mahāpurāṇas', 'महापुराणानि', '18 source collections assembled for review'),
-    ('upapuranas', 'Upapurāṇas', 'उपपुराणानि', 'Collection · 18 minor Purāṇas'),
+    ('upapuranas', 'Upapurāṇas', 'उपपुराणानि', '18 minor Purāṇas'),
     ('vedas', 'Vedas & Upaniṣads', 'वेदाः · उपनिषदः', 'Vedic texts and philosophical works'),
 )
+GITA_THEMES = (
+    'Arjuna’s dilemma', 'The self and steady wisdom', 'Action without attachment',
+    'Knowledge and action', 'Renunciation and action', 'The practice of meditation',
+    'Knowledge of the divine', 'Remembering the imperishable', 'The hidden teaching',
+    'Manifestations of the divine', 'The universal form', 'The way of devotion',
+    'The field and its knower', 'The three qualities', 'The supreme person',
+    'Divine and harmful tendencies', 'Three kinds of faith', 'Freedom and surrender',
+)
 
-def cover(theme, title, script, caption):
-    art = ('<img src="/mahabharata.jpg" width="520" height="780" loading="lazy" decoding="async" alt="">' if theme == 'mahabharata'
-           else f'<span class="cover-script" lang="sa">{escape(script)}</span>')
-    return (f'<span class="cover cover--{theme}" aria-hidden="true">{art}'
-            f'<span class="cover-title">{escape(title)}</span><span class="cover-caption">{escape(caption)}</span></span>')
+def collection_cards():
+    available = ''.join(
+        f'<li><a class="book" href="{url}"><span class="book-art"><img src="{image}" width="{width}" height="{height}" '
+        f'loading="lazy" decoding="async" alt=""></span><span class="book-copy">'
+        f'<span class="book-meta">{escape(meta)}</span><span class="book-title">{escape(title)}</span>'
+        f'<span class="book-sanskrit" lang="sa">{escape(script)}</span>'
+        f'<span class="book-summary">{escape(summary)}</span><span class="book-cta">Open text '
+        f'<span aria-hidden="true">→</span></span><span class="status status--readable">{escape(count)}</span>'
+        '</span></a></li>'
+        for _, title, script, image, width, height, meta, summary, count, url in WORKS
+    )
+    return available + ramayana_home_card()
 
-def ramayana_card():
-    return (f'<li><a class="book" href="/ramayana/">{cover("ramayana", "Vālmīki Rāmāyaṇa", "रामायणम्", "English translation")}'
-            '<span class="book-title">Vālmīki Rāmāyaṇa</span><span class="book-meta">Seven kāṇḍas · English translation</span>'
-            '<span class="status status--readable">606 sargas</span><span class="book-cta">Begin reading →</span></a></li>')
+
+def ramayana_home_card():
+    return (f'<li><a class="book book--ramayana" href="/ramayana/"><span class="book-art book-art--ramayana" aria-hidden="true">'
+            '<span lang="sa">रामायणम्</span><span>VĀLMĪKI</span></span><span class="book-copy">'
+            '<span class="book-meta">Itihāsa · Seven kāṇḍas</span><span class="book-title">Vālmīki Rāmāyaṇa</span>'
+            '<span class="book-sanskrit" lang="sa">रामायणम्</span>'
+            '<span class="book-summary">Read the complete English translation, organized sarga by sarga with stable passage references.</span>'
+            '<span class="book-cta">Begin reading <span aria-hidden="true">→</span></span>'
+            '<span class="status status--readable">606 sargas</span></span></a></li>')
 
 
 def shelves():
-    published = ''.join(
-        f'<li><a class="book" href="{url}">{cover(theme, title, script, "Path to Moksha")}'
-        f'<span class="book-title">{escape(title)}</span><span class="book-meta">{escape(meta)}</span>'
-        f'<span class="status status--readable">{count} <span aria-hidden="true">↗</span></span></a></li>'
-        for theme, title, script, meta, count, url in WORKS
-    ) + ramayana_card()
+    return f'''<section class="shelf-section" aria-labelledby="catalog-title" id="library" tabindex="-1">
+      <div class="section-title"><div><p class="eyebrow">01 / The collection</p><h2 id="catalog-title">Choose what to read</h2></div>
+      <p>Open an edition, or start with a passage. No account required.</p></div>
+      <div class="books"><section class="books-available" aria-labelledby="available-title"><h3 class="shelf-label" id="available-title">Available to read</h3>
+      <ul class="book-grid" role="list">{collection_cards()}</ul></section></div></section>'''
+
+
+def planned_collections():
     planned = ''
     for theme, title, script, meta in ROADMAP:
         active = theme == 'puranas'
-        status = 'Research underway' if active else 'Planned'
-        content = (f'{cover(theme, title, script, "Source preparation")}'
-                   f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
-                   f'<span class="status">{status}</span>')
+        entry = (f'<span class="roadmap-script" lang="sa">{escape(script)}</span>'
+                 f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
+                 f'<span class="status">{"Research underway" if active else "Planned"}</span>')
         if active:
-            planned += f'<li><a class="book" href="/works-in-progress/">{content}<span class="book-cta">Project status →</span></a></li>'
+            planned += (f'<li class="roadmap-entry roadmap-entry--{theme}"><a class="book" href="/works-in-progress/">'
+                        + entry + '<span class="book-cta">Project status →</span></a></li>')
         else:
-            planned += f'<li><article class="book">{content}</article></li>'
-    return f'''<section class="shelf-section" aria-labelledby="catalog-title" id="library">
-      <div class="section-title"><div><p class="eyebrow">The collection</p><h2 id="catalog-title">Browse the library</h2></div>
-      <p>Open a text to read, or follow source projects as they progress.</p></div>
-      <div class="books"><section class="books-available" aria-labelledby="available-title"><h3 class="shelf-label" id="available-title">Available to read</h3>
-      <ul class="book-grid">{published}</ul></section><section class="books-planned" aria-labelledby="planned-title"><h3 class="shelf-label" id="planned-title">In progress &amp; planned</h3>
-      <ul class="book-grid">{planned}</ul></section></div></section>'''
+            planned += f'<li class="roadmap-entry roadmap-entry--{theme}"><article class="book">{entry}</article></li>'
+    return f'''<section class="roadmap" aria-labelledby="planned-title">
+      <div class="section-title"><div><p class="eyebrow">03 / Beyond the current edition</p><h2 id="planned-title">Growing the library</h2></div>
+      <p>Some collections have entered source preparation. They are not yet published reading editions.</p></div>
+      <section class="books-planned" aria-label="Planned texts"><ul class="book-grid" role="list">{planned}</ul></section></section>'''
 
-def home(book_count, chapter_count, line_count):
-    return f'''<section class="library-intro">
-      <div><p class="eyebrow">An open Hindu scripture library</p>
-      <h1>Read the Hindu<br class="desktop-break"> scriptures<span class="title-period">.</span></h1>
-      <p class="intro-copy">Read the complete English Rāmāyaṇa alongside the Mahābhārata in its original Sanskrit, with clear source notes and direct passage references.</p>
+
+def works_in_progress_page():
+    return '''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Works in progress</span></nav>
+      <section class="page-intro"><p class="eyebrow">Research, source work &amp; review</p>
+      <h1>Works in progress</h1><p>Source gathering, indexing and independent review continue across several collections. Public reading editions are listed separately in the library.</p>
+      <p class="progress-notice"><strong>Reading status:</strong> all seven kāṇḍas are available with independently selectable Sanskrit, Roman transliteration, word meanings and English. The English is a first-pass draft; the supplied Sanskrit transcription has not been independently corrected.</p></section>
+      <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Active source projects</h2>
+      <article class="progress-project"><p class="eyebrow">Purāṇa · Source inventory</p><h3>Mahāpurāṇas</h3>
+      <p>An 18-collection Sanskrit source inventory contains 6,257 indexed records and 357,846 numbered-block candidates. These are source-corpus counts, not confirmed chapter or verse totals. The source manifest records unresolved sequence warnings, edition questions and scan flags; independent collation and permissions review remain in progress.</p>
+      <p><span class="status">Inventory assembled · not publication-ready</span></p></article>
+      <article class="progress-project"><p class="eyebrow">Purāṇa · Independent draft</p><h3>Garuḍa Purāṇa</h3>
+      <p>First-pass work covers three sections, 318 chapter labels and 13,054 passage units. The materials preserve source irregularities and include a separate witness supplement. Structural validation is recorded, but it is not a scholarly accuracy audit; specialist proofreading and publication permissions remain pending.</p>
+      <p><span class="status">First pass assembled · review pending</span></p></article>
+      </section>
+      <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>Preparation is not publication.</h2>
+      <p>Counts describe the supplied project manifests. They do not certify completeness, textual accuracy or permission to redistribute. The Rāmāyaṇa English translation is published as a first-pass draft; source text and independent review status remain separate.</p>
+      <a href="/sources/">Read the library’s source and verification notes →</a></section>'''
+
+
+def epic_index(parvas):
+    if not parvas:
+        return ''
+    cards = ''.join(f'<li><a href="{escape(url, quote=True)}"><span class="parva-number">{number:02}</span>'
+                    f'<span>{escape(name)} Parva</span><span aria-hidden="true">→</span></a></li>' for number, name, url in parvas)
+    return f'''<section class="quick-index" aria-labelledby="epic-index-title">
+      <div class="section-title"><div><p class="eyebrow">02 / Inside the epic</p><h2 id="epic-index-title">Find a parva</h2></div>
+      <p>Eighteen books, in the order they appear in the Kumbhakonam edition.</p></div>
+      <details><summary>Browse all {len(parvas)} parvas <span aria-hidden="true">+</span></summary>
+      <ol class="quick-parvas" role="list">{cards}</ol></details></section>'''
+
+
+def home(book_count, chapter_count, line_count, *, parvas=()):
+    return f'''<section class="library-intro" aria-labelledby="library-hero-heading">
+      <div class="hero-copy"><p class="eyebrow"><span aria-hidden="true">✦</span> An open digital collection</p>
+      <h1 id="library-hero-heading">Two great epics.<br class="desktop-break"> A deeper reading<span class="title-period">.</span></h1>
+      <p class="intro-copy">Explore the complete English Rāmāyaṇa alongside the Mahābhārata in its original Sanskrit. Read at your own pace, with clear source notes and passage references.</p>
       <div class="actions"><a class="primary" href="/ramayana/">Read the Rāmāyaṇa <span aria-hidden="true">→</span></a>
-      <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a></div></div>
-      <figure class="hero-art"><img src="/vyasa-ganesha.jpg" width="533" height="800" fetchpriority="high" decoding="async" alt="Vyāsa dictating the Mahābhārata to Gaṇeśa"><figcaption>Vyāsa and Gaṇeśa <span>·</span> The Mahābhārata</figcaption></figure>
-      </section>{shelves()}
-      <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p><h2 id="edition-title">Read the source, not just the story.</h2>
-      <p>The Mahābhārata follows the pinned SARIT Kumbhakonam edition. The complete English Rāmāyaṇa is published as a first-pass draft; its Sanskrit transcription is omitted while redistribution terms are verified.</p>
-      <a href="/sources/">See the edition &amp; verification notes <span aria-hidden="true">→</span></a></div>
-      <dl><div><dt>Parvas</dt><dd>{book_count}</dd></div><div><dt>Chapter divisions</dt><dd>{chapter_count:,}</dd></div>
-      <div><dt>Sanskrit line groups</dt><dd>{line_count:,}</dd></div></dl></section>'''
+      <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a>
+      </div></div>
+      <figure class="hero-art"><img src="/vyasa-ganesha.jpg" width="533" height="800" fetchpriority="high" decoding="async" alt="Vyāsa dictating the Mahābhārata to Gaṇeśa">
+      <figcaption>Vyāsa and Gaṇeśa <span aria-hidden="true">·</span> Illustration</figcaption></figure>
+      </section>
+      <dl class="collection-totals" aria-label="Mahābhārata source coverage"><div><dd>{book_count}</dd><dt>Parvas</dt></div>
+      <div><dd>{chapter_count:,}</dd><dt>Chapter divisions</dt></div><div><dd>{line_count:,}</dd><dt>Sanskrit line groups</dt></div></dl>
+      <dl class="collection-totals collection-totals--ramayana" aria-label="Rāmāyaṇa translation coverage"><div><dd>7</dd><dt>Kāṇḍas</dt></div>
+      <div><dd>606</dd><dt>Sargas</dt></div><div><dd>18,761</dd><dt>Passage translations</dt></div></dl>
+      {shelves()}{epic_index(parvas)}{planned_collections()}
+      <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p>
+      <h2 id="edition-title">Know what you’re reading.</h2>
+      <p>The Mahābhārata reader follows the pinned SARIT Kumbhakonam edition. The Rāmāyaṇa offers Sanskrit, Roman transliteration, word meanings and English as separate reading layers. Its translation is a first-pass draft, and its supplied transcription has not been independently corrected.</p>
+      <a href="/sources/">Read the source and verification notes <span aria-hidden="true">→</span></a></div></section>'''
+
 
 def gita_page(chapters):
-    rows = ''.join(f'<li><a href="{href}"><span>Chapter {number}</span><span aria-hidden="true">→</span></a></li>'
+    rows = ''.join(f'<li><a href="{href}"><span>Chapter {number}</span> '
+                   f'<strong class="chapter-theme">{escape(GITA_THEMES[number - 1])}</strong><span aria-hidden="true">→</span></a></li>'
                    for number, href in chapters)
     return f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
-      <span aria-current="page">Bhagavad Gītā</span></nav><div class="page-intro"><p class="eyebrow">Mahābhārata · Bhīṣma Parva</p>
+      <span aria-current="page">Bhagavad Gītā</span></nav><div class="page-intro page-intro--gita"><p class="eyebrow">Mahābhārata · Bhīṣma Parva</p>
       <h1>Bhagavad Gītā</h1><p class="native-title" lang="sa">भगवद्गीता</p>
-      <p>A dialogue between Kṛṣṇa and Arjuna on the battlefield of Kurukṣetra. These 18 links open the corresponding Sanskrit chapters in the <a href="{GITA_BOOK}">Bhīṣma Parva</a>; they are not a separate edition.</p>
+      <p>A dialogue between Kṛṣṇa and Arjuna on the battlefield of Kurukṣetra. These eighteen links open the corresponding Sanskrit chapters in <a href="{GITA_BOOK}">Bhīṣma Parva</a>; they are not a separate edition.</p>
       <a class="primary" href="{chapters[0][1]}">Read Chapter 1 <span aria-hidden="true">→</span></a>
-      </div><section class="section-block" aria-labelledby="chapter-index"><h2 id="chapter-index">All 18 chapters</h2>
-      <ol class="chapter-grid">{rows}</ol></section>'''
+      </div><section class="section-block gita-contents" aria-labelledby="chapter-index"><h2 id="chapter-index">All 18 chapters</h2>
+      <p class="reading-index-note">The short English themes are reading guides, not titles taken from the source.</p>
+      <ol class="chapter-grid" role="list">{rows}</ol></section>'''
+
 
 def source_page(book_count, chapter_count, line_count, draft_count, sha):
     return f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
@@ -85,28 +161,4 @@ def source_page(book_count, chapter_count, line_count, draft_count, sha):
       <section><h2>The edition</h2><p>The Southern recension’s Kumbhakonam edition is reproduced from the <a href="https://github.com/sarit/SARIT-corpus/blob/master/mahabharata-devanagari.xml">SARIT TEI transcription</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p></section>
       <section><h2>What the build checks</h2><p>The build checks the decompressed source against a pinned hash. The release tests compare the Sanskrit line groups to that source in order. Independent collation with a separate witness is still pending.</p><details><summary>Source SHA-256</summary><code>{escape(sha)}</code></details></section>
       <section><h2>What’s in the library</h2><p>{book_count} parvas, {chapter_count:,} direct chapter divisions and {line_count:,} Sanskrit line groups. The Gītā index links to chapters already included in those counts.</p></section>
-      <section><h2>Rāmāyaṇa translation</h2><p>English translation by Sanjay Sudagani, presented as an unreviewed first-pass draft. It follows the Baroda Critical Edition electronic text named in the supplied manuscript. Sanskrit and Roman transliteration are omitted while their reuse terms are verified.</p></section>
       <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in this build. No independent editorial approval is recorded. Roman transliteration is generated automatically.</p></section></div>'''
-
-
-
-def works_in_progress_page():
-    return '''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
-      <span aria-current="page">Works in progress</span></nav>
-      <section class="page-intro"><p class="eyebrow">Research, source work &amp; review</p>
-      <h1>Works in progress</h1><p>Source gathering, indexing and review continue across several collections. The English Rāmāyaṇa translation is available as a first-pass draft; other projects remain in preparation.</p>
-      <p class="progress-notice"><strong>Reading status:</strong> the Rāmāyaṇa English translation is published in a first-pass draft. Its Sanskrit transcription is not reproduced while its redistribution terms are verified.</p></section>
-      <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Active source projects</h2>
-      <article class="progress-project"><p class="eyebrow">Itihāsa · Translation released</p><h3>Vālmīki Rāmāyaṇa</h3>
-      <p>The complete English translation is available across seven kāṇḍas, 606 sargas and 18,761 passage units. It is a first-pass draft without independent specialist review. The Sanskrit transcription and Roman transliteration are omitted while redistribution terms are verified.</p>
-      <p><a href="/ramayana/">Read the complete translation →</a></p><p><span class="status">English translation published · review pending</span></p></article>
-      <article class="progress-project"><p class="eyebrow">Purāṇa · Source inventory</p><h3>Mahāpurāṇas</h3>
-      <p>An 18-collection Sanskrit source inventory contains 6,257 indexed records and 357,846 numbered-block candidates. These are source-corpus counts, not confirmed chapter or verse totals. The source manifest records unresolved sequence warnings, edition questions and scan flags; independent collation and permissions review remain in progress.</p>
-      <p><span class="status">Inventory assembled · not publication-ready</span></p></article>
-      <article class="progress-project"><p class="eyebrow">Purāṇa · Independent draft</p><h3>Garuḍa Purāṇa</h3>
-      <p>First-pass work covers three sections, 318 chapter labels and 13,054 passage units. The materials preserve source irregularities and include a separate witness supplement. Structural validation is recorded, but it is not a scholarly accuracy audit; specialist proofreading and publication permissions remain pending.</p>
-      <p><span class="status">First pass assembled · review pending</span></p></article>
-      </section>
-      <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>Preparation is not publication.</h2>
-      <p>Counts describe the supplied project manifests. They do not certify completeness, textual accuracy or permission to redistribute. The Rāmāyaṇa is published as an English-only first-pass draft. Its source text and independent review status remain separate; the other projects are not public reading editions.</p>
-      <a href="/sources/">Read the library’s source and verification notes →</a></section>'''
