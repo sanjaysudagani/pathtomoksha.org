@@ -148,7 +148,7 @@ a { color: var(--accent); }
 .ramayana-index { max-width: 70rem; margin-inline: auto; }
 .ramayana-sarga-list a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: center; gap: .6rem 1rem; min-height: 4.4rem; }
 
-.ramayana-reader { max-width: none; margin-inline: 0; }
+.ramayana-reader { max-width: none; margin-inline: 0; padding-inline: clamp(1rem, 5vw, 5rem); }
 .ramayana-reader .reader-title { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding: clamp(1.5rem, 4vw, 3rem) 0 1.25rem; }
 .ramayana-reader .reader-title h1 { font-size: clamp(2.3rem, 5.5vw, 4.4rem); }
 .ramayana-reader .reader-note { display: inline-block; margin: .5rem 0 0; border: 0; padding: 0; color: var(--muted); background: transparent; }
@@ -185,7 +185,7 @@ a { color: var(--accent); }
 
 @media (max-width: 700px) {
   .frame, .shelf-section, .quick-index, .roadmap, .collection-totals { width: calc(100% - 1.5rem); }
-  .ramayana-reader { width: 100%; }
+  .ramayana-reader { width: 100%; padding-inline: .2rem; }
   .masthead { align-items: flex-start; padding-block: .7rem; }
   .masthead nav { width: 100%; gap: .1rem; }
   .masthead nav a { padding-inline: .55rem; font-size: .85rem; }
