@@ -51,8 +51,9 @@ def collection_cards():
 
 
 def ramayana_home_card():
-    return (f'<li><a class="book book--ramayana" href="/ramayana/"><span class="book-art book-art--ramayana" aria-hidden="true">'
-            '<span lang="sa">रामायणम्</span><span>VĀLMĪKI</span></span><span class="book-copy">'
+    return (f'<li><a class="book book--ramayana" href="/ramayana/"><span class="book-art">'
+            '<img src="/ramayana-cover.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="">'
+            '</span><span class="book-copy">'
             '<span class="book-meta">Itihāsa · Seven kāṇḍas</span><span class="book-title">Vālmīki Rāmāyaṇa</span>'
             '<span class="book-sanskrit" lang="sa">रामायणम्</span>'
             '<span class="book-summary">Read the complete English translation, organized sarga by sarga with stable passage references.</span>'
@@ -125,8 +126,8 @@ def home(book_count, chapter_count, line_count, *, parvas=()):
       <div class="actions"><a class="primary" href="/ramayana/">Read the Rāmāyaṇa <span aria-hidden="true">→</span></a>
       <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a>
       </div></div>
-      <figure class="hero-art"><img src="/vyasa-ganesha.jpg" width="533" height="800" fetchpriority="high" decoding="async" alt="Vyāsa dictating the Mahābhārata to Gaṇeśa">
-      <figcaption>Vyāsa and Gaṇeśa <span aria-hidden="true">·</span> Illustration</figcaption></figure>
+      <figure class="hero-art hero-art--ramayana"><img src="/ramayana-cover.jpg" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Illustrated cover of Valmiki Ramayana">
+      <figcaption>Valmiki Ramayana <span aria-hidden="true">·</span> Cover artwork</figcaption></figure>
       </section>
       <dl class="collection-totals" aria-label="Mahābhārata source coverage"><div><dd>{book_count}</dd><dt>Parvas</dt></div>
       <div><dd>{chapter_count:,}</dd><dt>Chapter divisions</dt></div><div><dd>{line_count:,}</dd><dt>Sanskrit line groups</dt></div></dl>

@@ -85,7 +85,7 @@ class ReleaseIsolationTests(unittest.TestCase):
 
     def test_public_output_contains_only_allowed_data_and_bundled_assets(self):
         html_files = sorted(DIST.rglob('*.html'))
-        allowed = {'_headers', 'style.css', 'reader.js', 'mahabharata.jpg', 'vyasa-ganesha.jpg', 'robots.txt', 'sitemap.xml'}
+        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'mahabharata.jpg', 'vyasa-ganesha.jpg', 'ramayana-cover.jpg', 'robots.txt', 'sitemap.xml'}
         self.assertEqual({x.relative_to(DIST).as_posix() for x in DIST.rglob('*') if x.is_file() and x.suffix != '.html'},
                          allowed)
         for path in html_files:
@@ -104,7 +104,7 @@ class ReleaseIsolationTests(unittest.TestCase):
         self.assertIn('X-Content-Type-Options: nosniff', headers)
 
     def test_public_reader_payload_budget(self):
-        budgets = {'style.css': 24_500, 'reader.js': 24_000, 'index.html': 18_000,
+        budgets = {'style.css': 24_500, 'design.css': 16_000, 'reader.js': 24_000, 'index.html': 18_000,
                    'mahabharata/sarit/6/section-26/index.html': 125_000}
         for name, ceiling in budgets.items():
             count = (DIST / name).stat().st_size

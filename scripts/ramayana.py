@@ -69,12 +69,13 @@ def gloss_markup(value):
 
 
 def layer_controls():
-    choices = (('sa', 'Sanskrit'), ('iast', 'Sanskrit in English letters'),
-               ('glosses', 'Word-to-word meanings'), ('english', 'English translation'))
+    choices = (('sa', 'Sanskrit'), ('iast', 'IAST transliteration'),
+               ('glosses', 'Word meanings'), ('english', 'English translation'))
     checks = ''.join(f'<label><input type="checkbox" id="show-{key}"'
                      + (' checked' if key == 'english' else '')
                      + f'> <span>{label}</span></label>' for key, label in choices)
-    return '<fieldset class="layers"><legend>Choose reading layers</legend>' + checks + '</fieldset>'
+    return ('<fieldset class="layers"><legend>Choose reading layers</legend>' + checks + '</fieldset>'
+            + '<p class="reader-layer-status" role="status" aria-live="polite"></p>')
 
 
 def build_ramayana(page):
@@ -82,19 +83,24 @@ def build_ramayana(page):
     if corpus.get('sarga_count') != 606 or corpus.get('passage_count') != 18761:
         raise ValueError('Rāmāyaṇa translation coverage changed; update release metadata')
     rows = []
-    for book in corpus['books']:
+    for book_index, book in enumerate(corpus['books']):
         title = book['title']
         items = ''.join(
-            f'<li><a href="sarga-{sarga["number"]:03}/"><span>Sarga {sarga["number"]}</span>'
-            f'<span>{sarga["passage_count"]} passages</span><span aria-hidden="true">→</span></a></li>'
+            f'<li><a href="sarga-{sarga["number"]:03}/"><span class="index-number">{sarga["number"]:03}</span>'
+            f'<span><strong>Sarga {sarga["number"]}</strong><small>{sarga["passage_count"]} passages</small></span>'
+            f'<span class="index-arrow" aria-hidden="true">→</span></a></li>'
             for sarga in book['sargas'])
         page(f'ramayana/{book["slug"]}', f'{title} · Vālmīki Rāmāyaṇa',
              f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
              f'<a href="/ramayana/">Rāmāyaṇa</a><span aria-hidden="true">/</span><span aria-current="page">{escape(title)}</span></nav>'
-             f'<section class="page-intro"><p class="eyebrow">Kāṇḍa {book["number"]} of 7 · English translation</p>'
-             f'<h1>{escape(title)}</h1><p>{len(book["sargas"])} sargas · {book["passage_count"]:,} passage translations</p>'
-             f'<p><a class="secondary" href="/ramayana/">All seven kāṇḍas</a></p></section>'
-             f'<section class="section-block ramayana-index"><h2>Read a sarga</h2><ol class="chapter-grid" role="list">{items}</ol></section>'
+             f'<section class="page-intro ramayana-kanda-intro"><p class="eyebrow">Kāṇḍa {book["number"]:02} <span aria-hidden="true">/</span> 7</p>'
+             f'<h1>{escape(title)}</h1><p>{len(book["sargas"])} sargas <span aria-hidden="true">·</span> '
+             f'{book["passage_count"]:,} passages</p><p class="ramayana-breadcrumb-action">'
+             f'<a class="text-link" href="/ramayana/">← All seven kāṇḍas</a></p></section>'
+             f'<section class="section-block ramayana-index" aria-labelledby="sarga-index"><div class="section-title">'
+             f'<div><p class="eyebrow">Kāṇḍa {book["number"]:02} of 7</p><h2 id="sarga-index">Choose a sarga</h2></div>'
+             f'<p>Read in order, or search by sarga number.</p></div>'
+             f'<ol class="chapter-grid ramayana-sarga-list" role="list">{items}</ol></section>'
              f'<aside class="edition-panel"><p>{escape(SOURCE_NOTE)}</p></aside>')
         for i, sarga in enumerate(book['sargas']):
             passages = ''.join(
@@ -112,9 +118,16 @@ def build_ramayana(page):
             nav = []
             if previous:
                 nav.append(f'<a rel="prev" href="../sarga-{previous["number"]:03}/">← Sarga {previous["number"]}</a>')
+            elif book_index:
+                prev_book = corpus['books'][book_index - 1]
+                last = prev_book['sargas'][-1]['number']
+                nav.append(f'<a rel="prev" href="../../{prev_book["slug"]}/sarga-{last:03}/">← {escape(prev_book["title"])} · Sarga {last}</a>')
             nav.append(f'<a href="../">All {escape(title)} sargas</a>')
             if next_:
                 nav.append(f'<a rel="next" href="../sarga-{next_["number"]:03}/">Sarga {next_["number"]} →</a>')
+            elif book_index + 1 < len(corpus['books']):
+                next_book = corpus['books'][book_index + 1]
+                nav.append(f'<a rel="next" href="../../{next_book["slug"]}/sarga-001/">{escape(next_book["title"])} · Sarga 1 →</a>')
             pagenav = '<nav class="pager" aria-label="Sarga navigation">' + ''.join(nav) + '</nav>'
             page(f'ramayana/{book["slug"]}/sarga-{sarga["number"]:03}',
                  f'{title}, Sarga {sarga["number"]} · Rāmāyaṇa',
@@ -133,13 +146,18 @@ def build_ramayana(page):
     page('ramayana', 'Vālmīki Rāmāyaṇa · Complete English translation',
          f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
          '<span aria-current="page">Rāmāyaṇa</span></nav>'
-         '<section class="page-intro ramayana-hero"><p class="eyebrow">Itihāsa · Seven kāṇḍas</p>'
+         '<section class="page-intro ramayana-hero"><div class="ramayana-hero-copy"><p class="eyebrow">The timeless Itihāsa · Seven kāṇḍas</p>'
          '<h1>Vālmīki Rāmāyaṇa</h1><p class="native-title" lang="sa">रामायणम्</p>'
-         '<p>The complete first-pass translation across all seven kāṇḍas. Choose Sanskrit, Roman transliteration, word meanings, and English independently in each sarga.</p>'
-         '<p><strong>606 sargas · 18,761 passage translations</strong></p>'
-         f'<a class="primary" href="/ramayana/bala/sarga-001/">Begin with Bāla Kāṇḍa, Sarga 1 <span aria-hidden="true">→</span></a></section>'
-         '<section class="section-block" aria-labelledby="ramayana-kandas"><h2 id="ramayana-kandas">The seven kāṇḍas</h2>'
-         f'<ol class="parva-grid" role="list">{books}</ol></section>'
+         '<p>A chapter-by-chapter journey through Rāma’s story. Read each passage in English, or reveal the Sanskrit, transliteration and word meanings as you go.</p>'
+         '<div class="ramayana-hero-actions"><a class="primary" href="/ramayana/bala/sarga-001/">Begin reading <span aria-hidden="true">→</span></a>'
+         '<a class="text-link" href="#ramayana-kandas">Explore the seven kāṇḍas ↓</a></div>'
+         '<dl class="ramayana-stats" aria-label="Rāmāyaṇa coverage"><div><dt>Kāṇḍas</dt><dd>7</dd></div>'
+         '<div><dt>Sargas</dt><dd>606</dd></div><div><dt>Passages</dt><dd>18,761</dd></div></dl></div>'
+         '<figure class="ramayana-cover"><img src="/ramayana-cover.jpg" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Valmiki Ramayana illustrated cover"></figure></section>'
+         '<section class="section-block ramayana-kanda-index" aria-labelledby="ramayana-kandas"><div class="section-title">'
+         '<div><p class="eyebrow">The journey</p><h2 id="ramayana-kandas">Seven kāṇḍas</h2></div>'
+         '<p>Choose a book to see its sargas.</p></div>'
+         f'<ol class="parva-grid ramayana-kanda-list" role="list">{books}</ol></section>'
          f'<aside class="edition-panel"><p class="eyebrow">Translation &amp; source notes</p><h2>Read with context.</h2>'
          f'<p>{escape(SOURCE_NOTE)}</p><p>Structural checks confirm all 606 sargas and 18,761 passage records and preserve repeated source markers where present. They do not certify translation accuracy.</p>'
          '<a href="/sources/">Sources &amp; method →</a></aside>')

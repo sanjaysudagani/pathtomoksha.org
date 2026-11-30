@@ -224,6 +224,26 @@
     });
   }
 
+  function enhanceRamayanaLayers() {
+    const root = document.querySelector('.ramayana-reader');
+    if (!root) return;
+    const keys = ['sa', 'iast', 'glosses', 'english'];
+    const inputs = keys.map(key => root.querySelector('#show-' + key));
+    const status = root.querySelector('.reader-layer-status');
+    const saved = readLocal('path-to-moksha:ramayana-layers:1');
+    if (saved && keys.every(key => typeof saved[key] === 'boolean'))
+      inputs.forEach((input, index) => { input.checked = saved[keys[index]]; });
+    const save = () => writeLocal('path-to-moksha:ramayana-layers:1',
+      Object.fromEntries(inputs.map((input, index) => [keys[index], input.checked])));
+    inputs.forEach(input => input.addEventListener('change', () => {
+      if (!inputs.some(item => item.checked)) {
+        inputs[3].checked = true;
+        if (status) status.textContent = 'Keep one reading layer visible. English has been turned back on.';
+      } else if (status) status.textContent = '';
+      save();
+    }));
+  }
+
   const chapterGrids = document.querySelectorAll('.chapter-grid');
   chapterGrids.forEach((grid, index) => enhanceChapterIndex(grid, index, chapterGrids.length === 1));
   enhanceHomepage();

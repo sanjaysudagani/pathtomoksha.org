@@ -223,7 +223,7 @@ try {
         await setTheme(theme);
         for (const width of [320, 375, 390, 768, 1024, 1440]) {
           await setWidth(width);
-          for (const route of ['/', '/mahabharata/', '/bhagavad-gita/', '/sources/', source, draft]) {
+          for (const route of ['/', '/mahabharata/', '/bhagavad-gita/', '/ramayana/', '/ramayana/bala/', '/ramayana/bala/sarga-001/', '/sources/', source, draft]) {
             await navigate(route);
             assert(await hasNoOverflow(), route + ' overflows at ' + width + 'px / ' + theme);
             assert.equal(await evaluate('document.querySelectorAll("main h1").length'), 1, route);
@@ -265,6 +265,7 @@ try {
     test('Library separates published reading links from project status links', async () => {
       await navigate('/');
       assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 3);
+      assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/ramayana-cover.jpg\\\"]"))'));
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/works-in-progress/").length'), 1);
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") !== "/works-in-progress/").length'), 0);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
@@ -273,7 +274,15 @@ try {
       assert(await evaluate('document.querySelector("main").innerText.includes("Automatic") || document.querySelector("main").innerText.includes("automatically")'));
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
     }),
-    test('Rāmāyaṇa reading layers can be selected independently', async () => {
+    test('Rāmāyaṇa navigation, cover and reading layers', async () => {
+      await setWidth(1440);
+      await navigate('/');
+      assert(await evaluate('Boolean(document.querySelector(\'.book--ramayana img[src="/ramayana-cover.jpg"]\'))'));
+      await navigate('/ramayana/');
+      assert(await evaluate('document.querySelector(".ramayana-cover img").naturalWidth > 0'));
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-kanda-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
+      await navigate('/ramayana/bala/');
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-sarga-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
       await navigate('/ramayana/bala/sarga-001/');
       const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
       assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
@@ -283,6 +292,14 @@ try {
       await click('#show-glosses');
       await click('#show-english');
       assert.deepEqual(await state(), { sa: true, iast: true, glosses: true, english: false });
+      await click('#show-sa');
+      await click('#show-iast');
+      await click('#show-glosses');
+      assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
+      assert.match(await evaluate('document.querySelector(".reader-layer-status").textContent'), /English/);
+      await navigate('/ramayana/bala/sarga-002/');
+      assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
+      await evaluate('localStorage.removeItem("path-to-moksha:ramayana-layers:1")');
     }),
     test('Keyboard access: skip link, filter, escape to clear, and text-switch navigation', async () => {
       await navigate('/');
@@ -351,6 +368,10 @@ try {
       assert(await evaluate('!document.querySelector(".reader-tools")'));
       await click('#show-sa');
       assert(await evaluate('getComputedStyle(document.querySelector(".verse .sanskrit")).display !== "none"'));
+      await navigate('/ramayana/bala/sarga-001/');
+      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display !== "none"'));
+      await click('#show-sa');
+      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display !== "none"'));
       await navigate('/bhagavad-gita/');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid a").length'), 18);
       assert(await evaluate('!document.querySelector(".chapter-filter")'));
@@ -382,6 +403,7 @@ try {
       assert((await response.arrayBuffer()).byteLength < 24 * 1024, 'Homepage HTML exceeds 24 KiB');
       assert((await stat(join(dist, 'reader.js'))).size < 13 * 1024, 'Enhancement exceeds 13 KiB raw');
       assert((await stat(join(dist, 'style.css'))).size < 26 * 1024, 'Global stylesheet exceeds 26 KiB raw');
+      assert((await stat(join(dist, 'design.css'))).size < 16 * 1024, 'Design layer exceeds 16 KiB raw');
     }),
   ];
   for (const { name, run } of tests) {
@@ -401,3 +423,4 @@ try {
   app.closeAllConnections();
   await rm(profile, { recursive: true, force: true, maxRetries: 8, retryDelay: 100 });
 }
+

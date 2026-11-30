@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # Never copy the assets directory wholesale: source drafts, screenshots, and
 # other local-only files must not become public just by being placed there.
-PUBLIC_ASSETS = ("_headers", "style.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg")
+PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg")
 
 
 def stage_public_assets(source, destination):
@@ -28,10 +28,9 @@ def public_url(path):
 
 def document(path, title, body, *, indexable=True):
     if indexable:
-        description = ('An open Hindu scripture library with the Mahābhārata, Bhagavad Gītā, and complete English Rāmāyaṇa.'
+        description = ('An open Hindu scripture library with the original Sanskrit Mahābhārata, a Bhagavad Gītā index, and reading tools.'
                        if not path else 'Progress and review status for the Mahāpurāṇas and Garuḍa Purāṇa projects at Path to Moksha.'
-                       if path == 'works-in-progress' else f'{title}. Read the English Rāmāyaṇa translation.'
-                       if path.startswith('ramayana') else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
+                       if path == 'works-in-progress' else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
         discovery = (f'<link rel="canonical" href="{escape(public_url(path), quote=True)}">'
                      f'<meta name="description" content="{escape(description, quote=True)}">')
     else:
@@ -42,7 +41,7 @@ def document(path, title, body, *, indexable=True):
     ramayana_current = ' aria-current="page"' if path == 'ramayana' or path.startswith('ramayana/') else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><script src="/reader.js" defer></script></head>
+<title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css"><script src="/reader.js" defer></script></head>
 <body><a class="skip" href="#reading">Skip to main content</a><header class="site-header"><div class="frame masthead">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✧</span><span>Path to Moksha</span></a>
 <nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>

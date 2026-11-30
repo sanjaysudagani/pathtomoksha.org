@@ -87,6 +87,11 @@ class ReleaseTests(unittest.TestCase):
         self.assertIn('class="book book--ramayana" href="/ramayana/"', home)
         self.assertEqual(home.count('class="status">Planned</span>'), 2)
         self.assertTrue((root / 'vyasa-ganesha.jpg').stat().st_size > 0)
+        self.assertTrue((root / 'ramayana-cover.jpg').stat().st_size > 0)
+        ramayana = (root / 'ramayana/index.html').read_text()
+        self.assertIn('class="ramayana-cover"', ramayana)
+        self.assertIn('ramayana-cover.jpg', ramayana)
+        self.assertIn('ramayana-kanda-list', ramayana)
         chapters = list(root.glob('mahabharata/sarit/*/section-*/index.html'))
         self.assertEqual(len(chapters), 2320)
         for chapter in chapters:
