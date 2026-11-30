@@ -288,8 +288,10 @@ try {
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-sarga-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
       await navigate('/ramayana/bala/sarga-001/');
       const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
-      assert.deepEqual(await state(), { sa: true, iast: false, glosses: false, english: true });
-      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display !== "none"'));
+      assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
+      assert(await evaluate('document.querySelector(".ramayana-translation-row").innerText.includes("bala-1-1-1:")'));
+      assert(await evaluate('!document.querySelector(".ramayana-layer--english h3")'));
+      await click('#show-sa');
       await click('#show-iast');
       assert.deepEqual(await state(), { sa: true, iast: true, glosses: false, english: true });
       await click('#show-glosses');
@@ -376,8 +378,8 @@ try {
       assert(await evaluate('getComputedStyle(document.querySelector(".verse .study")).display !== "none"'));
       await navigate('/ramayana/bala/sarga-001/');
       assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display !== "none"'));
-      assert(await evaluate('document.querySelector("#show-sa").checked'));
-      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display !== "none"'));
+      assert(await evaluate('!document.querySelector("#show-sa").checked'));
+      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display === "none"'));
       await navigate('/bhagavad-gita/');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid a").length'), 18);
       assert(await evaluate('!document.querySelector(".chapter-filter")'));

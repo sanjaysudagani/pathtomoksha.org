@@ -72,7 +72,7 @@ def layer_controls():
     choices = (('sa', 'Sanskrit'), ('iast', 'IAST transliteration'),
                ('glosses', 'Word meanings'), ('english', 'English translation'))
     checks = ''.join(f'<label><input type="checkbox" id="show-{key}"'
-                     + (' checked' if key in ('sa', 'english') else '')
+                     + (' checked' if key == 'english' else '')
                      + f'> <span>{label}</span></label>' for key, label in choices)
     return ('<fieldset class="layers"><legend>Choose reading layers</legend>' + checks + '</fieldset>'
             + '<p class="reader-layer-status" role="status" aria-live="polite"></p>')
@@ -105,13 +105,12 @@ def build_ramayana(page):
         for i, sarga in enumerate(book['sargas']):
             passages = ''.join(
                 f'<article class="ramayana-passage" id="{escape(unit["locator"], quote=True)}">'
-                f'<small>{escape(unit["locator"])}:</small>'
                 f'<div class="ramayana-layer ramayana-layer--sa" lang="sa">{lines(unit["source"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn">{lines(unit["iast"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--glosses"><h3>Word-to-word meanings</h3>'
                 f'<p>{gloss_markup(unit["glosses"])}</p></div>'
-                f'<div class="ramayana-layer ramayana-layer--english"><h3>English translation</h3>'
-                f'<p>{escape(unit["english"])}</p></div></article>'
+                f'<div class="ramayana-translation-row"><small>{escape(unit["locator"])}:</small>'
+                f'<div class="ramayana-layer ramayana-layer--english"><p>{escape(unit["english"])}</p></div></div></article>'
                 for unit in sarga['passages'])
             previous = book['sargas'][i - 1] if i else None
             next_ = book['sargas'][i + 1] if i + 1 < len(book['sargas']) else None

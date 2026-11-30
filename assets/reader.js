@@ -318,7 +318,6 @@
       controls.forEach((control, index) => { control.checked = saved[['sa', 'iast', 'glosses', 'english'][index]]; });
     }
     if (!saved) {
-      controls[0].checked = true;
       controls[3].checked = true;
     }
     const store = () => writeLocal(RAMAYANA_LAYERS_KEY, Object.fromEntries(
