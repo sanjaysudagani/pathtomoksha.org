@@ -141,8 +141,8 @@ def epic_index(parvas):
 def home(book_count, chapter_count, line_count, *, parvas=()):
     return f'''<section class="library-intro" aria-labelledby="library-hero-heading">
       <div class="hero-copy"><p class="eyebrow"><span aria-hidden="true">✦</span> An open digital collection</p>
-      <h1 id="library-hero-heading">Read the Hindu scriptures<span class="title-period">.</span></h1>
-      <p class="intro-copy">Explore the great epics and Purāṇa source texts with direct passage references, selected translations and clear notes about each source.</p>
+      <h1 id="library-hero-heading">Two great epics.<br>A deeper reading<span class="title-period">.</span></h1>
+      <p class="intro-copy">Explore the complete English Rāmāyaṇa alongside the Mahābhārata in its original Sanskrit. Read at your own pace, with clear source notes and passage references.</p>
       <div class="actions"><a class="primary" href="/ramayana/">Read the Rāmāyaṇa <span aria-hidden="true">→</span></a>
       <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a>
       </div></div>

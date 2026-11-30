@@ -105,12 +105,12 @@ def build_ramayana(page):
         for i, sarga in enumerate(book['sargas']):
             passages = ''.join(
                 f'<article class="ramayana-passage" id="{escape(unit["locator"], quote=True)}">'
-                f'<small>{escape(unit["locator"])} · {escape(unit["kind"])}</small>'
+                f'<small>{escape(unit["locator"])}</small>'
                 f'<div class="ramayana-layer ramayana-layer--sa" lang="sa">{lines(unit["source"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn">{lines(unit["iast"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--glosses"><h3>Word-to-word meanings</h3>'
                 f'<p>{gloss_markup(unit["glosses"])}</p></div>'
-                f'<div class="ramayana-layer ramayana-layer--english"><h3>English translation</h3>'
+                f'<div class="ramayana-layer ramayana-layer--english">'
                 f'<p>{escape(unit["english"])}</p></div></article>'
                 for unit in sarga['passages'])
             previous = book['sargas'][i - 1] if i else None
