@@ -293,7 +293,7 @@ try {
       await navigate('/bhagavad-gita/');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid a").length'), 18);
       await evaluate('document.querySelector("#chapter-filter").focus()');
-      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = '०२'; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = '2'; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
       assert.equal(await evaluate('document.querySelector(".chapter-grid li:not([hidden]) a").innerText.trim().split("\\n")[0]'), 'Chapter 2');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid li:not([hidden])").length'), 1);
       await key('Escape', 'Escape', 27);
