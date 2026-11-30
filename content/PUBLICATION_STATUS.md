@@ -21,7 +21,7 @@
 
 ## Other Purāṇa sources
 
-- The supplied Sanskrit archive contains 18 collections: the 17-title set plus the additional Vāyu collection. Together with the separate Garuḍa Purāṇa, the site exposes 19 collection pages.
+- The public catalog lists the traditional eighteen Mahāpurāṇas, including Garuḍa Purāṇa, and keeps Vāyu Purāṇa separate. The supplied Sanskrit archive contains 18 source collections: 17 of the Mahāpurāṇas plus Vāyu; Garuḍa is sourced through a separate translation package.
 - 6,257 source records and 357,846 numbered-block candidates are indexed. These are source-corpus counts, not certified chapter or verse totals.
 - The package is marked unverified and is not certified as a complete edition. Translation assignment files are available; completed English translations are not included for these collections.
 - Each source page links to its specific Wikisource revision and the applicable reuse terms. Sequence warnings and source flags remain visible.

@@ -28,6 +28,11 @@ MAHABHARATA_BATCHES = PACKAGES / 'mahabharata-source-batches.zip'
 MAHABHARATA_BATCH_SHA256 = PACKAGES / 'mahabharata-source-batches.sha256'
 PURANA_BASE = 'puranas'
 GARUDA_BASE = 'garuda-purana'
+MAHAPURANA_ORDER = (
+    'brahma', 'padma', 'vishnu', 'shiva', 'bhagavata', 'narada', 'markandeya', 'agni',
+    'bhavishya', 'brahmavaivarta', 'linga', 'varaha', 'skanda', 'vamana', 'kurma', 'matsya',
+    'garuda', 'brahmanda',
+)
 
 
 def digest(data):
@@ -71,17 +76,16 @@ def build_puranas(page):
                 raise ValueError(f'Purāṇa source text checksum mismatch: {row["text_path"]}')
             groups[row['purana']].append(row)
 
-        collection_links = []
+        collection_links = {}
         for key, name in PURANA_NAMES.items():
             info = manifest['collections'][key]
             rows = groups[key]
             rows.sort(key=lambda row: (row['section'], row['range'] is None, row['range'] or [], row['revision']))
             route = f'{PURANA_BASE}/{key}'
-            is_extra = key == 'vayu'
-            collection_links.append(
-                f'<li><a href="/{route}/"><span class="parva-number">{len(collection_links)+1:02}</span>'
-                f'<span><strong>{escape(name)} Purāṇa</strong><small>{info["records"]:,} source records'
-                f'{" · additional collection" if is_extra else ""}</small></span><span class="item-arrow" aria-hidden="true">→</span></a></li>')
+            collection_links[key] = (
+                f'<li><a href="/{route}/"><span class="parva-number">{{number}}</span>'
+                f'<span><strong>{escape(name)} Purāṇa</strong><small>{info["records"]:,} Sanskrit source records</small></span>'
+                '<span class="item-arrow" aria-hidden="true">→</span></a></li>')
             sections = defaultdict(list)
             for row in rows:
                 sections[row['section']].append(row)
@@ -149,15 +153,29 @@ def build_puranas(page):
                     + assignment_link + '</div>' + ''.join(record_items))
             page(route, f'{name} Purāṇa Sanskrit sources', body)
 
-    title = 'Purāṇa Sanskrit sources'
-    body = (f'<div class="page-intro"><p class="eyebrow">Source library · 19 collections</p><h1>Purāṇa Sanskrit sources</h1>'
-            f'<p>18 collections in the supplied Purāṇa package plus the separately sourced Garuḍa Purāṇa: '
-            f'{manifest["records"]:,} indexed source records and {manifest["numbered_block_candidates"]:,} candidate numbered blocks.</p>'
-            '</div><div class="edition-panel"><p>These records are available for reading, but the package is marked UNVERIFIED. '
-            'No collection is certified complete or independently collated. The linked translations are assignments; the supplied Purāṇa corpus has no completed English translation.</p>'
-            '<p>Each page identifies its source revision. Check that page for contributor attribution and reuse terms.</p>'
-            '<p><a href="/garuda-purana/">Read the separate Garuḍa Purāṇa first-pass translation →</a></p></div>'
-            f'<ol class="parva-grid ramayana-kanda-list" role="list">{"".join(collection_links)}</ol>')
+    title = 'The eighteen Mahāpurāṇas'
+    collection_links['garuda'] = (
+        '<li><a href="/garuda-purana/"><span class="parva-number">17</span>'
+        '<span><strong>Garuḍa Purāṇa</strong><small>Complete supplied first-pass English translation · 318 chapters</small></span>'
+        '<span class="item-arrow" aria-hidden="true">→</span></a></li>')
+    missing = set(MAHAPURANA_ORDER) - set(collection_links)
+    if missing:
+        raise ValueError(f'Missing Mahāpurāṇa catalog entries: {sorted(missing)}')
+    canonical_links = ''.join(collection_links[key].format(number=f'{index:02}')
+                              for index, key in enumerate(MAHAPURANA_ORDER, 1))
+    vayu_link = collection_links['vayu'].format(number='—')
+    body = (f'<div class="page-intro"><p class="eyebrow">18 Mahāpurāṇas</p><h1>The eighteen Mahāpurāṇas</h1>'
+            f'<p>Browse the traditional eighteen-title collection, including Garuḍa Purāṇa. The supplied Sanskrit source archive has '
+            f'{manifest["records"]:,} indexed records and {manifest["numbered_block_candidates"]:,} candidate numbered blocks across its 17 other Purāṇas and a separately listed Vāyu Purāṇa.</p>'
+            '</div><div class="edition-panel"><p>The source archive is unverified; its Sanskrit records are not certified as complete or independently collated. '
+            'Garuḍa Purāṇa has a separate supplied first-pass English translation. The other listed source collections have translation assignments, not completed translations.</p>'
+            '<p>Each source page links to its revision and reuse terms. Source-record counts describe the supplied archive, not canonical verse totals.</p></div>'
+            '<section class="section-block" aria-labelledby="mahapurana-list"><div class="section-title"><div><p class="eyebrow">Canonical collection</p>'
+            f'<h2 id="mahapurana-list">18 Mahāpurāṇas</h2></div><p>Garuḍa Purāṇa is included here.</p></div>'
+            f'<ol class="parva-grid ramayana-kanda-list" role="list">{canonical_links}</ol></section>'
+            '<section class="section-block" aria-labelledby="vayu-list"><div class="section-title"><div><p class="eyebrow">Additional source collection</p>'
+            f'<h2 id="vayu-list">Vāyu Purāṇa</h2></div><p>Listed separately from the eighteen.</p></div>'
+            f'<ol class="parva-grid ramayana-kanda-list" role="list">{vayu_link}</ol></section>')
     page(PURANA_BASE, title, body)
     return {'collections': len(PURANA_NAMES), 'records': manifest['records'],
             'numbered_block_candidates': manifest['numbered_block_candidates']}

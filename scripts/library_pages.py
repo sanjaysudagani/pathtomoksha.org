@@ -23,7 +23,7 @@ RAMAYANA_BOOKS = (
     ('Yuddha Kāṇḍa', 'yuddha'), ('Uttara Kāṇḍa', 'uttara'),
 )
 ROADMAP = (
-    ('puranas', 'Mahāpurāṇas', 'महापुराणानि', '18 source collections assembled for review'),
+    ('puranas', 'Mahāpurāṇas', 'महापुराणानि', '18 titles, including Garuḍa; Vāyu listed separately'),
     ('upapuranas', 'Upapurāṇas', 'उपपुराणानि', '18 minor Purāṇas'),
     ('vedas', 'Vedas & Upaniṣads', 'वेदाः · उपनिषदः', 'Vedic texts and philosophical works'),
 )
@@ -66,7 +66,7 @@ def purana_home_card():
             '<span lang="sa">पुराणानि</span></span><span class="book-copy">'
             '<span class="book-meta">Purāṇa · Sanskrit source collection</span><span class="book-title">Mahāpurāṇas</span>'
             '<span class="book-sanskrit" lang="sa">महापुराणानि</span>'
-            '<span class="book-summary">Browse eighteen sourced collections, with each text segment linked to its source revision.</span>'
+            '<span class="book-summary">Browse the 18 Mahāpurāṇas, including Garuḍa. Vāyu source records are listed separately.</span>'
             '<span class="book-cta">Explore source texts <span aria-hidden="true">→</span></span>'
             '<span class="status status--readable">6,257 source records · unverified</span></span></a></li>')
 
@@ -115,7 +115,7 @@ def works_in_progress_page():
       <p class="progress-notice"><strong>Reading status:</strong> all seven kāṇḍas are available with independently selectable Sanskrit, Roman transliteration, word meanings and English. The English is a first-pass draft; the supplied Sanskrit transcription has not been independently corrected.</p></section>
       <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Active source projects</h2>
       <article class="progress-project"><p class="eyebrow">Purāṇa · Source inventory</p><h3>Mahāpurāṇas</h3>
-      <p>An 18-collection Sanskrit source inventory contains 6,257 indexed records and 357,846 numbered-block candidates. These are source-corpus counts, not confirmed chapter or verse totals. Source records are available to browse; unresolved sequence warnings, edition questions and scan flags remain documented.</p>
+      <p>The catalog lists the traditional 18 Mahāpurāṇas, including Garuḍa Purāṇa, and keeps Vāyu Purāṇa in a separate section. The supplied Sanskrit archive has 6,257 indexed records and 357,846 numbered-block candidates across its 18 source collections (17 Mahāpurāṇas plus Vāyu). These are source-corpus counts, not confirmed chapter or verse totals.</p>
       <p><a href="/puranas/">Browse the Purāṇa Sanskrit source records →</a></p><p><span class="status">Source corpus · not a certified complete edition</span></p></article>
       <article class="progress-project"><p class="eyebrow">Itihāsa · English translation</p><h3>Mahābhārata</h3>
       <p>First-pass English and selected word meanings are mapped to 44,848 source passages across seven parvas. The submitted source batches remain available, including passages and files that could not be safely aligned with the pinned edition.</p>
