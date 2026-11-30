@@ -265,8 +265,8 @@ try {
     test('Library separates published reading links from project status links', async () => {
       await navigate('/');
       assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 2);
-      assert.equal(await evaluate('document.querySelectorAll(".books-planned a.book[href=\"/works-in-progress/\"]").length'), 2);
-      assert.equal(await evaluate('document.querySelectorAll(".books-planned a.book:not([href=\"/works-in-progress/\"])").length'), 0);
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/works-in-progress/").length'), 2);
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") !== "/works-in-progress/").length'), 0);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned .status").length'), 4);
       await navigate('/sources/');
