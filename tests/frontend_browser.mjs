@@ -243,6 +243,7 @@ try {
         await setTheme(theme);
         await setWidth(320);
         await navigate(source);
+        await waitFor('document.querySelector(".reader-tools button")', 'reader controls');
         const roles = await evaluate(`(() => {
           const control = getComputedStyle(document.querySelector('.reader-tools button'));
           const page = getComputedStyle(document.documentElement);

@@ -1,6 +1,6 @@
 /* A quieter, cover-led reading experience across the public library. */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --paper: #fbf8f2;
   --surface: #fffdfa;
   --shelf: #f1ebe1;
@@ -194,23 +194,6 @@ a { color: var(--accent); }
   .ramayana-hero-actions { align-items: flex-start; flex-direction: column; }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #171717;
-    --surface: #21201e;
-    --shelf: #292522;
-    --ink: #f4efe8;
-    --muted: #c4b8ab;
-    --line: #51483f;
-    --control-line: #a98b70;
-    --gold: #d3a56f;
-    --accent: #f0a092;
-    --button: #a64b40;
-    --on-button: #fff8f3;
-    --focus: #a8c8ff;
-  }
-  .hero-art img, .ramayana-cover img { box-shadow: 0 1.25rem 2.5rem #0006; }
-}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
