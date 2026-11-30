@@ -290,6 +290,7 @@ try {
       const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
       assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
       assert(await evaluate('document.querySelector(".ramayana-translation-row").innerText.includes("bala-1-1-1:")'));
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display'), 'inline');
       assert(await evaluate('!document.querySelector(".ramayana-layer--english h3")'));
       await click('#show-sa');
       await click('#show-iast');

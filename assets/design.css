@@ -21,7 +21,7 @@
 
 body { background: var(--paper); }
 a { color: var(--accent); }
-.frame { width: min(100% - 2.5rem, 80rem); }
+.frame { width: min(100% - 2.5rem, 100rem); }
 .site-header { background: var(--paper); border-top: 0; border-bottom: 1px solid var(--line); }
 .masthead { min-height: 4.6rem; gap: .8rem 2rem; }
 .brand { font-size: 1.35rem; font-weight: 600; }
@@ -148,7 +148,7 @@ a { color: var(--accent); }
 .ramayana-index { max-width: 70rem; margin-inline: auto; }
 .ramayana-sarga-list a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: center; gap: .6rem 1rem; min-height: 4.4rem; }
 
-.ramayana-reader { max-width: 74rem; margin-inline: auto; }
+.ramayana-reader { max-width: none; margin-inline: 0; }
 .ramayana-reader .reader-title { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding: clamp(1.5rem, 4vw, 3rem) 0 1.25rem; }
 .ramayana-reader .reader-title h1 { font-size: clamp(2.3rem, 5.5vw, 4.4rem); }
 .ramayana-reader .reader-note { display: inline-block; margin: .5rem 0 0; border: 0; padding: 0; color: var(--muted); background: transparent; }
@@ -162,18 +162,17 @@ a { color: var(--accent); }
 .reader-layer-status:empty { display: none; }
 .reader-layer-status { max-width: 44rem; margin: -.7rem 0 1rem; color: var(--muted); font-size: .82rem; }
 .ramayana-reader .reading-text.ramayana-text { margin-block: .6rem 1.3rem; padding: 0; overflow: visible; border: 0; border-radius: 0; background: transparent; box-shadow: none; font-size: clamp(1.08rem, 1.7vw, 1.24rem); line-height: 1.62; }
-.ramayana-passage { max-width: 74ch; margin-inline: auto; padding: clamp(.55rem, 1.1vw, .8rem) 0; }
-.ramayana-translation-row { display: flex; align-items: baseline; gap: .45rem; margin-top: .25rem; }
-.ramayana-translation-row > small { flex: 0 0 auto; color: var(--muted); font-size: .72rem; font-weight: 700; }
+.ramayana-passage { max-width: none; margin-inline: 0; padding: clamp(.55rem, 1.1vw, .8rem) 0; }
+.ramayana-translation-row { display: block; margin-top: .25rem; }
+.ramayana-translation-row > small { color: var(--muted); font-size: .72rem; font-weight: 700; }
 .ramayana-passage:target { padding-inline: .75rem; border-radius: .4rem; scroll-margin-top: 1rem; }
 .ramayana-layer { margin-top: .35rem; }
 .ramayana-layer--sa { font-size: clamp(1.25rem, 2.6vw, 1.65rem); line-height: 1.85; }
 .ramayana-layer--iast { font-size: .96em; }
 .ramayana-layer--glosses, .ramayana-layer--english { padding: .2rem 0 .2rem 1rem; background: transparent; border-inline-start: 2px solid var(--line); }
-.ramayana-layer--english { flex: 1 1 auto; min-width: 0; margin-top: 0; padding-inline-start: 0; border-inline-start: 0; }
+.ramayana-layer--english { margin-top: 0; padding: 0; border: 0; font-size: 1.06em; line-height: 1.55; }
 .ramayana-layer h3 { margin: 0 0 .35rem; color: var(--accent); font: 650 .72rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: .1em; text-transform: uppercase; }
-.ramayana-layer--english p { margin: 0; font-size: 1.06em; line-height: 1.55; }
-.ramayana-reader:not(:has(.layers input:checked)) .ramayana-layer--english { display: block; }
+.ramayana-reader:not(:has(.layers input:checked)) .ramayana-layer--english { display: inline; }
 
 /* Purāṇa source records reuse the Sanskrit layer markup without reader controls. */
 .purana-record-intro { margin-block: 1rem .8rem; padding: clamp(1rem, 2.3vw, 1.8rem); }
@@ -186,6 +185,7 @@ a { color: var(--accent); }
 
 @media (max-width: 700px) {
   .frame, .shelf-section, .quick-index, .roadmap, .collection-totals { width: calc(100% - 1.5rem); }
+  .ramayana-reader { width: 100%; }
   .masthead { align-items: flex-start; padding-block: .7rem; }
   .masthead nav { width: 100%; gap: .1rem; }
   .masthead nav a { padding-inline: .55rem; font-size: .85rem; }
@@ -210,6 +210,13 @@ a { color: var(--accent); }
   .ramayana-reader .layers { display: grid; grid-template-columns: 1fr; }
   .ramayana-reader .layers label { width: 100%; }
   .ramayana-hero-actions { align-items: flex-start; flex-direction: column; }
+}
+
+@supports selector(:has(*)) {
+  .ramayana-reader:has(#show-english:checked) .ramayana-layer--english { display: inline; }
+}
+@supports not selector(:has(*)) {
+  .ramayana-reader .ramayana-layer--english { display: inline; }
 }
 
 

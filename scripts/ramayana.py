@@ -109,8 +109,8 @@ def build_ramayana(page):
                 f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn">{lines(unit["iast"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--glosses"><h3>Word-to-word meanings</h3>'
                 f'<p>{gloss_markup(unit["glosses"])}</p></div>'
-                f'<div class="ramayana-translation-row"><small>{escape(unit["locator"])}:</small>'
-                f'<div class="ramayana-layer ramayana-layer--english"><p>{escape(unit["english"])}</p></div></div></article>'
+                f'<div class="ramayana-translation-row"><small>{escape(unit["locator"])}:</small> '
+                f'<span class="ramayana-layer ramayana-layer--english">{escape(unit["english"])}</span></div></article>'
                 for unit in sarga['passages'])
             previous = book['sargas'][i - 1] if i else None
             next_ = book['sargas'][i + 1] if i + 1 < len(book['sargas']) else None
