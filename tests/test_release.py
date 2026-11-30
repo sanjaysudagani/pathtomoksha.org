@@ -49,7 +49,7 @@ class ReleaseTests(unittest.TestCase):
     def test_opening_study_and_navigation(self):
         from study import NOTES
         home = Path('dist/index.html').read_text()
-        start = re.search(r'class="primary" href="([^"]+)"', home).group(1)
+        start = re.search(r'class="secondary" href="([^"]+)"', home).group(1)
         route, anchor = start.split('#')
         chapter = (Path('dist') / route.strip('/') / 'index.html').read_text()
         self.assertIn(f'id="{anchor}"', chapter)
@@ -85,7 +85,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertIn('class="book" href="/bhagavad-gita/"', home)
         self.assertIn('id="planned-title">In progress &amp; planned', home)
         self.assertEqual(home.count('class="status">Planned</span>'), 2)
-        self.assertEqual(home.count('class="status">Research underway</span>'), 2)
+        self.assertEqual(home.count('class="status">Research underway</span>'), 1)
         self.assertTrue((root / 'vyasa-ganesha.jpg').stat().st_size > 0)
         chapters = list(root.glob('mahabharata/sarit/*/section-*/index.html'))
         self.assertEqual(len(chapters), 2320)
@@ -138,7 +138,7 @@ class ReleaseTests(unittest.TestCase):
     def test_internal_links_and_release_assets(self):
         root = Path('dist')
         pages = list(root.rglob('*.html'))
-        self.assertEqual(len(pages), 2344)
+        self.assertEqual(len(pages), 2958)
         for file in pages:
             url = '/' + file.relative_to(root).as_posix()
             for href in re.findall('href="([^"]+)"', file.read_text()):

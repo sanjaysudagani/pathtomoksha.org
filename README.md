@@ -20,15 +20,7 @@ For browser verification, run `node tests/frontend_browser.mjs` after building (
 
 Push the source tree and compressed source snapshot to your public GitHub repository. Generated assets and local study examples are ignored by Git. The Verify reader workflow builds and checks pushes and pull requests. On pushes to `main`, a second job deploys the verified static build with Wrangler. Add GitHub repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; scope the token to the target Cloudflare account and Workers Scripts edit permission.
 
-In Cloudflare Workers & Pages, connect the GitHub repository to the Worker named path-to-moksha. Choose main as the production branch, the repository root as the working directory, and these commands:
-
-| Setting | Value |
-| --- | --- |
-| GitHub workflow | `Verify reader` builds and checks every change; its `Deploy to Cloudflare Workers` job runs on successful pushes to `main` |
-| Deploy command | `npx --yes wrangler@4.34.0 deploy` |
-| Static assets | `./dist`, configured in `wrangler.toml` |
-
-Run a first deployment on the workers.dev address. Check the homepage, a chapter from the first and last parvas, a missing URL, and the response headers. Then attach pathtomoksha.org as the Worker custom domain. For rollback, redeploy the previous known-good version in the Worker deployment history and revert the release commit on main before the next deployment.
+GitHub Actions is the production deployment path. The workflow builds the static reader, runs the existing verification checks, then deploys to the `path-to-moksha` Worker from `main`. Configure the repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` before the deploy job can authenticate. For a manual local release, run `npx --yes wrangler@4.34.0 deploy` after authenticating Wrangler.
 
 [Cloudflare build configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
 
