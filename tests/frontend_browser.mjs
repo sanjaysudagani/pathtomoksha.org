@@ -278,6 +278,7 @@ try {
     }),
     test('Rāmāyaṇa navigation, cover and reading layers', async () => {
       await setWidth(1440);
+      await evaluate('localStorage.removeItem("path-to-moksha:ramayana-layers:1")');
       await navigate('/');
       assert(await evaluate('Boolean(document.querySelector(\'.book--ramayana img[src="/ramayana-cover.png"]\'))'));
       await navigate('/ramayana/');
@@ -287,8 +288,8 @@ try {
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-sarga-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
       await navigate('/ramayana/bala/sarga-001/');
       const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
-      assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
-      await click('#show-sa');
+      assert.deepEqual(await state(), { sa: true, iast: false, glosses: false, english: true });
+      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display !== "none"'));
       await click('#show-iast');
       assert.deepEqual(await state(), { sa: true, iast: true, glosses: false, english: true });
       await click('#show-glosses');
@@ -375,7 +376,7 @@ try {
       assert(await evaluate('getComputedStyle(document.querySelector(".verse .study")).display !== "none"'));
       await navigate('/ramayana/bala/sarga-001/');
       assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display !== "none"'));
-      await click('#show-sa');
+      assert(await evaluate('document.querySelector("#show-sa").checked'));
       assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display !== "none"'));
       await navigate('/bhagavad-gita/');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid a").length'), 18);

@@ -72,7 +72,7 @@ def layer_controls():
     choices = (('sa', 'Sanskrit'), ('iast', 'IAST transliteration'),
                ('glosses', 'Word meanings'), ('english', 'English translation'))
     checks = ''.join(f'<label><input type="checkbox" id="show-{key}"'
-                     + (' checked' if key == 'english' else '')
+                     + (' checked' if key in ('sa', 'english') else '')
                      + f'> <span>{label}</span></label>' for key, label in choices)
     return ('<fieldset class="layers"><legend>Choose reading layers</legend>' + checks + '</fieldset>'
             + '<p class="reader-layer-status" role="status" aria-live="polite"></p>')
