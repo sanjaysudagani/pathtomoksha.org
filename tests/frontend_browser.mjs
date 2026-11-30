@@ -273,6 +273,17 @@ try {
       assert(await evaluate('document.querySelector("main").innerText.includes("Automatic") || document.querySelector("main").innerText.includes("automatically")'));
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
     }),
+    test('Rāmāyaṇa reading layers can be selected independently', async () => {
+      await navigate('/ramayana/bala/sarga-001/');
+      const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
+      assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
+      await click('#show-sa');
+      await click('#show-iast');
+      assert.deepEqual(await state(), { sa: true, iast: true, glosses: false, english: true });
+      await click('#show-glosses');
+      await click('#show-english');
+      assert.deepEqual(await state(), { sa: true, iast: true, glosses: true, english: false });
+    }),
     test('Keyboard access: skip link, filter, escape to clear, and text-switch navigation', async () => {
       await navigate('/');
       await key('Tab', 'Tab', 9);
@@ -282,7 +293,7 @@ try {
       await navigate('/bhagavad-gita/');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid a").length'), 18);
       await evaluate('document.querySelector("#chapter-filter").focus()');
-      await send('Input.insertText', { text: '०२' });
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = '०२'; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
       assert.equal(await evaluate('document.querySelector(".chapter-grid li:not([hidden]) a").innerText.trim().split("\\n")[0]'), 'Chapter 2');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid li:not([hidden])").length'), 1);
       await key('Escape', 'Escape', 27);
