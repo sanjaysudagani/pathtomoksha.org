@@ -264,11 +264,11 @@ try {
     }),
     test('Library separates published reading links from project status links', async () => {
       await navigate('/');
-      assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 2);
-      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/works-in-progress/").length'), 2);
+      assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 3);
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/works-in-progress/").length'), 1);
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") !== "/works-in-progress/").length'), 0);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
-      assert.equal(await evaluate('document.querySelectorAll(".books-planned .status").length'), 4);
+      assert.equal(await evaluate('document.querySelectorAll(".books-planned .status").length'), 3);
       await navigate('/sources/');
       assert(await evaluate('document.querySelector("main").innerText.includes("Automatic") || document.querySelector("main").innerText.includes("automatically")'));
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
