@@ -262,10 +262,12 @@ try {
       await setWidth(1440);
       await setTheme('light');
     }),
-    test('Library only links attested books, and source attribution remains discoverable', async () => {
+    test('Library separates published reading links from project status links', async () => {
       await navigate('/');
-      assert.equal(await evaluate('document.querySelectorAll(".book-grid a.book").length'), 2);
-      assert.equal(await evaluate('document.querySelectorAll(".books-planned a").length'), 0);
+      assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 2);
+      assert.equal(await evaluate('document.querySelectorAll(".books-planned a.book[href=\"/works-in-progress/\"]").length'), 2);
+      assert.equal(await evaluate('document.querySelectorAll(".books-planned a.book:not([href=\"/works-in-progress/\"])").length'), 0);
+      assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned .status").length'), 4);
       await navigate('/sources/');
       assert(await evaluate('document.querySelector("main").innerText.includes("Automatic") || document.querySelector("main").innerText.includes("automatically")'));
