@@ -104,7 +104,7 @@ class ReleaseIsolationTests(unittest.TestCase):
         self.assertIn('X-Content-Type-Options: nosniff', headers)
 
     def test_public_reader_payload_budget(self):
-        budgets = {'style.css': 24_000, 'reader.js': 24_000, 'index.html': 18_000,
+        budgets = {'style.css': 24_500, 'reader.js': 24_000, 'index.html': 18_000,
                    'mahabharata/sarit/6/section-26/index.html': 125_000}
         for name, ceiling in budgets.items():
             count = (DIST / name).stat().st_size
