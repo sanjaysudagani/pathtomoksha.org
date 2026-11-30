@@ -8,7 +8,7 @@ import json
 from study import NOTES, study_html
 import xml.etree.ElementTree as ET
 from library_pages import gita_page, home, source_page, works_in_progress_page
-from source_locators import UNIT_TAGS, XML_ID as ID, unit_locator
+from source_locators import UNIT_TAGS, XML_ID as ID, source_units, unit_locator
 
 SOURCE = Path('sources/mahabharata-devanagari.xml.gz')
 HASH = '35f6808ac45c6ee7386db70afea1f79f4b83a60760904c308fcea0bff2272100'
@@ -36,14 +36,15 @@ def transliterate(value):
         out.append(CONSONANTS.get(char, SIGNS.get(char, OTHER.get(char, '' if char == '्' else char))))
     return ''.join(out) + ('a' if pending else '')
 
-def render(node, counts, book, path):
+def render(node, counts, book, path, translations=None):
     tag = node.tag.split('}')[-1]
     counts[tag] += 1
     if tag == 'lb':
         if node.attrib or len(node) or node.text:
             raise ValueError('Unexpected content in a TEI line break')
         return '<br>'
-    children = ''.join(render(child, counts, book, path + (i,)) + escape(child.tail or '')
+    translations = translations or {}
+    children = ''.join(render(child, counts, book, path + (i,), translations) + escape(child.tail or '')
                        for i, child in enumerate(node, 1))
     content = escape(node.text or '') + children
     locator = unit_locator(node, book, path) if tag in UNIT_TAGS else node.get(ID, '')
@@ -52,7 +53,7 @@ def render(node, counts, book, path):
     if tag == 'lg':
         lines = [' '.join(''.join(line.itertext()).split()) for line in node.findall('{*}l')]
         latin = '<br>'.join(escape(transliterate(line)) for line in lines)
-        study = study_html(locator)
+        study = study_html(locator, translations.get(locator))
         reference = f'<a href="#{escape(locator, quote=True)}">{escape(locator)}</a>' if locator else ""
         return f'<article class="verse"{anchor}{unit}><small>{reference}</small><div class="sanskrit" lang="sa">{content}</div><p class="iast" lang="sa-Latn"><i>{latin}</i></p>{study}</article>'
     element = {'head':'h2', 'p':'p', 'l':'div', 'div':'section','note':'aside'}.get(tag,'span')
@@ -61,12 +62,20 @@ def render(node, counts, book, path):
         unit += ' class="source-prose"'
     return f'<{element}{anchor}{unit} lang="sa">{content}</{element}>'
 
-def build_corpus(page, study_link=True):
+def build_corpus(page, study_link=True, translations=None):
+    translations = translations or {}
     with gzip.open(SOURCE, 'rb') as stream:
         raw = stream.read()
     if sha256(raw).hexdigest() != HASH:
         raise ValueError('SARIT snapshot checksum mismatch')
     body = ET.fromstring(raw).find('.//{*}body')
+    if translations:
+        canonical = {unit.locator: unit for unit in source_units(body)}
+        for locator, entry in translations.items():
+            unit = canonical.get(locator)
+            if (not unit or unit.book != entry['book'] or unit.section != entry['section']
+                    or sha256(unit.source.encode('utf-8')).hexdigest() != entry['source_sha256']):
+                raise ValueError(f'Mahābhārata translation no longer matches its source: {locator}')
     books, records, counts = [], [], Counter()
     gita_chapters = []
     for book in body:
@@ -80,7 +89,7 @@ def build_corpus(page, study_link=True):
         before = counts['lg']
         for seq, node in enumerate(book):
             if not node.tag.endswith('}div'):
-                entries.append(f'<li class="chapter-frontmatter">{render(node, counts, number, (seq+1,))}</li>')
+                entries.append(f'<li class="chapter-frontmatter">{render(node, counts, number, (seq+1,), translations)}</li>')
                 continue
             locator = node.get(ID)
             if locator:
@@ -113,7 +122,7 @@ def build_corpus(page, study_link=True):
                             assert 'धर्मक्षेत्रे कुरुक्षेत्रे' in ''.join(node.itertext())
                         gita_chapters.append((gita_number, f'/{path}/{route}/'))
                         break
-            translated = sum(group.get(ID) in NOTES for group in node.iterfind('.//{*}lg'))
+            translated = sum(group.get(ID) in NOTES or group.get(ID) in translations for group in node.iterfind('.//{*}lg'))
             message = (f'{translated} passages have draft English translations in this chapter.'
                        if translated else 'English translation is pending for this section. Sanskrit is shown by default.')
             options = [('sa', 'Sanskrit'), ('iast', 'Roman transliteration')]
@@ -129,7 +138,7 @@ def build_corpus(page, study_link=True):
                  f'<span aria-hidden="true">/</span><a href="../../../">Mahābhārata</a><span aria-hidden="true">/</span><a href="../">{escape(label)}</a></nav>'
                  f'<div class="reader-title"><p class="eyebrow">{escape(label)} · Kumbhakonam edition</p><h1>{escape(title)}</h1></div>'
                  f'{pager}{controls}<p class="reader-note">{message}</p><div class="reading-text">'
-                 + render(node, counts, number, (seq+1,)) + '</div>' + pager + CREDIT + '</div>')
+                 + render(node, counts, number, (seq+1,), translations) + '</div>' + pager + CREDIT + '</div>')
         intro = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
                  f'<a href="../../">Mahābhārata</a><span aria-hidden="true">/</span><span aria-current="page">{escape(label)}</span></nav>'
                  f'<div class="page-intro"><p class="eyebrow">Mahābhārata · Parva {number:02}</p><h1>{escape(label)}</h1>'
@@ -145,14 +154,16 @@ def build_corpus(page, study_link=True):
     assert [n for n, _ in gita_chapters] == list(range(1, 19)), gita_chapters
     chapter_count = sum(record['chapter_divisions'] for record in records)
     if not study_link:
-        page('', 'Hindu scripture library', home(len(books), chapter_count, counts['lg']))
+        page('', 'Hindu scripture library', home(len(books), chapter_count, counts['lg'],
+                  parvas=tuple((n, PARVAS[n-1], f'/mahabharata/sarit/{n}/') for n in range(1, len(books)+1))))
         page('bhagavad-gita', 'Bhagavad Gītā', gita_page(gita_chapters))
-        page('sources', 'Sources & method', source_page(len(books), chapter_count, counts['lg'], len(NOTES), HASH))
+        page('sources', 'Sources & method', source_page(len(books), chapter_count, counts['lg'], len(set(NOTES) | set(translations)), HASH))
         page('works-in-progress', 'Works in progress', works_in_progress_page())
         page('mahabharata', 'Mahābhārata',
              '<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span><span aria-current="page">Mahābhārata</span></nav>'
              '<div class="page-intro"><p class="eyebrow">Itihāsa · Kumbhakonam edition</p><h1>Mahābhārata</h1><p class="native-title" lang="sa">महाभारतम्</p>'
-             '<p>Read the eighteen parvas of the Kumbhakonam edition in Sanskrit. Roman transliteration and available draft English and word meanings can be shown in the chapter reader.</p>'
+             '<p>Read the eighteen parvas of the Kumbhakonam edition in Sanskrit. Roman transliteration and available draft English and word meanings can be shown in the chapter reader. First-pass English translation is currently mapped for selected passages in seven parvas.</p>'
+             '<a class="text-link" href="/mahabharata/translations/">See translation coverage and source batches →</a>'
              '<a class="secondary" href="/bhagavad-gita/">Explore the Bhagavad Gītā <span aria-hidden="true">→</span></a></div>'
              '<section class="section-block"><h2>The eighteen parvas</h2><ol class="parva-grid">' + ''.join(books) + '</ol></section>' + CREDIT)
     else:

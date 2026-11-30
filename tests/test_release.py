@@ -54,8 +54,8 @@ class ReleaseTests(unittest.TestCase):
         chapter = (Path('dist') / route.strip('/') / 'index.html').read_text()
         self.assertIn(f'id="{anchor}"', chapter)
         expected = sum(chapter.count(f'id="{locator}"') for locator in NOTES)
-        self.assertEqual(chapter.count('<h3>Translation</h3>'), expected)
-        self.assertEqual(chapter.count('<h3>Synonyms</h3>'), expected)
+        self.assertEqual(chapter.count('<h3>English translation</h3>'), expected)
+        self.assertEqual(chapter.count('<h3>Word meanings</h3>'), expected)
         following = re.search(r'rel="next" href="([^"]+)"', chapter).group(1)
         next_path = urljoin(route, following)
         next_chapter = (Path('dist') / next_path.strip('/') / 'index.html').read_text()
@@ -88,9 +88,10 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(home.count('class="status">Planned</span>'), 2)
         self.assertTrue((root / 'vyasa-ganesha.jpg').stat().st_size > 0)
         self.assertTrue((root / 'ramayana-cover.jpg').stat().st_size > 0)
+        self.assertTrue((root / 'ramayana-cover.png').stat().st_size > 0)
         ramayana = (root / 'ramayana/index.html').read_text()
         self.assertIn('class="ramayana-cover"', ramayana)
-        self.assertIn('ramayana-cover.jpg', ramayana)
+        self.assertIn('ramayana-cover.png', ramayana)
         self.assertIn('ramayana-kanda-list', ramayana)
         chapters = list(root.glob('mahabharata/sarit/*/section-*/index.html'))
         self.assertEqual(len(chapters), 2320)
@@ -143,7 +144,7 @@ class ReleaseTests(unittest.TestCase):
     def test_internal_links_and_release_assets(self):
         root = Path('dist')
         pages = list(root.rglob('*.html'))
-        self.assertEqual(len(pages), 2958)
+        self.assertEqual(len(pages), 9575)
         for file in pages:
             url = '/' + file.relative_to(root).as_posix()
             for href in re.findall('href="([^"]+)"', file.read_text()):

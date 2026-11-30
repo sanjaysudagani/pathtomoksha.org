@@ -6,12 +6,14 @@ import shutil
 
 from sarit import build_corpus
 from ramayana import build_ramayana
+from public_collections import (build_garuda, build_mahabharata_translation_index,
+                                build_puranas, install_downloads)
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # Never copy the assets directory wholesale: source drafts, screenshots, and
 # other local-only files must not become public just by being placed there.
-PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg")
+PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png")
 
 
 def stage_public_assets(source, destination):
@@ -39,12 +41,13 @@ def document(path, title, body, *, indexable=True):
     source_current = ' aria-current="page"' if path == 'sources' else ''
     progress_current = ' aria-current="page"' if path == 'works-in-progress' else ''
     ramayana_current = ' aria-current="page"' if path == 'ramayana' or path.startswith('ramayana/') else ''
+    puranas_current = ' aria-current="page"' if path == 'puranas' or path.startswith('puranas/') else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css"><script src="/reader.js" defer></script></head>
 <body><a class="skip" href="#reading">Skip to main content</a><header class="site-header"><div class="frame masthead">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✧</span><span>Path to Moksha</span></a>
-<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
+<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/puranas/"{puranas_current}>Purāṇas</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
 </div></header><main id="reading" class="frame" tabindex="-1">{body}</main>
 <footer class="site-footer"><div class="frame"><a href="/">Path to Moksha</a><span>An open Hindu scripture library</span><a href="/works-in-progress/">Works in progress</a><a href="/sources/">Sources &amp; method</a></div></footer>
 </body></html>'''
@@ -60,8 +63,13 @@ def build():
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(document(path, title, body), encoding='utf-8')
             pages.append(path)
-        build_corpus(page, study_link=False)
+        translation_entries = build_mahabharata_translation_index(page)
+        translations = {entry['unit_id']: entry for entry in translation_entries}
+        build_corpus(page, study_link=False, translations=translations)
         build_ramayana(page)
+        build_garuda(page)
+        build_puranas(page)
+        install_downloads(stage / 'downloads')
         if len(set(pages)) != len(pages):
             raise ValueError('Two public pages have the same URL')
         sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'

@@ -10,7 +10,25 @@ __pycache__/
 .dev.vars*
 .wrangler/
 node_modules/
+/local-translation/*.gguf
+/local-translation/*.gguf.partial
+/local-translation/models/
+/local-translation/runtime/
+/local-translation/drafts.sqlite3
+/local-translation/drafts.sqlite3-shm
+/local-translation/drafts.sqlite3-wal
+/local-translation/*.log
+/local-translation/*.request
+/local-translation/worker.lock
+/local-translation/control.lock
+/local-translation/worker-options.json
+/local-translation/org.pathtomoksha.translation.plist
+/local-translation/pilot-*.json
+/local-translation/reading/
 
-/local-translation/
 /.frontend-reference/
-/.reader-test-browser-*/
+
+/local-translation/import-review/
+/content/incoming/
+/local-translation/review-dist/
+/DOT_HANDOFF.md

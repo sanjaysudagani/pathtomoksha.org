@@ -79,6 +79,10 @@ check on a Mac with Xcode Command Line Tools, run
 `python3 scripts/check_webkit_reader.py --review` (omit `--review` for a public-only
 check). See [frontend verification](tests/FRONTEND.md) for the Chrome test scope.
 
+## Content organization
+
+The incoming source drop, normalized texts, translation batches, build packages, and publication coverage notes are organized under [`content/`](content/README.md). The original `Pending Works` drop is preserved at `content/incoming/source-drop/`; the compact, checksum-verified inputs used for the public build live in `content/packages/`. See [`content/PUBLICATION_STATUS.md`](content/PUBLICATION_STATUS.md) for corpus counts, translation coverage, attribution, and review limits.
+
 ## GitHub and Cloudflare
 
 Push the source tree and compressed source snapshot to your public GitHub repository. Generated assets and local study examples are ignored by Git. The Verify reader workflow builds and tests pushes and pull requests with read-only access. In GitHub, require the verify check on main before merging.

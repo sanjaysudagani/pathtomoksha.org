@@ -79,6 +79,9 @@ a { color: var(--accent); }
 .books-available .book:hover { border-color: var(--gold); box-shadow: 0 1rem 2.5rem #2b1e1215; text-decoration: none; }
 .book-art { aspect-ratio: 2 / 2.35; background: var(--shelf); overflow: hidden; }
 .book-art img { width: 100%; height: 100%; object-fit: contain; padding: .8rem; }
+.book-art--purana, .book-art--garuda { display: grid; place-items: center; padding: 1.5rem; background: radial-gradient(ellipse at 50% 35%, #fff8e9, #eadcc8 70%); }
+.book-art--purana span, .book-art--garuda span { color: #79382e; font-family: var(--serif); font-size: clamp(1.45rem, 3vw, 2.25rem); line-height: 1.5; text-align: center; }
+.book-art--garuda { background: radial-gradient(ellipse at 50% 35%, #fff5db, #e8c896 72%); }
 .book-copy { gap: .5rem; padding: 1rem 1.1rem 1.2rem; }
 .book-title { font-size: clamp(1.15rem, 1.6vw, 1.45rem); }
 .book-summary { color: var(--muted); font-size: .9rem; line-height: 1.6; }

@@ -85,7 +85,7 @@ class ReleaseIsolationTests(unittest.TestCase):
 
     def test_public_output_contains_only_allowed_data_and_bundled_assets(self):
         html_files = sorted(DIST.rglob('*.html'))
-        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'mahabharata.jpg', 'vyasa-ganesha.jpg', 'ramayana-cover.jpg', 'robots.txt', 'sitemap.xml'}
+        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'mahabharata.jpg', 'vyasa-ganesha.jpg', 'ramayana-cover.jpg', 'ramayana-cover.png', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
         self.assertEqual({x.relative_to(DIST).as_posix() for x in DIST.rglob('*') if x.is_file() and x.suffix != '.html'},
                          allowed)
         for path in html_files:
