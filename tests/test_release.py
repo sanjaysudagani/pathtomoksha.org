@@ -83,7 +83,7 @@ class ReleaseTests(unittest.TestCase):
         home = (root / 'index.html').read_text()
         self.assertIn('class="book" href="/mahabharata/"', home)
         self.assertIn('class="book" href="/bhagavad-gita/"', home)
-        self.assertIn('id="planned-title">Planned collections', home)
+        self.assertIn('id="planned-title">In progress &amp; planned', home)
         self.assertEqual(home.count('class="status">Planned</span>'), 4)
         self.assertTrue((root / 'vyasa-ganesha.jpg').stat().st_size > 0)
         chapters = list(root.glob('mahabharata/sarit/*/section-*/index.html'))
@@ -137,7 +137,7 @@ class ReleaseTests(unittest.TestCase):
     def test_internal_links_and_release_assets(self):
         root = Path('dist')
         pages = list(root.rglob('*.html'))
-        self.assertEqual(len(pages), 2343)
+        self.assertEqual(len(pages), 2344)
         for file in pages:
             url = '/' + file.relative_to(root).as_posix()
             for href in re.findall('href="([^"]+)"', file.read_text()):
