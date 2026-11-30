@@ -59,18 +59,19 @@
     const statusID = 'chapter-filter-status' + suffix;
     const section = grid.closest('section');
     const name = single ? '' : section?.querySelector('h2')?.textContent?.trim() || '';
-    const numberOf = value => value.match(/^(?:chapter\s+)?0*([1-9]\d*)$/)?.[1];
+    const entryType = /sarga/i.test(name) ? 'sarga' : 'chapter';
+    const numberOf = value => value.match(new RegExp(`^(?:${entryType}\\s+)?0*([1-9]\\d*)$`))?.[1];
     const field = element('input', {
       id: filterID, type: 'search', spellcheck: 'false', autocomplete: 'off',
       placeholder: 'e.g. 25', class: 'chapter-filter-input', 'aria-describedby': statusID,
     });
     const clear = element('button', { type: 'button', class: 'reader-action' }, 'Clear');
     clear.disabled = true;
-    const group = element('div', { class: 'chapter-filter', role: 'search', 'aria-label': name ? name + ' chapter index' : 'Chapter index' });
+    const group = element('div', { class: 'chapter-filter', role: 'search', 'aria-label': name ? name + ' ' + entryType + ' index' : entryType + ' index' });
     const controls = element('div', { class: 'chapter-filter-controls' });
     const status = element('p', { id: statusID, role: 'status' }, entries.length + ' entries');
-    const empty = element('p', { class: 'chapter-filter-empty', hidden: '' }, 'No chapters match. Try a chapter number or clear the filter.');
-    group.append(element('label', { for: field.id }, name ? 'Find a chapter in ' + name : 'Find a chapter'), controls, status);
+    const empty = element('p', { class: 'chapter-filter-empty', hidden: '' }, `No ${entryType}s match. Try a ${entryType} number or clear the filter.`);
+    group.append(element('label', { for: field.id }, name ? 'Find a ' + entryType + ' in ' + name : 'Find a ' + entryType), controls, status);
     controls.append(field, clear);
     grid.before(group, empty);
     function update() {
@@ -85,7 +86,7 @@
         entry.hidden = !match;
         if (match) shown++;
       });
-      /* Front matter is not a chapter and should not hide the no-results state. */
+      /* Non-index entries should not hide the no-results state. */
       grid.querySelectorAll('.chapter-frontmatter').forEach(entry => { entry.hidden = Boolean(query); });
       clear.disabled = !field.value;
       empty.hidden = shown !== 0;

@@ -256,3 +256,41 @@ main footer { margin-block: 1.7rem 2.5rem; color: var(--muted); font-size: .83re
 .roadmap-entry a.book { height: 100%; }
 .roadmap-entry a.book:hover .book-title { color: var(--accent); }
 @media (max-width: 650px) { .progress-projects { grid-template-columns: 1fr; } .progress-projects > h2 { grid-column: auto; } }
+
+
+/* A refined home page and a focused English Rāmāyaṇa reader. */
+.library-intro { position:relative; isolation:isolate; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(14rem,.75fr); align-items:center; gap:clamp(1.5rem,5vw,4rem); margin-block:1.5rem; padding:clamp(1.5rem,4vw,3rem); min-height:25rem; color:#fff3df; background:linear-gradient(118deg,#26251f 10%,#393527 64%,#563a25); border:1px solid #8c7048; border-radius:.45rem; }
+.library-intro::before { content:""; position:absolute; z-index:-1; inset:.55rem; border:1px solid #c49a5555; border-radius:.24rem; pointer-events:none; }
+.library-intro h1 { max-width:15ch; font-size:clamp(2.5rem,6vw,5.2rem); line-height:1; letter-spacing:-.055em; }
+.library-intro .eyebrow { color:#ebbd75; text-transform:uppercase; letter-spacing:.14em; font-size:.72rem; font-weight:750; }
+.library-intro .intro-copy { max-width:37rem; color:#e6d0ad; font-size:clamp(1rem,1.6vw,1.16rem); line-height:1.7; }
+.library-intro .title-period { color:#ebbd75; }
+.library-intro .actions { display:flex; flex-wrap:wrap; gap:.65rem; margin-top:1.2rem; }
+.library-intro .primary { color:#261c13; background:#efbf76; border-color:#efbf76; }
+.library-intro .secondary { color:#fff3df; border-color:#b89b72; }
+.library-intro :focus-visible { outline-color:#f4cb88; }
+.hero-art { width:min(100%,17rem); justify-self:center; margin:0; text-align:center; }
+.hero-art img { display:block; width:100%; max-height:21rem; object-fit:cover; border:1px solid #d9b56e; border-radius:.14rem; box-shadow:0 1rem 2.5rem #130d09a5; }
+.hero-art figcaption { margin-top:.65rem; color:#e6d0ad; font-size:.75rem; }
+.books { display:block; }
+.books-available .book-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.books-planned .book-grid { grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:.8rem; }
+.books-available .book { padding:.7rem; background:var(--surface); border:1px solid var(--line); border-radius:.35rem; transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease; }
+.books-available .book:hover { transform:translateY(-3px); border-color:var(--accent); box-shadow:0 .6rem 1.5rem #30180f1a; }
+.cover--ramayana { --cover-bg:radial-gradient(ellipse at 50% 38%,#8c5737 0,#492a1f 48%,#241b17 100%); }
+.cover--ramayana .cover-script { color:#f5dfb8; font-size:clamp(1rem,2vw,1.55rem); }
+.page-intro.ramayana-hero { position:relative; overflow:hidden; isolation:isolate; border-color:#b58b56; background:linear-gradient(118deg,#f5e9d1,#ead0a5); }
+.ramayana-hero::after { content:"राम"; position:absolute; z-index:-1; inset:auto .03em -.38em auto; color:#8a52351a; font:400 clamp(9rem,26vw,24rem)/1 var(--sanskrit); }
+.ramayana-hero h1 { max-width:16ch; }
+.ramayana-index .chapter-grid a { justify-content:space-between; min-height:3.45rem; }
+.ramayana-text { max-width:54rem; margin-inline:auto; font-family:var(--serif); }
+.ramayana-passage { border-block-end:1px solid var(--line); padding:clamp(.9rem,2.5vw,1.4rem) 0; }
+.ramayana-passage:last-child { border-block-end:0; }
+.ramayana-passage small { color:var(--muted); font:700 .72rem/1.4 var(--sans); letter-spacing:.025em; }
+.ramayana-passage p { margin:.55rem 0 0; }
+.ramayana-passage:target { background:var(--shelf); outline:2px solid var(--gold); outline-offset:.35rem; }
+@media (max-width:900px) { .books-available .book-grid,.books-planned .book-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:650px) { .library-intro { grid-template-columns:1fr; gap:1.1rem; min-height:0; padding:1.3rem; } .library-intro h1 { font-size:clamp(2.35rem,9vw,3.8rem); } .hero-art { width:min(100%,31rem); } .hero-art img { height:clamp(8rem,36vw,12rem); } .books-available .book-grid,.books-planned .book-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:380px) { .books-available .book-grid,.books-planned .book-grid { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) { .books-available .book { transition:none; } .books-available .book:hover { transform:none; } }
+@media print { .library-intro { color:#111; background:#fff; border-color:#bbb; } .library-intro .intro-copy,.library-intro .secondary { color:#333; } .library-intro .eyebrow { color:#633; } .library-intro .primary { color:#111; background:#fff; border-color:#555; } }

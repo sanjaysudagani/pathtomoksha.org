@@ -9,7 +9,6 @@ WORKS = (
     ('gita', 'Bhagavad Gītā', 'भगवद्गीता', 'A passage within the Mahābhārata', '18 chapters', GITA),
 )
 ROADMAP = (
-    ('ramayana', 'Rāmāyaṇa', 'रामायणम्', 'Epic · Seven kāṇḍas indexed for review'),
     ('puranas', 'Mahāpurāṇas', 'महापुराणानि', '18 source collections assembled for review'),
     ('upapuranas', 'Upapurāṇas', 'उपपुराणानि', 'Collection · 18 minor Purāṇas'),
     ('vedas', 'Vedas & Upaniṣads', 'वेदाः · उपनिषदः', 'Vedic texts and philosophical works'),
@@ -21,16 +20,22 @@ def cover(theme, title, script, caption):
     return (f'<span class="cover cover--{theme}" aria-hidden="true">{art}'
             f'<span class="cover-title">{escape(title)}</span><span class="cover-caption">{escape(caption)}</span></span>')
 
+def ramayana_card():
+    return (f'<li><a class="book" href="/ramayana/">{cover("ramayana", "Vālmīki Rāmāyaṇa", "रामायणम्", "English translation")}'
+            '<span class="book-title">Vālmīki Rāmāyaṇa</span><span class="book-meta">Seven kāṇḍas · English translation</span>'
+            '<span class="status status--readable">606 sargas</span><span class="book-cta">Begin reading →</span></a></li>')
+
+
 def shelves():
     published = ''.join(
         f'<li><a class="book" href="{url}">{cover(theme, title, script, "Path to Moksha")}'
         f'<span class="book-title">{escape(title)}</span><span class="book-meta">{escape(meta)}</span>'
         f'<span class="status status--readable">{count} <span aria-hidden="true">↗</span></span></a></li>'
         for theme, title, script, meta, count, url in WORKS
-    )
+    ) + ramayana_card()
     planned = ''
     for theme, title, script, meta in ROADMAP:
-        active = theme in ('ramayana', 'puranas')
+        active = theme == 'puranas'
         status = 'Research underway' if active else 'Planned'
         content = (f'{cover(theme, title, script, "Source preparation")}'
                    f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
@@ -50,13 +55,13 @@ def home(book_count, chapter_count, line_count):
     return f'''<section class="library-intro">
       <div><p class="eyebrow">An open Hindu scripture library</p>
       <h1>Read the Hindu<br class="desktop-break"> scriptures<span class="title-period">.</span></h1>
-      <p class="intro-copy">Explore original Sanskrit, Roman transliteration, and English study notes where available. The library starts with the Mahābhārata and grows as new editions are prepared.</p>
-      <div class="actions"><a class="primary" href="{OPENING}">Start reading <span aria-hidden="true">→</span></a>
-      <a class="secondary" href="#library">Browse library <span aria-hidden="true">↓</span></a></div></div>
+      <p class="intro-copy">Read the complete English Rāmāyaṇa alongside the Mahābhārata in its original Sanskrit, with clear source notes and direct passage references.</p>
+      <div class="actions"><a class="primary" href="/ramayana/">Read the Rāmāyaṇa <span aria-hidden="true">→</span></a>
+      <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a></div></div>
       <figure class="hero-art"><img src="/vyasa-ganesha.jpg" width="533" height="800" fetchpriority="high" decoding="async" alt="Vyāsa dictating the Mahābhārata to Gaṇeśa"><figcaption>Vyāsa and Gaṇeśa <span>·</span> The Mahābhārata</figcaption></figure>
       </section>{shelves()}
       <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p><h2 id="edition-title">Read the source, not just the story.</h2>
-      <p>The Sanskrit is reproduced from the pinned SARIT Kumbhakonam edition. Roman transliteration is automatic; available English notes are marked as drafts.</p>
+      <p>The Mahābhārata follows the pinned SARIT Kumbhakonam edition. The complete English Rāmāyaṇa is published as a first-pass draft; its Sanskrit transcription is omitted while redistribution terms are verified.</p>
       <a href="/sources/">See the edition &amp; verification notes <span aria-hidden="true">→</span></a></div>
       <dl><div><dt>Parvas</dt><dd>{book_count}</dd></div><div><dt>Chapter divisions</dt><dd>{chapter_count:,}</dd></div>
       <div><dt>Sanskrit line groups</dt><dd>{line_count:,}</dd></div></dl></section>'''
@@ -80,6 +85,7 @@ def source_page(book_count, chapter_count, line_count, draft_count, sha):
       <section><h2>The edition</h2><p>The Southern recension’s Kumbhakonam edition is reproduced from the <a href="https://github.com/sarit/SARIT-corpus/blob/master/mahabharata-devanagari.xml">SARIT TEI transcription</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p></section>
       <section><h2>What the build checks</h2><p>The build checks the decompressed source against a pinned hash. The release tests compare the Sanskrit line groups to that source in order. Independent collation with a separate witness is still pending.</p><details><summary>Source SHA-256</summary><code>{escape(sha)}</code></details></section>
       <section><h2>What’s in the library</h2><p>{book_count} parvas, {chapter_count:,} direct chapter divisions and {line_count:,} Sanskrit line groups. The Gītā index links to chapters already included in those counts.</p></section>
+      <section><h2>Rāmāyaṇa translation</h2><p>English translation by Sanjay Sudagani, presented as an unreviewed first-pass draft. It follows the Baroda Critical Edition electronic text named in the supplied manuscript. Sanskrit and Roman transliteration are omitted while their reuse terms are verified.</p></section>
       <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in this build. No independent editorial approval is recorded. Roman transliteration is generated automatically.</p></section></div>'''
 
 
@@ -88,12 +94,12 @@ def works_in_progress_page():
     return '''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
       <span aria-current="page">Works in progress</span></nav>
       <section class="page-intro"><p class="eyebrow">Research, source work &amp; review</p>
-      <h1>Works in progress</h1><p>Substantial source gathering and indexing is underway beyond the published Mahābhārata reader. This page reports that progress without presenting unreviewed drafts as finished editions.</p>
-      <p class="progress-notice"><strong>Reading status:</strong> these materials are not available as public reading editions. Sanskrit source coverage, edition attribution, reuse permissions and translation quality still need collection-specific review.</p></section>
+      <h1>Works in progress</h1><p>Source gathering, indexing and review continue across several collections. The English Rāmāyaṇa translation is available as a first-pass draft; other projects remain in preparation.</p>
+      <p class="progress-notice"><strong>Reading status:</strong> the Rāmāyaṇa English translation is published in a first-pass draft. Its Sanskrit transcription is not reproduced while its redistribution terms are verified.</p></section>
       <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Active source projects</h2>
-      <article class="progress-project"><p class="eyebrow">Itihāsa · Independent draft</p><h3>Vālmīki Rāmāyaṇa</h3>
-      <p>Seven kāṇḍas have been organized across 606 sargas, with 18,761 passage units in a first-pass manuscript. The supplied source identifies a digital text associated with the Baroda Critical Edition; edition attribution and reuse terms still require independent verification.</p>
-      <p><span class="status">Indexed · translation review pending</span></p></article>
+      <article class="progress-project"><p class="eyebrow">Itihāsa · Translation released</p><h3>Vālmīki Rāmāyaṇa</h3>
+      <p>The complete English translation is available across seven kāṇḍas, 606 sargas and 18,761 passage units. It is a first-pass draft without independent specialist review. The Sanskrit transcription and Roman transliteration are omitted while redistribution terms are verified.</p>
+      <p><a href="/ramayana/">Read the complete translation →</a></p><p><span class="status">English translation published · review pending</span></p></article>
       <article class="progress-project"><p class="eyebrow">Purāṇa · Source inventory</p><h3>Mahāpurāṇas</h3>
       <p>An 18-collection Sanskrit source inventory contains 6,257 indexed records and 357,846 numbered-block candidates. These are source-corpus counts, not confirmed chapter or verse totals. The source manifest records unresolved sequence warnings, edition questions and scan flags; independent collation and permissions review remain in progress.</p>
       <p><span class="status">Inventory assembled · not publication-ready</span></p></article>
@@ -102,5 +108,5 @@ def works_in_progress_page():
       <p><span class="status">First pass assembled · review pending</span></p></article>
       </section>
       <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>Preparation is not publication.</h2>
-      <p>Counts describe the supplied project manifests. They do not certify completeness, textual accuracy or permission to redistribute. Draft translations and recovered readings remain separate from the public scripture reader until their sources, licenses and editorial review are ready.</p>
+      <p>Counts describe the supplied project manifests. They do not certify completeness, textual accuracy or permission to redistribute. The Rāmāyaṇa is published as an English-only first-pass draft. Its source text and independent review status remain separate; the other projects are not public reading editions.</p>
       <a href="/sources/">Read the library’s source and verification notes →</a></section>'''
