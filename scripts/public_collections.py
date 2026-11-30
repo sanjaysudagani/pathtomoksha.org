@@ -108,7 +108,7 @@ def build_puranas(page):
                     body = (
                         f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/puranas/">Purāṇa sources</a> / '
                         f'<a href="/{route}/">{escape(name)} Purāṇa</a> / {escape(range_label(row["range"]))}</nav>'
-                        f'<div class="page-intro"><p class="eyebrow">Sanskrit source record · {escape(CATEGORIES[row["category"]])}</p>'
+                        f'<div class="page-intro purana-record-intro"><p class="eyebrow">Sanskrit source record · {escape(CATEGORIES[row["category"]])}</p>'
                         f'<h1>{escape(title)}</h1><p>{row["numbered_blocks"]:,} numbered block candidates · '
                         f'{row["section"]} · revision {escape(record)}</p></div>'
                         '<div class="edition-panel"><p>This is a source-witness segment from the supplied Wikisource corpus. '
