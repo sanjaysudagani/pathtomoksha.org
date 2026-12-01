@@ -31,7 +31,10 @@ def read_jsonl_bytes(data):
 def load_data_files():
     if BASE_CANDIDATES.is_file() and STRUCTURAL_CANDIDATES.is_file():
         return (read_jsonl(BASE_CANDIDATES), read_jsonl(STRUCTURAL_CANDIDATES),
-                [row for path in sorted(BATCHES.glob('*.jsonl')) for row in read_jsonl(path)],
+                [row for path in sorted(BATCHES.glob('*.jsonl'))
+                 if path.name != 'alternate-witness-supplements.jsonl' for row in read_jsonl(path)],
+                read_jsonl(BATCHES / 'alternate-witness-supplements.jsonl')
+                if (BATCHES / 'alternate-witness-supplements.jsonl').is_file() else [],
                 json.loads(CHAPTER_CROSSWALK.read_text(encoding='utf-8')),
                 json.loads(SOURCE_INDEX.read_text(encoding='utf-8')))
     if not DATA_PACKAGE.is_file():
@@ -45,10 +48,13 @@ def load_data_files():
         structural = read_jsonl_bytes(archive.read('source/structural-unit-candidates.jsonl'))
         batches = [row for name in sorted(archive.namelist())
                    if name.startswith('translations/batches/') and name.endswith('.jsonl')
+                   and name != 'translations/batches/alternate-witness-supplements.jsonl'
                    for row in read_jsonl_bytes(archive.read(name))]
+        supplements = (read_jsonl_bytes(archive.read('translations/batches/alternate-witness-supplements.jsonl'))
+                       if 'translations/batches/alternate-witness-supplements.jsonl' in archive.namelist() else [])
         crosswalk = json.loads(archive.read('source/chapter-source-crosswalk.json'))
         source_index = json.loads(archive.read('source/SOURCE_INDEX.json'))
-    return base, structural, batches, crosswalk, source_index
+    return base, structural, batches, supplements, crosswalk, source_index
 
 
 def html_lines(value):
@@ -56,7 +62,7 @@ def html_lines(value):
 
 
 def load_translation():
-    base, structural, translated, crosswalk, source_index = load_data_files()
+    base, structural, translated, supplements, crosswalk, source_index = load_data_files()
     expected = base
     for row in structural:
         local_chapter = int(row.get('source_local_chapter', row['chapter']))
@@ -99,11 +105,26 @@ def load_translation():
     extra = set(translated_by_id) - set(expected_by_id)
     if missing or extra:
         raise ValueError(f'Mārkaṇḍeya translation is incomplete: {len(missing)} missing, {len(extra)} unexpected records')
-    return expected_by_id, translated_by_id, crosswalk, source_index, len(structural)
+    supplement_by_id = {}
+    for row in supplements:
+        rid = row.get('id')
+        if not rid or rid in expected_by_id or rid in translated_by_id or rid in supplement_by_id:
+            raise ValueError(f'Duplicate or missing alternate-witness supplement ID: {rid}')
+        if not (row.get('witness') or row.get('source_label')) or not row.get('source_url') or not row.get('source_marker'):
+            raise ValueError(f'Alternate-witness supplement is missing provenance: {rid}')
+        if int(row.get('chapter', 0)) not in range(1, 138):
+            raise ValueError(f'Alternate-witness supplement has invalid target chapter: {rid}')
+        if not all(str(row.get(field, '')).strip() for field in ('sanskrit_original', 'iast', 'english')):
+            raise ValueError(f'Alternate-witness supplement is missing a translation layer: {rid}')
+        if not isinstance(row.get('synonyms'), list) or not row['synonyms']:
+            raise ValueError(f'Alternate-witness supplement is missing contextual synonyms: {rid}')
+        row['unit_type'] = 'alternate_witness_supplement'
+        supplement_by_id[rid] = row
+    return expected_by_id, translated_by_id, supplement_by_id, crosswalk, source_index, len(structural)
 
 
 def build_markandeya(page):
-    expected_by_id, translated_by_id, crosswalk, source_index, structural_total = load_translation()
+    expected_by_id, translated_by_id, supplement_by_id, crosswalk, source_index, structural_total = load_translation()
     cross_by_target = {int(row['chapter']): row for row in crosswalk['chapters']}
     if set(cross_by_target) != set(range(1, 138)):
         raise ValueError('Mārkaṇḍeya target crosswalk must cover chapters 1–137')
@@ -111,13 +132,15 @@ def build_markandeya(page):
     by_chapter = defaultdict(list)
     for row in translated_by_id.values():
         by_chapter[int(row['chapter'])].append(row)
+    for row in supplement_by_id.values():
+        by_chapter[int(row['chapter'])].append(row)
     if set(by_chapter) != set(range(1, 138)):
         raise ValueError('Mārkaṇḍeya publication must contain every target chapter 1–137')
     for chapter_rows in by_chapter.values():
-        chapter_rows.sort(key=lambda row: (int(row.get('source_block_index', -1)), int(row.get('occurrence', 1)), row['id']))
+        chapter_rows.sort(key=lambda row: (int(row.get('source_block_index', 10**9)), int(row.get('occurrence', 1)), row['id']))
 
     source_status = escape(str(source_index.get('source_edition_status', 'UNVERIFIED')))
-    total = len(expected_by_id)
+    total = len(expected_by_id) + len(supplement_by_id)
     chapter_items = []
     for chapter in range(1, 138):
         rows = by_chapter[chapter]
@@ -138,10 +161,11 @@ def build_markandeya(page):
         f'The V7 Wikisource source archive is marked {source_status}; its printed edition and recension have not been certified. '
         'Target chapters 94–137 follow the content-supported mapping from source-local chapters 91–134. '
         'Chapters 81–93 contain the Devī Māhātmya in its Purāṇa context.</p>'
-        f'<p>{total:,} translated text units across 137 chapters, including {structural_total} separately preserved structural and in-text source units. '
+        f'<p>{total:,} translated text units across 137 chapters: {len(expected_by_id):,} selected V7 units and '
+        f'{len(supplement_by_id)} separately labeled alternate-witness supplements, including {structural_total} structural and in-text source units. '
         'The mixed chapter-90 tail is retained as an unresolved structural unit and is not counted as a numbered verse.</p>'
-        '<p>Sanskrit source attribution and revision links are provided on each reading page. The V7 archive carries a general CC BY-SA notice; '
-        'the exact terms and underlying print-edition rights have not been independently verified here. '
+        '<p>Sanskrit source attribution and witness links are provided on each reading page. The V7 archive carries a general CC BY-SA notice; '
+        'the exact terms and underlying print-edition rights, including alternate-witness supplements, have not been independently verified here. '
         f'<a rel="license" href="{LICENSE_URL}">Wikisource CC BY-SA 4.0 reference</a> · '
         '<a href="/sources/">Sources and method</a>.</p></div>'
         '<section class="section-block" aria-labelledby="chapters-title"><div class="section-title">'
@@ -154,11 +178,15 @@ def build_markandeya(page):
         rows = by_chapter[chapter]
         map_row = cross_by_target[chapter]
         source_local = int(map_row.get('source_local_chapter', chapter))
-        revisions = sorted({str(row['source_revision']) for row in rows})
         source_links = []
-        for revision in revisions:
-            witness_row = next(row for row in rows if str(row['source_revision']) == revision)
-            source_links.append(f'<a href="{escape(witness_row["source_url"], quote=True)}">revision {escape(revision)}</a>')
+        witnesses = {}
+        for row in rows:
+            label = str(row.get('source_label') or f'Wikisource revision {row.get("source_revision", "")}')
+            witnesses.setdefault((label, row.get('source_url', '')), label)
+            for extra in row.get('additional_sources', []):
+                witnesses.setdefault((str(extra['label']), extra['url']), str(extra['label']))
+        for (label, source_url), _ in sorted(witnesses.items()):
+            source_links.append(f'<a href="{escape(str(source_url), quote=True)}">{escape(label)}</a>')
         source_note = f'Target chapter {chapter}; source-local chapter {source_local}.'
         if 81 <= chapter <= 93:
             source_note += ' This chapter is part of the Devī Māhātmya sequence.'
@@ -171,14 +199,16 @@ def build_markandeya(page):
             unit_type = ('Sanskrit text unit' if raw_unit_type == 'numbered_block_candidate' else
                          'Chapter colophon' if raw_unit_type == 'colophon' else
                          'Unresolved metrical line and chapter colophon' if raw_unit_type == 'mixed_tail_pending_segmentation' else
+                         'Alternate-witness supplement' if raw_unit_type == 'alternate_witness_supplement' else
                          escape(str(raw_unit_type).replace('_', ' ')))
             synonyms = ''.join(f'<li>{escape(str(item))}</li>' for item in row['synonyms'])
             editorial_notes = row.get('editorial_notes') or []
             note_html = ('<aside class="reader-note">' + '<br>'.join(escape(str(note)) for note in editorial_notes) + '</aside>') if editorial_notes else ''
             source_url = escape(str(row.get('source_url', '')), quote=True)
+            source_ref_label = escape(str(row.get('source_label') or f'Wikisource revision {row.get("source_revision", "")}'))
             passage_html.append(
                 f'<article class="ramayana-passage" id="{rid}"><small>{unit_type}{marker_label} · '
-                f'<a href="{source_url}">Wikisource revision {escape(str(row["source_revision"]))}</a></small>'
+                f'<a href="{source_url}">{source_ref_label}</a></small>'
                 f'<div class="ramayana-layer ramayana-layer--sa" lang="sa">{html_lines(row["sanskrit_original"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn">{html_lines(row["iast"])}</div>'
                 f'<section class="ramayana-layer ramayana-layer--glosses"><h3>Contextual synonyms</h3><ul>{synonyms}</ul></section>'
@@ -203,11 +233,12 @@ def build_markandeya(page):
             f'<h1>Chapter {chapter}</h1><p>{len(rows)} translated text units · {escape(source_note)}</p>'
             '<p class="reader-note">First-pass draft; specialist linguistic review is pending.</p></div>'
             f'<div class="edition-panel"><p>{source_note} Source witness: {revision_links}. '
-            'The V7 source archive is unverified; source markers are preserved as transcribed.</p>'
+            'Selected V7 source markers are preserved as transcribed; alternate-witness supplements identify their own witness and numbering.</p>'
             f'<p>The V7 archive carries a general CC BY-SA notice; check the source revision for its exact license terms. '
             f'<a rel="license" href="{LICENSE_URL}">Wikisource CC BY-SA 4.0 reference</a>. '
-            'Rights for the underlying print edition have not been independently verified.</p></div>'
+            'Rights for underlying print editions and alternate-witness editorial sources have not been independently verified.</p></div>'
             + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passage_html) + '</div>' + pager)
         page(f'{BASE_ROUTE}/chapter-{chapter:03d}', f'Mārkaṇḍeya Purāṇa · Chapter {chapter}', body)
 
-    return {'chapters': len(by_chapter), 'records': total, 'structural_units': structural_total}
+    return {'chapters': len(by_chapter), 'records': total, 'structural_units': structural_total,
+            'alternate_witness_supplements': len(supplement_by_id)}
