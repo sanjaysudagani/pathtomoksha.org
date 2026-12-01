@@ -39,7 +39,7 @@
   "titles_outside_5_to_15_words": 51,
   "min_words": 2,
   "max_words": 14,
-  "website_integration": "not yet verified",
-  "production_deployment": "not yet deployed",
-  "public_verification": "not yet verified"
+  "website_integration": "verified locally and live: all 2,315 chapter H1s match the registry; all 18 Parva indexes verified",
+  "production_deployment": "Cloudflare Workers deploy succeeded via GitHub Actions run 46696514490 for commit cf4bc71",
+  "public_verification": "2,338 routes returned HTTP 200: 2,315 numbered chapters, 18 Parva indexes, 5 existing closing-material pages; all chapter H1s matched"
 }
