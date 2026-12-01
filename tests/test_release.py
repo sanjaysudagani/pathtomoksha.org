@@ -1,4 +1,5 @@
 import gzip
+import json
 import re
 import unittest
 import xml.etree.ElementTree as ET
@@ -9,6 +10,8 @@ import sys
 
 sys.path.insert(0, str(Path('scripts').resolve()))
 from sarit import ID, SOURCE, transliterate
+
+TRANSLATION_PACKAGE = Path('content/packages/mahabharata-complete-translation.json.gz')
 
 class SanskritReader(HTMLParser):
     def __init__(self):
@@ -22,17 +25,25 @@ class SanskritReader(HTMLParser):
         attrs = dict(attrs)
         if tag in ('br', 'meta', 'link', 'input', 'img'):
             return
-        starts = tag == 'div' and attrs.get('class') == 'sanskrit'
-        exclude = attrs.get('class') == 'iast' or (tag == 'small' and self.stack and self.stack[-1][0] == 'article')
-        if tag == 'article' and attrs.get('class') == 'verse':
+        classes = set(attrs.get('class', '').split())
+        is_verse = tag == 'article' and 'verse' in classes
+        nested_verse = tag == 'div' and 'nested-verse' in classes
+        starts = (nested_verse or
+                  (tag == 'div' and 'sanskrit' in classes and any(item[3] for item in self.stack)
+                   and not any(item[4] for item in self.stack)))
+        exclude = ('field-label' in classes or attrs.get('class') == 'iast'
+                   or (tag == 'small' and self.stack and self.stack[-1][0] == 'article'))
+        if is_verse:
+            self.groups.append((attrs.get('id'), []))
+        elif nested_verse:
             self.groups.append((attrs.get('id'), []))
         if starts:
             self.active.append(self.groups[-1][1])
         self.excluded += int(exclude)
-        self.stack.append((tag, starts, exclude))
+        self.stack.append((tag, starts, exclude, is_verse, nested_verse))
 
     def handle_endtag(self, tag):
-        name, starts, excluded = self.stack.pop()
+        name, starts, excluded, _, _ = self.stack.pop()
         if name != tag:
             raise ValueError((name, tag))
         if starts:
@@ -53,9 +64,14 @@ class ReleaseTests(unittest.TestCase):
         route, anchor = start.split('#')
         chapter = (Path('dist') / route.strip('/') / 'index.html').read_text()
         self.assertIn(f'id="{anchor}"', chapter)
-        expected = sum(chapter.count(f'id="{locator}"') for locator in NOTES)
+        with gzip.open(TRANSLATION_PACKAGE, 'rt', encoding='utf-8') as stream:
+            translations = json.load(stream)['entries']
+        translation_ids = {entry['unit_id'] for entry in translations}
+        ids = set(re.findall(r'\bid="([^"]+)"', chapter))
+        expected = sum(entry['unit_id'] in ids for entry in translations)
+        expected += sum(locator in ids and locator not in translation_ids for locator in NOTES)
         self.assertEqual(chapter.count('<h3>English translation</h3>'), expected)
-        self.assertEqual(chapter.count('<h3>Word meanings</h3>'), expected)
+        self.assertEqual(chapter.count('<h3>Synonyms</h3>'), expected)
         following = re.search(r'rel="next" href="([^"]+)"', chapter).group(1)
         next_path = urljoin(route, following)
         next_chapter = (Path('dist') / next_path.strip('/') / 'index.html').read_text()
@@ -98,7 +114,7 @@ class ReleaseTests(unittest.TestCase):
         for chapter in chapters:
             html = chapter.read_text()
             self.assertIn('id="show-iast"', html, chapter)
-            if '<section class="study">' not in html:
+            if '<section class="study" lang="en"' not in html:
                 self.assertIn('id="show-sa" checked', html, chapter)
                 self.assertIn('English translation is pending', html, chapter)
                 self.assertNotIn('id="show-words"', html, chapter)

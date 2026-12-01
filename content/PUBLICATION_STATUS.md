@@ -3,8 +3,8 @@
 ## Mahābhārata
 
 - Sanskrit: the pinned SARIT / Sansknet Southern (Kumbhakonam) edition.
-- English: 44,848 first-pass passage translations are matched by source locator and Sanskrit fingerprint across seven parvas.
-- 555 supplied entries were not included in the structured reader because validation found source or formatting mismatches. All supplied batch files and checkpoint files remain in the download archive.
+- English: 109,105 first-pass translations cover every Sanskrit-bearing applicable source unit across all 18 parvas, including 98,414 verse groups. Each record is matched to the pinned source by locator and Sanskrit fingerprint and includes Devanagari, IAST, contextual word meanings and English.
+- The assembled corpus contains 109,277 source units and 2,315 chapter files; 170 non-lexical markers and two original-English editorial annotations do not require translation.
 - English drafts are unreviewed. The source edition is CC BY-SA 3.0; attribution appears on the reading pages.
 
 ## Vālmīki Rāmāyaṇa

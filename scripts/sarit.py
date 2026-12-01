@@ -5,6 +5,7 @@ from html import escape
 from pathlib import Path
 import gzip
 import json
+import unicodedata
 from study import NOTES, study_html
 import xml.etree.ElementTree as ET
 from library_pages import gita_page, home, source_page, works_in_progress_page
@@ -36,15 +37,18 @@ def transliterate(value):
         out.append(CONSONANTS.get(char, SIGNS.get(char, OTHER.get(char, '' if char == '्' else char))))
     return ''.join(out) + ('a' if pending else '')
 
-def render(node, counts, book, path, translations=None):
+def render(node, counts, book, path, translations=None, deferred=None, unit_depth=0):
     tag = node.tag.split('}')[-1]
     counts[tag] += 1
     if tag == 'lb':
         if node.attrib or len(node) or node.text:
             raise ValueError('Unexpected content in a TEI line break')
         return '<br>'
+    root_render = deferred is None
     translations = translations or {}
-    children = ''.join(render(child, counts, book, path + (i,), translations) + escape(child.tail or '')
+    deferred = [] if deferred is None else deferred
+    children = ''.join(render(child, counts, book, path + (i,), translations, deferred,
+                              unit_depth + (1 if tag in UNIT_TAGS else 0)) + escape(child.tail or '')
                        for i, child in enumerate(node, 1))
     content = escape(node.text or '') + children
     locator = unit_locator(node, book, path) if tag in UNIT_TAGS else node.get(ID, '')
@@ -52,15 +56,64 @@ def render(node, counts, book, path, translations=None):
     unit = f' data-source-unit="{tag}"' if tag in UNIT_TAGS else ''
     if tag == 'lg':
         lines = [' '.join(''.join(line.itertext()).split()) for line in node.findall('{*}l')]
-        latin = '<br>'.join(escape(transliterate(line)) for line in lines)
-        study = study_html(locator, translations.get(locator))
+        translation = translations.get(locator)
+        saved_iast = translation.get('iast') if translation else None
+        latin = ('<br>'.join(escape(line) for line in saved_iast.splitlines())
+                 if saved_iast else '<br>'.join(escape(transliterate(line)) for line in lines))
+        study = study_html(locator, translation)
+        iast_unit = (f' data-iast-unit="{escape(locator, quote=True)}"'
+                     if translation and saved_iast else '')
         reference = f'<a href="#{escape(locator, quote=True)}">{escape(locator)}</a>' if locator else ""
-        return f'<article class="verse"{anchor}{unit}><small>{reference}</small><div class="sanskrit" lang="sa">{content}</div><p class="iast" lang="sa-Latn"><i>{latin}</i></p>{study}</article>'
+        if unit_depth:
+            rendered = f'<div class="nested-verse"{anchor}{unit}><div class="sanskrit" lang="sa">{content}</div></div>'
+            if translation:
+                deferred.append(supplemental_translation(locator, translation))
+            return rendered + (''.join(deferred) if root_render else '')
+        source_label = (f'<small class="field-label" data-field-unit="{escape(locator, quote=True)}">Original Sanskrit:</small>'
+                        if translation else '')
+        roman_label = (f'<span class="field-label" data-field-unit="{escape(locator, quote=True)}">Roman transliteration:</span> '
+                       if translation else '')
+        rendered = (f'<article class="verse"{anchor}{unit}><small>{reference}</small>'
+                    f'<div class="sanskrit" lang="sa">{source_label}{content}</div>'
+                    f'<p class="iast" lang="sa-Latn"{iast_unit}>{roman_label}<i>{latin}</i></p>{study}</article>')
+        return rendered + (''.join(deferred) if root_render else '')
     element = {'head':'h2', 'p':'p', 'l':'div', 'div':'section','note':'aside'}.get(tag,'span')
     if tag == 'p' and any(child.tag.endswith('}note') for child in node):
         element = 'div'
         unit += ' class="source-prose"'
-    return f'<{element}{anchor}{unit} lang="sa">{content}</{element}>'
+    rendered = f'<{element}{anchor}{unit} lang="sa">{content}</{element}>'
+    translation = translations.get(locator)
+    if translation:
+        saved_iast = '<br>'.join(escape(line) for line in translation['iast'].splitlines())
+        iast_unit = escape(locator, quote=True)
+        fields = (f'<p class="iast" lang="sa-Latn" data-iast-unit="{iast_unit}">'
+                  f'<span class="field-label" data-field-unit="{iast_unit}">Roman transliteration:</span> <i>{saved_iast}</i></p>'
+                  + study_html(locator, translation))
+        if unit_depth:
+            deferred.append(supplemental_translation(locator, translation))
+        else:
+            rendered = (f'<small class="field-label" data-field-unit="{iast_unit}">Original Sanskrit:</small>'
+                        + rendered + fields)
+    return rendered + (''.join(deferred) if root_render else '')
+
+def supplemental_translation(locator, translation):
+    saved_iast = '<br>'.join(escape(line) for line in translation['iast'].splitlines())
+    escaped_locator = escape(locator, quote=True)
+    return (f'<article class="supplemental-translation"><small><a href="#{escaped_locator}">{escape(locator)}</a></small>'
+            f'<div class="sanskrit" lang="sa"><small class="field-label" data-field-unit="{escaped_locator}">Original Sanskrit:</small>{escape(translation["source"])}</div>'
+            f'<p class="iast" lang="sa-Latn" data-iast-unit="{escaped_locator}">'
+            f'<span class="field-label" data-field-unit="{escaped_locator}">Roman transliteration:</span> <i>{saved_iast}</i></p>'
+            + study_html(locator, translation) + '</article>')
+
+def translated_unit_count(node, book, path, translations):
+    tag = node.tag.split('}')[-1]
+    count = 0
+    if tag in UNIT_TAGS:
+        locator = unit_locator(node, book, path)
+        count += int(locator in translations or (tag == 'lg' and locator in NOTES))
+    for index, child in enumerate(node, 1):
+        count += translated_unit_count(child, book, path + (index,), translations)
+    return count
 
 def build_corpus(page, study_link=True, translations=None):
     translations = translations or {}
@@ -74,7 +127,9 @@ def build_corpus(page, study_link=True, translations=None):
         for locator, entry in translations.items():
             unit = canonical.get(locator)
             if (not unit or unit.book != entry['book'] or unit.section != entry['section']
-                    or sha256(unit.source.encode('utf-8')).hexdigest() != entry['source_sha256']):
+                    or sha256(unit.source.encode('utf-8')).hexdigest() != entry['source_sha256']
+                    or ('source' in entry and unit.source != entry['source'])
+                    or ('iast' in entry and unicodedata.normalize('NFC', transliterate(unit.source)) != entry['iast'])):
                 raise ValueError(f'Mahābhārata translation no longer matches its source: {locator}')
     books, records, counts = [], [], Counter()
     gita_chapters = []
@@ -122,8 +177,8 @@ def build_corpus(page, study_link=True, translations=None):
                             assert 'धर्मक्षेत्रे कुरुक्षेत्रे' in ''.join(node.itertext())
                         gita_chapters.append((gita_number, f'/{path}/{route}/'))
                         break
-            translated = sum(group.get(ID) in NOTES or group.get(ID) in translations for group in node.iterfind('.//{*}lg'))
-            message = (f'{translated} passages have draft English translations in this chapter.'
+            translated = translated_unit_count(node, number, (seq+1,), translations)
+            message = (f'{translated} source units have first-pass English translations in this chapter.'
                        if translated else 'English translation is pending for this section. Sanskrit is shown by default.')
             options = [('sa', 'Sanskrit'), ('iast', 'Roman transliteration')]
             if translated:
@@ -162,7 +217,7 @@ def build_corpus(page, study_link=True, translations=None):
         page('mahabharata', 'Mahābhārata',
              '<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span><span aria-current="page">Mahābhārata</span></nav>'
              '<div class="page-intro"><p class="eyebrow">Itihāsa · Kumbhakonam edition</p><h1>Mahābhārata</h1><p class="native-title" lang="sa">महाभारतम्</p>'
-             '<p>Read the eighteen parvas of the Kumbhakonam edition in Sanskrit. Roman transliteration and available draft English and word meanings can be shown in the chapter reader. First-pass English translation is currently mapped for selected passages in seven parvas.</p>'
+             '<p>Read the eighteen parvas of the Kumbhakonam edition in Sanskrit with Roman transliteration, contextual word meanings and first-pass English translations throughout.</p>'
              '<a class="text-link" href="/mahabharata/translations/">See translation coverage and source batches →</a>'
              '<a class="secondary" href="/bhagavad-gita/">Explore the Bhagavad Gītā <span aria-hidden="true">→</span></a></div>'
              '<section class="section-block"><h2>The eighteen parvas</h2><ol class="parva-grid">' + ''.join(books) + '</ol></section>' + CREDIT)

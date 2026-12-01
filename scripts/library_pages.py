@@ -8,8 +8,8 @@ GITA_BOOK = '/mahabharata/sarit/6/'
 WORKS = (
     (
         'mahabharata', 'Mahābhārata', 'महाभारतम्', '/vyasa-ganesha.jpg', 533, 800, 'Epic · Kumbhakonam edition',
-        'Read the eighteen parvas in the original Sanskrit. Follow the story in source order, with Roman transliteration and English study notes where available.',
-        '18 parvas', '/mahabharata/',
+        'Read all eighteen parvas with the Sanskrit text, Roman transliteration, contextual word meanings and a complete first-pass English draft.',
+        '18 parvas · full English draft', '/mahabharata/',
     ),
     (
         'gita', 'Bhagavad Gītā', 'भगवद्गीता', '/mahabharata.jpg', 520, 780, 'Dialogue · Within the Mahābhārata',
@@ -118,7 +118,7 @@ def works_in_progress_page():
       <p>The catalog lists the traditional 18 Mahāpurāṇas, including Garuḍa Purāṇa, and keeps Vāyu Purāṇa in a separate section. The supplied Sanskrit archive has 6,257 indexed records and 357,846 numbered-block candidates across its 18 source collections (17 Mahāpurāṇas plus Vāyu). These are source-corpus counts, not confirmed chapter or verse totals.</p>
       <p><a href="/puranas/">Browse the Purāṇa Sanskrit source records →</a></p><p><span class="status">Source corpus · not a certified complete edition</span></p></article>
       <article class="progress-project"><p class="eyebrow">Itihāsa · English translation</p><h3>Mahābhārata</h3>
-      <p>First-pass English and selected word meanings are mapped to 44,848 source passages across seven parvas. The submitted source batches remain available, including passages and files that could not be safely aligned with the pinned edition.</p>
+      <p>The complete first-pass English draft and contextual word meanings cover all 109,105 Sanskrit-bearing source units across all eighteen parvas. Two English editorial annotations remain preserved in their original source text.</p>
       <p><a href="/mahabharata/translations/">See translation coverage →</a></p><p><span class="status">First-pass draft · specialist review pending</span></p></article>
       </section>
       <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>Preparation is not publication.</h2>
@@ -156,7 +156,7 @@ def home(book_count, chapter_count, line_count, *, parvas=()):
       {shelves()}{epic_index(parvas)}{planned_collections()}
       <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p>
       <h2 id="edition-title">Know what you’re reading.</h2>
-      <p>The Mahābhārata reader follows the pinned SARIT Kumbhakonam edition and displays mapped first-pass translations for selected passages. The Rāmāyaṇa and Garuḍa Purāṇa offer Sanskrit, Roman transliteration, word meanings and English as separate reading layers. Their translations are first-pass drafts.</p>
+      <p>The Mahābhārata reader follows the pinned SARIT Kumbhakonam edition and displays Sanskrit, Roman transliteration, contextual word meanings and first-pass English throughout all eighteen parvas. The Rāmāyaṇa and Garuḍa Purāṇa offer Sanskrit, Roman transliteration, word meanings and English as separate reading layers. Their translations are first-pass drafts.</p>
       <a href="/sources/">Read the source and verification notes <span aria-hidden="true">→</span></a></div></section>'''
 
 
@@ -182,4 +182,4 @@ def source_page(book_count, chapter_count, line_count, draft_count, sha):
       <section><h2>The edition</h2><p>The Southern recension’s Kumbhakonam edition is reproduced from the <a href="https://github.com/sarit/SARIT-corpus/blob/master/mahabharata-devanagari.xml">SARIT TEI transcription</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p></section>
       <section><h2>What the build checks</h2><p>The build checks the decompressed source against a pinned hash. The release tests compare the Sanskrit line groups to that source in order. Independent collation with a separate witness is still pending.</p><details><summary>Source SHA-256</summary><code>{escape(sha)}</code></details></section>
       <section><h2>What’s in the library</h2><p>{book_count} parvas, {chapter_count:,} direct chapter divisions and {line_count:,} Sanskrit line groups. The Gītā index links to chapters already included in those counts.</p></section>
-      <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in this build. No independent editorial approval is recorded. Roman transliteration is generated automatically.</p></section></div>'''
+      <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in this build. No independent editorial approval is recorded. Mahābhārata transliteration is preserved from its source-linked translation records.</p></section></div>'''

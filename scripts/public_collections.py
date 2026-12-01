@@ -24,6 +24,7 @@ PURANA_PACKAGE = PACKAGES / 'puranas-source-input.zip'
 PURANA_PACKAGE_SHA256 = PACKAGES / 'puranas-source-input.sha256'
 EPICS_PACKAGE = PACKAGES / 'epics-reading-input.zip'
 MAHABHARATA_PACKAGE = PACKAGES / 'mahabharata-import-manifest.json.gz'
+MAHABHARATA_COMPLETE_PACKAGE = PACKAGES / 'mahabharata-complete-translation.json.gz'
 MAHABHARATA_BATCHES = PACKAGES / 'mahabharata-source-batches.zip'
 MAHABHARATA_BATCH_SHA256 = PACKAGES / 'mahabharata-source-batches.sha256'
 PURANA_BASE = 'puranas'
@@ -275,9 +276,10 @@ def build_garuda(page):
 
 
 def build_mahabharata_translation_index(page):
-    if not MAHABHARATA_PACKAGE.is_file():
-        raise ValueError(f'Missing Mahābhārata translation map: {MAHABHARATA_PACKAGE}')
-    with gzip.open(MAHABHARATA_PACKAGE, 'rt', encoding='utf-8') as stream:
+    package_path = MAHABHARATA_COMPLETE_PACKAGE if MAHABHARATA_COMPLETE_PACKAGE.is_file() else MAHABHARATA_PACKAGE
+    if not package_path.is_file():
+        raise ValueError(f'Missing Mahābhārata translation map: {package_path}')
+    with gzip.open(package_path, 'rt', encoding='utf-8') as stream:
         manifest = json.load(stream)
     if manifest.get('source_sha256') != SARIT_HASH:
         raise ValueError('Mahābhārata translations target a different source edition')
@@ -285,17 +287,34 @@ def build_mahabharata_translation_index(page):
     if len({entry['unit_id'] for entry in entries}) != len(entries):
         raise ValueError('Duplicate accepted Mahābhārata translation locator')
     by_book = Counter(entry['book'] for entry in entries)
-    report = manifest['report']
-    excluded = report['excluded_by_reason']
+    complete = manifest.get('schema_version') == 2
+    if complete:
+        if manifest.get('review_status') != 'first-pass; unreviewed':
+            raise ValueError('Mahābhārata translation review status is missing or inconsistent')
+        required = ('source', 'iast', 'synonyms', 'english', 'source_sha256')
+        if (len(entries) != manifest.get('applicable_units') or len(by_book) != 18
+                or any(not all(isinstance(entry.get(field), str) and entry[field].strip() for field in required)
+                       for entry in entries)):
+            raise ValueError('Complete Mahābhārata package coverage is inconsistent')
+    else:
+        report = manifest['report']
+        excluded = report['excluded_by_reason']
+    held_out = 0 if complete else sum(excluded.values())
+    coverage_note = (
+        'The completed source-linked package includes all applicable translated units in the assembled corpus.'
+        if complete else
+        'Only passages that matched a source locator, Sanskrit text and edition fingerprint are shown in the chapter readers.'
+    )
+    held_out_note = (f'{held_out:,} source entries were held out of this mapped view by the validation rules. '
+                     if held_out else '')
     page('mahabharata/translations', 'Mahābhārata · English draft coverage',
          '<div class="page-intro"><p class="eyebrow">Reading coverage · first-pass English</p>'
          '<h1>Mahābhārata translations</h1>'
          f'<p>{len(entries):,} passage translations are mapped to the pinned Kumbhakonam Sanskrit edition across '
          f'{len(by_book)} of 18 parvas.</p></div>'
-         '<div class="edition-panel"><p>These are first-pass, unreviewed translations with selective word meanings. '
-         'Only passages that matched a source locator, Sanskrit text and edition fingerprint are shown in the chapter readers. '
-         f'{sum(excluded.values()):,} source entries were held out of this mapped view by the validation rules. '
-         'All supplied translation batches, including checkpoints and entries that need manual matching, are preserved in the source download.</p>'
+         '<div class="edition-panel"><p>These are first-pass, unreviewed translations with contextual word meanings. '
+         f'{coverage_note} {held_out_note}'
+         'The supplied translation batches and checkpoints are preserved in the source download.</p>'
          '<p><a href="/downloads/mahabharata-source-batches.zip" download>Download all supplied translation batches</a></p>'
          '<p>Sanskrit source: SARIT / Sansknet, Southern Kumbhakonam edition, CC BY-SA 3.0. '
          'English translations were supplied by the project owner.</p></div>'
