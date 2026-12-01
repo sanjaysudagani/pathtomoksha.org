@@ -143,6 +143,8 @@ def build_puranas(page):
                                f'<pre class="source-batch">{escape(handout.decode("utf-8"))}</pre>')
             page(assignment_route, f'{name} Purāṇa · translation assignment', assignment_body)
             assignment_link = f'<p><a href="/{assignment_route}/">Read the translation assignment</a>. It is not a completed translation.</p>'
+            translation_link = ('<p><a href="/puranas/markandeya/translation/">Read the Mārkaṇḍeya Purāṇa first-pass translation →</a></p>'
+                                if key == 'markandeya' else '')
             body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/puranas/">Purāṇa sources</a> / {escape(name)} Purāṇa</nav>'
                     f'<div class="page-intro"><p class="eyebrow">Sanskrit source inventory</p><h1>{escape(name)} Purāṇa</h1>'
                     f'<p>{info["records"]:,} indexed source records · {info["numbered_block_candidates"]:,} numbered block candidates · '
@@ -151,7 +153,7 @@ def build_puranas(page):
                     'The Sanskrit records are displayed in their source order and each record links to its source revision. '
                     'A translation assignment is available; no English translation is included in this corpus.</p>'
                     '<p>Wikisource source text is distributed under CC BY-SA terms. See each source revision for contributor attribution and the exact license notice.</p>'
-                    + assignment_link + '</div>' + ''.join(record_items))
+                    + translation_link + assignment_link + '</div>' + ''.join(record_items))
             page(route, f'{name} Purāṇa Sanskrit sources', body)
 
     title = 'The eighteen Mahāpurāṇas'

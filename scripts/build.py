@@ -8,6 +8,7 @@ from sarit import build_corpus
 from ramayana import build_ramayana
 from public_collections import (build_garuda, build_mahabharata_translation_index,
                                 build_puranas, install_downloads)
+from markandeya_publication import build_markandeya
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
@@ -69,6 +70,7 @@ def build():
         build_ramayana(page)
         build_garuda(page)
         build_puranas(page)
+        build_markandeya(page)
         install_downloads(stage / 'downloads')
         if len(set(pages)) != len(pages):
             raise ValueError('Two public pages have the same URL')
