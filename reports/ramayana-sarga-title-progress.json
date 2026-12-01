@@ -82,7 +82,7 @@
       "completion_percent": 100.0
     }
   ],
-  "website_integration": "Verified: all 606 built Sarga pages match registry titles, source locators, canonicals, previous/next navigation, and sitemap routes.",
-  "production_deployment": "Pending GitHub push and Cloudflare deployment workflow.",
-  "public_accessibility_verification": "Pending production deployment."
+  "website_integration": "Verified: all 606 built Sarga pages match registry titles, source locators, canonicals, previous/next navigation, search terms, and sitemap routes.",
+  "production_deployment": "Deployed from GitHub main commit 6ccc91fbfea54f1802510fe2770b29424da630ab through successful Cloudflare workflow 46773416747.",
+  "public_accessibility_verification": "Verified live after deployment: all 614 Rāmāyaṇa routes returned HTTP 200; all 606 headings, canonicals, index entries, previous/next URLs and titles matched the registry. Live title search and four reading layers were visually checked."
 }

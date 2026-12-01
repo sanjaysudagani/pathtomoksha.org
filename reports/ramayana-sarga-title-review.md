@@ -28,3 +28,10 @@
 - Uttara: corrected the transition around Sargas 81–86 between embedded narratives and the continuing royal narrative.
 
 The verifier report is `reports/ramayana-sarga-title-validation.json`; current counts and publication state are in `reports/ramayana-sarga-title-progress.json` and `.md`.
+
+## Production publication verification
+
+- Published to GitHub `main` at `6ccc91fbfea54f1802510fe2770b29424da630ab`; Cloudflare deployment workflow [46773416747](https://github.com/sanjaysudagani/pathtomoksha.org/actions/runs/46773416747) completed successfully.
+- Live collection: https://pathtomoksha.org/ramayana/
+- A final post-deployment audit fetched the collection, all 7 Kāṇḍa indexes and all 606 Sarga pages: 614 routes returned HTTP 200. All live Sarga headings, canonical URLs, index presence, previous/next links and neighbor titles matched the accepted registry.
+- Visual browser checks confirmed the “Find a sarga” label, search using unaccented “Narada Names Rama”, Sarga title and next-title navigation, and Sanskrit, IAST, word-meaning and English layers on a live Sarga page.

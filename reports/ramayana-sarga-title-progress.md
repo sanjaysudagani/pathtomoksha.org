@@ -10,18 +10,6 @@ Updated: 2026-12-02T05:11:44+05:30 (Asia/Kolkata)
 - Authentic titles preserved: 0
 - Narrative sequences drafted: 123
 - Sequentially validated Sargas: 606/606
-- Website integration: verified across all 606 built Sarga pages, source locators, canonicals, sequence navigation and sitemap.
-- Production deployment: pending GitHub push and Cloudflare workflow.
-- Public accessibility verification: pending deployment.
-
-## Kāṇḍa coverage
-
-| Kāṇḍa | Sargas accepted / total | Candidates | Progress |
-|---|---:|---:|---:|
-| Bāla Kāṇḍa | 76/76 | 76 | 100.00% |
-| Ayodhyā Kāṇḍa | 111/111 | 111 | 100.00% |
-| Araṇya Kāṇḍa | 71/71 | 71 | 100.00% |
-| Kiṣkindhā Kāṇḍa | 66/66 | 66 | 100.00% |
-| Sundara Kāṇḍa | 66/66 | 66 | 100.00% |
-| Yuddha Kāṇḍa | 116/116 | 116 | 100.00% |
-| Uttara Kāṇḍa | 100/100 | 100 | 100.00% |
+- Website integration: all 606 built Sarga pages match registry titles, source locators, canonicals, previous/next navigation, search terms, and sitemap routes.
+- Production deployment: Deployed from GitHub main commit 6ccc91fbfea54f1802510fe2770b29424da630ab through successful Cloudflare workflow 46773416747.
+- Public accessibility verification: Verified live after deployment: all 614 Rāmāyaṇa routes returned HTTP 200; all 606 headings, canonicals, index entries, previous/next URLs and titles matched the registry. Live title search and four reading layers were visually checked.
