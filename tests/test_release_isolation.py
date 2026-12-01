@@ -1,8 +1,11 @@
 """Immutable source text, site size and public/private boundary checks."""
 from html.parser import HTMLParser
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 import gzip
+import json
+import re
 import sys
 import unittest
 import xml.etree.ElementTree as ET
@@ -11,8 +14,10 @@ sys.path.insert(0, str(Path('scripts').resolve()))
 from source_locators import source_units
 from sarit import SOURCE
 from build import PRODUCTION_ORIGIN, public_url
+from study import NOTES
 
 DIST = Path('dist')
+TRANSLATION_PACKAGE = Path('content/packages/mahabharata-complete-translation.json.gz')
 
 
 class UnitReader(HTMLParser):
@@ -41,6 +46,8 @@ class UnitReader(HTMLParser):
             owner, write = key, unit != 'lg'
         elif attrs.get('class') == 'sanskrit':
             write = bool(owner)
+        elif attrs.get('class') == 'field-label':
+            write = False
         elif owner and write and (tag == 'br' or tag == 'div'):
             self.units[owner].append(' ')
         if tag not in self.void:
@@ -59,6 +66,59 @@ class UnitReader(HTMLParser):
 
 
 class ReleaseIsolationTests(unittest.TestCase):
+    def test_all_completed_translation_fields_are_published_in_order(self):
+        with gzip.open(TRANSLATION_PACKAGE, 'rt', encoding='utf-8') as stream:
+            manifest = json.load(stream)
+        expected = {entry['unit_id']: entry for entry in manifest['entries']}
+        observed, iast = {}, {}
+        for file in (DIST / 'mahabharata/sarit').rglob('index.html'):
+            html = file.read_text(encoding='utf-8')
+            for match in re.finditer(
+                    r'<section class="study" lang="en" data-translation-unit="([^"]+)">(.*?)</section>',
+                    html, re.DOTALL):
+                locator, body = match.groups()
+                self.assertNotIn(locator, observed, f'duplicate translation: {locator}')
+                observed[locator] = (file, html, match.start(), body)
+            for match in re.finditer(
+                    r'<p class="iast" lang="sa-Latn" data-iast-unit="([^"]+)">'
+                    r'<span class="field-label" data-field-unit="[^"]+">Roman transliteration:</span> <i>(.*?)</i></p>',
+                    html, re.DOTALL):
+                locator, body = match.groups()
+                self.assertNotIn(locator, iast, f'duplicate transliteration: {locator}')
+                iast[locator] = (file, html, match.start(), unescape(body.replace('<br>', '\n')))
+
+        expected_studies = set(expected) | (set(NOTES) - set(expected))
+        self.assertEqual(set(observed), expected_studies)
+        self.assertEqual(set(iast), set(expected))
+        for field_name, pattern in (
+                ('Original Sanskrit', r'<small class="field-label" data-field-unit="([^"]+)">Original Sanskrit:</small>'),
+                ('Roman transliteration', r'<span class="field-label" data-field-unit="([^"]+)">Roman transliteration:</span>')):
+            fields = []
+            for file in (DIST / 'mahabharata/sarit').rglob('index.html'):
+                fields.extend((file, match.group(1), match.start()) for match in re.finditer(pattern, file.read_text(encoding='utf-8')))
+            self.assertEqual({locator for _, locator, _ in fields}, set(expected), field_name)
+            self.assertEqual(len(fields), len(expected), field_name)
+        for locator, entry in expected.items():
+            file, html, study_position, body = observed[locator]
+            iast_file, iast_html, iast_position, iast_text = iast[locator]
+            self.assertEqual(file, iast_file, locator)
+            source_position = html.find(f'id="{escape(locator, quote=True)}"')
+            self.assertGreaterEqual(source_position, 0, (file, locator))
+            self.assertLess(source_position, iast_position, locator)
+            self.assertLess(iast_position, study_position, locator)
+            source_label = html.rfind(
+                f'data-field-unit="{escape(locator, quote=True)}">Original Sanskrit:</small>',
+                0, iast_position)
+            self.assertGreaterEqual(source_label, 0, locator)
+            self.assertLess(source_label, iast_position, locator)
+            self.assertIn(f'data-field-unit="{escape(locator, quote=True)}">Roman transliteration:</span>', html, locator)
+            self.assertEqual(iast_text, entry['iast'], locator)
+            self.assertIn('<h3>Synonyms</h3>', body, locator)
+            self.assertIn(escape(entry['synonyms']), body, locator)
+            self.assertIn('<h3>English translation</h3>', body, locator)
+            self.assertIn(escape(entry['english']), body, locator)
+            self.assertLess(body.index('<h3>Synonyms</h3>'), body.index('<h3>English translation</h3>'), locator)
+
     def test_every_owned_source_unit_verbatim_and_in_order(self):
         expected = {}
         with gzip.open(SOURCE, 'rb') as stream:

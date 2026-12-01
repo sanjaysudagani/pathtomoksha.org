@@ -309,16 +309,20 @@ def study_html(locator, translation=None):
     if translation:
         words = [(item['word'], item['meaning']) for item in translation.get('glosses', [])]
         meaning = translation['english']
-        source = '<small>English translation · first-pass draft</small>'
+        source = '<small>First-pass English draft · not independently reviewed</small>'
     elif locator in NOTES:
         words, meaning = NOTES[locator]
         source = '<small>English study notes · draft</small>'
     else:
         return ''
-    gloss = '; '.join(f'<i lang="sa-Latn">{escape(word)}</i> — {escape(value)}' for word, value in words)
+    if translation and isinstance(translation.get('synonyms'), str):
+        gloss = escape(translation['synonyms'])
+        gloss_html = f'<h3>Synonyms</h3><p>{gloss}</p>' if gloss else ''
+    else:
+        gloss = '; '.join(f'<i lang="sa-Latn">{escape(word)}</i> — {escape(value)}' for word, value in words)
+        gloss_html = f'<h3>Synonyms</h3><p>{gloss}.</p>' if gloss else ''
     note = '<p>The source includes Vyāsa in parentheses. This draft follows the main reading.</p>' if locator == 'adi-1-1-1' and not translation else ''
-    gloss_html = f'<h3>Word meanings</h3><p>{gloss}.</p>' if gloss else ''
-    return f'<section class="study">{source}{gloss_html}<h3>English translation</h3><p><strong>{escape(meaning)}</strong></p>{note}</section>'
+    return f'<section class="study" lang="en" data-translation-unit="{escape(locator, quote=True)}">{source}{gloss_html}<h3>English translation</h3><p><strong>{escape(meaning)}</strong></p>{note}</section>'
 
 # The invocation is group zero in the Kumbhakonam transcription.
 _departure = [

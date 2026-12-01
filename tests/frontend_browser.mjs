@@ -273,7 +273,7 @@ try {
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned .status").length'), 3);
       await navigate('/sources/');
-      assert(await evaluate('document.querySelector("main").innerText.includes("Automatic") || document.querySelector("main").innerText.includes("automatically")'));
+      assert(await evaluate('document.querySelector("main").innerText.includes("What the build checks")'));
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
     }),
     test('Rāmāyaṇa navigation, cover and reading layers', async () => {
@@ -332,10 +332,12 @@ try {
       assert(await evaluate('document.querySelector("#show-sa").checked'));
       await evaluate('document.querySelector("#show-sa").focus()');
       await key(' ', 'Space', 32);
+      assert(await evaluate('!document.querySelector("#show-sa").checked'));
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".verse .sanskrit")).display'), 'none');
+      await evaluate('document.querySelector("#show-iast").focus()');
+      await key(' ', 'Space', 32);
       assert(await evaluate('document.querySelector("#show-iast").checked'));
       assert(await evaluate('getComputedStyle(document.querySelector(".verse .iast")).display !== "none"'));
-      await key(' ', 'Space', 32);
-      assert(await evaluate('getComputedStyle(document.querySelector(".verse .sanskrit")).display !== "none"'));
     }),
     test('Saving, resuming, copying, clearing and validating reading positions', async () => {
       await navigate(draft);
