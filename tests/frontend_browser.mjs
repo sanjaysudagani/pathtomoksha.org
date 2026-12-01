@@ -327,6 +327,19 @@ try {
       await click('.chapter-filter button');
       assert(await evaluate('document.activeElement.id === "chapter-filter"'));
       assert.equal(await evaluate('document.querySelector(".chapter-filter-empty").hidden'), true);
+      await navigate('/mahabharata/sarit/1/');
+      assert.equal(await evaluate(`document.querySelectorAll('.chapter-grid > li a[href^="section-"]').length`), 260);
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = '1'; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+      assert.equal(await evaluate('document.querySelectorAll(".chapter-grid > li:not([hidden])").length'), 1,
+        'chapter-number filtering must still recognize a number followed by its editorial title');
+      const titleQuery = await evaluate(`(() => {
+        const label = document.querySelector('.chapter-grid > li:not([hidden]) a > span:first-child').textContent;
+        return label.split('—').slice(1).join('—').trim().split(/\\s+/).slice(0, 2).join(' ');
+      })()`);
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = ${JSON.stringify('')}; })()`);
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = ${JSON.stringify(titleQuery)}; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+      assert(await evaluate('document.querySelector(".chapter-grid > li:not([hidden]) a > span:first-child").textContent.includes(' + JSON.stringify(titleQuery) + ')'),
+        'chapter index search must match descriptive title words');
       await evaluate('localStorage.removeItem(' + JSON.stringify(storage) + ')');
       await navigate(sourceOnly);
       assert(await evaluate('document.querySelector("#show-sa").checked'));

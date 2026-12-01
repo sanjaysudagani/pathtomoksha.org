@@ -10,6 +10,7 @@ from study import NOTES, study_html
 import xml.etree.ElementTree as ET
 from library_pages import gita_page, home, source_page, works_in_progress_page
 from source_locators import UNIT_TAGS, XML_ID as ID, source_units, unit_locator
+from mahabharata_titles import load_title_registry
 
 SOURCE = Path('sources/mahabharata-devanagari.xml.gz')
 HASH = '35f6808ac45c6ee7386db70afea1f79f4b83a60760904c308fcea0bff2272100'
@@ -37,7 +38,8 @@ def transliterate(value):
         out.append(CONSONANTS.get(char, SIGNS.get(char, OTHER.get(char, '' if char == '्' else char))))
     return ''.join(out) + ('a' if pending else '')
 
-def render(node, counts, book, path, translations=None, deferred=None, unit_depth=0):
+def render(node, counts, book, path, translations=None, deferred=None, unit_depth=0,
+           nested_titles=None):
     tag = node.tag.split('}')[-1]
     counts[tag] += 1
     if tag == 'lb':
@@ -46,11 +48,18 @@ def render(node, counts, book, path, translations=None, deferred=None, unit_dept
         return '<br>'
     root_render = deferred is None
     translations = translations or {}
+    nested_titles = nested_titles or {}
     deferred = [] if deferred is None else deferred
     children = ''.join(render(child, counts, book, path + (i,), translations, deferred,
-                              unit_depth + (1 if tag in UNIT_TAGS else 0)) + escape(child.tail or '')
+                              unit_depth + (1 if tag in UNIT_TAGS else 0), nested_titles) + escape(child.tail or '')
                        for i, child in enumerate(node, 1))
     content = escape(node.text or '') + children
+    nested_title = nested_titles.get(node.get(ID)) if tag == 'div' else None
+    if nested_title:
+        number = nested_title.get('chapter_number')
+        label = f'Nested chapter {number}' if number is not None else 'Interpolated source chapter'
+        content = (f'<p class="editorial-subdivision-title" lang="en"><strong>{escape(label)} · editorial heading:</strong> '
+                   f'{escape(nested_title["title"])}</p>' + content)
     locator = unit_locator(node, book, path) if tag in UNIT_TAGS else node.get(ID, '')
     anchor = f' id="{escape(locator, quote=True)}"' if locator else ''
     unit = f' data-source-unit="{tag}"' if tag in UNIT_TAGS else ''
@@ -115,6 +124,17 @@ def translated_unit_count(node, book, path, translations):
         count += translated_unit_count(child, book, path + (index,), translations)
     return count
 
+def title_for_node(node, book, source_section, chapter_titles):
+    locator = node.get(ID)
+    row = chapter_titles.get((book, source_section)) if locator else None
+    if row:
+        return f'Chapter {row["chapter_number"]} — {row["title"]}'
+    heading = node.find('{*}head')
+    text = ' '.join(''.join(heading.itertext()).split()) if heading is not None else ''
+    if text.startswith('अध्यायः '):
+        return 'Chapter ' + text.split(' ', 1)[1].lstrip('0')
+    return text or 'Closing material'
+
 def build_corpus(page, study_link=True, translations=None):
     translations = translations or {}
     with gzip.open(SOURCE, 'rb') as stream:
@@ -122,6 +142,7 @@ def build_corpus(page, study_link=True, translations=None):
     if sha256(raw).hexdigest() != HASH:
         raise ValueError('SARIT snapshot checksum mismatch')
     body = ET.fromstring(raw).find('.//{*}body')
+    chapter_titles, nested_titles, _ = load_title_registry(body)
     if translations:
         canonical = {unit.locator: unit for unit in source_units(body)}
         for locator, entry in translations.items():
@@ -156,16 +177,28 @@ def build_corpus(page, study_link=True, translations=None):
             title = ' '.join(''.join(heading.itertext()).split()) if heading is not None else locator or 'Closing material'
             if title.startswith('अध्यायः '):
                 title = 'Chapter ' + title.split(' ', 1)[1].lstrip('0')
+            chapter_title = chapter_titles.get((number, seq + 1)) if locator else None
+            if chapter_title:
+                title = f'Chapter {chapter_title["chapter_number"]} — {chapter_title["title"]}'
+            source_gap_badge = ('<small>Source text unavailable · provisional title</small>'
+                                if chapter_title and chapter_title.get('source_evidence_status') == 'unavailable'
+                                else '')
             position = sections.index(seq)
             links = []
             if position:
-                links.append(f'<a rel="prev" href="../section-{sections[position-1]+1}/">← Previous</a>')
+                previous_node = book[sections[position-1]]
+                previous_title = title_for_node(previous_node, number, sections[position-1] + 1,
+                                                chapter_titles)
+                links.append(f'<a rel="prev" href="../section-{sections[position-1]+1}/">← {escape(previous_title)}</a>')
             links.append('<a href="../">All chapters</a>')
             if position + 1 < len(sections):
-                links.append(f'<a rel="next" href="../section-{sections[position+1]+1}/">Next →</a>')
+                next_node = book[sections[position+1]]
+                next_title = title_for_node(next_node, number, sections[position+1] + 1,
+                                            chapter_titles)
+                links.append(f'<a rel="next" href="../section-{sections[position+1]+1}/">{escape(next_title)} →</a>')
             pager = '<nav class="pager" aria-label="Chapter navigation">' + ' '.join(links) + '</nav>'
             route = f'section-{seq+1}'
-            entries.append(f'<li><a href="{route}/"><span>{escape(title)}</span><span aria-hidden="true">→</span></a></li>')
+            entries.append(f'<li><a href="{route}/"><span>{escape(title)}{source_gap_badge}</span><span aria-hidden="true">→</span></a></li>')
             if number == 6:
                 topics = [' '.join(''.join(p.itertext()).split()) for p in node.findall('{*}p') if p.get('rend') == 'topic']
                 for topic in topics:
@@ -188,18 +221,29 @@ def build_corpus(page, study_link=True, translations=None):
                 + (' checked' if key == 'sa' else '')
                 + f'> <span>{name}</span></label>' for key, name in options
             ) + '</fieldset>'
+            source_gap_note = ''
+            if chapter_title and chapter_title.get('source_evidence_status') == 'unavailable':
+                if chapter_title['source_id'] == 'droṇaparva__adhyāya_015':
+                    gap_text = ('The selected source snapshot preserves this chapter heading but no Sanskrit verses or topic outline. '
+                                'No linked English chapter evidence is available. This descriptive heading is provisional and follows the adjacent chapter context.')
+                else:
+                    gap_text = ('The selected source snapshot contains no Sanskrit chapter content or topic outline here; '
+                                'it preserves only empty verse placeholders and footnote markers. This descriptive heading is provisional and follows the adjacent chapter context.')
+                source_gap_note = f'<div class="edition-panel"><p>{escape(gap_text)}</p></div>'
             page(f'{path}/{route}', f'{label}: {title}',
                  f'<div class="chapter-reader"><nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a>'
                  f'<span aria-hidden="true">/</span><a href="../../../">Mahābhārata</a><span aria-hidden="true">/</span><a href="../">{escape(label)}</a></nav>'
                  f'<div class="reader-title"><p class="eyebrow">{escape(label)} · Kumbhakonam edition</p><h1>{escape(title)}</h1></div>'
-                 f'{pager}{controls}<p class="reader-note">{message}</p><div class="reading-text">'
-                 + render(node, counts, number, (seq+1,), translations) + '</div>' + pager + CREDIT + '</div>')
+                 f'{pager}{controls}{source_gap_note}<p class="reader-note">{message}</p><div class="reading-text">'
+                 + render(node, counts, number, (seq+1,), translations, nested_titles=nested_titles) + '</div>' + pager + CREDIT + '</div>')
         intro = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
                  f'<a href="../../">Mahābhārata</a><span aria-hidden="true">/</span><span aria-current="page">{escape(label)}</span></nav>'
                  f'<div class="page-intro"><p class="eyebrow">Mahābhārata · Parva {number:02}</p><h1>{escape(label)}</h1>'
                  f'<p>{chapters} chapters in the Kumbhakonam edition, presented in source order.</p>'
                  + ('<a href="/bhagavad-gita/">Explore the Bhagavad Gītā index →</a>' if number == 6 else '') + '</div>')
-        page(path, label, intro + '<section class="section-block"><h2>Chapters &amp; source material</h2><ol class="chapter-grid">' + ''.join(entries) + '</ol></section>' + CREDIT)
+        page(path, label, intro + '<section class="section-block"><h2>Chapters &amp; source material</h2>'
+             + f'<ol class="chapter-grid" data-index-name="{escape(label, quote=True)}">' + ''.join(entries)
+             + '</ol></section>' + CREDIT)
         books.append(f'<li><a href="/{path}/"><span class="parva-number">{number:02}</span><span><strong>{escape(label)}</strong>'
                      f'<small>{chapters} chapters</small></span><span class="item-arrow" aria-hidden="true">→</span></a></li>')
         records.append(dict(parva=number, source_id=book.get(ID), chapter_divisions=chapters,
@@ -220,6 +264,7 @@ def build_corpus(page, study_link=True, translations=None):
              '<p>Read the eighteen parvas of the Kumbhakonam edition in Sanskrit with Roman transliteration, contextual word meanings and first-pass English translations throughout.</p>'
              '<a class="text-link" href="/mahabharata/translations/">See translation coverage and source batches →</a>'
              '<a class="secondary" href="/bhagavad-gita/">Explore the Bhagavad Gītā <span aria-hidden="true">→</span></a></div>'
+             '<div class="edition-panel"><p>English chapter headings are descriptive editorial aids based on the source chapter outlines. They are not presented as traditional titles composed by Vyāsa. The selected Kumbhakonam TEI records the eighteen Parvas and numbered chapters but does not encode Upaparva boundaries; no unsupported subdivision names are asserted.</p></div>'
              '<section class="section-block"><h2>The eighteen parvas</h2><ol class="parva-grid">' + ''.join(books) + '</ol></section>' + CREDIT)
     else:
         page('mahabharata', 'Mahābhārata', '<h1>Mahābhārata</h1><ol class="parva-grid">' + ''.join(books)

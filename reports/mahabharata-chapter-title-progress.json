@@ -1,0 +1,45 @@
+{
+  "updated_at": "2026-12-01T22:21:35+05:30",
+  "source_edition": "Southern recension, Kumbhakonam edition (SARIT)",
+  "source_sha256": "35f6808ac45c6ee7386db70afea1f79f4b83a60760904c308fcea0bff2272100",
+  "parvas_total": 18,
+  "parvas_titled": 18,
+  "numbered_chapters_expected": 2315,
+  "numbered_chapters_titled": 2315,
+  "numbered_chapters_remaining": 0,
+  "nested_source_chapter_divisions_titled": 4,
+  "editorial_titles": 2315,
+  "source_gap_chapters": [
+    {
+      "book": 3,
+      "chapter_number": 109,
+      "source_id": "araṇyaparva__adhyāya_109",
+      "title": "Unpreserved Source Text in Bhagīratha’s Search for Gaṅgā"
+    },
+    {
+      "book": 3,
+      "chapter_number": 110,
+      "source_id": "araṇyaparva__adhyāya_110",
+      "title": "Unpreserved Source Text in the Gaṅgā Descent Narrative"
+    },
+    {
+      "book": 7,
+      "chapter_number": 15,
+      "source_id": "droṇaparva__adhyāya_015",
+      "title": "Empty Chapter Division in the Pinned Source Edition"
+    }
+  ],
+  "authentic_individual_titles_preserved": 0,
+  "traditional_upaparvas_identified_in_selected_edition": 0,
+  "upaparva_status": "The selected TEI encodes the 18 Parvas and numbered chapter divisions but does not identify Upaparva boundaries. No unverified Upaparva names or ranges are asserted.",
+  "chapter_numbers_and_order": "source-validated",
+  "all_titles_nonempty": true,
+  "source_gap_titles_uncertain": 3,
+  "duplicate_title_strings": 0,
+  "titles_outside_5_to_15_words": 51,
+  "min_words": 2,
+  "max_words": 14,
+  "website_integration": "not yet verified",
+  "production_deployment": "not yet deployed",
+  "public_verification": "not yet verified"
+}

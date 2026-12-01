@@ -122,6 +122,47 @@ class ReleaseTests(unittest.TestCase):
                 self.assertIn('id="show-sa" checked', html, chapter)
                 self.assertIn('id="show-words"', html, chapter)
 
+    def test_mahabharata_editorial_titles_cover_and_navigate_all_chapters(self):
+        from html import escape
+        root = Path('dist')
+        registry = json.loads(Path('content/translations/mahabharata/chapter-titles.json').read_text(encoding='utf-8'))
+        chapters = registry['chapters']
+        self.assertEqual(len(chapters), 2315)
+        ordered = sorted(chapters, key=lambda row: (row['book'], row['source_section']))
+        by_book = {}
+        for row in ordered:
+            by_book.setdefault(row['book'], []).append(row)
+            base = root / f"mahabharata/sarit/{row['book']}/section-{row['source_section']}"
+            html = (base / 'index.html').read_text(encoding='utf-8')
+            title = f"Chapter {row['chapter_number']} — {row['title']}"
+            self.assertIn(f'<h1>{escape(title)}</h1>', html, row['source_id'])
+            if row.get('source_evidence_status') == 'unavailable':
+                expected_gap_text = ('preserves this chapter heading but no Sanskrit verses or topic outline'
+                                     if row['source_id'] == 'droṇaparva__adhyāya_015'
+                                     else 'contains no Sanskrit chapter content or topic outline')
+                self.assertIn(expected_gap_text, html, row['source_id'])
+        for book, rows in by_book.items():
+            index = (root / f'mahabharata/sarit/{book}/index.html').read_text(encoding='utf-8')
+            for position, row in enumerate(rows):
+                number = f"Chapter {row['chapter_number']} — {row['title']}"
+                self.assertIn(escape(number), index, row['source_id'])
+                if row.get('source_evidence_status') == 'unavailable':
+                    self.assertIn('Source text unavailable · provisional title', index, row['source_id'])
+                html = (root / f"mahabharata/sarit/{book}/section-{row['source_section']}/index.html").read_text(encoding='utf-8')
+                if position:
+                    previous = rows[position - 1]
+                    label = f"Chapter {previous['chapter_number']} — {previous['title']}"
+                    self.assertIn(f'<a rel="prev" href="../section-{previous["source_section"]}/">← {escape(label)}</a>', html, row['source_id'])
+                if position + 1 < len(rows):
+                    following = rows[position + 1]
+                    label = f"Chapter {following['chapter_number']} — {following['title']}"
+                    self.assertIn(f'<a rel="next" href="../section-{following["source_section"]}/">{escape(label)} →</a>', html, row['source_id'])
+        for row in registry['nested_chapters']:
+            html = (root / f"mahabharata/sarit/{row['book']}/section-{row['source_section']}/index.html").read_text(encoding='utf-8')
+            self.assertIn(f'<p class="editorial-subdivision-title" lang="en"><strong>', html)
+            self.assertIn(escape(row['title']), html, row['source_id'])
+        self.assertEqual(len(list(root.glob('mahabharata/sarit/*/section-*/index.html'))), 2320)
+
     def test_gita_uses_attested_chapters_in_the_same_edition(self):
         root = Path('dist')
         index = (root / 'bhagavad-gita/index.html').read_text()

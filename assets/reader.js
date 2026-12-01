@@ -59,14 +59,14 @@
     const filterID = 'chapter-filter' + suffix;
     const statusID = 'chapter-filter-status' + suffix;
     const section = grid.closest('section');
-    const name = single ? '' : section?.querySelector('h2')?.textContent?.trim() || '';
+    const name = single ? '' : grid.dataset.indexName || section?.querySelector('h2')?.textContent?.trim() || '';
     const entryType = /sarga/i.test(name) ? 'sarga' : 'chapter';
-    const numberOf = value => value.match(new RegExp(`^(?:${entryType}\\s+)?0*([1-9]\\d*)$`))?.[1];
+    const numberOf = value => value.match(new RegExp(`^(?:${entryType}\\s+)?0*([1-9]\\d*)(?:\\s+[—–-].*)?$`))?.[1];
     const chapterNumbers = entries.map((entry, index) =>
       numberOf(normalize(entry.querySelector('a > span:first-child')?.textContent || titles[index])));
     const field = element('input', {
       id: filterID, type: 'search', spellcheck: 'false', autocomplete: 'off',
-      placeholder: 'e.g. 25', class: 'chapter-filter-input', 'aria-describedby': statusID,
+      placeholder: 'e.g. 25 or Draupadī', class: 'chapter-filter-input', 'aria-describedby': statusID,
     });
     const clear = element('button', { type: 'button', class: 'reader-action' }, 'Clear');
     clear.disabled = true;
