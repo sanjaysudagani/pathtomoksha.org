@@ -160,7 +160,8 @@ class ReleaseTests(unittest.TestCase):
     def test_internal_links_and_release_assets(self):
         root = Path('dist')
         pages = list(root.rglob('*.html'))
-        self.assertEqual(len(pages), 9575)
+        # Add the Mārkaṇḍeya translation index and its 137 chapter pages.
+        self.assertEqual(len(pages), 9575 + 1 + 137)
         for file in pages:
             url = '/' + file.relative_to(root).as_posix()
             for href in re.findall('href="([^"]+)"', file.read_text()):

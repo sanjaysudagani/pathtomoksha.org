@@ -116,8 +116,6 @@ def main():
                     if f'Chapter {n} · Devī Māhātmya' not in index_html]
     if devi_missing:
         raise SystemExit(f'Devī Māhātmya chapter labels are missing: {devi_missing}')
-    out = ROOT / 'dist' / 'markandeya-publication-verification.json'
-    out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(report, ensure_ascii=False))
 
 
