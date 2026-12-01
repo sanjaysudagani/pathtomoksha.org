@@ -1,0 +1,88 @@
+{
+  "updated_at": "2026-12-02T05:11:44+05:30",
+  "source_edition": "Electronic Baroda Critical Edition text identified in the supplied manuscript as the Tokunaga/Smith text",
+  "total_kandas": 7,
+  "total_sargas": 606,
+  "accepted_titles": 606,
+  "sargas_awaiting_titles": 0,
+  "draft_candidates_not_yet_accepted": 0,
+  "authentic_titles_preserved": 0,
+  "generated_descriptive_titles": 606,
+  "narrative_sequences_processed": 123,
+  "sequential_validation_progress": 606,
+  "kandas": [
+    {
+      "number": 1,
+      "slug": "bala",
+      "name": "Bāla Kāṇḍa",
+      "sargas_total": 76,
+      "accepted_titles": 76,
+      "draft_candidates": 76,
+      "remaining": 0,
+      "completion_percent": 100.0
+    },
+    {
+      "number": 2,
+      "slug": "ayodhya",
+      "name": "Ayodhyā Kāṇḍa",
+      "sargas_total": 111,
+      "accepted_titles": 111,
+      "draft_candidates": 111,
+      "remaining": 0,
+      "completion_percent": 100.0
+    },
+    {
+      "number": 3,
+      "slug": "aranya",
+      "name": "Araṇya Kāṇḍa",
+      "sargas_total": 71,
+      "accepted_titles": 71,
+      "draft_candidates": 71,
+      "remaining": 0,
+      "completion_percent": 100.0
+    },
+    {
+      "number": 4,
+      "slug": "kishkindha",
+      "name": "Kiṣkindhā Kāṇḍa",
+      "sargas_total": 66,
+      "accepted_titles": 66,
+      "draft_candidates": 66,
+      "remaining": 0,
+      "completion_percent": 100.0
+    },
+    {
+      "number": 5,
+      "slug": "sundara",
+      "name": "Sundara Kāṇḍa",
+      "sargas_total": 66,
+      "accepted_titles": 66,
+      "draft_candidates": 66,
+      "remaining": 0,
+      "completion_percent": 100.0
+    },
+    {
+      "number": 6,
+      "slug": "yuddha",
+      "name": "Yuddha Kāṇḍa",
+      "sargas_total": 116,
+      "accepted_titles": 116,
+      "draft_candidates": 116,
+      "remaining": 0,
+      "completion_percent": 100.0
+    },
+    {
+      "number": 7,
+      "slug": "uttara",
+      "name": "Uttara Kāṇḍa",
+      "sargas_total": 100,
+      "accepted_titles": 100,
+      "draft_candidates": 100,
+      "remaining": 0,
+      "completion_percent": 100.0
+    }
+  ],
+  "website_integration": "Verified: all 606 built Sarga pages match registry titles, source locators, canonicals, previous/next navigation, and sitemap routes.",
+  "production_deployment": "Pending GitHub push and Cloudflare deployment workflow.",
+  "public_accessibility_verification": "Pending production deployment."
+}

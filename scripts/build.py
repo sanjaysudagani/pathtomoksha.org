@@ -33,9 +33,14 @@ def document(path, title, body, *, indexable=True):
     if indexable:
         description = ('An open Hindu scripture library with the original Sanskrit Mahābhārata, a Bhagavad Gītā index, and reading tools.'
                        if not path else 'Progress and review status for the Mahāpurāṇas and Garuḍa Purāṇa projects at Path to Moksha.'
-                       if path == 'works-in-progress' else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
+                       if path == 'works-in-progress' else f'{title}. Browse the Vālmīki Rāmāyaṇa with Sanskrit, IAST, word meanings, English translations and descriptive Sarga headings.'
+                       if path == 'ramayana' or path.startswith('ramayana/') else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
         discovery = (f'<link rel="canonical" href="{escape(public_url(path), quote=True)}">'
                      f'<meta name="description" content="{escape(description, quote=True)}">')
+        if path == 'ramayana' or path.startswith('ramayana/'):
+            discovery += (f'<meta property="og:type" content="website">'
+                          f'<meta property="og:title" content="{escape(title, quote=True)} · Path to Moksha">'
+                          f'<meta property="og:description" content="{escape(description, quote=True)}">')
     else:
         discovery = '<meta name="robots" content="noindex, nofollow, noarchive">'
     library_current = ' aria-current="page"' if path == '' else ''

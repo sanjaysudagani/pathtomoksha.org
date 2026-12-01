@@ -1,0 +1,88 @@
+{
+  "updated_at": "2026-12-02T05:11:43+05:30",
+  "source_edition": "Electronic Baroda Critical Edition text identified in the supplied manuscript as the Tokunaga/Smith text",
+  "source_edition_id": "tokunaga-smith-baroda-critical-edition",
+  "translation_files_sha256": {
+    "bala": "0c992677d3e197b8a1a2cec514cbf50c7f7b7d94051ec6581867e415caadb32b",
+    "ayodhya": "89b65e672c3a609e923eddb2c4d5fef3b58d73e13c0996015590070b3d69224d",
+    "aranya": "dc87544998c6a20bf9827d185a22be4128eb65ae7fb00f8275bbe263e8733143",
+    "kishkindha": "f968e829f2904c844fddf543f2043c88a671d39dcce548f8939e5395d222a0c1",
+    "sundara": "b47b7dd87b4dcdcd2e4fd324d7057d9c15510087afa1a56f91fcceeb7dba7539",
+    "yuddha": "828a792dd1ffca13076feaa6f4d4ef98538eac0ec0e3768e6a9fa669f279d455",
+    "uttara": "248c0306b1b2fec70e73bb5f8897ed65fd013714bf0d1884a0679eb08b2014a3"
+  },
+  "translation_payload_sha256": "c526f2a7e13430cf868531fbf752fd77d400c039c73b60f6bfd25f53186624d4",
+  "kandas_total": 7,
+  "sargas_expected": 606,
+  "sargas_titled": 606,
+  "sargas_missing": 0,
+  "authentic_titles_preserved": 0,
+  "editorial_descriptive_titles": 606,
+  "narrative_sequences_identified": 123,
+  "sequentially_validated_sargas": 606,
+  "duplicate_title_strings": 0,
+  "titles_outside_5_to_15_words": 0,
+  "minimum_title_words": 5,
+  "maximum_title_words": 12,
+  "kandas": [
+    {
+      "number": 1,
+      "slug": "bala",
+      "name": "Bāla Kāṇḍa",
+      "sargas_expected": 76,
+      "sargas_titled": 76,
+      "all_sequentially_validated": true
+    },
+    {
+      "number": 2,
+      "slug": "ayodhya",
+      "name": "Ayodhyā Kāṇḍa",
+      "sargas_expected": 111,
+      "sargas_titled": 111,
+      "all_sequentially_validated": true
+    },
+    {
+      "number": 3,
+      "slug": "aranya",
+      "name": "Araṇya Kāṇḍa",
+      "sargas_expected": 71,
+      "sargas_titled": 71,
+      "all_sequentially_validated": true
+    },
+    {
+      "number": 4,
+      "slug": "kishkindha",
+      "name": "Kiṣkindhā Kāṇḍa",
+      "sargas_expected": 66,
+      "sargas_titled": 66,
+      "all_sequentially_validated": true
+    },
+    {
+      "number": 5,
+      "slug": "sundara",
+      "name": "Sundara Kāṇḍa",
+      "sargas_expected": 66,
+      "sargas_titled": 66,
+      "all_sequentially_validated": true
+    },
+    {
+      "number": 6,
+      "slug": "yuddha",
+      "name": "Yuddha Kāṇḍa",
+      "sargas_expected": 116,
+      "sargas_titled": 116,
+      "all_sequentially_validated": true
+    },
+    {
+      "number": 7,
+      "slug": "uttara",
+      "name": "Uttara Kāṇḍa",
+      "sargas_expected": 100,
+      "sargas_titled": 100,
+      "all_sequentially_validated": true
+    }
+  ],
+  "website_integration": "Verified: all 606 built Sarga pages match registry titles, source locators, canonicals, previous/next navigation, and sitemap routes.",
+  "production_deployment": "Pending GitHub push and Cloudflare deployment workflow.",
+  "public_accessibility_verification": "Pending production deployment."
+}

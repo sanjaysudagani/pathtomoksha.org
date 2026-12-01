@@ -53,7 +53,7 @@
     const titles = entries.map(entry => {
       const link = entry.querySelector('a').cloneNode(true);
       link.querySelectorAll('[aria-hidden="true"], small').forEach(node => node.remove());
-      return normalize(link.textContent);
+      return normalize(link.textContent + ' ' + (link.dataset.searchTerms || ''));
     });
     const suffix = index === 0 ? '' : '-' + (index + 1);
     const filterID = 'chapter-filter' + suffix;

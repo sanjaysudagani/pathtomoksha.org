@@ -5,6 +5,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+from ramayana_titles import load_sarga_titles
 
 DATA_DIR = Path(__file__).resolve().parents[1] / 'assets/ramayana'
 DATA_FILES = (
@@ -80,16 +81,22 @@ def layer_controls():
 
 def build_ramayana(page):
     corpus = load()
+    sarga_titles, title_registry, narrative_episodes = load_sarga_titles(corpus)
     if corpus.get('sarga_count') != 606 or corpus.get('passage_count') != 18761:
         raise ValueError('Rāmāyaṇa translation coverage changed; update release metadata')
     rows = []
     for book_index, book in enumerate(corpus['books']):
         title = book['title']
-        items = ''.join(
-            f'<li><a href="sarga-{sarga["number"]:03}/"><span class="index-number">{sarga["number"]:03}</span>'
-            f'<span><strong>Sarga {sarga["number"]}</strong><small>{sarga["passage_count"]} passages</small></span>'
-            f'<span class="index-arrow" aria-hidden="true">→</span></a></li>'
-            for sarga in book['sargas'])
+        items = ''
+        for sarga in book['sargas']:
+            sarga_id = f'{book["slug"]}-{book["number"]}-{sarga["number"]}'
+            title_row = sarga_titles[sarga_id]
+            label = f'Sarga {sarga["number"]} — {title_row["title"]}'
+            search_terms = title_row['episode_name']
+            items += (f'<li><a href="sarga-{sarga["number"]:03}/" data-search-terms="{escape(search_terms, quote=True)}">'
+                      f'<span class="index-number">{sarga["number"]:03}</span>'
+                      f'<span><strong>{escape(label)}</strong><small>{sarga["passage_count"]} passages</small></span>'
+                      f'<span class="index-arrow" aria-hidden="true">→</span></a></li>')
         page(f'ramayana/{book["slug"]}', f'{title} · Vālmīki Rāmāyaṇa',
              f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
              f'<a href="/ramayana/">Rāmāyaṇa</a><span aria-hidden="true">/</span><span aria-current="page">{escape(title)}</span></nav>'
@@ -99,8 +106,8 @@ def build_ramayana(page):
              f'<a class="text-link" href="/ramayana/">← All seven kāṇḍas</a></p></section>'
              f'<section class="section-block ramayana-index" aria-labelledby="sarga-index"><div class="section-title">'
              f'<div><p class="eyebrow">Kāṇḍa {book["number"]:02} of 7</p><h2 id="sarga-index">Choose a sarga</h2></div>'
-             f'<p>Read in order, or search by sarga number.</p></div>'
-             f'<ol class="chapter-grid ramayana-sarga-list" role="list">{items}</ol></section>'
+             f'<p>Find a sarga by number, title or narrative episode.</p></div>'
+             f'<ol class="chapter-grid ramayana-sarga-list" data-index-name="{escape(title, quote=True)}" role="list">{items}</ol></section>'
              f'<aside class="edition-panel"><p>{escape(SOURCE_NOTE)}</p></aside>')
         for i, sarga in enumerate(book['sargas']):
             passages = ''.join(
@@ -116,25 +123,33 @@ def build_ramayana(page):
             next_ = book['sargas'][i + 1] if i + 1 < len(book['sargas']) else None
             nav = []
             if previous:
-                nav.append(f'<a rel="prev" href="../sarga-{previous["number"]:03}/">← Sarga {previous["number"]}</a>')
+                previous_title = sarga_titles[f'{book["slug"]}-{book["number"]}-{previous["number"]}']['title']
+                nav.append(f'<a rel="prev" href="../sarga-{previous["number"]:03}/">← Sarga {previous["number"]} — {escape(previous_title)}</a>')
             elif book_index:
                 prev_book = corpus['books'][book_index - 1]
-                last = prev_book['sargas'][-1]['number']
-                nav.append(f'<a rel="prev" href="../../{prev_book["slug"]}/sarga-{last:03}/">← {escape(prev_book["title"])} · Sarga {last}</a>')
+                prev_sarga = prev_book['sargas'][-1]
+                last = prev_sarga['number']
+                previous_title = sarga_titles[f'{prev_book["slug"]}-{prev_book["number"]}-{last}']['title']
+                nav.append(f'<a rel="prev" href="../../{prev_book["slug"]}/sarga-{last:03}/">← {escape(prev_book["title"])} · Sarga {last} — {escape(previous_title)}</a>')
             nav.append(f'<a href="../">All {escape(title)} sargas</a>')
             if next_:
-                nav.append(f'<a rel="next" href="../sarga-{next_["number"]:03}/">Sarga {next_["number"]} →</a>')
+                next_title = sarga_titles[f'{book["slug"]}-{book["number"]}-{next_["number"]}']['title']
+                nav.append(f'<a rel="next" href="../sarga-{next_["number"]:03}/">Sarga {next_["number"]} — {escape(next_title)} →</a>')
             elif book_index + 1 < len(corpus['books']):
                 next_book = corpus['books'][book_index + 1]
-                nav.append(f'<a rel="next" href="../../{next_book["slug"]}/sarga-001/">{escape(next_book["title"])} · Sarga 1 →</a>')
+                next_title = sarga_titles[f'{next_book["slug"]}-{next_book["number"]}-1']['title']
+                nav.append(f'<a rel="next" href="../../{next_book["slug"]}/sarga-001/">{escape(next_book["title"])} · Sarga 1 — {escape(next_title)} →</a>')
             pagenav = '<nav class="pager" aria-label="Sarga navigation">' + ''.join(nav) + '</nav>'
+            sarga_id = f'{book["slug"]}-{book["number"]}-{sarga["number"]}'
+            title_row = sarga_titles[sarga_id]
+            sarga_label = f'Sarga {sarga["number"]} — {title_row["title"]}'
             page(f'ramayana/{book["slug"]}/sarga-{sarga["number"]:03}',
-                 f'{title}, Sarga {sarga["number"]} · Rāmāyaṇa',
+                 f'{title}, {sarga_label} · Rāmāyaṇa',
                  f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
                  f'<a href="/ramayana/">Rāmāyaṇa</a><span aria-hidden="true">/</span><a href="/ramayana/{book["slug"]}/">{escape(title)}</a>'
-                 f'<span aria-hidden="true">/</span><span aria-current="page">Sarga {sarga["number"]}</span></nav>'
+                 f'<span aria-hidden="true">/</span><span aria-current="page">{escape(sarga_label)}</span></nav>'
                  f'<div class="ramayana-reader"><div class="reader-title"><p class="eyebrow">Vālmīki Rāmāyaṇa · {escape(title)}</p>'
-                 f'<h1>Sarga {sarga["number"]}</h1><p class="reader-note">English translation · first-pass draft</p></div>'
+                 f'<h1>{escape(sarga_label)}</h1><p class="reader-note">English translation · first-pass draft</p></div>'
                  f'{pagenav}{layer_controls()}<div class="reading-text ramayana-text">{passages}</div>{pagenav}'
                  f'<aside class="edition-panel"><h2>About this edition</h2><p>{escape(SOURCE_NOTE)}</p></aside></div>')
     books = ''.join(
@@ -148,6 +163,7 @@ def build_ramayana(page):
          '<section class="page-intro ramayana-hero"><div class="ramayana-hero-copy"><p class="eyebrow">The timeless Itihāsa · Seven kāṇḍas</p>'
          '<h1>Vālmīki Rāmāyaṇa</h1><p class="native-title" lang="sa">रामायणम्</p>'
          '<p>A chapter-by-chapter journey through Rāma’s story. Read each passage in English, or reveal the Sanskrit, transliteration and word meanings as you go.</p>'
+         '<p class="reading-index-note">Where no individual Sarga title is attested in this edition’s project data, English headings are descriptive editorial reading aids, not titles attributed to Vālmīki. Kāṇḍa and Sarga numbering follow the selected edition.</p>'
          '<div class="ramayana-hero-actions"><a class="primary" href="/ramayana/bala/sarga-001/">Begin reading <span aria-hidden="true">→</span></a>'
          '<a class="text-link" href="#ramayana-kandas">Explore the seven kāṇḍas ↓</a></div>'
          '<dl class="ramayana-stats" aria-label="Rāmāyaṇa coverage"><div><dt>Kāṇḍas</dt><dd>7</dd></div>'

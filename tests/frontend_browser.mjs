@@ -286,6 +286,11 @@ try {
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-kanda-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
       await navigate('/ramayana/bala/');
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-sarga-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = 'Narada Names Rama'; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+      assert.equal(await evaluate('document.querySelectorAll(".ramayana-sarga-list > li:not([hidden])").length'), 1);
+      assert.match(await evaluate('document.querySelector(".ramayana-sarga-list > li:not([hidden]) a").innerText'), /Nārada Names Rāma/);
+      await evaluate(`(() => { const field = document.querySelector('#chapter-filter'); field.value = 'Origins and Recitation'; field.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+      assert.equal(await evaluate('document.querySelectorAll(".ramayana-sarga-list > li:not([hidden])").length'), 4);
       await navigate('/ramayana/bala/sarga-001/');
       const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
       assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
