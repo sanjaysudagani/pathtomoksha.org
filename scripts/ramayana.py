@@ -107,7 +107,7 @@ def build_ramayana(page):
              f'<section class="section-block ramayana-index" aria-labelledby="sarga-index"><div class="section-title">'
              f'<div><p class="eyebrow">Kāṇḍa {book["number"]:02} of 7</p><h2 id="sarga-index">Choose a sarga</h2></div>'
              f'<p>Find a sarga by number, title or narrative episode.</p></div>'
-             f'<ol class="chapter-grid ramayana-sarga-list" data-index-name="{escape(title, quote=True)}" role="list">{items}</ol></section>'
+             f'<ol class="chapter-grid ramayana-sarga-list" data-index-name="{escape(title, quote=True)}" data-index-type="sarga" role="list">{items}</ol></section>'
              f'<aside class="edition-panel"><p>{escape(SOURCE_NOTE)}</p></aside>')
         for i, sarga in enumerate(book['sargas']):
             passages = ''.join(

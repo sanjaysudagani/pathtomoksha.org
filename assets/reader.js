@@ -60,7 +60,7 @@
     const statusID = 'chapter-filter-status' + suffix;
     const section = grid.closest('section');
     const name = single ? '' : grid.dataset.indexName || section?.querySelector('h2')?.textContent?.trim() || '';
-    const entryType = /sarga/i.test(name) ? 'sarga' : 'chapter';
+    const entryType = grid.dataset.indexType || (/sarga/i.test(name) ? 'sarga' : 'chapter');
     const numberOf = value => value.match(new RegExp(`^(?:${entryType}\\s+)?0*([1-9]\\d*)(?:\\s+[—–-].*)?$`))?.[1];
     const chapterNumbers = entries.map((entry, index) =>
       numberOf(normalize(entry.querySelector('a > span:first-child')?.textContent || titles[index])));
