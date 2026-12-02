@@ -168,7 +168,7 @@ def build_ramayana(page):
          '<a class="text-link" href="#ramayana-kandas">Explore the seven kāṇḍas ↓</a></div>'
          '<dl class="ramayana-stats" aria-label="Rāmāyaṇa coverage"><div><dt>Kāṇḍas</dt><dd>7</dd></div>'
          '<div><dt>Sargas</dt><dd>606</dd></div><div><dt>Passages</dt><dd>18,761</dd></div></dl></div>'
-         '<figure class="ramayana-cover"><img src="/ramayana-cover.png" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Valmiki Ramayana illustrated cover"></figure></section>'
+         '<figure class="ramayana-cover"><img src="/covers/valmiki-ramayana.png" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Valmiki Ramayana illustrated cover"></figure></section>'
          '<section class="section-block ramayana-kanda-index" aria-labelledby="ramayana-kandas"><div class="section-title">'
          '<div><p class="eyebrow">The journey</p><h2 id="ramayana-kandas">Seven kāṇḍas</h2></div>'
          '<p>Choose a book to see its sargas.</p></div>'

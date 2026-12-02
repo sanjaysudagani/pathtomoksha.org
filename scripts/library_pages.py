@@ -12,7 +12,7 @@ WORKS = (
         '18 parvas · full English draft', '/mahabharata/',
     ),
     (
-        'gita', 'Bhagavad Gītā', 'भगवद्गीता', '/mahabharata.jpg', 520, 780, 'Dialogue · Within the Mahābhārata',
+        'gita', 'Bhagavad Gītā', 'भगवद्गीता', '/covers/bhagavad-gita.png', 1024, 1536, 'Dialogue · Within the Mahābhārata',
         'Follow the dialogue between Arjuna and Kṛṣṇa across its eighteen chapters, presented here as part of Bhīṣma Parva.',
         '18 chapters', GITA,
     ),
@@ -52,7 +52,7 @@ def collection_cards():
 
 def ramayana_home_card():
     return (f'<li><a class="book book--ramayana" href="/ramayana/"><span class="book-art">'
-            '<img src="/ramayana-cover.png" width="1024" height="1536" loading="lazy" decoding="async" alt="">'
+            '<img src="/covers/valmiki-ramayana.png" width="1024" height="1536" loading="lazy" decoding="async" alt="">'
             '</span><span class="book-copy">'
             '<span class="book-meta">Itihāsa · Seven kāṇḍas</span><span class="book-title">Vālmīki Rāmāyaṇa</span>'
             '<span class="book-sanskrit" lang="sa">रामायणम्</span>'
@@ -62,8 +62,8 @@ def ramayana_home_card():
 
 
 def purana_home_card():
-    return ('<li><a class="book book--purana" href="/puranas/"><span class="book-art book-art--purana" aria-hidden="true">'
-            '<span lang="sa">पुराणानि</span></span><span class="book-copy">'
+    return ('<li><a class="book book--purana" href="/puranas/"><span class="book-art">'
+            '<img src="/covers/bhagavata-purana.png" width="1024" height="1536" loading="lazy" decoding="async" alt=""></span><span class="book-copy">'
             '<span class="book-meta">Purāṇa · Sanskrit source collection</span><span class="book-title">Mahāpurāṇas</span>'
             '<span class="book-sanskrit" lang="sa">महापुराणानि</span>'
             '<span class="book-summary">Browse the 18 Mahāpurāṇas, including Garuḍa. Vāyu source records are listed separately.</span>'
@@ -146,7 +146,7 @@ def home(book_count, chapter_count, line_count, *, parvas=()):
       <div class="actions"><a class="primary" href="/ramayana/">Read the Rāmāyaṇa <span aria-hidden="true">→</span></a>
       <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a>
       </div></div>
-      <figure class="hero-art hero-art--ramayana"><img src="/ramayana-cover.png" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Illustrated cover of Valmiki Ramayana">
+      <figure class="hero-art hero-art--ramayana"><img src="/covers/valmiki-ramayana.png" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Illustrated cover of Valmiki Ramayana">
       <figcaption>Valmiki Ramayana <span aria-hidden="true">·</span> Cover artwork</figcaption></figure>
       </section>
       <dl class="collection-totals" aria-label="Mahābhārata source coverage"><div><dd>{book_count}</dd><dt>Parvas</dt></div>
@@ -168,6 +168,7 @@ def gita_page(chapters):
       <span aria-current="page">Bhagavad Gītā</span></nav><div class="page-intro page-intro--gita"><p class="eyebrow">Mahābhārata · Bhīṣma Parva</p>
       <h1>Bhagavad Gītā</h1><p class="native-title" lang="sa">भगवद्गीता</p>
       <p>A dialogue between Kṛṣṇa and Arjuna on the battlefield of Kurukṣetra. These eighteen links open the corresponding Sanskrit chapters in <a href="{GITA_BOOK}">Bhīṣma Parva</a>; they are not a separate edition.</p>
+      <figure class="collection-cover"><img src="/covers/bhagavad-gita.png" width="1024" height="1536" fetchpriority="high" decoding="async" alt="Bhagavad Gita illustrated cover"></figure>
       <a class="primary" href="{chapters[0][1]}">Read Chapter 1 <span aria-hidden="true">→</span></a>
       </div><section class="section-block gita-contents" aria-labelledby="chapter-index"><h2 id="chapter-index">All 18 chapters</h2>
       <p class="reading-index-note">The short English themes are reading guides, not titles taken from the source.</p>

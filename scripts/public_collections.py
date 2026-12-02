@@ -171,6 +171,17 @@ def build_puranas(page):
     canonical_links = ''.join(collection_links[key].format(number=f'{index:02}')
                               for index, key in enumerate(MAHAPURANA_ORDER, 1))
     vayu_link = collection_links['vayu'].format(number='—')
+    cover_specs = (('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'Durga’s Divine Assembly'),
+                   ('Śiva Purāṇa', 'shiva-purana', 'Shiva–Parvati Wedding in the Himalayas'),
+                   ('Viṣṇu Purāṇa', 'vishnu-purana', 'Vishnu Blesses Dhruva in the Forest'),
+                   ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'Vishnu Rescues Gajendra'))
+    cover_cards = ''.join(
+        f'<li><article class="purana-cover-card"><img src="/covers/{slug}.png" width="1024" height="1536" loading="lazy" decoding="async" alt="Illustrated cover of {escape(name)}: {escape(scene)}">'
+        f'<h3>{escape(name)}</h3></article></li>' for name, slug, scene in cover_specs)
+    cover_gallery = ('<section class="section-block purana-cover-gallery" aria-labelledby="purana-covers-title">'
+                     '<div class="section-title"><div><p class="eyebrow">Cover artwork</p><h2 id="purana-covers-title">The Purāṇas</h2></div>'
+                     '<p>Four illustrated covers for the collections represented here.</p></div>'
+                     f'<ul class="purana-cover-grid" role="list">{cover_cards}</ul></section>')
     body = (f'<div class="page-intro"><p class="eyebrow">18 Mahāpurāṇas</p><h1>The eighteen Mahāpurāṇas</h1>'
             f'<p>Browse the traditional eighteen-title collection, including Garuḍa Purāṇa. The supplied Sanskrit source archive has '
             f'{manifest["records"]:,} indexed records and {manifest["numbered_block_candidates"]:,} candidate numbered blocks across its 17 other Purāṇas and a separately listed Vāyu Purāṇa.</p>'
@@ -182,7 +193,7 @@ def build_puranas(page):
             f'<ol class="parva-grid ramayana-kanda-list" role="list">{canonical_links}</ol></section>'
             '<section class="section-block" aria-labelledby="vayu-list"><div class="section-title"><div><p class="eyebrow">Additional source collection</p>'
             f'<h2 id="vayu-list">Vāyu Purāṇa</h2></div><p>Listed separately from the eighteen.</p></div>'
-            f'<ol class="parva-grid ramayana-kanda-list" role="list">{vayu_link}</ol></section>')
+            f'<ol class="parva-grid ramayana-kanda-list" role="list">{vayu_link}</ol></section>' + cover_gallery)
     page(PURANA_BASE, title, body)
     return {'collections': len(PURANA_NAMES), 'records': manifest['records'],
             'numbered_block_candidates': manifest['numbered_block_candidates']}

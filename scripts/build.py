@@ -15,7 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # Never copy the assets directory wholesale: source drafts, screenshots, and
 # other local-only files must not become public just by being placed there.
-PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png")
+PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png",
+                 "covers/bhagavad-gita.png", "covers/markandeya-purana.png", "covers/shiva-purana.png",
+                 "covers/valmiki-ramayana.png", "covers/vishnu-purana.png", "covers/bhagavata-purana.png")
 
 
 def stage_public_assets(source, destination):
@@ -24,7 +26,9 @@ def stage_public_assets(source, destination):
         asset = source / name
         if not asset.is_file() or asset.is_symlink():
             raise ValueError(f"Missing or unsupported public asset: {name}")
-        shutil.copyfile(asset, destination / name)
+        target = destination.joinpath(*name.split('/'))
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(asset, target)
 
 def public_url(path):
     return PRODUCTION_ORIGIN + ('/' + path.strip('/') + '/' if path else '/')
