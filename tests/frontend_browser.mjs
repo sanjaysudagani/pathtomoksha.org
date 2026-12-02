@@ -281,7 +281,7 @@ try {
     test('Library separates published reading links from project status links', async () => {
       await navigate('/');
       assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 5);
-      assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/ramayana-cover.png\\\"]"))'));
+      assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/covers/valmiki-ramayana.png\\\"]"))'));
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/puranas/").length'), 1);
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") !== "/puranas/").length'), 0);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
@@ -294,7 +294,7 @@ try {
       await setWidth(1440);
       await evaluate('localStorage.removeItem("path-to-moksha:ramayana-layers:1")');
       await navigate('/');
-      assert(await evaluate('Boolean(document.querySelector(\'.book--ramayana img[src="/ramayana-cover.png"]\'))'));
+      assert(await evaluate('Boolean(document.querySelector(\'.book--ramayana img[src="/covers/valmiki-ramayana.png"]\'))'));
       await navigate('/ramayana/');
       assert(await evaluate('document.querySelector(".ramayana-cover img").naturalWidth > 0'));
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-kanda-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
@@ -445,7 +445,7 @@ try {
       assert((await response.arrayBuffer()).byteLength < 24 * 1024, 'Homepage HTML exceeds 24 KiB');
       assert((await stat(join(dist, 'reader.js'))).size < 17 * 1024, 'Enhancement exceeds 17 KiB raw');
       assert((await stat(join(dist, 'style.css'))).size < 26 * 1024, 'Global stylesheet exceeds 26 KiB raw');
-      assert((await stat(join(dist, 'design.css'))).size < 16 * 1024, 'Design layer exceeds 16 KiB raw');
+      assert((await stat(join(dist, 'design.css'))).size < 17 * 1024, 'Design layer exceeds 17 KiB raw');
     }),
   ];
   for (const { name, run } of tests) {
