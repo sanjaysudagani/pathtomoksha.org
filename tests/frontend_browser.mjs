@@ -412,8 +412,8 @@ try {
       assert(await evaluate('getComputedStyle(document.querySelector(".verse .study")).display !== "none"'));
       await navigate('/ramayana/bala/sarga-001/');
       assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display !== "none"'));
-      assert(await evaluate('!document.querySelector("#show-sa").checked'));
-      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display === "none"'));
+      assert(await evaluate('document.querySelector("#show-sa").checked'));
+      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--sa")).display !== "none"'));
       await navigate('/bhagavad-gita/');
       assert.equal(await evaluate('document.querySelectorAll(".chapter-grid a").length'), 18);
       assert(await evaluate('!document.querySelector(".chapter-filter")'));
