@@ -17,7 +17,13 @@ PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # other local-only files must not become public just by being placed there.
 PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png",
                  "covers/bhagavad-gita.png", "covers/markandeya-purana.png", "covers/shiva-purana.png",
-                 "covers/valmiki-ramayana.png", "covers/vishnu-purana.png", "covers/bhagavata-purana.png")
+                 "covers/valmiki-ramayana.png", "covers/vishnu-purana.png", "covers/bhagavata-purana.png",
+                 "covers/brahma-purana.png", "covers/padma-purana.png", "covers/narada-purana.png",
+                 "covers/agni-purana.png", "covers/bhavishya-purana.png", "covers/brahmavaivarta-purana.png",
+                 "covers/linga-purana.png", "covers/varaha-purana.png", "covers/skanda-purana.png",
+                 "covers/vamana-purana.png", "covers/kurma-purana.png", "covers/matsya-purana.png",
+                 "covers/garuda-purana.png", "covers/brahmanda-purana.png",
+                 "covers/dasharatha-ominous-mountain-dream.png")
 
 
 def stage_public_assets(source, destination):

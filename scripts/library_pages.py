@@ -89,6 +89,42 @@ def shelves():
       <ul class="book-grid" role="list">{collection_cards()}</ul></section></div></section>'''
 
 
+MAHAPURANA_COVERS = (
+    ('Brahma Purāṇa', 'brahma-purana', 'Divine Wisdom at Dawn', 'brahma'),
+    ('Padma Purāṇa', 'padma-purana', 'Devotional cover', 'padma'),
+    ('Viṣṇu Purāṇa', 'vishnu-purana', 'Vishnu Blesses Dhruva in the Forest', 'vishnu'),
+    ('Śiva Purāṇa', 'shiva-purana', 'Shiva–Parvati Wedding in the Himalayas', 'shiva'),
+    ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'Vishnu Rescues Gajendra', 'bhagavata'),
+    ('Nārada Purāṇa', 'narada-purana', 'Devotional Riverbank Gathering', 'narada'),
+    ('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'Durga’s Divine Assembly', 'markandeya'),
+    ('Agni Purāṇa', 'agni-purana', 'A Divine Forest Assembly', 'agni'),
+    ('Bhaviṣya Purāṇa', 'bhavishya-purana', 'Sūrya’s Celestial Chariot', 'bhavishya'),
+    ('Brahmavaivarta Purāṇa', 'brahmavaivarta-purana', 'Krishna and Radha in Paradise', 'brahmavaivarta'),
+    ('Liṅga Purāṇa', 'linga-purana', 'Shiva’s Cosmic Flame and Ocean Depths', 'linga'),
+    ('Varāha Purāṇa', 'varaha-purana', 'Earth Rises from the Ocean', 'varaha'),
+    ('Skanda Purāṇa', 'skanda-purana', 'Sacred Abhisheka by the Lotus Lake', 'skanda'),
+    ('Vāmana Purāṇa', 'vamana-purana', 'Mahābalī’s Sacred Offering', 'vamana'),
+    ('Kūrma Purāṇa', 'kurma-purana', 'Cosmic Churning', 'kurma'),
+    ('Matsya Purāṇa', 'matsya-purana', 'Divine Ark of Preservation', 'matsya'),
+    ('Garuḍa Purāṇa', 'garuda-purana', 'Divine Court', 'garuda'),
+    ('Brahmāṇḍa Purāṇa', 'brahmanda-purana', 'Lalita’s Radiant Himalayan Yajna', 'brahmanda'),
+)
+
+
+def mahapurana_gallery():
+    cards = ''.join(
+        f'<li><a class="purana-cover-card" href="{href}"><img src="/covers/{slug}.png" width="1024" height="1536" loading="lazy" decoding="async" alt="">'
+        f'<h3>{escape(name)}</h3></a></li>'
+        for name, slug, scene, route in MAHAPURANA_COVERS
+        for href in ['/garuda-purana/' if route == 'garuda' else f'/puranas/{route}/']
+    )
+    return ('<section class="section-block purana-cover-gallery" aria-labelledby="mahapurana-title">'
+            '<div class="section-title"><div><p class="eyebrow">Explore the collection</p>'
+            '<h2 id="mahapurana-title">Mahāpurāṇas</h2></div>'
+            '<p><a href="/puranas/">Browse all source collections →</a></p></div>'
+            f'<ul class="purana-cover-grid" role="list">{cards}</ul></section>')
+
+
 def planned_collections():
     planned = ''
     for theme, title, script, meta in ROADMAP:
@@ -153,7 +189,7 @@ def home(book_count, chapter_count, line_count, *, parvas=()):
       <div><dd>{chapter_count:,}</dd><dt>Chapter divisions</dt></div><div><dd>{line_count:,}</dd><dt>Sanskrit line groups</dt></div></dl>
       <dl class="collection-totals collection-totals--ramayana" aria-label="Rāmāyaṇa translation coverage"><div><dd>7</dd><dt>Kāṇḍas</dt></div>
       <div><dd>606</dd><dt>Sargas</dt></div><div><dd>18,761</dd><dt>Passage translations</dt></div></dl>
-      {shelves()}{epic_index(parvas)}{planned_collections()}
+      {mahapurana_gallery()}{shelves()}{epic_index(parvas)}{planned_collections()}
       <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p>
       <h2 id="edition-title">Know what you’re reading.</h2>
       <p>The Mahābhārata reader follows the pinned SARIT Kumbhakonam edition and displays Sanskrit, Roman transliteration, contextual word meanings and first-pass English throughout all eighteen parvas. The Rāmāyaṇa and Garuḍa Purāṇa offer Sanskrit, Roman transliteration, word meanings and English as separate reading layers. Their translations are first-pass drafts.</p>
