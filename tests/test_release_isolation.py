@@ -147,7 +147,7 @@ class ReleaseIsolationTests(unittest.TestCase):
         html_files = sorted(DIST.rglob('*.html'))
         allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'mahabharata.jpg', 'vyasa-ganesha.jpg', 'ramayana-cover.jpg', 'ramayana-cover.png',
                    'covers/bhagavad-gita.png', 'covers/markandeya-purana.png', 'covers/shiva-purana.png', 'covers/valmiki-ramayana.png',
-                   'covers/vishnu-purana.png', 'covers/bhagavata-purana.png', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
+                   'covers/vishnu-purana.png', 'covers/bhagavata-purana.png', 'covers/brahma-purana.png', 'covers/padma-purana.png', 'covers/narada-purana.png', 'covers/agni-purana.png', 'covers/bhavishya-purana.png', 'covers/brahmavaivarta-purana.png', 'covers/linga-purana.png', 'covers/varaha-purana.png', 'covers/skanda-purana.png', 'covers/vamana-purana.png', 'covers/kurma-purana.png', 'covers/matsya-purana.png', 'covers/garuda-purana.png', 'covers/brahmanda-purana.png', 'covers/dasharatha-ominous-mountain-dream.png', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
         self.assertEqual({x.relative_to(DIST).as_posix() for x in DIST.rglob('*') if x.is_file() and x.suffix != '.html'},
                          allowed)
         for path in html_files:

@@ -171,16 +171,32 @@ def build_puranas(page):
     canonical_links = ''.join(collection_links[key].format(number=f'{index:02}')
                               for index, key in enumerate(MAHAPURANA_ORDER, 1))
     vayu_link = collection_links['vayu'].format(number='—')
-    cover_specs = (('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'Durga’s Divine Assembly'),
-                   ('Śiva Purāṇa', 'shiva-purana', 'Shiva–Parvati Wedding in the Himalayas'),
-                   ('Viṣṇu Purāṇa', 'vishnu-purana', 'Vishnu Blesses Dhruva in the Forest'),
-                   ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'Vishnu Rescues Gajendra'))
+    cover_specs = (
+        ('Brahma Purāṇa', 'brahma-purana', 'Divine Wisdom at Dawn'),
+        ('Padma Purāṇa', 'padma-purana', 'Devotional cover'),
+        ('Viṣṇu Purāṇa', 'vishnu-purana', 'Vishnu Blesses Dhruva in the Forest'),
+        ('Śiva Purāṇa', 'shiva-purana', 'Shiva–Parvati Wedding in the Himalayas'),
+        ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'Vishnu Rescues Gajendra'),
+        ('Nārada Purāṇa', 'narada-purana', 'Devotional Riverbank Gathering'),
+        ('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'Durga’s Divine Assembly'),
+        ('Agni Purāṇa', 'agni-purana', 'A Divine Forest Assembly'),
+        ('Bhaviṣya Purāṇa', 'bhavishya-purana', 'Sūrya’s Celestial Chariot'),
+        ('Brahmavaivarta Purāṇa', 'brahmavaivarta-purana', 'Krishna and Radha in Paradise'),
+        ('Liṅga Purāṇa', 'linga-purana', 'Shiva’s Cosmic Flame and Ocean Depths'),
+        ('Varāha Purāṇa', 'varaha-purana', 'Earth Rises from the Ocean'),
+        ('Skanda Purāṇa', 'skanda-purana', 'Sacred Abhisheka by the Lotus Lake'),
+        ('Vāmana Purāṇa', 'vamana-purana', 'Mahābalī’s Sacred Offering'),
+        ('Kūrma Purāṇa', 'kurma-purana', 'Cosmic Churning'),
+        ('Matsya Purāṇa', 'matsya-purana', 'Divine Ark of Preservation'),
+        ('Garuḍa Purāṇa', 'garuda-purana', 'Divine Court'),
+        ('Brahmāṇḍa Purāṇa', 'brahmanda-purana', 'Lalita’s Radiant Himalayan Yajna'),
+    )
     cover_cards = ''.join(
         f'<li><article class="purana-cover-card"><img src="/covers/{slug}.png" width="1024" height="1536" loading="lazy" decoding="async" alt="Illustrated cover of {escape(name)}: {escape(scene)}">'
         f'<h3>{escape(name)}</h3></article></li>' for name, slug, scene in cover_specs)
     cover_gallery = ('<section class="section-block purana-cover-gallery" aria-labelledby="purana-covers-title">'
                      '<div class="section-title"><div><p class="eyebrow">Cover artwork</p><h2 id="purana-covers-title">The Purāṇas</h2></div>'
-                     '<p>Four illustrated covers for the collections represented here.</p></div>'
+                     '<p>Illustrated covers for all eighteen Mahāpurāṇas.</p></div>'
                      f'<ul class="purana-cover-grid" role="list">{cover_cards}</ul></section>')
     body = (f'<div class="page-intro"><p class="eyebrow">18 Mahāpurāṇas</p><h1>The eighteen Mahāpurāṇas</h1>'
             f'<p>Browse the traditional eighteen-title collection, including Garuḍa Purāṇa. The supplied Sanskrit source archive has '
