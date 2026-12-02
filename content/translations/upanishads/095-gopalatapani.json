@@ -1,0 +1,362 @@
+{
+  "id": "gopalatapani",
+  "order": 95,
+  "name_iast": "Gopālatāpanīya",
+  "name_devanagari": "गोपालतापिन्युपनिषत्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "antigravity-gopalatapani-ebharati",
+    "edition": "eBhāratī Sampat Sanskrit-only combined witness (Pūrva and Uttara)",
+    "archive_path": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/mixed__ebhAratI-sampat__upaniShadaH__upaniShadasambaddhapustakAni__gopAlatApinyupaniShat.txt",
+    "verification": "The combined witness includes Pūrva through its explicit colophon and Uttara through its explicit colophon and closing peace invocation. Download banner, attribution line, delimiters, visual separators and commentary are excluded. Compared structurally with the supplied standalone Pūrva witness. eBhāratī transcription contains OCR-like spellings and markup artifacts; scan collation and license review remain pending."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "purva",
+      "kind": "prose_and_verse",
+      "locator": "Pūrva: opening meditation, dialogue, five-word mantra, worship, teaching and colophon",
+      "original_sanskrit": "गोपालतापिन्युपनिषत्\nश्रीमत्पञ्चपदागारं सविशेषतयोज्ज्वलम् ।\nप्रतियोगिविनिर्मुक्तं निर्विशेषं हरिं भजे ॥\nॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥ भद्रं पश्येमाक्शभिर्यजत्राः ॥\nस्थिरैरङ्गैस्तुष्टुवा{\\म्}सस्तनूभिः ॥ व्यशेम देवहितं यदायुः ॥\nस्वस्ति न इन्द्रो वृद्धश्रवाः ॥ स्वस्ति नः पूषा विश्ववेदाः ॥\nस्वस्ति नस्तार्क्श्यो अरिष्टनेमिः ॥ स्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nगोपालतापनं कृष्णं याज्ञवल्क्यं वराहकम् ।\nशाट्यायनी हयग्रीवं दत्तात्रेयं च गारुडम् ॥\nहरिः ॐ सच्चिदानन्दरूपय कृष्णायाक्लिष्टकर्मणे ।\nनमो वेदान्तवेद्याय गुरवे बुद्धिसाक्शिणे ॥\nमुनयो ह वै ब्राह्मणमूचुः । कः परमो देवः कुतो मृत्युर्बिभेति ।\nकस्य विज्ञानेनाखिलं विज्ञातं भवति । केनेदं विश्वं संसरतीति ।\nतदुहोवाच ब्राह्मणः । कृष्णो वै परमं दैवतम् ।\nगोविन्दान्मृत्युर्बिभेति । गोपीजनवल्लभज्ञानेनैतद्विज्ञातं भवति ।\nस्वाहेदं विश्वं संसरतीति । तदुहोचुः । कः कृष्णः । गोविन्दश्च\nकोऽसाविति । गोपीजनवल्लभश्च कः । का स्वाहेति । तानुवाच ब्राह्मणः ।\nपापकर्षणो गोभूमिवेदवेदितो गोपीजनविद्याकलापप्रेरकः ।\nतन्माया चेति सकलं परं ब्रह्मैव तत् । यो ध्यायति रसति भजति\nसोऽमृतो भवतीति । ते होचुः । किं तद्रूपं किं रसनं किमाहो\nतद्भजनं तत्सर्वं विविदिषतामाख्याहीति । तदुहोवाच हैरण्यो\nगोपवेषमभ्रामं कल्पद्रुमाश्रितम् । तदिह श्लोका भवन्ति ॥\nसत्पुण्डरीकनयनं मेघाभं वैद्युताम्बरम् ।\nद्विभुजं ज्ञानमुद्राढ्यं वनमालिनमीश्वरम् ॥ १॥\nगोपगोपीगवावीतं सुरद्रुमतलाश्रितम् ।\nदिव्यालङ्करणोपेतं रत्नपङ्कजमध्यगम् ॥ २॥\nकालिन्दीजलकल्लोलसङ्गिमारुतसेवितम् ।\nचिन्तयञ्चेतसा कृष्णं मुक्तो भवति संसृतेः ॥ ३॥ इति॥\nतस्य पुना रसनमितिजलभूमिं तु सम्पाताः । कामादि कृष्णायेत्येकं\nपदम् । गोविन्दायेति द्वितीयम् । गोपीजनेति तृतीयम् । वल्लभेति तुरीयम् ।\nस्वाहेति पञ्चममिति पञ्चपदं जपन्पञ्चाङ्गं द्यावाभूमी\nसूर्याचन्द्रमसौ तद्रूपतया ब्रह्म सम्पद्यत इति । तदेष श्लोकः\nक्लीमित्येतदादावादाय कृष्णाय गोविन्दाय गोपीजनवल्लभायेति\nबृहन्मानव्यासकृदुच्चरेद्योऽसौ गतिस्तस्यास्ति मङ्क्शु नान्या\nगतिः स्यादिति । भक्तिरस्य भजनम् । एतदिहामुत्रोपाधिनैराश्ये\nनामुष्मिन्मनःकल्पनम् । एतदेव च नैष्कर्म्यम् ।\nकृष्णं तं विप्रा बहुधा यजन्ति\nगोविन्दं सन्तं बहुधा आराधयन्ति ।\nगोपीजनवल्लभो भुवनानि दध्रे\nस्वाहाश्रितो जगदेतत्सुरेताः ॥ १॥\nवायुर्यथैको भुवनं प्रविष्टो\nजन्येजन्ये पञ्चरूपो बभूव ।\nकृष्णस्तदेकोऽपि जगद्धितार्थं\nशब्देनासौ पञ्चपदो विभाति ॥ २॥ इति॥\nते होचुरुपासनमेतस्य परमात्मनो गोविन्दस्याखिलाधारिणो\nब्रूहीति । तानुवाच यत्तस्य पीठं हैरण्याष्टपलाशमम्बुजं\nतदन्तराधिकानलास्त्रयुगं तदन्तरालाद्यर्णाखिलबीजं कृष्णाय\nनम इति बीजाढ्यं सब्रह्मा ब्राह्मणमादायानङ्गगायत्रीं\nयथावदालिख्य भूमण्डलं शूलवेष्टितं कृत्वाङ्गवासुदेवादि\nरुक्मिण्यादिस्वशक्तिं नन्दादिवसुदेवादिपार्थादिनिध्यादिवीतं\nयजेत्सन्ध्यासु प्रतिपत्तिभिरुपचारैः । तेनास्याखिलं भवत्यखिलं\nभवतीति ॥ २॥ तदिह श्लोका भवन्ति ।\nएको वशी सर्वगः कृष्ण ईड्य\nएकोऽपि सन्बहुधा यो विभाति ।\nतं पीठं येऽनुभजन्ति धीरा\nस्तेषां सिद्धिः शाश्वती नेतरेषाम् ॥ ३॥\nनित्यो नित्यानां चेतनश्चेतनाना\nमेको बहूनां यो विदधाति कामान् ।\nतं पीठगं येऽनुभजन्ति धीरा\nस्तेषां सुखं शाश्वतं नेतरेषाम् ॥ ४॥\nएतद्विष्णोः परमं पदं ये\nनित्योद्युक्तास्तं यजन्ति न कामात् ।\nतेषामसौ गोपरूपःप्रयत्ना\nत्प्रकाशयेदात्मपदं तदेव ॥ ५॥\nयो ब्रह्माणं विदधाति पूर्वं\nयो विद्यां तस्मै गोपयति स्म कृष्णः ।\nतं ह देवमात्मबुद्धिप्रकाशं\nमुमुक्शुः शरणं व्रजेत् ॥ ६॥\nओङ्कारेणान्तरितं ये जपन्ति\nगोविन्दस्य पञ्चपदं मनुम् ।\nतेषामसौ दर्शयेदात्मरूपं\nतस्मान्मुमुक्शुरभ्यसेन्नित्यशान्तिः ॥ ७॥\nएतस्मा एव पञ्चपदादभूव\nन्गोविन्दस्य मनवो मानवानाम् ।\nदशार्णाद्यास्तेऽपि सङ्क्रन्दनाद्यै\nरभ्यस्यन्ते भूतिकामैर्यथावत् ॥ ८॥\nपप्रच्च्हुस्तदुहोवाच ब्रह्मसदनं चरतो मे ध्यातः\nस्तुतः परमेश्वरः परार्धान्ते सोऽबुध्यत । कोपदेष्टा\nमे पुरुषः पुरस्तादाविर्बभूव । ततः प्रणतो मायानुकूलेन\nहृदा मह्यमष्टादशार्णस्वरूपं सृष्टये दत्त्वान्तर्हितः ।\nपुनस्ते सिसृक्शतो मे प्रादुरभूवन् ।\nतेष्वक्शरेषु विभज्य भविष्यज्जगद्रूपं प्राकाशयम् ।\nतदिह कादाकालात्पृथिवीतोऽग्निर्बिन्दोरिन्दुस्तत्सम्पातात्तदर्क इति ।\nक्लीङ्कारादजस्रं कृष्णादाकाशं खाद्वायुरुत्तरात्सुरभिविद्याः\nप्रादुरकार्षमकार्षमिति । तदुत्तरात्स्त्रीपुंसादिभेदं\nसकलमिदं सकलमिदमिति ॥ ३॥\nएतस्यैव यजनेन चन्द्रध्वजो गतमोहमात्मानं वेदयति ।\nओङ्कारालिकं मनुमावर्तयेत् । सङ्गरहितोभ्यानयत् । तद्विष्णोः\nपरमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्शुराततम् ।\nतस्मादेनं नित्यमावर्तवेन्नित्यमावर्तयेदिति । ॥४॥\nतदाहुरेके यस्य प्रथमपदाद्भूमिर्द्वितीयपदाज्जलं\nतृतीयपदात्तेजश्चतुर्थपदाद्वायुश्चरमपदाद्व्योमेति ।\nवैष्णवं पञ्चव्याहृतिमथं मन्त्रं कृष्णावभासकं\nकैवल्यस्य सृत्यै सततमावर्तयेत्सततमावर्तयेदिति ॥ ५॥\nतदत्र गाथाः\nयस्य चाद्यपदाद्भूमिर्द्वितीयात्सलिलोद्भवः ।\nतृतीयात्तेज उद्भूतं चतुर्थाद्गन्धवाहनः ॥ १॥\nपञ्चमादम्बरोत्पत्तिस्तमेवैकं समभ्यसेत् ।\nचन्द्रध्वजोऽगमद्विष्णोः परमं पदमव्ययम् ॥ २॥\nततो विशुद्धं विमलं विशोक\nमशेषलोभादिनिरस्तसङ्गम् ।\nयत्तत्पदं पञ्चपदं तदेव\nस वासुदेवो न यतोऽन्यदस्ति ॥ ३॥\nतमेकं गोविन्दं सच्चिदानन्दविग्रहं पञ्चपदं\nवृन्दावनसुरभूरुहतलासीनं सततं मरुद्गणोऽहं\nपरमया स्तुत्या स्तोष्यामि ॥\nॐ नमो विश्वस्वरूपाय विश्वस्थित्यन्तहेतवे ।\nविश्वेश्वराय विश्वाय गोविन्दाय नमोनमः ॥ १॥\nनमो विज्ञानरूपाय परमानन्दरूपिणे ।\nकृष्णाय गोपीनाथाय गोविन्दाय नमोनमः ॥ २॥\nनमः कमलनेत्राय नमः कमलमालिने ।\nनमः कमलनाभाय कमलापतये नमः ॥ ३॥\nबर्हापीडाभिरामाय रामायाकुण्ठमेधसे ।\nरमामानसहंसाय गोविन्दाय नमोनमः ॥ ४॥\nकंसवंशविनाशाय केशिचाणूरघातिने ।\nवृषभध्वजवन्द्याय पार्थसारथये नमः ॥ ५॥\nवेणुनादविनोदाय गोपालायाहिमर्दिने ।\nकालिन्दीकूललोलाय लोलकुण्डलधारिणे ॥ ६॥\nपल्लवीवदनाम्भोजमालिने नृत्तशालिने ।\nनमः प्रणतपालाय श्रीकृष्णाय नमोनमः ॥ ७॥\nनमः पापप्रणाशाय गोवर्धनधराय च ।\nपूतनाजीवितान्ताय तृणावर्तासुहारिणे ॥ ८॥\nनिष्कलाय विमोहाय शुद्धायाशुद्धवैरिणे ।\nअद्वितीयाय महते श्रीकृष्णाय नमोननमः ॥ ९॥\nप्रसीद परमानन्द प्रसीद परमेश्वर ।\nआधिव्याधिभुजङ्गेन दष्टं मामुद्धर प्रभो ॥ १०॥\nश्रीकृष्ण रुक्मिणीकान्त गोपीजनमनोहर ।\nसंसारसागरे मग्नं मामुद्धर जगद्गुरो ॥ ११॥\nकेशव क्लेशहरण नारायण जनार्दन ।\nगोविन्द परमानन्द मां समुद्धर माधव ॥ १२॥\nअथैवं स्तुतिभिराराधयामि । तथा यूयं पञ्चपदं जपन्तः\nश्रीकृष्णं ध्यायन्तः संसृतिं तरिष्यथेति होवाच\nहैरण्यगर्भः । अमुं पञ्चपदं मनुमार्तयेयेद्यः स\nयात्यनायासतः केवलं तत्पदं तत् । अनेजदेकं मनसो जवीयो\nनैनद्देवा आप्नुवन्पूर्वमर्षदिति । तस्मात्कृष्ण एव परमं\nदेवस्तं ध्यायेत् । तं रसयेत् । तं यजेत् । तं भजेत् ।\nॐ तत्सदित्युपनिषत् ॥\nॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥ भद्रं पश्येमाक्शभिर्यजत्राः ॥\nस्थिरैरङ्गैस्तुष्टुवा{\\म्}सस्तनूभिः ॥ व्यशेम देवहितं यदायुः ॥\nस्वस्ति न इन्द्रो वृद्धश्रवाः ॥ स्वस्ति नः पूषा विश्ववेदाः ॥\nस्वस्ति नस्तार्क्श्यो अरिष्टनेमिः ॥ स्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nइति गोपालपूर्वतापिन्युपनिषत्समाप्ता ॥",
+      "roman_transliteration": "gopālatāpinyupaniṣat\nśrīmatpañcapadāgāraṃ saviśeṣatayojjvalam |\npratiyogivinirmuktaṃ nirviśeṣaṃ hariṃ bhaje ||\noṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ || bhadraṃ paśyemākśabhiryajatrāḥ ||\nsthirairaṅgaistuṣṭuvā{\\m}sastanūbhiḥ || vyaśema devahitaṃ yadāyuḥ ||\nsvasti na indro vṛddhaśravāḥ || svasti naḥ pūṣā viśvavedāḥ ||\nsvasti nastārkśyo ariṣṭanemiḥ || svasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\ngopālatāpanaṃ kṛṣṇaṃ yājñavalkyaṃ varāhakam |\nśāṭyāyanī hayagrīvaṃ dattātreyaṃ ca gāruḍam ||\nhariḥ oṃ saccidānandarūpaya kṛṣṇāyākliṣṭakarmaṇe |\nnamo vedāntavedyāya gurave buddhisākśiṇe ||\nmunayo ha vai brāhmaṇamūcuḥ | kaḥ paramo devaḥ kuto mṛtyurbibheti |\nkasya vijñānenākhilaṃ vijñātaṃ bhavati | kenedaṃ viśvaṃ saṃsaratīti |\ntaduhovāca brāhmaṇaḥ | kṛṣṇo vai paramaṃ daivatam |\ngovindānmṛtyurbibheti | gopījanavallabhajñānenaitadvijñātaṃ bhavati |\nsvāhedaṃ viśvaṃ saṃsaratīti | taduhocuḥ | kaḥ kṛṣṇaḥ | govindaśca\nko’sāviti | gopījanavallabhaśca kaḥ | kā svāheti | tānuvāca brāhmaṇaḥ |\npāpakarṣaṇo gobhūmivedavedito gopījanavidyākalāpaprerakaḥ |\ntanmāyā ceti sakalaṃ paraṃ brahmaiva tat | yo dhyāyati rasati bhajati\nso’mṛto bhavatīti | te hocuḥ | kiṃ tadrūpaṃ kiṃ rasanaṃ kimāho\ntadbhajanaṃ tatsarvaṃ vividiṣatāmākhyāhīti | taduhovāca hairaṇyo\ngopaveṣamabhrāmaṃ kalpadrumāśritam | tadiha ślokā bhavanti ||\nsatpuṇḍarīkanayanaṃ meghābhaṃ vaidyutāmbaram |\ndvibhujaṃ jñānamudrāḍhyaṃ vanamālinamīśvaram || 1||\ngopagopīgavāvītaṃ suradrumatalāśritam |\ndivyālaṅkaraṇopetaṃ ratnapaṅkajamadhyagam || 2||\nkālindījalakallolasaṅgimārutasevitam |\ncintayañcetasā kṛṣṇaṃ mukto bhavati saṃsṛteḥ || 3|| iti||\ntasya punā rasanamitijalabhūmiṃ tu sampātāḥ | kāmādi kṛṣṇāyetyekaṃ\npadam | govindāyeti dvitīyam | gopījaneti tṛtīyam | vallabheti turīyam |\nsvāheti pañcamamiti pañcapadaṃ japanpañcāṅgaṃ dyāvābhūmī\nsūryācandramasau tadrūpatayā brahma sampadyata iti | tadeṣa ślokaḥ\nklīmityetadādāvādāya kṛṣṇāya govindāya gopījanavallabhāyeti\nbṛhanmānavyāsakṛduccaredyo’sau gatistasyāsti maṅkśu nānyā\ngatiḥ syāditi | bhaktirasya bhajanam | etadihāmutropādhinairāśye\nnāmuṣminmanaḥkalpanam | etadeva ca naiṣkarmyam |\nkṛṣṇaṃ taṃ viprā bahudhā yajanti\ngovindaṃ santaṃ bahudhā ārādhayanti |\ngopījanavallabho bhuvanāni dadhre\nsvāhāśrito jagadetatsuretāḥ || 1||\nvāyuryathaiko bhuvanaṃ praviṣṭo\njanyejanye pañcarūpo babhūva |\nkṛṣṇastadeko’pi jagaddhitārthaṃ\nśabdenāsau pañcapado vibhāti || 2|| iti||\nte hocurupāsanametasya paramātmano govindasyākhilādhāriṇo\nbrūhīti | tānuvāca yattasya pīṭhaṃ hairaṇyāṣṭapalāśamambujaṃ\ntadantarādhikānalāstrayugaṃ tadantarālādyarṇākhilabījaṃ kṛṣṇāya\nnama iti bījāḍhyaṃ sabrahmā brāhmaṇamādāyānaṅgagāyatrīṃ\nyathāvadālikhya bhūmaṇḍalaṃ śūlaveṣṭitaṃ kṛtvāṅgavāsudevādi\nrukmiṇyādisvaśaktiṃ nandādivasudevādipārthādinidhyādivītaṃ\nyajetsandhyāsu pratipattibhirupacāraiḥ | tenāsyākhilaṃ bhavatyakhilaṃ\nbhavatīti || 2|| tadiha ślokā bhavanti |\neko vaśī sarvagaḥ kṛṣṇa īḍya\neko’pi sanbahudhā yo vibhāti |\ntaṃ pīṭhaṃ ye’nubhajanti dhīrā\nsteṣāṃ siddhiḥ śāśvatī netareṣām || 3||\nnityo nityānāṃ cetanaścetanānā\nmeko bahūnāṃ yo vidadhāti kāmān |\ntaṃ pīṭhagaṃ ye’nubhajanti dhīrā\nsteṣāṃ sukhaṃ śāśvataṃ netareṣām || 4||\netadviṣṇoḥ paramaṃ padaṃ ye\nnityodyuktāstaṃ yajanti na kāmāt |\nteṣāmasau goparūpaḥprayatnā\ntprakāśayedātmapadaṃ tadeva || 5||\nyo brahmāṇaṃ vidadhāti pūrvaṃ\nyo vidyāṃ tasmai gopayati sma kṛṣṇaḥ |\ntaṃ ha devamātmabuddhiprakāśaṃ\nmumukśuḥ śaraṇaṃ vrajet || 6||\noṅkāreṇāntaritaṃ ye japanti\ngovindasya pañcapadaṃ manum |\nteṣāmasau darśayedātmarūpaṃ\ntasmānmumukśurabhyasennityaśāntiḥ || 7||\netasmā eva pañcapadādabhūva\nngovindasya manavo mānavānām |\ndaśārṇādyāste’pi saṅkrandanādyai\nrabhyasyante bhūtikāmairyathāvat || 8||\npapracchustaduhovāca brahmasadanaṃ carato me dhyātaḥ\nstutaḥ parameśvaraḥ parārdhānte so’budhyata | kopadeṣṭā\nme puruṣaḥ purastādāvirbabhūva | tataḥ praṇato māyānukūlena\nhṛdā mahyamaṣṭādaśārṇasvarūpaṃ sṛṣṭaye dattvāntarhitaḥ |\npunaste sisṛkśato me prādurabhūvan |\nteṣvakśareṣu vibhajya bhaviṣyajjagadrūpaṃ prākāśayam |\ntadiha kādākālātpṛthivīto’gnirbindorindustatsampātāttadarka iti |\nklīṅkārādajasraṃ kṛṣṇādākāśaṃ khādvāyuruttarātsurabhividyāḥ\nprādurakārṣamakārṣamiti | taduttarātstrīpuṃsādibhedaṃ\nsakalamidaṃ sakalamidamiti || 3||\netasyaiva yajanena candradhvajo gatamohamātmānaṃ vedayati |\noṅkārālikaṃ manumāvartayet | saṅgarahitobhyānayat | tadviṣṇoḥ\nparamaṃ padaṃ sadā paśyanti sūrayaḥ | divīva cakśurātatam |\ntasmādenaṃ nityamāvartavennityamāvartayediti | ||4||\ntadāhureke yasya prathamapadādbhūmirdvitīyapadājjalaṃ\ntṛtīyapadāttejaścaturthapadādvāyuścaramapadādvyometi |\nvaiṣṇavaṃ pañcavyāhṛtimathaṃ mantraṃ kṛṣṇāvabhāsakaṃ\nkaivalyasya sṛtyai satatamāvartayetsatatamāvartayediti || 5||\ntadatra gāthāḥ\nyasya cādyapadādbhūmirdvitīyātsalilodbhavaḥ |\ntṛtīyātteja udbhūtaṃ caturthādgandhavāhanaḥ || 1||\npañcamādambarotpattistamevaikaṃ samabhyaset |\ncandradhvajo’gamadviṣṇoḥ paramaṃ padamavyayam || 2||\ntato viśuddhaṃ vimalaṃ viśoka\nmaśeṣalobhādinirastasaṅgam |\nyattatpadaṃ pañcapadaṃ tadeva\nsa vāsudevo na yato’nyadasti || 3||\ntamekaṃ govindaṃ saccidānandavigrahaṃ pañcapadaṃ\nvṛndāvanasurabhūruhatalāsīnaṃ satataṃ marudgaṇo’haṃ\nparamayā stutyā stoṣyāmi ||\noṃ namo viśvasvarūpāya viśvasthityantahetave |\nviśveśvarāya viśvāya govindāya namonamaḥ || 1||\nnamo vijñānarūpāya paramānandarūpiṇe |\nkṛṣṇāya gopīnāthāya govindāya namonamaḥ || 2||\nnamaḥ kamalanetrāya namaḥ kamalamāline |\nnamaḥ kamalanābhāya kamalāpataye namaḥ || 3||\nbarhāpīḍābhirāmāya rāmāyākuṇṭhamedhase |\nramāmānasahaṃsāya govindāya namonamaḥ || 4||\nkaṃsavaṃśavināśāya keśicāṇūraghātine |\nvṛṣabhadhvajavandyāya pārthasārathaye namaḥ || 5||\nveṇunādavinodāya gopālāyāhimardine |\nkālindīkūlalolāya lolakuṇḍaladhāriṇe || 6||\npallavīvadanāmbhojamāline nṛttaśāline |\nnamaḥ praṇatapālāya śrīkṛṣṇāya namonamaḥ || 7||\nnamaḥ pāpapraṇāśāya govardhanadharāya ca |\npūtanājīvitāntāya tṛṇāvartāsuhāriṇe || 8||\nniṣkalāya vimohāya śuddhāyāśuddhavairiṇe |\nadvitīyāya mahate śrīkṛṣṇāya namonanamaḥ || 9||\nprasīda paramānanda prasīda parameśvara |\nādhivyādhibhujaṅgena daṣṭaṃ māmuddhara prabho || 10||\nśrīkṛṣṇa rukmiṇīkānta gopījanamanohara |\nsaṃsārasāgare magnaṃ māmuddhara jagadguro || 11||\nkeśava kleśaharaṇa nārāyaṇa janārdana |\ngovinda paramānanda māṃ samuddhara mādhava || 12||\nathaivaṃ stutibhirārādhayāmi | tathā yūyaṃ pañcapadaṃ japantaḥ\nśrīkṛṣṇaṃ dhyāyantaḥ saṃsṛtiṃ tariṣyatheti hovāca\nhairaṇyagarbhaḥ | amuṃ pañcapadaṃ manumārtayeyedyaḥ sa\nyātyanāyāsataḥ kevalaṃ tatpadaṃ tat | anejadekaṃ manaso javīyo\nnainaddevā āpnuvanpūrvamarṣaditi | tasmātkṛṣṇa eva paramaṃ\ndevastaṃ dhyāyet | taṃ rasayet | taṃ yajet | taṃ bhajet |\noṃ tatsadityupaniṣat ||\noṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ || bhadraṃ paśyemākśabhiryajatrāḥ ||\nsthirairaṅgaistuṣṭuvā{\\m}sastanūbhiḥ || vyaśema devahitaṃ yadāyuḥ ||\nsvasti na indro vṛddhaśravāḥ || svasti naḥ pūṣā viśvavedāḥ ||\nsvasti nastārkśyo ariṣṭanemiḥ || svasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\niti gopālapūrvatāpinyupaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "pāñcapada",
+          "meaning": "five-word mantra"
+        },
+        {
+          "term": "upāsanā",
+          "meaning": "contemplative worship"
+        },
+        {
+          "term": "piṭha",
+          "meaning": "ritual seat"
+        },
+        {
+          "term": "bindu",
+          "meaning": "sacred point or nasal resonance"
+        },
+        {
+          "term": "svāhā",
+          "meaning": "offering formula"
+        },
+        {
+          "term": "saṃsṛti",
+          "meaning": "transmigration"
+        },
+        {
+          "term": "Govinda",
+          "meaning": "Kṛṣṇa as protector of cows and beings"
+        },
+        {
+          "term": "Gopāla",
+          "meaning": "cowherd; Kṛṣṇa as protector of cows"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witnessing Self"
+        },
+        {
+          "term": "māyā",
+          "meaning": "power of manifestation"
+        },
+        {
+          "term": "Mathurā",
+          "meaning": "Kṛṣṇa’s sacred city"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "Oṃ"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state of consciousness"
+        },
+        {
+          "term": "bhakti",
+          "meaning": "devotion"
+        }
+      ],
+      "english_translation": "Opening meditation and peace invocation precede the sages’ questions: Who is the supreme deity, from whom does death recoil, through whose knowledge is all known, and by what does the universe move? The brāhmaṇa answers: Kṛṣṇa is the highest deity; death fears Govinda; knowledge of the beloved of the cowherd women reveals all; Svāhā sustains the universe. The supreme Brahman removes sin, is known through earth, cows and Vedic learning, and impels the knowledge of the cowherd women. Whoever meditates on, delights in and worships it becomes immortal. Kṛṣṇa is pictured as a youthful cowherd beneath the wish-fulfilling tree, with cows and cowherd women: lotus-eyed, cloud-dark, lightning-clad, two-armed, bearing the knowledge gesture and forest garland, seated by the jewel-lotus as the Yamunā breeze moves around him. Contemplation frees one from transmigration.\n\nThe five-word mantra is explained: klīṃ addressed to Kṛṣṇa, Govinda, Gopī-jana, Vallabha, and Svāhā. Recited as a fivefold formula with its ritual correspondences, it makes the practitioner Brahman. Devotion is worship; relinquishing worldly aims here and hereafter and ceasing mental construction is called freedom from action. Verses declare that the one Kṛṣṇa appears in many forms as Govinda, bearer of the worlds and beloved of the cowherd women; like one wind taking five forms, he shines through the five-word mantra.\n\nThe sages request Govinda’s worship. The ritual teaching prescribes a golden eight-petaled lotus-seat, weapons and mantra-seed within, the Kṛṣṇa formula at its center, a trident-encircled earth diagram, and worship of Vāsudeva and his limbs, powers such as Rukmiṇī, and associated figures including Nanda, Vasudeva and Pārtha, with offerings at twilight. The verses promise enduring attainment and happiness to the wise who worship the one sovereign Kṛṣṇa, giver of beings’ desires. Those who worship without craving are shown the Self’s station. Kṛṣṇa brought forth Brahmā and disclosed knowledge; seekers should take refuge in him, the light of inward understanding. Reciting Govinda’s five-word mantra enclosed by Oṃ reveals the Self. Other mantras, including ten-syllable forms, derive from it.\n\nA creation account says that the Lord appeared to the meditating Brahmā and gave him an eighteen-syllable formula. Its letters disclosed the emerging cosmos: earth, fire, bindu, moon and sun, then space, air, fragrances and the distinctions of female and male. Through this worship Chandradhvaja knew his self, free of delusion. Repeating the Oṃ-enclosed mantra without attachment, seers behold Viṣṇu’s highest station, spread in heaven like an eye. Another passage maps earth, water, fire, air and space to the five words and calls their mantra Viṣṇu’s fivefold utterance and the path to liberation. Chandradhvaja attained the imperishable supreme station. Pure, stainless, sorrowless and free from greed, it is the five-word Vāsudeva, beyond whom nothing exists.\n\nThe speaker hymns Govinda, existence-consciousness-bliss, seated beneath Vṛndāvana’s fragrant wish-fulfilling tree. The verses salute him as ground of the universe, knowledge and bliss, lotus-eyed consort of Lakṣmī, peacock-feather-crowned, destroyer of Kaṃsa, Keśin and Cāṇūra, Pārtha’s charioteer, flute-player, cow-protector, serpent-subduer, dancer, protector of the surrendered, lifter of Govardhana and destroyer of Pūtanā and Tṛṇāvarta. They petition rescue from affliction, worldly existence and distress. The teacher instructs the listeners to recite the mantra and meditate on Kṛṣṇa to cross transmigration. Whoever repeats it reaches the supreme state effortlessly. Kṛṣṇa alone is the highest deity: meditate on, savor, worship and love him. The Pūrva closes with its Upaniṣadic declaration, peace invocation and colophon.",
+      "review_flags": [
+        "Translated from the supplied combined eBhāratī Sanskrit-only witness. Its transcription contains OCR-like orthographic forms and markup artifacts; no scan or critical-edition collation or license review is complete. Technical mantra readings and syntactically difficult passages need later review."
+      ]
+    },
+    {
+      "id": "uttara-dialogue",
+      "kind": "prose_and_verse",
+      "locator": "Uttara: Vraja women, Yamunā crossing and the witnessing Self",
+      "original_sanskrit": "ॐ एकदा हि व्रजस्त्रियः सकामाः शर्वरीमुषित्वा\nसर्वेश्वरं गोपालं कृष्णमूचिरे । उवाच ताः\nकृष्ण अमुकस्मै ब्राह्मणाय भैक्श्यं दातव्यमिति\nदुर्वासस इति । कथं यास्यामो जलं तीर्त्वा यमुनायाः ।\nयतः श्रेयो भवति कृष्णेति ब्रह्मचारीत्युक्त्वा मार्गं\nवो दास्यति । यं मां स्मृत्वाऽगाधा गाधा भवति ।\nयं मां स्मृत्वाऽपूतः पूतो भवति । यं मां स्मृत्वाऽव्रती\nव्रती भवति । यं मां स्मृत्वा सकामो निष्कामो भवति ।\nयं मां स्मृत्वाऽश्रोत्रियः श्रोत्रियो भवति । यं मां\nस्मृत्वाऽगाधतः स्पर्शरहितापि सर्वा सरिद्गाधा भवति ।\nश्रुत्वा तद्वाक्यं हि वै रौद्रं स्मृत्वा तद्वाक्येन तीर्त्वा\nतत्सौर्यां हि वै गत्वाश्रमं पुण्यतमं हि वै नत्वा मुनिं\nश्रेष्ठतमं हि वै रौद्रं चेति । दत्त्वास्मै ब्राह्मणाय\nक्शीरमयं घृतमयमिष्टतमं हि वै मृष्टतमं\nहि तुष्टः स्नात्वा भुक्त्वा हित्वशिषं प्रयुज्यान्नं ज्ञात्वादात् ।\nकथं यास्यामो तीर्त्वा सौर्याम् । स होवाच मुनिर्दुर्वासनं\nमां स्मृत्वा वो दास्यतीति मार्गम् । तासां मध्ये हि श्रेष्ठा\nगान्धर्वी ह्युवाच तं तं हि वै तामिः । एवं कथं कृष्णो\nब्रह्मचारी । कथं दुर्वासनो मुनिः । तां हि मुख्यां विधाय\nपूर्वमनुकृत्वा तूष्णीमासुः । शब्दवानाकाशः शब्दाकाशाभ्यां\nभिन्नः । तस्मिन्नाकाशस्तिष्ठति । आकाशे तिष्ठति\nस ह्याकाशस्तं न वेद । स ह्यात्मा ।\nअहं कथं भोक्ता भवामि । रूपवदिदं तेजो रूपाग्निभ्यां\nभिन्नम् । तस्मिन्नग्निस्तिष्ठति । अग्नौ तिष्ठति अग्निस्तं\nन वेद । स ह्यात्मा । अहं कथं भोक्ता भवामि । रसवत्य\nआपो रसाद्भ्यां भिन्नाः । तास्वापस्तिष्ठन्ति । अप्सु\nभूमिर्गन्धभूमिभ्यां भिन्ना । तस्यां भूमिस्तिष्ठति ।\nभूमौ तिष्ठति । भूमिस्तं न वेद । स ह्यात्मा । अहं कथं\nभोक्ता भवामि । इदं हि मनसैवेदं मनुते । तानिदं हि गृह्णाति ।\nयत्र सर्वमात्मैवाभूत्तत्र कुत्र वा मनुते । कथं वा गच्च्हतीति ।\nस ह्यात्मा । अहं कथं भोक्ता भवामि । अयं हि कृष्णो यो हि\nप्रेष्ठः शरीरद्वयकारणं भवति । द्वा सुपर्णा भवतो\nब्रह्मणोऽहं सम्भूतस्तथेतरो भोक्ता भवति । अन्यो हि साक्शी\nभवतीति । वृक्शधर्मे तौ तिष्ठतः । अतू भोक्तभोक्तारौ । पूर्वो\nहि भोक्ता भवति । तथेतरोऽभोक्ता कृष्णो भवतीति । यत्र विद्याविद्ये\nन विदाम । विद्याविद्याभ्यां भिन्नो विद्यामयो हि यः कथं विषयी\nभवतीति । यो ह वै कामेन कामान्कामयते स कामी भवति । यो ह वै\nत्वकामेन कामान्कामयते सोऽकामी भवति । जन्मजराभ्यां\nभिन्नः स्थाणुरयमच्च्हेद्योऽयं योऽसौ सूर्ये तिष्ठति योऽसौ\nगोषु तिष्ठति । योऽसौ गोपान्पालयति । योऽसौ सर्वेषु देवेषु\nतिष्ठति । योऽसौ सर्वैर्देवैर्गीयते । योऽसौ सर्वेषु भूतेष्वाविश्य\nभूतानि विदधाति स वो हि स्वामी भवति । सा होवाच गान्धर्वी ।\nकथं वास्मासु जातो गोपालः कथं वा ज्ञातोऽसौ त्वया मुने कृष्णः ।\nको वास्य मन्त्रः किं स्थानम् । कथं वा देवक्या जातः । को वास्य\nजायाग्रामो भवति । कीदृशी पूजास्य गोपालस्य भवति । साक्शात्प्रकृति\nपरोऽयमात्मा गोपालः कथं त्ववतीर्णो भूम्यां हि वै\nसा गान्धर्वी मुनिमुवाच । स होवाच तां हि वै पूर्वं नारायणो\nयस्मिंल्लोका ओताश्च प्रोताश्च तस्य हृत्पद्माजातोऽब्जयोनिस्तपस्तपस्तप्त्वा\nतस्मै ह वरं ददौ । स कामप्रश्नमेव वव्रे । तं हास्मै ददौ ।",
+      "roman_transliteration": "oṃ ekadā hi vrajastriyaḥ sakāmāḥ śarvarīmuṣitvā\nsarveśvaraṃ gopālaṃ kṛṣṇamūcire | uvāca tāḥ\nkṛṣṇa amukasmai brāhmaṇāya bhaikśyaṃ dātavyamiti\ndurvāsasa iti | kathaṃ yāsyāmo jalaṃ tīrtvā yamunāyāḥ |\nyataḥ śreyo bhavati kṛṣṇeti brahmacārītyuktvā mārgaṃ\nvo dāsyati | yaṃ māṃ smṛtvā’gādhā gādhā bhavati |\nyaṃ māṃ smṛtvā’pūtaḥ pūto bhavati | yaṃ māṃ smṛtvā’vratī\nvratī bhavati | yaṃ māṃ smṛtvā sakāmo niṣkāmo bhavati |\nyaṃ māṃ smṛtvā’śrotriyaḥ śrotriyo bhavati | yaṃ māṃ\nsmṛtvā’gādhataḥ sparśarahitāpi sarvā saridgādhā bhavati |\nśrutvā tadvākyaṃ hi vai raudraṃ smṛtvā tadvākyena tīrtvā\ntatsauryāṃ hi vai gatvāśramaṃ puṇyatamaṃ hi vai natvā muniṃ\nśreṣṭhatamaṃ hi vai raudraṃ ceti | dattvāsmai brāhmaṇāya\nkśīramayaṃ ghṛtamayamiṣṭatamaṃ hi vai mṛṣṭatamaṃ\nhi tuṣṭaḥ snātvā bhuktvā hitvaśiṣaṃ prayujyānnaṃ jñātvādāt |\nkathaṃ yāsyāmo tīrtvā sauryām | sa hovāca munirdurvāsanaṃ\nmāṃ smṛtvā vo dāsyatīti mārgam | tāsāṃ madhye hi śreṣṭhā\ngāndharvī hyuvāca taṃ taṃ hi vai tāmiḥ | evaṃ kathaṃ kṛṣṇo\nbrahmacārī | kathaṃ durvāsano muniḥ | tāṃ hi mukhyāṃ vidhāya\npūrvamanukṛtvā tūṣṇīmāsuḥ | śabdavānākāśaḥ śabdākāśābhyāṃ\nbhinnaḥ | tasminnākāśastiṣṭhati | ākāśe tiṣṭhati\nsa hyākāśastaṃ na veda | sa hyātmā |\nahaṃ kathaṃ bhoktā bhavāmi | rūpavadidaṃ tejo rūpāgnibhyāṃ\nbhinnam | tasminnagnistiṣṭhati | agnau tiṣṭhati agnistaṃ\nna veda | sa hyātmā | ahaṃ kathaṃ bhoktā bhavāmi | rasavatya\nāpo rasādbhyāṃ bhinnāḥ | tāsvāpastiṣṭhanti | apsu\nbhūmirgandhabhūmibhyāṃ bhinnā | tasyāṃ bhūmistiṣṭhati |\nbhūmau tiṣṭhati | bhūmistaṃ na veda | sa hyātmā | ahaṃ kathaṃ\nbhoktā bhavāmi | idaṃ hi manasaivedaṃ manute | tānidaṃ hi gṛhṇāti |\nyatra sarvamātmaivābhūttatra kutra vā manute | kathaṃ vā gacchatīti |\nsa hyātmā | ahaṃ kathaṃ bhoktā bhavāmi | ayaṃ hi kṛṣṇo yo hi\npreṣṭhaḥ śarīradvayakāraṇaṃ bhavati | dvā suparṇā bhavato\nbrahmaṇo’haṃ sambhūtastathetaro bhoktā bhavati | anyo hi sākśī\nbhavatīti | vṛkśadharme tau tiṣṭhataḥ | atū bhoktabhoktārau | pūrvo\nhi bhoktā bhavati | tathetaro’bhoktā kṛṣṇo bhavatīti | yatra vidyāvidye\nna vidāma | vidyāvidyābhyāṃ bhinno vidyāmayo hi yaḥ kathaṃ viṣayī\nbhavatīti | yo ha vai kāmena kāmānkāmayate sa kāmī bhavati | yo ha vai\ntvakāmena kāmānkāmayate so’kāmī bhavati | janmajarābhyāṃ\nbhinnaḥ sthāṇurayamacchedyo’yaṃ yo’sau sūrye tiṣṭhati yo’sau\ngoṣu tiṣṭhati | yo’sau gopānpālayati | yo’sau sarveṣu deveṣu\ntiṣṭhati | yo’sau sarvairdevairgīyate | yo’sau sarveṣu bhūteṣvāviśya\nbhūtāni vidadhāti sa vo hi svāmī bhavati | sā hovāca gāndharvī |\nkathaṃ vāsmāsu jāto gopālaḥ kathaṃ vā jñāto’sau tvayā mune kṛṣṇaḥ |\nko vāsya mantraḥ kiṃ sthānam | kathaṃ vā devakyā jātaḥ | ko vāsya\njāyāgrāmo bhavati | kīdṛśī pūjāsya gopālasya bhavati | sākśātprakṛti\nparo’yamātmā gopālaḥ kathaṃ tvavatīrṇo bhūmyāṃ hi vai\nsā gāndharvī munimuvāca | sa hovāca tāṃ hi vai pūrvaṃ nārāyaṇo\nyasmiṃllokā otāśca protāśca tasya hṛtpadmājāto’bjayonistapastapastaptvā\ntasmai ha varaṃ dadau | sa kāmapraśnameva vavre | taṃ hāsmai dadau |",
+      "synonyms": [
+        {
+          "term": "pāñcapada",
+          "meaning": "five-word mantra"
+        },
+        {
+          "term": "upāsanā",
+          "meaning": "contemplative worship"
+        },
+        {
+          "term": "piṭha",
+          "meaning": "ritual seat"
+        },
+        {
+          "term": "bindu",
+          "meaning": "sacred point or nasal resonance"
+        },
+        {
+          "term": "svāhā",
+          "meaning": "offering formula"
+        },
+        {
+          "term": "saṃsṛti",
+          "meaning": "transmigration"
+        },
+        {
+          "term": "Govinda",
+          "meaning": "Kṛṣṇa as protector of cows and beings"
+        },
+        {
+          "term": "Gopāla",
+          "meaning": "cowherd; Kṛṣṇa as protector of cows"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witnessing Self"
+        },
+        {
+          "term": "māyā",
+          "meaning": "power of manifestation"
+        },
+        {
+          "term": "Mathurā",
+          "meaning": "Kṛṣṇa’s sacred city"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "Oṃ"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state of consciousness"
+        },
+        {
+          "term": "bhakti",
+          "meaning": "devotion"
+        }
+      ],
+      "english_translation": "The women of Vraja ask Kṛṣṇa how they can cross the Yamunā to bring food to Durvāsas. He says to declare him a celibate; remembering him makes the impassable passable, impure pure, vowless observant, desire-filled desireless, and unlearned learned. They repeat his words, cross, reach the holy hermitage, bow to the sage, and offer milk, ghee and delicious food. When they ask how to return, he says remembrance of him will make a path. Gāndharvī asks how Kṛṣṇa can be celibate and Durvāsas a sage.\n\nThe discourse turns to the Self. Space, fire, water and earth abide in the Self but do not know it; the Self is not the imagined enjoyer. Mind alone thinks and grasps; when everything has become the Self, where could it go or think? Two birds share a tree, one enjoying and the other witnessing without enjoyment: Kṛṣṇa is the witness. Beyond knowledge and ignorance, birth and age, he stands in the sun and among cows, protects cowherds, dwells in and is praised by all gods, and enters beings to order them. He is their lord.\n\nGāndharvī asks about Gopāla’s birth, mantra, abode, Devakī, consort and worship, and how the supreme Self descended to earth. Nārāyaṇa, in whom worlds are woven, grants Brahmā a boon; Brahmā asks about the supreme incarnation by remembering whom beings become free. Nārāyaṇa describes seven cities within Gopāla’s earthly circle, with Gopāla’s city at the center, directly Brahman, for seekers and renouncers alike. Mathurā is guarded by the discus and surrounded by twelve sacred forests: Bṛhad, Madhu, Tāla, Kāmyaka, Bahulā, Kumuda, Khadira, Bhadrā, Bhāṇḍīra, Śrī, Loha and Vṛndāvana.",
+      "review_flags": [
+        "Translated from the supplied combined eBhāratī Sanskrit-only witness. Its transcription contains OCR-like orthographic forms and markup artifacts; no scan or critical-edition collation or license review is complete. Technical mantra readings and syntactically difficult passages need later review."
+      ]
+    },
+    {
+      "id": "uttara-mathura",
+      "kind": "prose_and_verse",
+      "locator": "Uttara: Mathurā, sacred forms and identity with Gopāla",
+      "original_sanskrit": "स होवाचाब्जयोनिः यो वावताराणां मध्ये श्रेष्ठोऽवतारः\nको भवति । येन लोकास्तुष्टा भवन्ति । यं स्मृत्वा मुक्ता\nअस्मात्संसाराद्भवन्ति । कथं वास्यावतारस्य ब्रह्मता भवति ।\nस होवाच तं हि वै नारायणो देवः । सकाम्या मेरोः शृङ्गे\nयथा सप्तपुर्यो भवन्ति तथा निष्काम्याः सकाम्या\nभूगोपालचक्रे सप्तपुर्यो भवन्ति । तासां मध्ये साक्शाद्ब्रह्म\nगोपालपुरी भवति । सकाम्या निष्काम्या देवानां सर्वेषां\nभूतानां भवति । अथास्य भजनं भवति । यथा हि वै सरसि\nपद्मं तिष्ठति तथा भूम्यां तिष्ठति । चक्रेण रक्शिता\nमथुरा । तस्माद्गोपालपुरी भवति बृहद्बृहद्वनं मधोर्मधुवनं\nतालस्तालवनं काम्यं काम्यवनं बहुला बहुलवनं कुमुदः\nकुमुदवनं खदिरः खदिरवनं भद्रो भद्रवनं भाण्डीर इति\nभाण्डीरवनं श्रीवनं लोहवनं वृन्दावनमेतैरावृता पुरी\nभवति । तत्र तेष्वेव गगनेश्वेवं देवा मनुष्या गन्धर्वा नागाः\nकिन्नरा गायन्ति नृत्यन्तीति । तत्र द्वादशादित्या एकादश रुद्रा\nअष्टौ वसवः सप्त मुनयो ब्रह्मा नारदश्च पञ्च विनायका\nवीरेश्वरो रुद्रेश्वरोऽम्बिकेश्वरो गणेश्वरो नीलकण्ठेश्वरो विश्वेश्वरो\nगोपालेश्वरो भद्रेश्वर इत्यष्टावन्यानि लिङ्गानि चतुर्विंशतिर्भवन्ति ।\nद्वे वने स्तः कृष्णवनं भद्रवनम् । तयोरन्तर्द्वादश वनानि\nपुण्यानि पुण्यतमानि । तेश्वेव देवास्तिष्ठन्ति । सिद्धाः सिद्धिं प्राप्ताः ।\nतत्र हि रामस्य राममूर्तिः प्रद्युम्नस्य प्रद्युम्नमूर्तिरनिरुद्धस्य\nअनिरुद्धमूर्तिः कृष्णस्य कृष्णमूर्तिः । वनेश्वेवं मथुरास्वेवं\nद्वादश मूर्तयो भवन्ति । एकां हि रुद्रा यजन्ति । द्वितीयां हि ब्रह्मा यजति ।\nतृतीयां ब्रह्मजा यजन्ति । चतुर्थीं मरुतो यजन्ति । पञ्चमीं विनायका\nयजन्ति । षष्ठीं च वसवो यजन्ति । सप्तमीमृषयो यजन्ति ।\nनवमीमप्सरसो यजन्ति । दशमी वै ह्यन्तर्धाने तिष्ठति । एकादशीति\nस्वपदानुगा । द्वादशीति भूम्यां तिष्ठति । तां हि ये यजन्ति ते\nमृत्युं तरन्ति । मुक्तिं लभन्ते । गर्भजन्मजरामरणतापत्रयात्मकदुःखं\nतरन्ति । तदप्येते श्लोका भवन्ति ।\nसम्प्राप्य मथुरा रम्यां सदा ब्रह्मादिवन्दिताम् ।\nशङ्खचक्रगदाशार्ङ्गरक्शितां मुसलादिभिः ॥ १॥\nयत्रासौ संस्थितः कृष्णः स्त्रीभिः शक्त्या समाहितः ।\nरमानिरुद्धप्रद्युम्नै रुक्मिण्या सहितो विभुः ॥ २॥\nचतुःशब्दो भवेदेको ह्योङ्कारश्च उदाहृतः । तस्मादेव\nपरो रजसेति सोऽहमित्यवधार्यात्मानं गोपालोऽहमिति भावयेत् ।\nस मोक्शमश्नुते । स ब्रह्मत्वमधिगच्च्हति । स ब्रह्मविद्भवति ।\nस गोपाञ्जीवानात्मत्वेन सृष्टिपर्यन्तमालाति । स गोपालो\nह्यों भवति । तत्सत्सोऽहम् । परं ब्रह्म कृष्णात्मको\nनित्यानन्दैक्यस्वरूपः सोऽहम् । तत्सद्गोपालोऽहमेव । परं\nसत्यमबाधितं सोऽहमित्यत्मानमादाय मनसैक्यं कुर्यात् ।\nआत्मानं गोपालोऽहमिति भावयेत् । स एवाव्यक्तोऽनन्तो नित्यो गोपालः ।\nमथुरायां स्थितिर्ब्रह्मन्सर्वदा मे भविष्यति ।\nशङ्खचक्रगदापद्मवनमालाधरस्य वै ॥ १॥\nविश्वरूपं परञ्ज्योतिः स्वरूपं रूपवर्जितम् ।\nमथुरामण्डले यस्तु जम्बूद्वीपे स्थितोऽपि वा ॥ २॥\nयोऽर्चयेत्प्रतिमां मां च स मे प्रियतरो भुवि ।\nतस्यामधिष्ठितः कृष्णरूपी पूज्यस्त्वया सदा ॥ ३॥\nचतुर्धा चास्यावतारभेदत्वेन यजन्ति माम् ।\nयुगानुवर्तिनो लोका यजन्तीह सुमेधसः ॥ ४॥\nगोपालं सानुजं कृष्णं रुक्मिण्या सह तत्परम् ।\nगोपालोऽहमजो नित्यः प्रद्युम्नोऽहं सनातनः ॥ ५॥\nरामोऽहमनिरुद्धोऽहमात्मानं चार्चयेद्बुधः ।\nमयोक्तेन स धर्मेण निष्कामेन विभागशः ॥ ६॥\nतैरहं पूजनीयो हि भद्रकृष्णनिवासिभिः ।\nतद्धर्मगतिहीना ये तस्यां मयि परायणाः ॥ ७॥\nकलिना ग्रसिता ये वै तेषां तस्यामवस्थितिः ।\nयथा त्वं सह पुत्रैस्तु यथा रुद्रो गणैः सह ॥ ८॥\nयथा श्रियाभियुक्तोऽहं तथा भक्तो मम प्रियः ।\nस होवाचाब्जयोनिश्चतुर्भिर्देवैः कथमेको देवः स्यात् ।\nएकमक्शरं यद्विश्रुतमनेकाक्शरं कथं सम्भूतम् ।\nस होवाच हि तं पूर्वमेकमेवाद्वितीयं ब्रह्मासीत् ।\nतस्मादव्यक्तमेकाक्शरम् । तस्मदक्शरान्महत् ।\nमहतोऽहङ्कारः । तस्मादहङ्कारात्पञ्च तन्मात्राणि ।\nतेभ्यो भूतानि । तैरावृतमक्शरम् ।\nअक्शरोऽहमोङ्कारोऽयमजरोऽमरोऽभयोऽमृतो ब्रह्माभयं हि वै ।\nस मुक्तोऽहमस्मि । अक्शरोऽहमस्मि ।\nसत्तामात्रं चित्स्वरूपं प्रकाशं व्यापकं तथा ॥ ९॥",
+      "roman_transliteration": "sa hovācābjayoniḥ yo vāvatārāṇāṃ madhye śreṣṭho’vatāraḥ\nko bhavati | yena lokāstuṣṭā bhavanti | yaṃ smṛtvā muktā\nasmātsaṃsārādbhavanti | kathaṃ vāsyāvatārasya brahmatā bhavati |\nsa hovāca taṃ hi vai nārāyaṇo devaḥ | sakāmyā meroḥ śṛṅge\nyathā saptapuryo bhavanti tathā niṣkāmyāḥ sakāmyā\nbhūgopālacakre saptapuryo bhavanti | tāsāṃ madhye sākśādbrahma\ngopālapurī bhavati | sakāmyā niṣkāmyā devānāṃ sarveṣāṃ\nbhūtānāṃ bhavati | athāsya bhajanaṃ bhavati | yathā hi vai sarasi\npadmaṃ tiṣṭhati tathā bhūmyāṃ tiṣṭhati | cakreṇa rakśitā\nmathurā | tasmādgopālapurī bhavati bṛhadbṛhadvanaṃ madhormadhuvanaṃ\ntālastālavanaṃ kāmyaṃ kāmyavanaṃ bahulā bahulavanaṃ kumudaḥ\nkumudavanaṃ khadiraḥ khadiravanaṃ bhadro bhadravanaṃ bhāṇḍīra iti\nbhāṇḍīravanaṃ śrīvanaṃ lohavanaṃ vṛndāvanametairāvṛtā purī\nbhavati | tatra teṣveva gaganeśvevaṃ devā manuṣyā gandharvā nāgāḥ\nkinnarā gāyanti nṛtyantīti | tatra dvādaśādityā ekādaśa rudrā\naṣṭau vasavaḥ sapta munayo brahmā nāradaśca pañca vināyakā\nvīreśvaro rudreśvaro’mbikeśvaro gaṇeśvaro nīlakaṇṭheśvaro viśveśvaro\ngopāleśvaro bhadreśvara ityaṣṭāvanyāni liṅgāni caturviṃśatirbhavanti |\ndve vane staḥ kṛṣṇavanaṃ bhadravanam | tayorantardvādaśa vanāni\npuṇyāni puṇyatamāni | teśveva devāstiṣṭhanti | siddhāḥ siddhiṃ prāptāḥ |\ntatra hi rāmasya rāmamūrtiḥ pradyumnasya pradyumnamūrtiraniruddhasya\naniruddhamūrtiḥ kṛṣṇasya kṛṣṇamūrtiḥ | vaneśvevaṃ mathurāsvevaṃ\ndvādaśa mūrtayo bhavanti | ekāṃ hi rudrā yajanti | dvitīyāṃ hi brahmā yajati |\ntṛtīyāṃ brahmajā yajanti | caturthīṃ maruto yajanti | pañcamīṃ vināyakā\nyajanti | ṣaṣṭhīṃ ca vasavo yajanti | saptamīmṛṣayo yajanti |\nnavamīmapsaraso yajanti | daśamī vai hyantardhāne tiṣṭhati | ekādaśīti\nsvapadānugā | dvādaśīti bhūmyāṃ tiṣṭhati | tāṃ hi ye yajanti te\nmṛtyuṃ taranti | muktiṃ labhante | garbhajanmajarāmaraṇatāpatrayātmakaduḥkhaṃ\ntaranti | tadapyete ślokā bhavanti |\nsamprāpya mathurā ramyāṃ sadā brahmādivanditām |\nśaṅkhacakragadāśārṅgarakśitāṃ musalādibhiḥ || 1||\nyatrāsau saṃsthitaḥ kṛṣṇaḥ strībhiḥ śaktyā samāhitaḥ |\nramāniruddhapradyumnai rukmiṇyā sahito vibhuḥ || 2||\ncatuḥśabdo bhavedeko hyoṅkāraśca udāhṛtaḥ | tasmādeva\nparo rajaseti so’hamityavadhāryātmānaṃ gopālo’hamiti bhāvayet |\nsa mokśamaśnute | sa brahmatvamadhigacchati | sa brahmavidbhavati |\nsa gopāñjīvānātmatvena sṛṣṭiparyantamālāti | sa gopālo\nhyoṃ bhavati | tatsatso’ham | paraṃ brahma kṛṣṇātmako\nnityānandaikyasvarūpaḥ so’ham | tatsadgopālo’hameva | paraṃ\nsatyamabādhitaṃ so’hamityatmānamādāya manasaikyaṃ kuryāt |\nātmānaṃ gopālo’hamiti bhāvayet | sa evāvyakto’nanto nityo gopālaḥ |\nmathurāyāṃ sthitirbrahmansarvadā me bhaviṣyati |\nśaṅkhacakragadāpadmavanamālādharasya vai || 1||\nviśvarūpaṃ parañjyotiḥ svarūpaṃ rūpavarjitam |\nmathurāmaṇḍale yastu jambūdvīpe sthito’pi vā || 2||\nyo’rcayetpratimāṃ māṃ ca sa me priyataro bhuvi |\ntasyāmadhiṣṭhitaḥ kṛṣṇarūpī pūjyastvayā sadā || 3||\ncaturdhā cāsyāvatārabhedatvena yajanti mām |\nyugānuvartino lokā yajantīha sumedhasaḥ || 4||\ngopālaṃ sānujaṃ kṛṣṇaṃ rukmiṇyā saha tatparam |\ngopālo’hamajo nityaḥ pradyumno’haṃ sanātanaḥ || 5||\nrāmo’hamaniruddho’hamātmānaṃ cārcayedbudhaḥ |\nmayoktena sa dharmeṇa niṣkāmena vibhāgaśaḥ || 6||\ntairahaṃ pūjanīyo hi bhadrakṛṣṇanivāsibhiḥ |\ntaddharmagatihīnā ye tasyāṃ mayi parāyaṇāḥ || 7||\nkalinā grasitā ye vai teṣāṃ tasyāmavasthitiḥ |\nyathā tvaṃ saha putraistu yathā rudro gaṇaiḥ saha || 8||\nyathā śriyābhiyukto’haṃ tathā bhakto mama priyaḥ |\nsa hovācābjayoniścaturbhirdevaiḥ kathameko devaḥ syāt |\nekamakśaraṃ yadviśrutamanekākśaraṃ kathaṃ sambhūtam |\nsa hovāca hi taṃ pūrvamekamevādvitīyaṃ brahmāsīt |\ntasmādavyaktamekākśaram | tasmadakśarānmahat |\nmahato’haṅkāraḥ | tasmādahaṅkārātpañca tanmātrāṇi |\ntebhyo bhūtāni | tairāvṛtamakśaram |\nakśaro’hamoṅkāro’yamajaro’maro’bhayo’mṛto brahmābhayaṃ hi vai |\nsa mukto’hamasmi | akśaro’hamasmi |\nsattāmātraṃ citsvarūpaṃ prakāśaṃ vyāpakaṃ tathā || 9||",
+      "synonyms": [
+        {
+          "term": "pāñcapada",
+          "meaning": "five-word mantra"
+        },
+        {
+          "term": "upāsanā",
+          "meaning": "contemplative worship"
+        },
+        {
+          "term": "piṭha",
+          "meaning": "ritual seat"
+        },
+        {
+          "term": "bindu",
+          "meaning": "sacred point or nasal resonance"
+        },
+        {
+          "term": "svāhā",
+          "meaning": "offering formula"
+        },
+        {
+          "term": "saṃsṛti",
+          "meaning": "transmigration"
+        },
+        {
+          "term": "Govinda",
+          "meaning": "Kṛṣṇa as protector of cows and beings"
+        },
+        {
+          "term": "Gopāla",
+          "meaning": "cowherd; Kṛṣṇa as protector of cows"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witnessing Self"
+        },
+        {
+          "term": "māyā",
+          "meaning": "power of manifestation"
+        },
+        {
+          "term": "Mathurā",
+          "meaning": "Kṛṣṇa’s sacred city"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "Oṃ"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state of consciousness"
+        },
+        {
+          "term": "bhakti",
+          "meaning": "devotion"
+        }
+      ],
+      "english_translation": "In the sacred region gods, humans, Gandharvas, Nāgas and Kinnaras sing and dance. The text lists Ādityas, Rudras, Vasus, sages, Brahmā, Nārada, Vināyakas and eight liṅgas. The two encompassing woods are Kṛṣṇavana and Bhadravana, containing twelve holy groves and forms of Rāma, Pradyumna, Aniruddha and Kṛṣṇa. Rudras, Brahmā, Brahmā’s sons, Maruts, Vināyakas, Vasus, sages and celestial women worship respective forms. Worshippers cross death, attain liberation and pass beyond birth, old age, death and the threefold suffering.\n\nVerses praise Mathurā, guarded by conch, discus, mace and bow, where Kṛṣṇa stands with his powers, Lakṣmī, Aniruddha, Pradyumna and Rukmiṇī. The meditator discerns “I am That” and contemplates “I am Gopāla,” attaining liberation and Brahmanhood. “I am Gopāla”: the supreme Brahman whose nature is Kṛṣṇa, eternal bliss and unity, is the Self. The Lord promises the devotee abiding in Mathurā.\n\nThe text describes worship of the cosmic Lord, supreme light beyond form. His image is to be worshiped in Mathurā or anywhere in Jambūdvīpa. Four forms—Gopāla, Pradyumna, Rāma and Aniruddha—are worshiped through the ages with their companions. Wise worship is desireless; devotion remains dear even amid the decline of Kali. Asked how one imperishable syllable becomes many, the answer recounts Brahman’s unfolding: the unmanifest syllable, the great principle, ego, five subtle elements and gross elements. The imperishable is the undecaying, deathless, fearless Oṃ, Brahman, pure being, consciousness, light and all-pervading presence.",
+      "review_flags": [
+        "Translated from the supplied combined eBhāratī Sanskrit-only witness. Its transcription contains OCR-like orthographic forms and markup artifacts; no scan or critical-edition collation or license review is complete. Technical mantra readings and syntactically difficult passages need later review."
+      ]
+    },
+    {
+      "id": "uttara-visualization",
+      "kind": "prose_and_verse",
+      "locator": "Uttara: fourfold manifestation and visualization",
+      "original_sanskrit": "एकमेवाद्वयं ब्रह्म मायया च चतुष्टयम् ।\nरोहिणीतनयो विश्व अकाराक्शरसम्भवः ॥ १०॥\nतैजसात्मकः प्रद्युम्न उकाराक्शरसम्भवः ।\nप्राज्ञात्मकोऽनिरुद्धोऽसौ मकाराक्शरसम्भवः ॥ ११॥\nअर्धमात्रात्मकः कृष्णो यस्मिन्विश्वं प्रतिष्ठितम् ।\nकृष्णात्मिका जगत्कर्त्री मूलप्रकृती रुक्मिणी ॥ १२॥\nव्रजस्त्रीजनसम्भूतः श्रुतिभ्यो ज्ञानसङ्गतः ।\nप्रणवत्वेन प्रकृतित्वं वदन्ति ब्रह्मवादिनः ॥ १३॥\nतस्मादोङ्कारसम्भूतो गोपालो विश्वसंस्थितः ।\nक्लीमोङ्कारस्यैकतत्वं वदन्ति ब्रह्मवादिनः ॥ १४॥\nमथुरायां विशेषेण मां ध्यायन्मोक्शमश्नुते ।\nअष्टपत्रं विकसितं हृत्पद्मं तत्र संस्थितम् ॥ १५॥\nदिव्यध्वजातपत्रैस्तु चिह्नितं चरणद्वयम् ।\nश्रीवत्सलाञ्च्हनं हृत्स्थं कौस्तुभं प्रभया युतम् ॥ १६॥\nचतुर्भुजं शङ्खचक्रशार्ङ्गपद्मगदान्वितम् ।\nसुकेयूरान्वितं बाहुं कण्ठमालसुशोभितम् ॥ १७॥\nद्युमत्किरीटमभयं स्फुरन्मकरकुण्डलम् ।\nहिरण्मयं सौम्यतनुं स्वभक्तायाभयप्रदम् ॥ १८॥\nध्यायेन्मनसि मां नित्यं वेणुशृङ्गधरं तु वा ।\nमथ्यते तु जगत्सर्वं ब्रह्मज्ञानेन येन वा ॥ १९॥\nमत्सारभूतं यद्यत्स्यान्मथुरा सा निगद्यते ।\nअष्टदिक्पालकैर्भूमिपद्मं विकसितं जगत् ॥ २०॥\nसंसारार्णवसञ्जातं सेवितं मम मानसे ।\nचन्द्रसूर्यत्विषो दिव्या ध्वजा मेरुर्हिरण्मयः ॥ २१॥\nआतपत्रं ब्रह्मलोकमथोर्ध्वं चरणं स्मृतम् ।\nश्रीवत्सस्य स्वरूपं तु वर्तते लाञ्च्हनैः सह ॥ २२॥\nश्रीवत्सलक्शणं तस्मात्कथ्यते ब्रह्मवादिभिः ।\nयेन सूर्याग्निवाक्चन्द्रतेजसा स्वस्वरूपिणा ॥ २३॥\nवर्तते कौस्तुभाख्यमणिं वदन्तीशमानिनः ।\nसत्त्वं रजस्तम इति अहङ्कारश्चतुर्भुजः ॥ २४॥\nपञ्चभूतात्मकं शङ्खं करे रजसि संस्थितम् ।\nबालस्वरूपमित्यन्तं मनश्चक्रं निगद्यते ॥ २५॥\nआद्या माया भवेच्च्हार्ङ्गं पद्मं विश्वं करे स्थितम् ।\nआद्या विद्या गदा वेद्या सर्वदा मे करे स्थिता ॥ २६॥\nधर्मार्थकामकेयूरैर्दिव्यैर्दिव्यमयेरितैः ।\nकण्ठं तु निर्गुणं प्रोक्तं माल्यते आद्ययाऽजया ॥ २७॥\nमाला निगद्यते ब्रह्मंस्तव पुत्रैस्तु मानसैः ।\nकूटस्थं सत्त्वरूपं च किरीटं प्रवदन्ति माम् ॥ २८॥\nक्शीरोत्तरं प्रस्फुरन्तं कुण्डलं युगलं स्मृतम् ।\nध्यायेन्मम प्रियं नित्यं स मोक्शमधिगच्च्हति ॥ २९॥\nस मुक्तो भवति तस्मै स्वात्मानं तु ददामि वै ।\nएतत्सर्वं मया प्रोक्तं भविष्यद्वै विधे तव ॥ ३०॥",
+      "roman_transliteration": "ekamevādvayaṃ brahma māyayā ca catuṣṭayam |\nrohiṇītanayo viśva akārākśarasambhavaḥ || 10||\ntaijasātmakaḥ pradyumna ukārākśarasambhavaḥ |\nprājñātmako’niruddho’sau makārākśarasambhavaḥ || 11||\nardhamātrātmakaḥ kṛṣṇo yasminviśvaṃ pratiṣṭhitam |\nkṛṣṇātmikā jagatkartrī mūlaprakṛtī rukmiṇī || 12||\nvrajastrījanasambhūtaḥ śrutibhyo jñānasaṅgataḥ |\npraṇavatvena prakṛtitvaṃ vadanti brahmavādinaḥ || 13||\ntasmādoṅkārasambhūto gopālo viśvasaṃsthitaḥ |\nklīmoṅkārasyaikatatvaṃ vadanti brahmavādinaḥ || 14||\nmathurāyāṃ viśeṣeṇa māṃ dhyāyanmokśamaśnute |\naṣṭapatraṃ vikasitaṃ hṛtpadmaṃ tatra saṃsthitam || 15||\ndivyadhvajātapatraistu cihnitaṃ caraṇadvayam |\nśrīvatsalāñchanaṃ hṛtsthaṃ kaustubhaṃ prabhayā yutam || 16||\ncaturbhujaṃ śaṅkhacakraśārṅgapadmagadānvitam |\nsukeyūrānvitaṃ bāhuṃ kaṇṭhamālasuśobhitam || 17||\ndyumatkirīṭamabhayaṃ sphuranmakarakuṇḍalam |\nhiraṇmayaṃ saumyatanuṃ svabhaktāyābhayapradam || 18||\ndhyāyenmanasi māṃ nityaṃ veṇuśṛṅgadharaṃ tu vā |\nmathyate tu jagatsarvaṃ brahmajñānena yena vā || 19||\nmatsārabhūtaṃ yadyatsyānmathurā sā nigadyate |\naṣṭadikpālakairbhūmipadmaṃ vikasitaṃ jagat || 20||\nsaṃsārārṇavasañjātaṃ sevitaṃ mama mānase |\ncandrasūryatviṣo divyā dhvajā merurhiraṇmayaḥ || 21||\nātapatraṃ brahmalokamathordhvaṃ caraṇaṃ smṛtam |\nśrīvatsasya svarūpaṃ tu vartate lāñchanaiḥ saha || 22||\nśrīvatsalakśaṇaṃ tasmātkathyate brahmavādibhiḥ |\nyena sūryāgnivākcandratejasā svasvarūpiṇā || 23||\nvartate kaustubhākhyamaṇiṃ vadantīśamāninaḥ |\nsattvaṃ rajastama iti ahaṅkāraścaturbhujaḥ || 24||\npañcabhūtātmakaṃ śaṅkhaṃ kare rajasi saṃsthitam |\nbālasvarūpamityantaṃ manaścakraṃ nigadyate || 25||\nādyā māyā bhavecchārṅgaṃ padmaṃ viśvaṃ kare sthitam |\nādyā vidyā gadā vedyā sarvadā me kare sthitā || 26||\ndharmārthakāmakeyūrairdivyairdivyamayeritaiḥ |\nkaṇṭhaṃ tu nirguṇaṃ proktaṃ mālyate ādyayā’jayā || 27||\nmālā nigadyate brahmaṃstava putraistu mānasaiḥ |\nkūṭasthaṃ sattvarūpaṃ ca kirīṭaṃ pravadanti mām || 28||\nkśīrottaraṃ prasphurantaṃ kuṇḍalaṃ yugalaṃ smṛtam |\ndhyāyenmama priyaṃ nityaṃ sa mokśamadhigacchati || 29||\nsa mukto bhavati tasmai svātmānaṃ tu dadāmi vai |\netatsarvaṃ mayā proktaṃ bhaviṣyadvai vidhe tava || 30||",
+      "synonyms": [
+        {
+          "term": "pāñcapada",
+          "meaning": "five-word mantra"
+        },
+        {
+          "term": "upāsanā",
+          "meaning": "contemplative worship"
+        },
+        {
+          "term": "piṭha",
+          "meaning": "ritual seat"
+        },
+        {
+          "term": "bindu",
+          "meaning": "sacred point or nasal resonance"
+        },
+        {
+          "term": "svāhā",
+          "meaning": "offering formula"
+        },
+        {
+          "term": "saṃsṛti",
+          "meaning": "transmigration"
+        },
+        {
+          "term": "Govinda",
+          "meaning": "Kṛṣṇa as protector of cows and beings"
+        },
+        {
+          "term": "Gopāla",
+          "meaning": "cowherd; Kṛṣṇa as protector of cows"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witnessing Self"
+        },
+        {
+          "term": "māyā",
+          "meaning": "power of manifestation"
+        },
+        {
+          "term": "Mathurā",
+          "meaning": "Kṛṣṇa’s sacred city"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "Oṃ"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state of consciousness"
+        },
+        {
+          "term": "bhakti",
+          "meaning": "devotion"
+        }
+      ],
+      "english_translation": "The one nondual Brahman appears fourfold through māyā: Viśva, Rohiṇī’s son, from A; Pradyumna, Taijasa, from U; Aniruddha, Prājña, from M; and Kṛṣṇa, the half-measure in whom the universe rests. Rukmiṇī is primordial nature, Kṛṣṇa’s world-making power. Kṛṣṇa arises among Vraja’s women and is joined with Vedic knowledge. Gopāla arises from Oṃ and sustains the universe; klīṃ and Oṃ are said to share one essence. Meditation on him in Mathurā brings liberation.\n\nVisualize him in the heart’s open eight-petaled lotus: feet marked with divine banners, Śrīvatsa on his chest, radiant Kaustubha, four arms with conch, discus, bow, lotus and mace, armlets, garland, shining crown, fearless face and flashing makara earrings. His golden gentle body grants fearlessness. Meditate constantly, or contemplate him holding flute and horn. Mathurā is the essence-bearing ground where the world is churned by knowledge of Brahman. The world is an earth-lotus guarded by the eight directional guardians, arising from transmigration; the sun and moon shine as its radiance, golden Meru is its banner, and Brahmaloka its parasol.\n\nThe ornaments signify cosmic principles: Kaustubha is the splendor of sun, fire, speech and moon; the four arms are the three qualities and ego; the conch comprises five elements; the discus is mind; the bow is primordial māyā; the lotus is the universe; the mace is primordial knowledge. Armlets signify righteousness, prosperity and desire; the neck is beyond qualities; the garland is Brahmā’s mind-born sons; the crown is steadfast pure being; the earrings extend beyond the milk-ocean. The constant meditator attains liberation, and the Lord gives that one his own Self. His nature is with attributes and without attributes.",
+      "review_flags": [
+        "Translated from the supplied combined eBhāratī Sanskrit-only witness. Its transcription contains OCR-like orthographic forms and markup artifacts; no scan or critical-edition collation or license review is complete. Technical mantra readings and syntactically difficult passages need later review."
+      ]
+    },
+    {
+      "id": "uttara-mantras",
+      "kind": "prose_and_verse",
+      "locator": "Uttara: divine forms, salutations, peace and colophon",
+      "original_sanskrit": "स्वरूपं द्विविधं चैव सगुणं निर्गुणात्मकम् ॥ ३१॥\nस होवाचाब्जयोनिः । व्यक्तीनां मूर्तीनां प्रोक्तानां कथं\nचाभरणानि भवन्ति । कथं वा देवा यजन्ति । रुद्रा यजन्ति ।\nब्रह्मा यजति । ब्रह्मजा यजन्ति । विनायका यजन्ति । द्वादशादित्या\nयजन्ति । वसवो यजन्ति । गन्धर्वा यजन्ति । सपदानुगा अन्तर्धाने\nतिष्ठन्ति । कां मनुष्या यजन्ति । सहोवाच तं हि वै नारायणो\nदेव आद्या व्यक्ता द्वादश मूर्तयः सर्वेषु लोकेषु सर्वेषु\nदेवेषु सर्वेषु मनुष्येषु तिष्ठन्तीति । रुद्रेषु रौद्री\nब्रह्माणीषु ब्राह्मी देवेषु दैवी मनुष्येषु मानवी विनायकेषु\nविघ्नविनाशिनी आदित्येषु ज्योतिर्गन्धर्वेषु गान्धर्वी अप्सरःस्वेवं\nगौर्वसुष्वेवं काम्या अन्तर्धानेष्वप्रकाशिनी आविर्भावतिरोभावा\nस्वपदे तिष्ठन्ति । तामसी राजसी सात्त्विकी मानुषी विज्ञानघन\nआनन्दसच्चिदानन्दैकरसे भक्तियोगे तिष्ठति ।\nॐ प्राणात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै प्राणात्मने नमोनमः ॥ १॥\nॐ श्रीकृष्णाय गोविन्दाय गोपीजनवल्लभाय ॐ तत्सद्भूर्भुवः सुवस्तस्मै नमोनमः ॥ २॥\nॐअपानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै अपानात्मने नमोनमः ॥ ३॥\nॐ श्रीकृष्णायानिरुद्धाय ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ ४॥\nॐ व्यानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै व्यानात्मने नमोनमः ॥ ५॥\nॐ श्रीकृष्णाय रामाय ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ ६॥\nॐउदानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै उदानात्मने नमोनमः ॥ ७॥\nॐ श्रीकृष्णाय देवकीनन्दनाय ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ ८॥\nॐ समानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै समानात्मने नमोनमः ॥ ९॥\nॐ श्रीगोपालाय निजस्वरूपाय ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १०॥\nॐ योऽसौ प्रधानात्मा गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ ११॥\nॐ योऽसाविन्द्रियात्मा गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १२॥\nॐ योऽसौ भूतात्मा गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १३॥\nॐ योऽसावुत्तमपुरुषो गोपाल ॐ तत्सद्भूर्भुवः सुवस्तमै वै नमोनमः ॥ १४॥\nॐ योऽसौ ब्रह्म परं वै ब्रह्म ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १५॥\nॐ योऽसौ सर्वभूतात्मा गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै नमोनमः ॥ १६॥\nॐ जाग्रत्स्वप्नसुषुप्तितुरीयतुरीयातीतोऽन्तर्यामी गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १७॥\nएको देवः सर्वभूतेषु गूढः\nसर्वव्यापी सर्वभूतान्तरात्मा ।\nकर्माध्यक्शः सर्वभूताधिवासः\nसाक्शी चेता केवलो निर्गुणश्च ॥ १८॥\nरुद्राय नमः । आदित्याय नमः । विनायकाय नमः । सूर्याय नमः ।\nविद्यायै नमः । इन्द्राय नमः । अग्नये नमः । यमाय नमः ।\nनिरृतये नमः । वरुणाय नमः । वायवे नमः । कुबेराय नमः ।\nईशानाय नमः । सर्वेभ्यो देवेभ्यो नमः ।\nदत्त्वा स्तुतिं पुण्यतमां ब्रह्मणे स्वस्वरूपिणे ।\nकर्तृत्वं सर्वभूतानामन्तर्धानो बभूव सः ॥ १९॥\nब्रह्मणे ब्रह्मपुत्रेभ्यो नारदात्तु श्रुतं मुने ।\nतथा प्रोक्तं तु गान्धर्वि गच्च्ह त्वं स्वालयान्तिकम् ॥ २०॥ इति॥\nॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥ भद्रं पश्येमाक्शभिर्यजत्राः ॥\nस्थिरैरङ्गैस्तुष्टुवा{\\म्}सस्तनूभिः ॥ व्यशेम देवहितं यदायुः ॥\nस्वस्ति न इन्द्रो वृद्धश्रवाः ॥ स्वस्ति नः पूषा विश्ववेदाः ॥\nस्वस्ति नस्तार्क्श्यो अरिष्टनेमिः ॥ स्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥\nइति गोपालोत्तरतापिन्युपनिषत्समाप्ता ॥",
+      "roman_transliteration": "svarūpaṃ dvividhaṃ caiva saguṇaṃ nirguṇātmakam || 31||\nsa hovācābjayoniḥ | vyaktīnāṃ mūrtīnāṃ proktānāṃ kathaṃ\ncābharaṇāni bhavanti | kathaṃ vā devā yajanti | rudrā yajanti |\nbrahmā yajati | brahmajā yajanti | vināyakā yajanti | dvādaśādityā\nyajanti | vasavo yajanti | gandharvā yajanti | sapadānugā antardhāne\ntiṣṭhanti | kāṃ manuṣyā yajanti | sahovāca taṃ hi vai nārāyaṇo\ndeva ādyā vyaktā dvādaśa mūrtayaḥ sarveṣu lokeṣu sarveṣu\ndeveṣu sarveṣu manuṣyeṣu tiṣṭhantīti | rudreṣu raudrī\nbrahmāṇīṣu brāhmī deveṣu daivī manuṣyeṣu mānavī vināyakeṣu\nvighnavināśinī ādityeṣu jyotirgandharveṣu gāndharvī apsaraḥsvevaṃ\ngaurvasuṣvevaṃ kāmyā antardhāneṣvaprakāśinī āvirbhāvatirobhāvā\nsvapade tiṣṭhanti | tāmasī rājasī sāttvikī mānuṣī vijñānaghana\nānandasaccidānandaikarase bhaktiyoge tiṣṭhati |\noṃ prāṇātmane oṃ tatsadbhūrbhuvaḥ suvastasmai prāṇātmane namonamaḥ || 1||\noṃ śrīkṛṣṇāya govindāya gopījanavallabhāya oṃ tatsadbhūrbhuvaḥ suvastasmai namonamaḥ || 2||\noṃapānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai apānātmane namonamaḥ || 3||\noṃ śrīkṛṣṇāyāniruddhāya oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 4||\noṃ vyānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai vyānātmane namonamaḥ || 5||\noṃ śrīkṛṣṇāya rāmāya oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 6||\noṃudānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai udānātmane namonamaḥ || 7||\noṃ śrīkṛṣṇāya devakīnandanāya oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 8||\noṃ samānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai samānātmane namonamaḥ || 9||\noṃ śrīgopālāya nijasvarūpāya oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 10||\noṃ yo’sau pradhānātmā gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 11||\noṃ yo’sāvindriyātmā gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 12||\noṃ yo’sau bhūtātmā gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 13||\noṃ yo’sāvuttamapuruṣo gopāla oṃ tatsadbhūrbhuvaḥ suvastamai vai namonamaḥ || 14||\noṃ yo’sau brahma paraṃ vai brahma oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 15||\noṃ yo’sau sarvabhūtātmā gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai namonamaḥ || 16||\noṃ jāgratsvapnasuṣuptiturīyaturīyātīto’ntaryāmī gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 17||\neko devaḥ sarvabhūteṣu gūḍhaḥ\nsarvavyāpī sarvabhūtāntarātmā |\nkarmādhyakśaḥ sarvabhūtādhivāsaḥ\nsākśī cetā kevalo nirguṇaśca || 18||\nrudrāya namaḥ | ādityāya namaḥ | vināyakāya namaḥ | sūryāya namaḥ |\nvidyāyai namaḥ | indrāya namaḥ | agnaye namaḥ | yamāya namaḥ |\nnirṛtaye namaḥ | varuṇāya namaḥ | vāyave namaḥ | kuberāya namaḥ |\nīśānāya namaḥ | sarvebhyo devebhyo namaḥ |\ndattvā stutiṃ puṇyatamāṃ brahmaṇe svasvarūpiṇe |\nkartṛtvaṃ sarvabhūtānāmantardhāno babhūva saḥ || 19||\nbrahmaṇe brahmaputrebhyo nāradāttu śrutaṃ mune |\ntathā proktaṃ tu gāndharvi gaccha tvaṃ svālayāntikam || 20|| iti||\noṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ || bhadraṃ paśyemākśabhiryajatrāḥ ||\nsthirairaṅgaistuṣṭuvā{\\m}sastanūbhiḥ || vyaśema devahitaṃ yadāyuḥ ||\nsvasti na indro vṛddhaśravāḥ || svasti naḥ pūṣā viśvavedāḥ ||\nsvasti nastārkśyo ariṣṭanemiḥ || svasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||\niti gopālottaratāpinyupaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "pāñcapada",
+          "meaning": "five-word mantra"
+        },
+        {
+          "term": "upāsanā",
+          "meaning": "contemplative worship"
+        },
+        {
+          "term": "piṭha",
+          "meaning": "ritual seat"
+        },
+        {
+          "term": "bindu",
+          "meaning": "sacred point or nasal resonance"
+        },
+        {
+          "term": "svāhā",
+          "meaning": "offering formula"
+        },
+        {
+          "term": "saṃsṛti",
+          "meaning": "transmigration"
+        },
+        {
+          "term": "Govinda",
+          "meaning": "Kṛṣṇa as protector of cows and beings"
+        },
+        {
+          "term": "Gopāla",
+          "meaning": "cowherd; Kṛṣṇa as protector of cows"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witnessing Self"
+        },
+        {
+          "term": "māyā",
+          "meaning": "power of manifestation"
+        },
+        {
+          "term": "Mathurā",
+          "meaning": "Kṛṣṇa’s sacred city"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "Oṃ"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state of consciousness"
+        },
+        {
+          "term": "bhakti",
+          "meaning": "devotion"
+        }
+      ],
+      "english_translation": "Brahmā asks about the deities’ adornments and worship. Rudras, Brahmā, Brahmā’s sons, Vināyakas, Ādityas, Vasus and Gandharvas worship; the proper followers abide in the concealed state. The primordial deity’s twelve forms dwell among worlds, gods and humans: Rudrāṇī among Rudras, Brahmāṇī among Brahmās, divine among gods, human among humans, remover of obstacles among Vināyakas, light among Ādityas, Gāndharvī among Gandharvas, Gaurī among celestial women, the desired among Vasus, and unmanifest among the hidden. They abide through manifestation and disappearance. Tamasic, rajasic, sattvic and human forms are named; devotion is the station of the dense fullness of knowledge, bliss and the single essence of being-consciousness-bliss.\n\nTwenty salutations follow. They address the Self as vital breath, outgoing breath, diffused breath, upward breath and equalizing breath, and Kṛṣṇa as Govinda beloved of the cowherd women, Aniruddha, Rāma, Devakī’s son and Gopāla in his own nature. Further formulas salute Gopāla as self of primordial matter, senses and beings, as supreme person and Brahman, as Self of all beings, and as indwelling one through waking, dream, deep sleep, the fourth and beyond. Each is framed by Oṃ and the sacred earth-atmosphere-heaven formula. A verse declares: “The one deity, hidden in all beings, all-pervading, inner Self of all, overseer of action, dwelling in all, witness, knower, alone and beyond qualities.” Salutations are offered to Rudra, Āditya, Vināyaka, Sun, Knowledge, Indra, Fire, Yama, Nirṛti, Varuṇa, Wind, Kubera, Īśāna and all gods. After the holy hymn to Brahmā, the speaker disappears, having declared himself agent of all beings. Brahmā says he heard this from Brahmā’s sons and Nārada, relates it to Gāndharvī and sends her home. The text ends with the peace invocation, “Hariḥ Oṃ tat sat,” and the Uttara colophon.",
+      "review_flags": [
+        "Translated from the supplied combined eBhāratī Sanskrit-only witness. Its transcription contains OCR-like orthographic forms and markup artifacts; no scan or critical-edition collation or license review is complete. Technical mantra readings and syntactically difficult passages need later review."
+      ]
+    }
+  ]
+}

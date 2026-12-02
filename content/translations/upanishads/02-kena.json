@@ -1,0 +1,1664 @@
+{
+  "id": "kena",
+  "order": 2,
+  "name_iast": "Kena Upaniṣad",
+  "name_devanagari": "केनोपनिषद्",
+  "veda": "Sāmaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      16,
+      18
+    ],
+    "printed_pages": [
+      2,
+      4
+    ],
+    "verification": "Transcribed against scan pages 16–18; OCR/XML used only to locate and compare passages.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_notes": [
+      "The first section has eight mantras; sections 2–4 preserve both the edition’s continuous verse number and local section number.",
+      "The edition’s prefatory formula “ॐ तत्सत्” is a repeated editorial heading, not part of the Upaniṣad body; it is not included as a passage.",
+      "The print appears to double य in forms such as यदेतद्ययक्षम् and किमेतद्ययक्षम्; these readings are preserved as printed and flagged for collation rather than silently normalized."
+    ]
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "kena-opening-shanti",
+      "kind": "invocation",
+      "locator": "Opening śānti mantra",
+      "original_sanskrit": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च । सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणमस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ āpyāyantu mamāṅgāni vāk prāṇaś cakṣuḥ śrotram atho balam indriyāṇi ca | sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarod anirākaraṇam astv anirākaraṇam astu tadātmani nirate ya upaniṣatsu dharmās te mayi santu te mayi santu || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "āpyāyantu",
+          "meaning": "may they be strengthened, flourish"
+        },
+        {
+          "term": "mama aṅgāni",
+          "meaning": "my limbs"
+        },
+        {
+          "term": "vāk",
+          "meaning": "speech"
+        },
+        {
+          "term": "prāṇaḥ",
+          "meaning": "breath, vital force"
+        },
+        {
+          "term": "cakṣuḥ",
+          "meaning": "sight, eye"
+        },
+        {
+          "term": "śrotram",
+          "meaning": "hearing, ear"
+        },
+        {
+          "term": "atha u balam",
+          "meaning": "and also strength"
+        },
+        {
+          "term": "indriyāṇi",
+          "meaning": "the faculties, senses"
+        },
+        {
+          "term": "sarvāṇi",
+          "meaning": "all"
+        },
+        {
+          "term": "sarvam brahmopaniṣadam",
+          "meaning": "all is the Upaniṣadic Brahman"
+        },
+        {
+          "term": "mā aham brahma nirākuryām",
+          "meaning": "may I not reject Brahman"
+        },
+        {
+          "term": "mā mā brahma nirākarot",
+          "meaning": "may Brahman not reject me"
+        },
+        {
+          "term": "anirākaraṇam astu",
+          "meaning": "may there be no rejection"
+        },
+        {
+          "term": "tadātmani nirate",
+          "meaning": "for me, devoted to that Self"
+        },
+        {
+          "term": "ye upaniṣatsu dharmāḥ",
+          "meaning": "the teachings that are in the Upaniṣads"
+        },
+        {
+          "term": "te mayi santu",
+          "meaning": "may they abide in me"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Om. May my limbs, speech, breath, sight, hearing, strength, and all the faculties flourish. All is the Brahman taught in the Upaniṣads. May I never reject Brahman, and may Brahman never reject me. May there be no rejection. May the teachings of the Upaniṣads, to which I am devoted, abide in me; may they abide in me. Om. Peace, peace, peace.",
+      "review_flags": [
+        "The 1917 printing's opening and closing forms of the śānti invocation differ slightly; this record follows the opening page reading."
+      ]
+    },
+    {
+      "id": "kena-1-1",
+      "kind": "mantra",
+      "locator": "1.1",
+      "original_sanskrit": "ॐ केनेषितं पतति प्रेषितं मनः केन प्राणः प्रथमः प्रैति युक्तः । केनेषितां वाचमिमां वदन्ति चक्षुः श्रोत्रं क उ देवो युनक्ति ॥ १॥",
+      "roman_transliteration": "oṃ keneṣitaṃ patati preṣitaṃ manaḥ kena prāṇaḥ prathamaḥ praiti yuktaḥ | keneṣitāṃ vācam imāṃ vadanti cakṣuḥ śrotraṃ ka u devo yunakti || 1 ||",
+      "synonyms": [
+        {
+          "term": "kena iṣitam",
+          "meaning": "by whom impelled, at whose prompting"
+        },
+        {
+          "term": "patati",
+          "meaning": "falls, moves toward its object"
+        },
+        {
+          "term": "preṣitam",
+          "meaning": "sent forth, directed"
+        },
+        {
+          "term": "manaḥ",
+          "meaning": "the mind"
+        },
+        {
+          "term": "kena",
+          "meaning": "by whom"
+        },
+        {
+          "term": "prāṇaḥ prathamaḥ",
+          "meaning": "the foremost vital breath"
+        },
+        {
+          "term": "praiti yuktaḥ",
+          "meaning": "moves when yoked, set in motion"
+        },
+        {
+          "term": "vācam imām",
+          "meaning": "this speech"
+        },
+        {
+          "term": "vadanti",
+          "meaning": "people speak"
+        },
+        {
+          "term": "cakṣuḥ śrotram",
+          "meaning": "the eye and ear"
+        },
+        {
+          "term": "ka u devaḥ",
+          "meaning": "what deity indeed"
+        },
+        {
+          "term": "yunakti",
+          "meaning": "yokes, directs"
+        }
+      ],
+      "english_translation": "Om. At whose prompting does the mind move toward its objects? At whose command does the foremost breath move, set in motion? At whose prompting do people speak this speech? What deity directs the eye and the ear?",
+      "review_flags": []
+    },
+    {
+      "id": "kena-1-2",
+      "kind": "mantra",
+      "locator": "1.2",
+      "original_sanskrit": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं स उ प्राणस्य प्राणश्चक्षुषश्चक्षुरतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २॥",
+      "roman_transliteration": "śrotrasya śrotraṃ manaso mano yad vāco ha vācaṃ sa u prāṇasya prāṇaś cakṣuṣaś cakṣur atimucya dhīrāḥ pretyāsmāl lokād amṛtā bhavanti || 2 ||",
+      "synonyms": [
+        {
+          "term": "śrotrasya śrotram",
+          "meaning": "the hearing of hearing"
+        },
+        {
+          "term": "manasaḥ manaḥ",
+          "meaning": "the mind of the mind"
+        },
+        {
+          "term": "vācaḥ vācam",
+          "meaning": "the speech of speech"
+        },
+        {
+          "term": "saḥ u",
+          "meaning": "that indeed"
+        },
+        {
+          "term": "prāṇasya prāṇaḥ",
+          "meaning": "the breath of breath"
+        },
+        {
+          "term": "cakṣuṣaḥ cakṣuḥ",
+          "meaning": "the sight of sight"
+        },
+        {
+          "term": "atimucya",
+          "meaning": "having transcended, freed from"
+        },
+        {
+          "term": "dhīrāḥ",
+          "meaning": "the wise"
+        },
+        {
+          "term": "pretya asmāt lokāt",
+          "meaning": "departing from this world"
+        },
+        {
+          "term": "amṛtāḥ bhavanti",
+          "meaning": "become immortal"
+        }
+      ],
+      "english_translation": "That is the hearing of hearing, the mind of mind, the speech of speech, the breath of breath, and the sight of sight. Realizing this, the wise transcend the senses and, departing from this world, become immortal.",
+      "review_flags": [
+        "Atimucya can be read as ‘having transcended’ or ‘having become free’; the construction is compressed."
+      ]
+    },
+    {
+      "id": "kena-1-3",
+      "kind": "mantra",
+      "locator": "1.3",
+      "original_sanskrit": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनो न विद्मो न विजानीमो यथैतदनुशिष्यादन्यदेव तद्विदितादथो अविदितादधि । इति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ३॥",
+      "roman_transliteration": "na tatra cakṣur gacchati na vāg gacchati no mano na vidmo na vijānīmo yathaitad anuśiṣyād anyad eva tad viditād atho aviditād adhi | iti śuśruma pūrveṣāṃ ye nas tad vyācacakṣire || 3 ||",
+      "synonyms": [
+        {
+          "term": "na tatra cakṣuḥ gacchati",
+          "meaning": "the eye does not reach there"
+        },
+        {
+          "term": "na vāk gacchati",
+          "meaning": "speech does not reach"
+        },
+        {
+          "term": "no manaḥ",
+          "meaning": "nor the mind"
+        },
+        {
+          "term": "na vidmaḥ",
+          "meaning": "we do not know"
+        },
+        {
+          "term": "na vijānīmaḥ",
+          "meaning": "we do not understand"
+        },
+        {
+          "term": "yathā etat anuśiṣyāt",
+          "meaning": "how one might teach or explain this"
+        },
+        {
+          "term": "anyat eva",
+          "meaning": "quite other, distinct"
+        },
+        {
+          "term": "viditāt",
+          "meaning": "from the known"
+        },
+        {
+          "term": "atho aviditāt adhi",
+          "meaning": "and also beyond the unknown"
+        },
+        {
+          "term": "iti śuśruma",
+          "meaning": "thus we have heard"
+        },
+        {
+          "term": "pūrveṣām",
+          "meaning": "from the ancients"
+        },
+        {
+          "term": "ye naḥ vyācacakṣire",
+          "meaning": "who explained it to us"
+        }
+      ],
+      "english_translation": "The eye does not reach it, nor speech, nor the mind. We do not know it, nor do we understand how to teach it. It is quite other than the known, and beyond the unknown as well. Thus have we heard from the ancients who explained it to us.",
+      "review_flags": [
+        "The final compound may be construed as ‘beyond even the unknown’; the translation keeps that sense without making Brahman an object of knowledge."
+      ]
+    },
+    {
+      "id": "kena-1-4",
+      "kind": "mantra",
+      "locator": "1.4",
+      "original_sanskrit": "यद्वाचानभ्युदितं येन वागभ्युद्यते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ४॥",
+      "roman_transliteration": "yad vācānabhyuditaṃ yena vāg abhyudyate | tad eva brahma tvaṃ viddhi nedaṃ yad idam upāsate || 4 ||",
+      "synonyms": [
+        {
+          "term": "yat vācā anabhyuditam",
+          "meaning": "that which speech does not express or illuminate"
+        },
+        {
+          "term": "yena vāk abhyudyate",
+          "meaning": "by which speech is made to speak, illumined"
+        },
+        {
+          "term": "tat eva",
+          "meaning": "That alone"
+        },
+        {
+          "term": "brahma",
+          "meaning": "Brahman, the ultimate reality"
+        },
+        {
+          "term": "tvam viddhi",
+          "meaning": "know you"
+        },
+        {
+          "term": "na idam",
+          "meaning": "not this"
+        },
+        {
+          "term": "yat idam upāsate",
+          "meaning": "which people here worship as an object"
+        }
+      ],
+      "english_translation": "Know that alone to be Brahman which speech cannot express, but by which speech is spoken—not this that people worship here.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-1-5",
+      "kind": "mantra",
+      "locator": "1.5",
+      "original_sanskrit": "यन्मनसा न मनुते येनाहुर्मनो मतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५॥",
+      "roman_transliteration": "yan manasā na manute yenāhur mano matam | tad eva brahma tvaṃ viddhi nedaṃ yad idam upāsate || 5 ||",
+      "synonyms": [
+        {
+          "term": "yat manasā na manute",
+          "meaning": "that which the mind cannot think"
+        },
+        {
+          "term": "yena āhuḥ",
+          "meaning": "by which, they say"
+        },
+        {
+          "term": "manaḥ matam",
+          "meaning": "the mind is thought, made conscious"
+        },
+        {
+          "term": "tat eva brahma",
+          "meaning": "That alone is Brahman"
+        },
+        {
+          "term": "tvam viddhi",
+          "meaning": "know you"
+        },
+        {
+          "term": "na idam",
+          "meaning": "not this"
+        },
+        {
+          "term": "upāsate",
+          "meaning": "people worship, meditate upon"
+        }
+      ],
+      "english_translation": "Know that alone to be Brahman which the mind cannot think, but by which, they say, the mind thinks—not this that people worship here.",
+      "review_flags": [
+        "‘Mano matam’ is rendered as the mind being made conscious; the compact phrase admits alternate syntactic readings."
+      ]
+    },
+    {
+      "id": "kena-1-6",
+      "kind": "mantra",
+      "locator": "1.6",
+      "original_sanskrit": "यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६॥",
+      "roman_transliteration": "yac cakṣuṣā na paśyati yena cakṣūṃṣi paśyati | tad eva brahma tvaṃ viddhi nedaṃ yad idam upāsate || 6 ||",
+      "synonyms": [
+        {
+          "term": "yat cakṣuṣā na paśyati",
+          "meaning": "that which one does not see with the eye"
+        },
+        {
+          "term": "yena cakṣūṃṣi paśyati",
+          "meaning": "by which the eyes see"
+        },
+        {
+          "term": "tat eva brahma",
+          "meaning": "That alone is Brahman"
+        },
+        {
+          "term": "tvam viddhi",
+          "meaning": "know you"
+        },
+        {
+          "term": "na idam",
+          "meaning": "not this"
+        },
+        {
+          "term": "upāsate",
+          "meaning": "people worship"
+        }
+      ],
+      "english_translation": "Know that alone to be Brahman which one does not see with the eye, but by which the eyes see—not this that people worship here.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-1-7",
+      "kind": "mantra",
+      "locator": "1.7",
+      "original_sanskrit": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७॥",
+      "roman_transliteration": "yac chrotreṇa na śṛṇoti yena śrotram idaṃ śrutam | tad eva brahma tvaṃ viddhi nedaṃ yad idam upāsate || 7 ||",
+      "synonyms": [
+        {
+          "term": "yat śrotreṇa na śṛṇoti",
+          "meaning": "that which one does not hear with the ear"
+        },
+        {
+          "term": "yena śrotram idam śrutam",
+          "meaning": "by which this hearing is heard, the ear hears"
+        },
+        {
+          "term": "tat eva brahma",
+          "meaning": "That alone is Brahman"
+        },
+        {
+          "term": "tvam viddhi",
+          "meaning": "know you"
+        },
+        {
+          "term": "na idam",
+          "meaning": "not this"
+        },
+        {
+          "term": "upāsate",
+          "meaning": "people worship"
+        }
+      ],
+      "english_translation": "Know that alone to be Brahman which one does not hear with the ear, but by which the ear hears—not this that people worship here.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-1-8",
+      "kind": "mantra",
+      "locator": "1.8",
+      "original_sanskrit": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते । तदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ८॥",
+      "roman_transliteration": "yat prāṇena na prāṇiti yena prāṇaḥ praṇīyate | tad eva brahma tvaṃ viddhi nedaṃ yad idam upāsate || 8 ||",
+      "synonyms": [
+        {
+          "term": "yat prāṇena na prāṇiti",
+          "meaning": "that by which one does not breathe, using the breath"
+        },
+        {
+          "term": "yena prāṇaḥ praṇīyate",
+          "meaning": "by which the breath is directed, led forth"
+        },
+        {
+          "term": "tat eva brahma",
+          "meaning": "That alone is Brahman"
+        },
+        {
+          "term": "tvam viddhi",
+          "meaning": "know you"
+        },
+        {
+          "term": "na idam",
+          "meaning": "not this"
+        },
+        {
+          "term": "upāsate",
+          "meaning": "people worship"
+        }
+      ],
+      "english_translation": "Know that alone to be Brahman which does not breathe by means of the breath, but by which the breath is directed—not this that people worship here.",
+      "review_flags": [
+        "The negative clause is intentionally paradoxical and is kept close to the Sanskrit."
+      ]
+    },
+    {
+      "id": "kena-1-colophon",
+      "kind": "section_colophon",
+      "locator": "End of section 1",
+      "original_sanskrit": "इति प्रथमः खण्डः ॥ १॥",
+      "roman_transliteration": "iti prathamaḥ khaṇḍaḥ || 1 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "prathamaḥ khaṇḍaḥ",
+          "meaning": "the first section"
+        }
+      ],
+      "english_translation": "Thus ends the first section.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-2-1",
+      "kind": "mantra",
+      "locator": "2.1",
+      "original_sanskrit": "यदि मन्यसे सुवेदेति दभ्रमेवापि नूनं त्वं वेत्थ ब्रह्मणो रूपम् । यदस्य त्वं यदस्य देवेष्वथ नु मीमांस्यमेव ते मन्ये विदितम् ॥9॥1॥",
+      "roman_transliteration": "yadi manyase suvedeti dabhram evāpi nūnaṃ tvaṃ vettha brahmaṇo rūpam | yad asya tvaṃ yad asya deveṣv atha nu mīmāṃsyam eva te manye viditam || 9 || 1 ||",
+      "synonyms": [
+        {
+          "term": "yadi manyase",
+          "meaning": "if you think"
+        },
+        {
+          "term": "su veda iti",
+          "meaning": "‘I know it well’"
+        },
+        {
+          "term": "dabhram eva api",
+          "meaning": "only a little indeed"
+        },
+        {
+          "term": "nūnam",
+          "meaning": "surely"
+        },
+        {
+          "term": "vettha",
+          "meaning": "you know"
+        },
+        {
+          "term": "brahmaṇaḥ rūpam",
+          "meaning": "the nature or form of Brahman"
+        },
+        {
+          "term": "yat asya tvam",
+          "meaning": "what of it is in you"
+        },
+        {
+          "term": "yat asya deveṣu",
+          "meaning": "what of it is among the gods"
+        },
+        {
+          "term": "atha nu",
+          "meaning": "then indeed"
+        },
+        {
+          "term": "mīmāṃsyam",
+          "meaning": "to be inquired into, reflected upon"
+        },
+        {
+          "term": "te viditam manye",
+          "meaning": "I think it is known to you"
+        }
+      ],
+      "english_translation": "If you think, ‘I know it well,’ you know only a little indeed of Brahman’s nature. What of it is in you, and what of it is among the gods, must still be inquired into. I think it is known to you.",
+      "review_flags": [
+        "The syntax of ‘yad asya tvam yad asya deveṣu’ is compressed; the rendering follows the standard reading as a prompt to further inquiry."
+      ]
+    },
+    {
+      "id": "kena-2-2",
+      "kind": "mantra",
+      "locator": "2.2",
+      "original_sanskrit": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च । यो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥10॥2॥",
+      "roman_transliteration": "nāhaṃ manye suvedeti no na vedeti veda ca | yo nas tad veda tad veda no na vedeti veda ca || 10 || 2 ||",
+      "synonyms": [
+        {
+          "term": "na aham manye",
+          "meaning": "I do not think"
+        },
+        {
+          "term": "su veda iti",
+          "meaning": "that I know it well"
+        },
+        {
+          "term": "no na veda iti",
+          "meaning": "nor that I do not know it"
+        },
+        {
+          "term": "veda ca",
+          "meaning": "and I know it"
+        },
+        {
+          "term": "yaḥ naḥ tat veda",
+          "meaning": "whoever among us knows That"
+        },
+        {
+          "term": "tat veda",
+          "meaning": "knows That"
+        },
+        {
+          "term": "na na veda iti",
+          "meaning": "not that I do not know"
+        }
+      ],
+      "english_translation": "I do not think, ‘I know it well’; nor do I think, ‘I do not know it.’ I know it, too. Whoever among us understands this, understands it: not that I do not know it; I know it, too.",
+      "review_flags": [
+        "This deliberately paradoxical reply has variant construals; the translation preserves its contrast between claiming complete knowledge and denying knowledge."
+      ]
+    },
+    {
+      "id": "kena-2-3",
+      "kind": "mantra",
+      "locator": "2.3",
+      "original_sanskrit": "यस्यामतं तस्य मतं मतं यस्य न वेद सः । अविज्ञातं विजानतां विज्ञातमविजानताम् ॥11॥3॥",
+      "roman_transliteration": "yasyāmataṃ tasya mataṃ mataṃ yasya na veda saḥ | avijñātaṃ vijānatāṃ vijñātam avijānatām || 11 || 3 ||",
+      "synonyms": [
+        {
+          "term": "yasya amatam",
+          "meaning": "for whom it is not an object of thought"
+        },
+        {
+          "term": "tasya matam",
+          "meaning": "for that one it is known"
+        },
+        {
+          "term": "matam yasya",
+          "meaning": "one who thinks it known"
+        },
+        {
+          "term": "na veda saḥ",
+          "meaning": "does not know it"
+        },
+        {
+          "term": "avijñātam",
+          "meaning": "not known as an object"
+        },
+        {
+          "term": "vijānatām",
+          "meaning": "by those who truly understand"
+        },
+        {
+          "term": "vijñātam",
+          "meaning": "known"
+        },
+        {
+          "term": "avijānatām",
+          "meaning": "by those who suppose they know"
+        }
+      ],
+      "english_translation": "It is known by the one for whom it is not an object of thought; the one who thinks it known does not know it. It is unknown to those who truly understand, and known to those who do not understand.",
+      "review_flags": [
+        "Amatam and avijñātam deny objectifying knowledge, not realization; this distinction is interpretive."
+      ]
+    },
+    {
+      "id": "kena-2-4",
+      "kind": "mantra",
+      "locator": "2.4",
+      "original_sanskrit": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते । आत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥12॥4॥",
+      "roman_transliteration": "pratibodha-viditaṃ matam amṛtatvaṃ hi vindate | ātmanā vindate vīryaṃ vidyayā vindate'mṛtam || 12 || 4 ||",
+      "synonyms": [
+        {
+          "term": "prati-bodha-viditam",
+          "meaning": "known through each awareness, recognized in every cognition"
+        },
+        {
+          "term": "matam",
+          "meaning": "it is held, understood"
+        },
+        {
+          "term": "amṛtatvam",
+          "meaning": "immortality"
+        },
+        {
+          "term": "hi",
+          "meaning": "indeed"
+        },
+        {
+          "term": "vindate",
+          "meaning": "one gains, finds"
+        },
+        {
+          "term": "ātmanā",
+          "meaning": "through the Self"
+        },
+        {
+          "term": "vīryam",
+          "meaning": "strength, spiritual power"
+        },
+        {
+          "term": "vidyayā",
+          "meaning": "through knowledge"
+        },
+        {
+          "term": "amṛtam",
+          "meaning": "the immortal"
+        }
+      ],
+      "english_translation": "It is understood as present in every act of awareness; through this, one indeed gains immortality. Through the Self one gains strength; through knowledge one attains the immortal.",
+      "review_flags": [
+        "Pratibodha-viditam is rendered as recognition through each cognition; other readings take it as knowledge arising from awakening."
+      ]
+    },
+    {
+      "id": "kena-2-5",
+      "kind": "mantra",
+      "locator": "2.5",
+      "original_sanskrit": "इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः । भूतेषु भूतेषु विचित्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥13॥5॥",
+      "roman_transliteration": "iha ced avedīd atha satyam asti na ced ihāvedīn mahatī vinaṣṭiḥ | bhūteṣu bhūteṣu vicitya dhīrāḥ pretyāsmāl lokād amṛtā bhavanti || 13 || 5 ||",
+      "synonyms": [
+        {
+          "term": "iha cet avedīt",
+          "meaning": "if one knows it here"
+        },
+        {
+          "term": "atha satyam asti",
+          "meaning": "then there is truth, fulfillment"
+        },
+        {
+          "term": "na cet iha avedīt",
+          "meaning": "if one does not know it here"
+        },
+        {
+          "term": "mahatī vinaṣṭiḥ",
+          "meaning": "great loss, ruin"
+        },
+        {
+          "term": "bhūteṣu bhūteṣu",
+          "meaning": "in each and every being"
+        },
+        {
+          "term": "vicitya",
+          "meaning": "discerning, realizing"
+        },
+        {
+          "term": "dhīrāḥ",
+          "meaning": "the wise"
+        },
+        {
+          "term": "pretya asmāt lokāt",
+          "meaning": "departing from this world"
+        },
+        {
+          "term": "amṛtāḥ bhavanti",
+          "meaning": "become immortal"
+        }
+      ],
+      "english_translation": "If one knows it here, life is fulfilled. If one does not know it here, great is the loss. Discerning it in every being, the wise become immortal when they depart from this world.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-2-colophon",
+      "kind": "section_colophon",
+      "locator": "End of section 2",
+      "original_sanskrit": "इति द्वितीयः खण्डः ॥ २॥",
+      "roman_transliteration": "iti dvitīyaḥ khaṇḍaḥ || 2 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "dvitīyaḥ khaṇḍaḥ",
+          "meaning": "the second section"
+        }
+      ],
+      "english_translation": "Thus ends the second section.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-3-1",
+      "kind": "mantra",
+      "locator": "3.1",
+      "original_sanskrit": "ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो विजये देवा अमहीयन्त त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ॥14॥1॥",
+      "roman_transliteration": "brahma ha devebhyo vijigye tasya ha brahmaṇo vijaye devā amahīyanta ta aikṣantāsmākam evāyaṃ vijayo'smākam evāyaṃ mahimeti || 14 || 1 ||",
+      "synonyms": [
+        {
+          "term": "brahma ha",
+          "meaning": "Brahman indeed"
+        },
+        {
+          "term": "devebhyaḥ vijigye",
+          "meaning": "won a victory for the gods"
+        },
+        {
+          "term": "tasya brahmaṇaḥ vijaye",
+          "meaning": "in that victory of Brahman"
+        },
+        {
+          "term": "devāḥ amahīyanta",
+          "meaning": "the gods rejoiced, became exalted"
+        },
+        {
+          "term": "te aikṣanta",
+          "meaning": "they thought"
+        },
+        {
+          "term": "asmākam eva ayam vijayaḥ",
+          "meaning": "this victory is ours alone"
+        },
+        {
+          "term": "asmākam eva ayam mahimā",
+          "meaning": "this greatness is ours alone"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        }
+      ],
+      "english_translation": "Brahman won a victory for the gods. In that victory of Brahman, the gods became exalted. They thought, ‘This victory is ours alone; this greatness is ours alone.’",
+      "review_flags": []
+    },
+    {
+      "id": "kena-3-2",
+      "kind": "mantra",
+      "locator": "3.2",
+      "original_sanskrit": "तद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानन्त किमिदं यक्षम् इति ॥15॥2॥",
+      "roman_transliteration": "taddhaiṣāṃ vijajñau tebhyo ha prādur babhūva tan na vyajānanta kim idaṃ yakṣam iti || 15 || 2 ||",
+      "synonyms": [
+        {
+          "term": "tat ha eṣām vijajñau",
+          "meaning": "That (Brahman) understood their thought"
+        },
+        {
+          "term": "tebhyaḥ prādur babhūva",
+          "meaning": "appeared before them"
+        },
+        {
+          "term": "tat na vyajānanta",
+          "meaning": "they did not recognize That"
+        },
+        {
+          "term": "kim idam yakṣam",
+          "meaning": "what is this mysterious being?"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        }
+      ],
+      "english_translation": "Brahman understood what they were thinking and appeared before them. They did not recognize it, and wondered, ‘What is this mysterious being?’",
+      "review_flags": [
+        "Yakṣa is kept as ‘mysterious being’; the term can designate a spirit or numinous presence."
+      ]
+    },
+    {
+      "id": "kena-3-3",
+      "kind": "mantra",
+      "locator": "3.3",
+      "original_sanskrit": "तेऽग्निमब्रुवञ्जातवेद एतद्विजानीहि किमेतद्ययक्षम् इति तथेत्युपतस्थे ॥16॥3॥",
+      "roman_transliteration": "te'gnim abruvañ jātaveda etad vijānīhi kim etad yayakṣam iti tathety upatasthe || 16 || 3 ||",
+      "synonyms": [
+        {
+          "term": "te agnim abruvan",
+          "meaning": "they said to Agni"
+        },
+        {
+          "term": "jātavedaḥ",
+          "meaning": "O Jātavedas, knower of all births"
+        },
+        {
+          "term": "etat vijānīhi",
+          "meaning": "learn what this is"
+        },
+        {
+          "term": "kim etat yakṣam",
+          "meaning": "what this mysterious being is"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "tatheti upatasthe",
+          "meaning": "saying ‘so be it,’ he approached"
+        }
+      ],
+      "english_translation": "They said to Agni, ‘O Jātavedas, learn what this mysterious being is.’ He replied, ‘So be it,’ and approached it.",
+      "review_flags": [
+        "The scan appears to print an extra य in किमेतद्ययक्षम्; preserved pending comparison with a second witness."
+      ]
+    },
+    {
+      "id": "kena-3-4",
+      "kind": "mantra",
+      "locator": "3.4",
+      "original_sanskrit": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीत्यग्निर्वा अहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति ॥17॥4॥",
+      "roman_transliteration": "tad abhyadravat tam abhyavadat ko'sīty agnir vā aham asmīty abravīj jātavedā vā aham asmīti || 17 || 4 ||",
+      "synonyms": [
+        {
+          "term": "tat abhyadravat",
+          "meaning": "it (the Yakṣa) ran up to him"
+        },
+        {
+          "term": "tam abhyavadat",
+          "meaning": "it addressed him"
+        },
+        {
+          "term": "kaḥ asi",
+          "meaning": "who are you?"
+        },
+        {
+          "term": "agniḥ vai aham asmi",
+          "meaning": "I am Agni indeed"
+        },
+        {
+          "term": "abravīt",
+          "meaning": "he said"
+        },
+        {
+          "term": "jātavedāḥ vai aham asmi",
+          "meaning": "I am Jātavedas indeed"
+        }
+      ],
+      "english_translation": "The Yakṣa approached him and asked, ‘Who are you?’ He replied, ‘I am Agni; I am Jātavedas.’",
+      "review_flags": []
+    },
+    {
+      "id": "kena-3-5",
+      "kind": "mantra",
+      "locator": "3.5",
+      "original_sanskrit": "तस्मिंस्त्वयि किं वीर्यमित्यपीदं सर्वं दहेयं यदिदं पृथिव्यामिति ॥18॥5॥",
+      "roman_transliteration": "tasmiṃs tvayi kiṃ vīryam ity apīdaṃ sarvaṃ daheyaṃ yad idaṃ pṛthivyām iti || 18 || 5 ||",
+      "synonyms": [
+        {
+          "term": "tasmin tvayi",
+          "meaning": "in you, what is your"
+        },
+        {
+          "term": "kim vīryam",
+          "meaning": "what power?"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "api idam sarvam",
+          "meaning": "even all this"
+        },
+        {
+          "term": "daheyam",
+          "meaning": "I could burn"
+        },
+        {
+          "term": "yat idam pṛthivyām",
+          "meaning": "whatever is here on earth"
+        }
+      ],
+      "english_translation": "The Yakṣa asked, ‘What power do you possess?’ Agni replied, ‘I could burn all this—whatever is here on earth.’",
+      "review_flags": []
+    },
+    {
+      "id": "kena-3-6",
+      "kind": "mantra",
+      "locator": "3.6",
+      "original_sanskrit": "तस्मै तृणं निदधावेतद्दहेति तदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्ययक्षम् ॥19॥6॥",
+      "roman_transliteration": "tasmai tṛṇaṃ nidadhāv etad daheti tad upapreyāya sarvajavena tan na śaśāka dagdhuṃ sa tata eva nivavṛte naitad aśakaṃ vijñātuṃ yad etad yayakṣam || 19 || 6 ||",
+      "synonyms": [
+        {
+          "term": "tasmai tṛṇam nidadhau",
+          "meaning": "it placed a blade of grass before him"
+        },
+        {
+          "term": "etat daha",
+          "meaning": "burn this"
+        },
+        {
+          "term": "iti",
+          "meaning": "saying"
+        },
+        {
+          "term": "upapreyāya",
+          "meaning": "he rushed toward it"
+        },
+        {
+          "term": "sarva-javena",
+          "meaning": "with all his speed"
+        },
+        {
+          "term": "tat na aśakat dagdhum",
+          "meaning": "he was unable to burn it"
+        },
+        {
+          "term": "saḥ tataḥ eva nivavṛte",
+          "meaning": "he turned back from that very place"
+        },
+        {
+          "term": "na etat aśakat vijñātum",
+          "meaning": "he could not discover this"
+        },
+        {
+          "term": "yat etat yakṣam",
+          "meaning": "what that Yakṣa was"
+        }
+      ],
+      "english_translation": "The Yakṣa placed a blade of grass before him and said, ‘Burn this.’ Agni rushed at it with all his speed but could not burn it. He turned back from there, unable to discover what the Yakṣa was.",
+      "review_flags": [
+        "The scan appears to print an extra य in यदेतद्ययक्षम्; preserved pending comparison with a second witness."
+      ]
+    },
+    {
+      "id": "kena-3-7",
+      "kind": "mantra",
+      "locator": "3.7",
+      "original_sanskrit": "अथ वायुमब्रुवन्वायवेतद्विजानीहि किमेतद्ययक्षम् इति तथेत्युपतस्थे ॥20॥7॥",
+      "roman_transliteration": "atha vāyum abruvan vāyav etad vijānīhi kim etad yayakṣam iti tathety upatasthe || 20 || 7 ||",
+      "synonyms": [
+        {
+          "term": "atha",
+          "meaning": "then"
+        },
+        {
+          "term": "vāyum abruvan",
+          "meaning": "they said to Vāyu"
+        },
+        {
+          "term": "vāyo",
+          "meaning": "O Vāyu"
+        },
+        {
+          "term": "etat vijānīhi",
+          "meaning": "learn what this is"
+        },
+        {
+          "term": "kim etat yakṣam",
+          "meaning": "what this mysterious being is"
+        },
+        {
+          "term": "tatheti upatasthe",
+          "meaning": "saying ‘so be it,’ he approached"
+        }
+      ],
+      "english_translation": "Then they said to Vāyu, ‘O Vāyu, learn what this mysterious being is.’ He replied, ‘So be it,’ and approached it.",
+      "review_flags": [
+        "The scan appears to print an extra य in किमेतद्ययक्षम्; preserved pending comparison with a second witness."
+      ]
+    },
+    {
+      "id": "kena-3-8",
+      "kind": "mantra",
+      "locator": "3.8",
+      "original_sanskrit": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीति वायुर्वा अहमस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति ॥21॥8॥",
+      "roman_transliteration": "tad abhyadravat tam abhyavadat ko'sīti vāyur vā aham asmīty abravīn mātariśvā vā aham asmīti || 21 || 8 ||",
+      "synonyms": [
+        {
+          "term": "tat abhyadravat",
+          "meaning": "the Yakṣa approached"
+        },
+        {
+          "term": "tam abhyavadat",
+          "meaning": "it addressed him"
+        },
+        {
+          "term": "kaḥ asi",
+          "meaning": "who are you?"
+        },
+        {
+          "term": "vāyuḥ vai aham asmi",
+          "meaning": "I am Vāyu indeed"
+        },
+        {
+          "term": "abravīt",
+          "meaning": "he said"
+        },
+        {
+          "term": "mātariśvā vai aham asmi",
+          "meaning": "I am Mātariśvan indeed"
+        }
+      ],
+      "english_translation": "The Yakṣa approached him and asked, ‘Who are you?’ He replied, ‘I am Vāyu; I am Mātariśvan.’",
+      "review_flags": []
+    },
+    {
+      "id": "kena-3-9",
+      "kind": "mantra",
+      "locator": "3.9",
+      "original_sanskrit": "तस्मिंस्त्वयि किं वीर्यमित्यपीदं सर्वमाददीय यदिदं पृथिव्यामिति ॥22॥9॥",
+      "roman_transliteration": "tasmiṃs tvayi kiṃ vīryam ity apīdaṃ sarvam ādadīya yad idaṃ pṛthivyām iti || 22 || 9 ||",
+      "synonyms": [
+        {
+          "term": "tasmin tvayi",
+          "meaning": "in you, what is your"
+        },
+        {
+          "term": "kim vīryam",
+          "meaning": "what power?"
+        },
+        {
+          "term": "api idam sarvam",
+          "meaning": "even all this"
+        },
+        {
+          "term": "ādadīya",
+          "meaning": "I could carry away, seize"
+        },
+        {
+          "term": "yat idam pṛthivyām",
+          "meaning": "whatever is here on earth"
+        }
+      ],
+      "english_translation": "The Yakṣa asked, ‘What power do you possess?’ Vāyu replied, ‘I could carry away all this—whatever is here on earth.’",
+      "review_flags": []
+    },
+    {
+      "id": "kena-3-10",
+      "kind": "mantra",
+      "locator": "3.10",
+      "original_sanskrit": "तस्मै तृणं निदधावेतदादत्स्वेति तदुपप्रेयाय सर्वजवेन तन्न शशाकादातुं स तत एव निववृते नैतदशकं विज्ञातुं यदेतद्ययक्षम् ॥23॥10॥",
+      "roman_transliteration": "tasmai tṛṇaṃ nidadhāv etad ādatsveti tad upapreyāya sarvajavena tan na śaśākādātuṃ sa tata eva nivavṛte naitad aśakaṃ vijñātuṃ yad etad yayakṣam || 23 || 10 ||",
+      "synonyms": [
+        {
+          "term": "tasmai tṛṇam nidadhau",
+          "meaning": "it placed a blade of grass before him"
+        },
+        {
+          "term": "etat ādattsva",
+          "meaning": "pick this up, carry it away"
+        },
+        {
+          "term": "iti",
+          "meaning": "saying"
+        },
+        {
+          "term": "upapreyāya sarvajavena",
+          "meaning": "he rushed toward it with all his speed"
+        },
+        {
+          "term": "tat na śaśāka ādātum",
+          "meaning": "he could not take it away"
+        },
+        {
+          "term": "saḥ tataḥ eva nivavṛte",
+          "meaning": "he turned back from there"
+        },
+        {
+          "term": "na etat aśakat vijñātum",
+          "meaning": "he could not discover this"
+        },
+        {
+          "term": "yakṣam",
+          "meaning": "the Yakṣa"
+        }
+      ],
+      "english_translation": "The Yakṣa placed a blade of grass before him and said, ‘Carry this away.’ Vāyu rushed at it with all his speed but could not move it. He turned back, unable to discover what the Yakṣa was.",
+      "review_flags": [
+        "The scan appears to print an extra य in यदेतद्ययक्षम्; preserved pending comparison with a second witness."
+      ]
+    },
+    {
+      "id": "kena-3-11",
+      "kind": "mantra",
+      "locator": "3.11",
+      "original_sanskrit": "अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहि किमेतद्ययक्षम् इति तथेत्यभ्यद्रवत्तस्मात्तिरोदधे ॥24॥11॥",
+      "roman_transliteration": "athendram abruvan maghavannetad vijānīhi kim etad yayakṣam iti tathety abhyadravat tasmāt tirodadhe || 24 || 11 ||",
+      "synonyms": [
+        {
+          "term": "atha indram abruvan",
+          "meaning": "then they said to Indra"
+        },
+        {
+          "term": "maghavan",
+          "meaning": "O bountiful one, Indra"
+        },
+        {
+          "term": "etat vijānīhi",
+          "meaning": "learn what this is"
+        },
+        {
+          "term": "kim etat yakṣam",
+          "meaning": "what this mysterious being is"
+        },
+        {
+          "term": "tatheti abhyadravat",
+          "meaning": "saying ‘so be it,’ he approached"
+        },
+        {
+          "term": "tasmāt tirodadhe",
+          "meaning": "it vanished from before him"
+        }
+      ],
+      "english_translation": "Then they said to Indra, ‘O Maghavan, learn what this mysterious being is.’ He replied, ‘So be it,’ and approached; but it vanished from before him.",
+      "review_flags": [
+        "The scan appears to print an extra य in किमेतद्ययक्षम्; preserved pending comparison with a second witness."
+      ]
+    },
+    {
+      "id": "kena-3-12",
+      "kind": "mantra",
+      "locator": "3.12",
+      "original_sanskrit": "स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहुशोभमानामुमां हैमवतीं तां होवाच किमेतद्ययक्षम् ॥25॥12॥",
+      "roman_transliteration": "sa tasminn evākāśe striyam ājagāma bahuśobhamānām umāṃ haimavatīṃ tāṃ hovāca kim etad yayakṣam || 25 || 12 ||",
+      "synonyms": [
+        {
+          "term": "saḥ tasmin eva ākāśe",
+          "meaning": "in that very space, he"
+        },
+        {
+          "term": "striyam ājagāma",
+          "meaning": "came upon a woman"
+        },
+        {
+          "term": "bahu-śobhamānām",
+          "meaning": "resplendent, greatly radiant"
+        },
+        {
+          "term": "umām haimavatīm",
+          "meaning": "Umā, daughter of Himavat"
+        },
+        {
+          "term": "tām ha uvāca",
+          "meaning": "he asked her"
+        },
+        {
+          "term": "kim etat yakṣam",
+          "meaning": "what was that mysterious being?"
+        }
+      ],
+      "english_translation": "In that very space he came upon a resplendent woman, Umā, daughter of Himavat, and asked her, ‘What was that mysterious being?’",
+      "review_flags": [
+        "The scan appears to print an extra य in किमेतद्ययक्षम्; preserved pending comparison with a second witness."
+      ]
+    },
+    {
+      "id": "kena-3-colophon",
+      "kind": "section_colophon",
+      "locator": "End of section 3",
+      "original_sanskrit": "इति तृतीयः खण्डः ॥ ३॥",
+      "roman_transliteration": "iti tṛtīyaḥ khaṇḍaḥ || 3 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "tṛtīyaḥ khaṇḍaḥ",
+          "meaning": "the third section"
+        }
+      ],
+      "english_translation": "Thus ends the third section.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-4-1",
+      "kind": "mantra",
+      "locator": "4.1",
+      "original_sanskrit": "सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति ततो हैव विदाञ्चकार ब्रह्मेति ॥26॥1॥",
+      "roman_transliteration": "sā brahmeti hovāca brahmaṇo vā etad vijaye mahīyadhvam iti tato haiva vidāñcakāra brahmeti || 26 || 1 ||",
+      "synonyms": [
+        {
+          "term": "sā brahma iti ha uvāca",
+          "meaning": "she said, ‘It is Brahman’"
+        },
+        {
+          "term": "brahmaṇaḥ vai etat vijaye",
+          "meaning": "in this victory of Brahman indeed"
+        },
+        {
+          "term": "mahīyadhvam",
+          "meaning": "you were exalted, glorified"
+        },
+        {
+          "term": "tataḥ ha eva",
+          "meaning": "then indeed"
+        },
+        {
+          "term": "vidāñcakāra",
+          "meaning": "he understood, knew"
+        },
+        {
+          "term": "brahma iti",
+          "meaning": "that it was Brahman"
+        }
+      ],
+      "english_translation": "She said, ‘It was Brahman. It was through Brahman’s victory that you were exalted.’ Then Indra understood that it was Brahman.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-4-2",
+      "kind": "mantra",
+      "locator": "4.2",
+      "original_sanskrit": "तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते ह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥27॥2॥",
+      "roman_transliteration": "tasmād vā ete devā atitarām ivānyān devān yad agnir vāyur indras te hy enan nediṣṭhaṃ pasparśus te hy enat prathamo vidāñcakāra brahmeti || 27 || 2 ||",
+      "synonyms": [
+        {
+          "term": "tasmāt vai",
+          "meaning": "therefore indeed"
+        },
+        {
+          "term": "ete devāḥ",
+          "meaning": "these gods"
+        },
+        {
+          "term": "atitarām iva anyān devān",
+          "meaning": "seem to surpass the other gods"
+        },
+        {
+          "term": "yat agniḥ vāyuḥ indraḥ",
+          "meaning": "namely Agni, Vāyu, and Indra"
+        },
+        {
+          "term": "te hi enat nediṣṭham pasparśuḥ",
+          "meaning": "for they came nearest to That"
+        },
+        {
+          "term": "te hi enat prathamaḥ vidāñcakāra",
+          "meaning": "of them, he (Indra) first understood That"
+        },
+        {
+          "term": "brahma iti",
+          "meaning": "as Brahman"
+        }
+      ],
+      "english_translation": "Therefore these gods—Agni, Vāyu, and Indra—seem to surpass the other gods, for they came nearest to Brahman. Indra was the first among them to understand that it was Brahman.",
+      "review_flags": [
+        "The clause is syntactically compressed; the second ‘they’ refers to the three named deities, with Indra the first to know."
+      ]
+    },
+    {
+      "id": "kena-4-3",
+      "kind": "mantra",
+      "locator": "4.3",
+      "original_sanskrit": "तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्स ह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥28॥3॥",
+      "roman_transliteration": "tasmād vā indro'titarām ivānyān devān sa hy enan nediṣṭhaṃ pasparśa sa hy enat prathamo vidāñcakāra brahmeti || 28 || 3 ||",
+      "synonyms": [
+        {
+          "term": "tasmāt vai indraḥ",
+          "meaning": "therefore Indra indeed"
+        },
+        {
+          "term": "atitarām iva anyān devān",
+          "meaning": "seems to surpass the other gods"
+        },
+        {
+          "term": "saḥ hi enat nediṣṭham pasparśa",
+          "meaning": "for he came nearest to That"
+        },
+        {
+          "term": "saḥ hi enat prathamaḥ vidāñcakāra",
+          "meaning": "for he first understood That"
+        },
+        {
+          "term": "brahma iti",
+          "meaning": "as Brahman"
+        }
+      ],
+      "english_translation": "Therefore Indra seems to surpass the other gods, for he came nearest to Brahman and was the first to understand that it was Brahman.",
+      "review_flags": [
+        "This verse reiterates the previous account; its repetition is retained rather than collapsed."
+      ]
+    },
+    {
+      "id": "kena-4-4",
+      "kind": "mantra",
+      "locator": "4.4",
+      "original_sanskrit": "तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३ इतीति न्यमीमिषदा३ इत्यधिदैवतम् ॥29॥4॥",
+      "roman_transliteration": "tasyaiṣa ādeśo yad etad vidyuto vyadyutadā3 itīti nyamīmiṣadā3 ity adhidaivatam || 29 || 4 ||",
+      "synonyms": [
+        {
+          "term": "tasya eṣa ādeśaḥ",
+          "meaning": "this is its indication, teaching"
+        },
+        {
+          "term": "yat etat vidyutaḥ",
+          "meaning": "as with this lightning"
+        },
+        {
+          "term": "vyadyutadā3 iti",
+          "meaning": "it flashed forth—so to speak"
+        },
+        {
+          "term": "nyamīmiṣadā3 iti",
+          "meaning": "it winked, vanished—so to speak"
+        },
+        {
+          "term": "adhidaivatam",
+          "meaning": "with reference to the divine powers"
+        }
+      ],
+      "english_translation": "This is its indication with reference to the divine powers: it is like a flash of lightning, appearing in an instant; it is like the blink of an eye, vanishing in an instant.",
+      "review_flags": [
+        "The elongated ‘ā3’ is a Vedic recitation notation in this edition and is preserved in the transliteration."
+      ]
+    },
+    {
+      "id": "kena-4-5",
+      "kind": "mantra",
+      "locator": "4.5",
+      "original_sanskrit": "अथाध्यात्मं यदेतद्गच्छतीव च मनोऽनेन चैतदुपस्मरत्यभीक्ष्णं सङ्कल्पः ॥30॥5॥",
+      "roman_transliteration": "athādhyātmaṃ yad etad gacchatīva ca mano'nena caitad upasmaraty abhīkṣṇaṃ saṅkalpaḥ || 30 || 5 ||",
+      "synonyms": [
+        {
+          "term": "atha adhyātmam",
+          "meaning": "now, with reference to the inner self"
+        },
+        {
+          "term": "yat etat gacchati iva",
+          "meaning": "as though this (Brahman) is approached"
+        },
+        {
+          "term": "ca manaḥ",
+          "meaning": "by the mind"
+        },
+        {
+          "term": "anena ca etat upasm arati",
+          "meaning": "and by this (mind) one remembers or attends to it"
+        },
+        {
+          "term": "abhīkṣṇam",
+          "meaning": "continually, repeatedly"
+        },
+        {
+          "term": "saṅkalpaḥ",
+          "meaning": "intention, thought, mental resolve"
+        }
+      ],
+      "english_translation": "Now with reference to the inner self: it is as though the mind approaches That, and by the mind one continually remembers or attends to That in thought.",
+      "review_flags": [
+        "The syntax of the mind's apparent approach and continual recollection is compressed; the mental indication is intentionally not turned into a literal spatial movement."
+      ]
+    },
+    {
+      "id": "kena-4-6",
+      "kind": "mantra",
+      "locator": "4.6",
+      "original_sanskrit": "तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि हैनं सर्वाणि भूतानि संवाञ्छन्ति ॥31॥6॥",
+      "roman_transliteration": "tad dha tad vanaṃ nāma tadvanam ity upāsitavyaṃ sa ya etad evaṃ vedābhi hainaṃ sarvāṇi bhūtāni saṃvāñchanti || 31 || 6 ||",
+      "synonyms": [
+        {
+          "term": "tat ha tadvanam nāma",
+          "meaning": "That is indeed named Tadvan (the Beloved, the object of desire)"
+        },
+        {
+          "term": "tadvanam iti upāsitavyam",
+          "meaning": "one should contemplate it as Tadvan"
+        },
+        {
+          "term": "saḥ yaḥ etat evam veda",
+          "meaning": "whoever knows this in this way"
+        },
+        {
+          "term": "abhi enam",
+          "meaning": "toward that person"
+        },
+        {
+          "term": "sarvāṇi bhūtāni",
+          "meaning": "all beings"
+        },
+        {
+          "term": "saṃvāñchanti",
+          "meaning": "turn with desire, seek, welcome"
+        }
+      ],
+      "english_translation": "That is indeed called Tadvan, ‘the Beloved’; it should be contemplated as the Beloved. Whoever knows it thus is sought and welcomed by all beings.",
+      "review_flags": [
+        "Tadvan is a name whose etymology and translation are uncertain; ‘the Beloved’ reflects the traditional sense."
+      ]
+    },
+    {
+      "id": "kena-4-7",
+      "kind": "mantra",
+      "locator": "4.7",
+      "original_sanskrit": "उपनिषदं भो ब्रूहीत्युक्ता उपनिषद्ब्राह्मी वाव त उपनिषदं ब्रूमेति ॥32॥7॥",
+      "roman_transliteration": "upaniṣadaṃ bho brūhīty uktā upaniṣad brāhmī vāvata upaniṣadaṃ brūmeti || 32 || 7 ||",
+      "synonyms": [
+        {
+          "term": "upaniṣadam bho brūhi",
+          "meaning": "‘Sir, teach me the Upaniṣad’"
+        },
+        {
+          "term": "iti uktā",
+          "meaning": "being thus addressed"
+        },
+        {
+          "term": "upaniṣat brāhmī",
+          "meaning": "the Upaniṣad concerning Brahman"
+        },
+        {
+          "term": "vāva te",
+          "meaning": "indeed to you"
+        },
+        {
+          "term": "upaniṣadam brūmaḥ iti",
+          "meaning": "we have taught the Upaniṣad, thus she said"
+        }
+      ],
+      "english_translation": "When she was asked, ‘Sir, teach me the Upaniṣad,’ she replied, ‘I have indeed taught you the Upaniṣad concerning Brahman.’",
+      "review_flags": [
+        "The 1917 compound ‘upaniṣad-brāhmī’ is interpreted as ‘the Upaniṣad concerning Brahman.’",
+        "The print gives a compact form around vāvata; the reading is retained pending collation."
+      ]
+    },
+    {
+      "id": "kena-4-8",
+      "kind": "mantra",
+      "locator": "4.8",
+      "original_sanskrit": "तस्यै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि सत्यमायतनम् ॥33॥8॥",
+      "roman_transliteration": "tasyai tapo damaḥ karmeti pratiṣṭhā vedāḥ sarvāṅgāni satyam āyatanam || 33 || 8 ||",
+      "synonyms": [
+        {
+          "term": "tasyai",
+          "meaning": "of it, for it"
+        },
+        {
+          "term": "tapaḥ",
+          "meaning": "austerity, disciplined spiritual practice"
+        },
+        {
+          "term": "damaḥ",
+          "meaning": "self-restraint"
+        },
+        {
+          "term": "karma",
+          "meaning": "ritual and right action"
+        },
+        {
+          "term": "iti pratiṣṭhā",
+          "meaning": "these are its foundation"
+        },
+        {
+          "term": "vedāḥ",
+          "meaning": "the Vedas"
+        },
+        {
+          "term": "sarvāṅgāni",
+          "meaning": "all its limbs"
+        },
+        {
+          "term": "satyam āyatanam",
+          "meaning": "truth is its abode"
+        }
+      ],
+      "english_translation": "Austerity, self-restraint, and action are its foundation; the Vedas are all its limbs, and truth is its abode.",
+      "review_flags": [
+        "The genitive ‘tasyai’ has an antecedent implicit in the preceding discussion; understood here as the teaching or realization of Brahman."
+      ]
+    },
+    {
+      "id": "kena-4-9",
+      "kind": "mantra",
+      "locator": "4.9",
+      "original_sanskrit": "यो वा एतामेवं वेदापहत्य पाप्मानमन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥34॥9॥",
+      "roman_transliteration": "yo vā etām evaṃ vedāpahatya pāpmānam ante svarge loke jyeye pratitiṣṭhati pratitiṣṭhati || 34 || 9 ||",
+      "synonyms": [
+        {
+          "term": "yaḥ vā etām evam veda",
+          "meaning": "whoever indeed knows this thus"
+        },
+        {
+          "term": "apahatya pāpmānam",
+          "meaning": "having cast off evil, sin"
+        },
+        {
+          "term": "ante",
+          "meaning": "at the end, finally"
+        },
+        {
+          "term": "svarge loke jyeye",
+          "meaning": "in the highest heavenly world"
+        },
+        {
+          "term": "pratitiṣṭhati",
+          "meaning": "becomes firmly established"
+        },
+        {
+          "term": "pratitiṣṭhati (repeated)",
+          "meaning": "is indeed firmly established"
+        }
+      ],
+      "english_translation": "Whoever knows this teaching thus, having cast off evil, becomes firmly established in the highest heavenly world—firmly established indeed.",
+      "review_flags": [
+        "The text repeats pratitiṣṭhati for emphasis; ‘heaven’ may also signify the highest state rather than a spatial realm."
+      ]
+    },
+    {
+      "id": "kena-4-colophon",
+      "kind": "section_colophon",
+      "locator": "End of section 4",
+      "original_sanskrit": "इति चतुर्थः खण्डः ॥ ४॥",
+      "roman_transliteration": "iti caturthaḥ khaṇḍaḥ || 4 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "caturthaḥ khaṇḍaḥ",
+          "meaning": "the fourth section"
+        }
+      ],
+      "english_translation": "Thus ends the fourth section.",
+      "review_flags": []
+    },
+    {
+      "id": "kena-closing-shanti",
+      "kind": "invocation",
+      "locator": "Closing śānti mantra",
+      "original_sanskrit": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च । सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणं मेऽस्त्वनिराकरणे मेऽस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ āpyāyantu mamāṅgāni vāk prāṇaś cakṣuḥ śrotram atho balam indriyāṇi ca | sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarod anirākaraṇaṃ me'stv anirākaraṇe me'stu tadātmani nirate ya upaniṣatsu dharmās te mayi santu te mayi santu || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "āpyāyantu",
+          "meaning": "may they be strengthened, flourish"
+        },
+        {
+          "term": "mama aṅgāni",
+          "meaning": "my limbs"
+        },
+        {
+          "term": "vāk prāṇaḥ cakṣuḥ śrotram",
+          "meaning": "speech, breath, sight, hearing"
+        },
+        {
+          "term": "balam indriyāṇi ca",
+          "meaning": "strength and the faculties"
+        },
+        {
+          "term": "sarvāṇi sarvam",
+          "meaning": "all, everything"
+        },
+        {
+          "term": "brahmopaniṣadam",
+          "meaning": "the Brahman taught in the Upaniṣad"
+        },
+        {
+          "term": "mā aham brahma nirākuryām",
+          "meaning": "may I not reject Brahman"
+        },
+        {
+          "term": "mā mā brahma nirākarot",
+          "meaning": "may Brahman not reject me"
+        },
+        {
+          "term": "anirākaraṇam me astu",
+          "meaning": "may there be no rejection for me"
+        },
+        {
+          "term": "tadātmani nirate",
+          "meaning": "for me, devoted to that Self"
+        },
+        {
+          "term": "ye upaniṣatsu dharmāḥ",
+          "meaning": "the teachings present in the Upaniṣads"
+        },
+        {
+          "term": "te mayi santu",
+          "meaning": "may they abide in me"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Om. May my limbs, speech, breath, sight, hearing, strength, and all the faculties flourish. All is the Brahman taught in the Upaniṣads. May I never reject Brahman, and may Brahman never reject me. May there be no rejection for me. May the teachings of the Upaniṣads, to which I am devoted, abide in me; may they abide in me. Om. Peace, peace, peace.",
+      "review_flags": [
+        "The closing śānti text is not identical to the opening form in this edition: it reads ‘me astu’ and ‘anirākaraṇe me astu.’ The difference is preserved."
+      ]
+    },
+    {
+      "id": "kena-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति सामवेदीयकेनोपनिषत्समाप्ता ॥ २॥",
+      "roman_transliteration": "iti sāmavedīya-kenopaniṣat samāptā || 2 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "sāmavedīya",
+          "meaning": "belonging to the Sāmaveda"
+        },
+        {
+          "term": "kenopaniṣat",
+          "meaning": "the Kena Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is completed"
+        }
+      ],
+      "english_translation": "Thus the Kena Upaniṣad of the Sāmaveda is complete.",
+      "review_flags": []
+    }
+  ]
+}

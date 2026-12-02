@@ -1,0 +1,134 @@
+{
+  "id": "shatyayani",
+  "order": 99,
+  "name_iast": "Śāṭyāyanīya",
+  "name_devanagari": "शाट्यायनीयोपनिषत्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      551,
+      553
+    ],
+    "printed_pages": [
+      537,
+      539
+    ],
+    "verification": "Title, 37 numbered verses, Vaiṣṇava renunciation passages, final guru teaching, closing peace formula, and transition to Hayagrīva checked against scan images 551–553. Archive Sanskrit witness used as transcription aid; folio markers removed.",
+    "source_boundaries": "Begins on scan page 551 (printed p. 537), continues on page 552, and ends on page 553 (printed p. 539), before Hayagrīva Upaniṣad. Edition number 103; canonical Muktikā order 99."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "shatyayani-opening",
+      "kind": "invocation",
+      "locator": "Title, opening peace formula, and verses 1–10",
+      "original_sanskrit": "शाट्यायनीयोपनिषत् ॥ १०३\n॥शाट्यायनीब्रह्मविद्याखण्डाकारसुखाकृति\n।यतिवृन्दहृदागारं रामचन्द्रपदं भजे ॥ १ ॥ॐ पूर्णमद इति शान्तिः ॥हरिः ॐ ॥\nमन एव मनुष्याणां कारणं बन्धमोक्षयोः । बन्धाय विषया-सक्तं मुक्त्यै\nनिर्विषयं स्मृतम् ॥ १ ॥ समासक्तं सदा चित्तं जन्तोर्विषयगोचरे\n। यद्येवं ब्रह्मणि स्यात्तत्को न मुच्येत बन्धनात् ॥ २ ॥ चित्तमेव\nहिसंसारस्तत्प्रयत्नेन शोधयेत् । यच्चित्तस्तन्मयो भवति\nगुह्यमेतत्सनातनम् ॥ ३ ॥नावेदविन्मनुते तं बृहन्तं\nनाब्रह्मवित्परमं प्रैति धाम । विष्णुक्रान्तं\nवासुदेवंविजानन्विप्रो विप्रत्वं गच्छते तत्त्वदर्शी ॥ ४ ॥\nअथाह यत्परं ब्रह्म सनातनंये श्रोत्रिया\nअकामहता अधीयुः । शान्तो दान्त\nउपरतस्तितिक्षुर्योऽनूचानोह्यभिजज्ञौ\nसमानः ॥ ५ ॥ त्यक्तेषणो ह्यनृणस्तं विदित्वा मौनी वसेदाश्रमेयत्र कुत्र ।\nअथाश्रमं चरमं सम्प्रविश्य यथोपपत्तिं पञ्चमात्रां दधानः ॥ ६\n॥त्रिदण्डमुपवीतं च वासःकौपीनवेष्टनम् । शिक्यं\nपवित्रमित्येतद्बिभृयाद्यावदायुषम् ॥ ७ ॥ पञ्चेतास्तु\nयतेर्मात्रास्ता मात्रा ब्रह्मणे श्रुताः । न\nत्यजेद्याव-दुत्क्रान्तिरन्तेऽपि निखनेत्सह ॥ ८ ॥\nविष्णुलिङ्गं द्विधा प्रोक्तं व्यक्तमव्यक्तमेवच । तयोरेकमपि\nत्यक्त्वा पतत्येव न संशयः ॥ ९ ॥ त्रिदण्डं वैष्णवं लिङ्गंविप्राणां\nमुक्तिसाधनम् । निर्वाणं सर्वधर्माणामिति वेदानुशासनम् ॥ १० ॥",
+      "roman_transliteration": "śāṭyāyanīyopaniṣat || 103\n||śāṭyāyanībrahmavidyākhaṇḍākārasukhākṛti\n|yativṛndahṛdāgāraṃ rāmacandrapadaṃ bhaje || 1 ||oṃ pūrṇamada iti śāntiḥ ||hariḥ oṃ ||\nmana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ | bandhāya viṣayā-saktaṃ muktyai\nnirviṣayaṃ smṛtam || 1 || samāsaktaṃ sadā cittaṃ jantorviṣayagocare\n| yadyevaṃ brahmaṇi syāttatko na mucyeta bandhanāt || 2 || cittameva\nhisaṃsārastatprayatnena śodhayet | yaccittastanmayo bhavati\nguhyametatsanātanam || 3 ||nāvedavinmanute taṃ bṛhantaṃ\nnābrahmavitparamaṃ praiti dhāma | viṣṇukrāntaṃ\nvāsudevaṃvijānanvipro vipratvaṃ gacchate tattvadarśī || 4 ||\nathāha yatparaṃ brahma sanātanaṃye śrotriyā\nakāmahatā adhīyuḥ | śānto dānta\nuparatastitikṣuryo’nūcānohyabhijajñau\nsamānaḥ || 5 || tyakteṣaṇo hyanṛṇastaṃ viditvā maunī vasedāśrameyatra kutra |\nathāśramaṃ caramaṃ sampraviśya yathopapattiṃ pañcamātrāṃ dadhānaḥ || 6\n||tridaṇḍamupavītaṃ ca vāsaḥkaupīnaveṣṭanam | śikyaṃ\npavitramityetadbibhṛyādyāvadāyuṣam || 7 || pañcetāstu\nyatermātrāstā mātrā brahmaṇe śrutāḥ | na\ntyajedyāva-dutkrāntirante’pi nikhanetsaha || 8 ||\nviṣṇuliṅgaṃ dvidhā proktaṃ vyaktamavyaktamevaca | tayorekamapi\ntyaktvā patatyeva na saṃśayaḥ || 9 || tridaṇḍaṃ vaiṣṇavaṃ liṅgaṃviprāṇāṃ\nmuktisādhanam | nirvāṇaṃ sarvadharmāṇāmiti vedānuśāsanam || 10 ||",
+      "synonyms": [
+        {
+          "term": "Vaiṣṇava-liṅga",
+          "meaning": "the external and internal marks of Viṣṇu’s renunciant devotee"
+        },
+        {
+          "term": "tri-daṇḍa",
+          "meaning": "the triple staff carried by a Vaiṣṇava renunciant"
+        },
+        {
+          "term": "pañcamātrā",
+          "meaning": "the five insignia or measures prescribed for the renunciant"
+        }
+      ],
+      "english_translation": "Śāṭyāyanīya Upaniṣad. I adore the state of Rāmacandra, whose form is the joy of the section of Brahma-knowledge and the dwelling place in the hearts of hosts of ascetics. Om. This is the peace invocation. Hariḥ Om. The mind alone is the cause of bondage and liberation for human beings. Attached to objects, it is remembered as bondage; free of objects, as liberation. When a person’s mind is always absorbed in the field of sense objects, if it were fixed instead on Brahman, who would not be freed from bondage? The mind alone is worldly existence; one should purify it with effort. A person becomes whatever their mind is fixed upon. This is the eternal secret. One who does not know the Veda does not know that Great One; one who does not know Brahman does not reach the supreme abode. Knowing Vāsudeva, who pervades all, the Brahmin attains true Brahminhood as a seer of reality. The eternal supreme Brahman, studied by Vedic scholars who are untouched by desire, is attained by one who is tranquil, self-controlled, withdrawn, patient, learned, and discerning. Knowing that, having relinquished all desires and being free of debts, the silent sage should dwell in an āśrama wherever it may be. Having entered the final āśrama, one should carry the five insignia as circumstances allow. One should bear the triple staff, sacred thread, garment, loincloth, sling, and water strainer throughout life; those are the five insignia of the renunciant, taught as belonging to Brahman. One should not abandon them until departing from life; at the end, one should be buried with them. The mark of Viṣṇu is said to be twofold: manifest and unmanifest. Abandoning either one, a renunciant falls—there is no doubt. The triple staff is the Vaiṣṇava mark and the means of liberation for Brahmins; according to Vedic teaching it is the extinction of all worldly duties.",
+      "review_flags": [
+        "First-pass translation; its Vaiṣṇava renunciant rules and some compressed quotations require specialist review."
+      ]
+    },
+    {
+      "id": "shatyayani-orders",
+      "kind": "prose",
+      "locator": "Verses 11–18: four orders and their observances",
+      "original_sanskrit": "अथखलु सोम्य कुटीचको बहूदको हंसः परमहंस इत्येते\nपरिव्राजकाश्चतुर्विधाभवन्ति\n। सर्व एते विष्णुलिङ्गिनः शिखिनोपवीतिनः शुद्धचित्ता आत्मानमात्मना\nब्रह्म भावयन्तः शुद्धचिद्रूपोपासनरता जपयमवन्तो नियमवन्तःसुशीलिनः\nपुण्यश्लोका भवन्ति । तदेतदृचाभ्युक्तम् कुटीचको बहूदकश्चापिहंसः परमहंस\nइति वृत्त्या च भिन्नाः । सर्व एते विष्णुलिङ्गं दधाना वृत्त्याव्यक्तं\nबहिरन्तश्च नित्यम् । पञ्चयज्ञा वेदशिरःप्रविष्टाः क्रियावन्तोऽमी\nसङ्गताब्रह्मविद्याम् । त्यक्त्वा वृक्षं वृक्षमूलं श्रितासः\nसन्न्यस्तपुष्पा रसमेवाश्नुवानाः ।विष्णुक्रीडा\nविष्णुरतयो विमुक्ता विष्ण्वात्मका विष्णुमेवापियन्ति ॥ ११ ॥त्रिसन्ध्यं\nशक्तितः स्नानं तर्पणं मार्जनं तथा । उपस्थानं\nपञ्चयज्ञान्कुर्यादामर-णान्तिकम्\n॥ १२ ॥ दशाभिः प्रणवैः सप्तव्याहृतिभिश्चतुष्पदा । गायत्रीजपयज्ञश्च\nत्रिसन्ध्यं शिरसा सह ॥ १३ ॥ योगयज्ञः सदैकाग्र्यभक्त्या सेवा\nहरेर्गुरोः । अहिंसा तु तपोयज्ञो वाङ्मनःकायकर्मभिः ॥ १४ ॥\nनानोपनिषदभ्यासः स्वाध्यायो यज्ञ ईरितः ।\nॐमित्यात्मानमव्यग्रो ब्रह्मण्यग्नौ जुहोतियत् ॥\n१५ ॥ ज्ञानयज्ञः स विज्ञेयः सर्वयज्ञोत्तमोत्तमः । ज्ञानदण्डा\nज्ञानशिखा ज्ञानयज्ञोपवीतिनः ॥ १६ ॥ शिखा ज्ञानमयी यस्य\nउपवीतं च तन्मयम् । ब्राह्मण्यं सकलं तस्य इति वेदानुशासनम् ॥ १७ ॥ अथ\nखलु सोम्यैतेपरिव्राजका यथा प्रादुर्भवन्ति तथा भवन्ति ।\nकामक्रोधलोभमोहदम्भदर्पासूयाममत्वाहङ्कारादींस्तितीर्य\nमानावमानौ निन्दास्तुती च वर्जयित्वा वृक्षैव तिष्ठासेत् । छिद्यमानो न\nब्रूयात् । तदैवं विद्वांस इहैवामृता भवन्ति\n।तदेतदृचाभ्युक्तम्--बन्धुपुत्रमनुमोदयित्वानवेक्ष्यमाणो\nद्वन्द्वसहः प्रशान्तः ।प्राचीमुदीचीं वा निर्वर्तयंश्चरेत पात्री दण्डी\nयुगमात्रावलोकी शिखी मुण्डीचोपवीती\nकुटुम्बी यात्रामात्रं प्रतिगृह्णन्मनुष्यात् ॥ १८ ॥",
+      "roman_transliteration": "athakhalu somya kuṭīcako bahūdako haṃsaḥ paramahaṃsa ityete\nparivrājakāścaturvidhābhavanti\n| sarva ete viṣṇuliṅginaḥ śikhinopavītinaḥ śuddhacittā ātmānamātmanā\nbrahma bhāvayantaḥ śuddhacidrūpopāsanaratā japayamavanto niyamavantaḥsuśīlinaḥ\npuṇyaślokā bhavanti | tadetadṛcābhyuktam kuṭīcako bahūdakaścāpihaṃsaḥ paramahaṃsa\niti vṛttyā ca bhinnāḥ | sarva ete viṣṇuliṅgaṃ dadhānā vṛttyāvyaktaṃ\nbahirantaśca nityam | pañcayajñā vedaśiraḥpraviṣṭāḥ kriyāvanto’mī\nsaṅgatābrahmavidyām | tyaktvā vṛkṣaṃ vṛkṣamūlaṃ śritāsaḥ\nsannyastapuṣpā rasamevāśnuvānāḥ |viṣṇukrīḍā\nviṣṇuratayo vimuktā viṣṇvātmakā viṣṇumevāpiyanti || 11 ||trisandhyaṃ\nśaktitaḥ snānaṃ tarpaṇaṃ mārjanaṃ tathā | upasthānaṃ\npañcayajñānkuryādāmara-ṇāntikam\n|| 12 || daśābhiḥ praṇavaiḥ saptavyāhṛtibhiścatuṣpadā | gāyatrījapayajñaśca\ntrisandhyaṃ śirasā saha || 13 || yogayajñaḥ sadaikāgryabhaktyā sevā\nharerguroḥ | ahiṃsā tu tapoyajño vāṅmanaḥkāyakarmabhiḥ || 14 ||\nnānopaniṣadabhyāsaḥ svādhyāyo yajña īritaḥ |\noṃmityātmānamavyagro brahmaṇyagnau juhotiyat ||\n15 || jñānayajñaḥ sa vijñeyaḥ sarvayajñottamottamaḥ | jñānadaṇḍā\njñānaśikhā jñānayajñopavītinaḥ || 16 || śikhā jñānamayī yasya\nupavītaṃ ca tanmayam | brāhmaṇyaṃ sakalaṃ tasya iti vedānuśāsanam || 17 || atha\nkhalu somyaiteparivrājakā yathā prādurbhavanti tathā bhavanti |\nkāmakrodhalobhamohadambhadarpāsūyāmamatvāhaṅkārādīṃstitīrya\nmānāvamānau nindāstutī ca varjayitvā vṛkṣaiva tiṣṭhāset | chidyamāno na\nbrūyāt | tadaivaṃ vidvāṃsa ihaivāmṛtā bhavanti\n|tadetadṛcābhyuktam--bandhuputramanumodayitvānavekṣyamāṇo\ndvandvasahaḥ praśāntaḥ |prācīmudīcīṃ vā nirvartayaṃścareta pātrī daṇḍī\nyugamātrāvalokī śikhī muṇḍīcopavītī\nkuṭumbī yātrāmātraṃ pratigṛhṇanmanuṣyāt || 18 ||",
+      "synonyms": [
+        {
+          "term": "Kuṭīcaka",
+          "meaning": "the house-hut dwelling renunciant"
+        },
+        {
+          "term": "Bahūdaka",
+          "meaning": "the mendicant who visits many places or households"
+        },
+        {
+          "term": "Haṃsa",
+          "meaning": "a wandering renunciant"
+        },
+        {
+          "term": "Paramahaṃsa",
+          "meaning": "the highest renunciant order"
+        },
+        {
+          "term": "pañcamahāyajña",
+          "meaning": "the five great daily offerings"
+        }
+      ],
+      "english_translation": "Then, dear one, the four kinds of wandering renunciants are the Kuṭīcaka, Bahūdaka, Haṃsa, and Paramahaṃsa. All bear the marks of Viṣṇu, the crown-lock and sacred thread; pure in mind, contemplating Brahman through the Self, devoted to worship of pure consciousness, endowed with repetition and discipline, observant of rules and of good conduct, they become celebrated for merit. The Vedic verse declares: “The Kuṭīcaka, Bahūdaka, Haṃsa, and Paramahaṃsa differ in their way of life.” All bear the mark of Viṣṇu, inwardly and outwardly, though it is unmanifest in their conduct. They perform the five sacrifices, enter the crown of the Veda, and are active in the knowledge of Brahman. Leaving the tree and taking refuge at its root, renouncing its flowers and partaking only of its essence, delighting in Viṣṇu’s play and devoted to Viṣṇu, they are liberated and reach Viṣṇu, whose nature they have become. One should bathe, offer libations, perform purification and worship, and carry out the five sacrifices at the three daily junctions for as long as life lasts, according to one’s capacity. The sacrifice of japa consists of reciting the Gāyatrī with ten praṇavas, seven vyāhṛtis, and four feet, three times a day, together with bowing. The sacrifice of yoga is service to Hari and the teacher through devotion and constant concentration. Nonviolence is the sacrifice of austerity, performed through actions of speech, mind, and body. Study of many Upaniṣads is declared to be the sacrifice of self-study. One should offer the Self, without distraction, into Brahman’s fire with the syllable Om. This is the sacrifice of knowledge, the best of all sacrifices. Those whose staff is knowledge, whose crown-lock is knowledge, and whose sacred thread is the sacrifice of knowledge have a crown-lock made of knowledge and a sacred thread of the same; their entire being is Brahminhood, according to Vedic teaching. The wandering renunciants should become as they have been described. Crossing beyond desire, anger, greed, delusion, hypocrisy, pride, envy, possessiveness, ego, and the rest, and abandoning honor and dishonor, blame and praise, one should stand firm like a tree. Even when cut, one should not speak. Thus the wise become immortal here itself.",
+      "review_flags": [
+        "First-pass translation; its Vaiṣṇava renunciant rules and some compressed quotations require specialist review."
+      ]
+    },
+    {
+      "id": "shatyayani-conduct",
+      "kind": "verse",
+      "locator": "Verses 19–29: discipline, desire, and renunciant steadfastness",
+      "original_sanskrit": "अयाचितं\nयाचितंवोत भैक्षं मृद्दार्वलाबूफलपर्णपात्रम् । क्षीणं क्षौमं तृणं\nकन्थाजिने च पर्ण-माच्छादनं स्यादहतं वा विमुक्तः ॥ १९ ॥ ऋतुसन्धौ\nमुण्डयेन्मुण्डमात्रं नाधोनाक्षं जातु शिखां न वापयेत् ।\nचतुरो मासान्ध्रुवशीलतः स्यात्स यावत्सुप्तो-ऽन्तरात्मा पुरुषो विश्वरूपः ।\nअन्यानथाष्टौ पुनरुत्थितेऽस्मिन्स्वकर्मलिप्सुर्वि-हरेद्वा वसेद्वा ॥ २० ॥\nदेवाग्न्यगारे तरुमूले गुहायां वसेदसङ्गोऽलक्षित-शीलवृत्तः । अनिन्धनो\nज्योतिरिवोपशान्तो न चोद्विजेदुद्विजेद्यत्र कुत्र ॥ २१ ॥आत्मानं\nचेद्विजानीयादयमस्मीति पूरुषः । किमिच्छन्कस्य कामाय\nशरीरमनु-सञ्ज्वरेत् ॥ २२ ॥ तमेव धीरो विज्ञाय\nप्रज्ञां कुर्वीत ब्राह्मणः । नानुध्या-याद्बहूञ्छब्दान्वाचो\nविग्लापनं हि तत् ॥ २३ ॥ बाल्येनैव हि तिष्ठासेन्नि-र्विद्य\nब्रह्मवेदनम् । ब्रह्मविद्या च बाल्यं च निर्विद्य मुनिरात्मवान् ॥\n२४ ॥यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः । अथ\nमर्त्योऽमृतो भवत्यत्रब्रह्म समश्नुते ॥ २५ ॥ अथ\nखलु सोम्येदं पारिव्राज्यं नैष्ठिकमात्मधर्मं योविजहाति स वीरहा भवति ।\nस ब्रह्महा भवति । स भ्रूणहा भवति । स महा-पातकी भवति । य इमां वैष्णवीं\nनिष्ठां परित्यजति स स्तेनो भवति । सगुरुतल्पगो भवति । स\nमित्रध्रुग्भवति । स कृतघ्नो भवति । स\nसर्वस्माल्लो-कात्प्रच्युतो भवति ।\nतदेतदृचाभ्युक्तम् स्तेनः सुरापो\nगुरुतल्पगामी मित्रध्रु-गेते निष्कृतेर्यान्ति शुद्धम् ।\nव्यक्तमव्यक्तं वा विधृतं विष्णुलिङ्गं त्यजन्नशुध्येदखिलैरात्मभासा ॥\n२६ ॥ त्यक्त्वा विष्णोर्लिङ्गमन्तर्बहिर्वा यः स्वाश्रमंसेवते नाश्रमं वा\n। प्रत्यापत्तिं भजते वाऽतिमूढो नैषां गतिः कल्पकोट्यापिदृष्टा ॥ २७ ॥\nत्यक्त्वा सर्वाश्रमान्धीरो वसेन्मोक्षाश्रमे चिरम् ।\nमोक्षाश्रमा-त्परिभ्रष्टो न गतिस्तस्य विद्यते ॥ २८\n॥ पारिव्राज्यं गृहीत्वा तु यः स्वधर्मे नतिष्ठति । तमारूढच्युतं\nविद्यादिति वेदानुशासनम् ॥ २९ ॥",
+      "roman_transliteration": "ayācitaṃ\nyācitaṃvota bhaikṣaṃ mṛddārvalābūphalaparṇapātram | kṣīṇaṃ kṣaumaṃ tṛṇaṃ\nkanthājine ca parṇa-mācchādanaṃ syādahataṃ vā vimuktaḥ || 19 || ṛtusandhau\nmuṇḍayenmuṇḍamātraṃ nādhonākṣaṃ jātu śikhāṃ na vāpayet |\ncaturo māsāndhruvaśīlataḥ syātsa yāvatsupto-’ntarātmā puruṣo viśvarūpaḥ |\nanyānathāṣṭau punarutthite’sminsvakarmalipsurvi-haredvā vasedvā || 20 ||\ndevāgnyagāre tarumūle guhāyāṃ vasedasaṅgo’lakṣita-śīlavṛttaḥ | anindhano\njyotirivopaśānto na codvijedudvijedyatra kutra || 21 ||ātmānaṃ\ncedvijānīyādayamasmīti pūruṣaḥ | kimicchankasya kāmāya\nśarīramanu-sañjvaret || 22 || tameva dhīro vijñāya\nprajñāṃ kurvīta brāhmaṇaḥ | nānudhyā-yādbahūñchabdānvāco\nviglāpanaṃ hi tat || 23 || bālyenaiva hi tiṣṭhāsenni-rvidya\nbrahmavedanam | brahmavidyā ca bālyaṃ ca nirvidya munirātmavān ||\n24 ||yadā sarve pramucyante kāmā ye’sya hṛdi śritāḥ | atha\nmartyo’mṛto bhavatyatrabrahma samaśnute || 25 || atha\nkhalu somyedaṃ pārivrājyaṃ naiṣṭhikamātmadharmaṃ yovijahāti sa vīrahā bhavati |\nsa brahmahā bhavati | sa bhrūṇahā bhavati | sa mahā-pātakī bhavati | ya imāṃ vaiṣṇavīṃ\nniṣṭhāṃ parityajati sa steno bhavati | sagurutalpago bhavati | sa\nmitradhrugbhavati | sa kṛtaghno bhavati | sa\nsarvasmāllo-kātpracyuto bhavati |\ntadetadṛcābhyuktam stenaḥ surāpo\ngurutalpagāmī mitradhru-gete niṣkṛteryānti śuddham |\nvyaktamavyaktaṃ vā vidhṛtaṃ viṣṇuliṅgaṃ tyajannaśudhyedakhilairātmabhāsā ||\n26 || tyaktvā viṣṇorliṅgamantarbahirvā yaḥ svāśramaṃsevate nāśramaṃ vā\n| pratyāpattiṃ bhajate vā’timūḍho naiṣāṃ gatiḥ kalpakoṭyāpidṛṣṭā || 27 ||\ntyaktvā sarvāśramāndhīro vasenmokṣāśrame ciram |\nmokṣāśramā-tparibhraṣṭo na gatistasya vidyate || 28\n|| pārivrājyaṃ gṛhītvā tu yaḥ svadharme natiṣṭhati | tamārūḍhacyutaṃ\nvidyāditi vedānuśāsanam || 29 ||",
+      "synonyms": [
+        {
+          "term": "ātmadharma",
+          "meaning": "the discipline of the Self"
+        },
+        {
+          "term": "yājñavalkya quotation",
+          "meaning": "the teaching on the Self and freedom from desire quoted in the passage"
+        },
+        {
+          "term": "mokṣāśrama",
+          "meaning": "the āśrama of liberation"
+        }
+      ],
+      "english_translation": "Whatever is begged or unasked for—food, a clay vessel, a wooden vessel, a gourd, a fruit, or a leaf—may be accepted. Worn linen, grass, a patched cloth, a hide, or a leaf may serve as covering, or one may remain without covering. At the junction of seasons one should shave the head; one should not injure the body. One should not accept gifts except for the sake of sustaining life, should not beg from one household repeatedly, should not store provisions for another day, and should not accumulate possessions. One should remain free of attachment, self-controlled, devoted to the Self, and meditate on the supreme Lord. When a knower of Brahman has become dispassionate toward all objects, what desire and for whose sake would he afflict the body? Knowing that very Self, the wise Brahmin should cultivate understanding and not ponder many words, for speech is exhausting. One should remain as a child through dispassion and knowledge of Brahman; having understood Brahma-knowledge and childlike simplicity, the sage becomes established in the Self. When all desires lodged in the heart are released, the mortal becomes immortal and here attains Brahman. Dear one, whoever abandons this steadfast renunciant discipline, the dharma of the Self, becomes a slayer of a hero, a slayer of Brahman, a slayer of an embryo, and a great sinner. Whoever abandons this Vaiṣṇava commitment becomes a thief, one who violates the teacher’s bed, betrays a friend, and is ungrateful; that person falls from every world. The Vedic verse declares: “A thief, a drinker of liquor, one who violates the teacher’s bed, and a betrayer of a friend may be purified from these; but one who abandons the manifest or unmanifest mark of Viṣṇu cannot be purified by all the radiance of the Self.” Whoever abandons Viṣṇu’s mark inwardly or outwardly and follows either their former social station or no station at all returns to worldly life; even in millions of eons their destination is not seen. The steadfast person should abandon all āśramas and dwell for a long time in the āśrama of liberation. One who falls from the āśrama of liberation has no further destination. Whoever takes up the life of wandering but does not remain in its discipline should be known as one who has fallen from the height, according to Vedic teaching.",
+      "review_flags": [
+        "First-pass translation; its Vaiṣṇava renunciant rules and some compressed quotations require specialist review.",
+        "The source includes strong renunciant polemic about sexuality and family life; translated as textual teaching, not an endorsement of general claims."
+      ]
+    },
+    {
+      "id": "shatyayani-conclusion",
+      "kind": "prose",
+      "locator": "Verses 30–37, instruction on transmission, and conclusion",
+      "original_sanskrit": "अथ खलुसोम्येमं\nसनातनमात्मधर्मं वैष्णवीं निष्ठां लब्ध्वा\nयस्तामदूषयन्वर्तते स वशीभवति । स पुण्यश्लोको भवति ।\nस लोकज्ञो भवति । स वेदान्तज्ञो भवति ।स ब्रह्मज्ञो भवति । स सर्वज्ञो\nभवति । स स्वराड् भवति । स परं ब्रह्मभगवन्तमाप्नोति । स\nपितॄन्सम्बन्धिनो बान्धवान्सुहृदो मित्राणि च\nभवादु-त्तारयति । तदेतदृचाभ्युक्तम् शतं कुलानां प्रथमं बभूव\nतथा पराणांत्रिशतं समग्रम् । एते भवन्ति\nसुकृतस्य लोके येषां कुले सन्न्यसतीह विद्वान्॥ ३० ॥\nत्रिंशत्पराँस्त्रिंशदपराँस्त्रिंशच्च परतः\nपरान् । उत्तारयति धर्मिष्ठःपरिव्राडिति वै श्रुतिः ॥ ३१ ॥ सन्न्यस्तमिति\nयो ब्रूयात्कण्ठस्थप्राणवानपि ।तारिताः पितरस्तेन इति वेदानुशासनम् ॥ ३२\n॥ अथ खलु सोम्येमं सना-तनमात्मधर्मं वैष्णवीं निष्ठां नासमाप्य\nप्रब्रूयात् । नानूचानाय नानात्मविदेनावीतरागाय\nनाविशुद्धाय नानुपसन्नाय नाप्रयतमानसायेति ह स्माहुः\n।तदेतदृचाभ्युक्तम् विद्या ह वै ब्राह्मणमाजगाम गोपाय\nमां शेवधिष्टेऽह-मस्मि । असूयकायानृजवे शठाय मा मा ब्रूया वीर्यवती तथा\nस्याम् ॥ ३३ ॥यमेव विद्याश्रुतमप्रमत्तं मेधाविनं ब्रह्मचर्योपपन्नम् ।\nअस्मा इमामुपसन्नायसम्यक् परीक्ष्य दद्याद्वैष्णवीमात्मनिष्ठाम् ॥\n३४ ॥ अध्यापिता ये गुरुं नाद्रि-यन्ते विप्रा वाचा मनसा कर्मणा वा । यथैव\nतेन न गुरुर्भोजनीयस्तथैवचान्नं न भुनक्ति श्रुतं तत् ॥ ३५ ॥ गुरुरेव परो\nधर्मो गुरुरेव परा गतिः ।एकाक्षरप्रदातारं यो गुरुं नाभिनन्दति । तस्य\nश्रुतं तथा ज्ञानं स्रवत्यामघटा-म्बुवत् ॥ ३६ ॥ यस्य देवे परा भक्तिर्यथा\nदेवे तथा गुरौ । स ब्रह्मवित्परम्प्रेयादिति बेदानुशासनम् ॥ ३७ ॥\nइत्युपनिषत् ॥ हरिः ॐ तत्सत् ॥ॐ पुर्णमद इति शान्तिः\n॥इति शाट्यायनीयोपनिषत्समाप्ता ॥ १०३ ॥",
+      "roman_transliteration": "atha khalusomyemaṃ\nsanātanamātmadharmaṃ vaiṣṇavīṃ niṣṭhāṃ labdhvā\nyastāmadūṣayanvartate sa vaśībhavati | sa puṇyaśloko bhavati |\nsa lokajño bhavati | sa vedāntajño bhavati |sa brahmajño bhavati | sa sarvajño\nbhavati | sa svarāḍ bhavati | sa paraṃ brahmabhagavantamāpnoti | sa\npitṝnsambandhino bāndhavānsuhṛdo mitrāṇi ca\nbhavādu-ttārayati | tadetadṛcābhyuktam śataṃ kulānāṃ prathamaṃ babhūva\ntathā parāṇāṃtriśataṃ samagram | ete bhavanti\nsukṛtasya loke yeṣāṃ kule sannyasatīha vidvān|| 30 ||\ntriṃśatparām̐striṃśadaparām̐striṃśacca parataḥ\nparān | uttārayati dharmiṣṭhaḥparivrāḍiti vai śrutiḥ || 31 || sannyastamiti\nyo brūyātkaṇṭhasthaprāṇavānapi |tāritāḥ pitarastena iti vedānuśāsanam || 32\n|| atha khalu somyemaṃ sanā-tanamātmadharmaṃ vaiṣṇavīṃ niṣṭhāṃ nāsamāpya\nprabrūyāt | nānūcānāya nānātmavidenāvītarāgāya\nnāviśuddhāya nānupasannāya nāprayatamānasāyeti ha smāhuḥ\n|tadetadṛcābhyuktam vidyā ha vai brāhmaṇamājagāma gopāya\nmāṃ śevadhiṣṭe’ha-masmi | asūyakāyānṛjave śaṭhāya mā mā brūyā vīryavatī tathā\nsyām || 33 ||yameva vidyāśrutamapramattaṃ medhāvinaṃ brahmacaryopapannam |\nasmā imāmupasannāyasamyak parīkṣya dadyādvaiṣṇavīmātmaniṣṭhām ||\n34 || adhyāpitā ye guruṃ nādri-yante viprā vācā manasā karmaṇā vā | yathaiva\ntena na gururbhojanīyastathaivacānnaṃ na bhunakti śrutaṃ tat || 35 || gurureva paro\ndharmo gurureva parā gatiḥ |ekākṣarapradātāraṃ yo guruṃ nābhinandati | tasya\nśrutaṃ tathā jñānaṃ sravatyāmaghaṭā-mbuvat || 36 || yasya deve parā bhaktiryathā\ndeve tathā gurau | sa brahmavitparampreyāditi bedānuśāsanam || 37 ||\nityupaniṣat || hariḥ oṃ tatsat ||oṃ purṇamada iti śāntiḥ\n||iti śāṭyāyanīyopaniṣatsamāptā || 103 ||",
+      "synonyms": [
+        {
+          "term": "Vaiṣṇavī niṣṭhā",
+          "meaning": "steadfast adherence to the Vaiṣṇava path"
+        },
+        {
+          "term": "śruti",
+          "meaning": "revealed Vedic teaching"
+        },
+        {
+          "term": "guru",
+          "meaning": "the spiritual teacher"
+        }
+      ],
+      "english_translation": "Dear one, whoever attains this eternal discipline of the Self and the Vaiṣṇava commitment, and lives without corrupting it, becomes self-controlled, renowned for merit, knowledgeable about the world and Vedānta, a knower of Brahman, all-knowing and sovereign; that person attains the Supreme Brahman, the Lord, and carries across their fathers, relations, family, companions, and friends from worldly existence. The Vedic verse says: “A hundred generations before and three hundred after belong to the family in which a learned person renounces here; they dwell in the world of the meritorious.” A righteous wandering renunciant carries across thirty ancestors, thirty descendants, and thirty generations beyond them, according to the sacred teaching. Even one who merely says “I have renounced,” while still living, carries across the ancestors—so the Vedic teaching declares. Dear one, one should not teach this eternal discipline of the Self and Vaiṣṇava commitment before mastering it, nor to one who has not studied, does not know the Self, remains attached, is impure, has not approached properly, or has an unsteady mind. The Vedic verse declares: “Knowledge came to a Brahmin and said, ‘Protect me; I am your treasure. Do not tell me to one who is envious, dishonest, deceitful, or malicious, lest I lose my strength.’” Having carefully examined a student who has studied the knowledge, is heedful, intelligent, and grounded in celibacy, one should give this Vaiṣṇava commitment to one who has properly approached. Brahmins who have been taught but do not honor their teacher in word, mind, or deed should not have that teacher fed; likewise, the teaching does not feed them. The teacher alone is the highest dharma; the teacher alone is the highest goal. Whoever does not honor the teacher who imparted even one syllable loses the learning and knowledge, like water leaking from a cracked pot. One who has supreme devotion to God and, as to God, to the teacher, understands this; such a person knows Brahman and reaches the highest, according to Vedic teaching. Thus ends the Upaniṣad. Hariḥ Om. That is Truth. Om. This is the peace invocation. Here ends the Śāṭyāyanīya Upaniṣad, numbered 103 in this edition.",
+      "review_flags": [
+        "First-pass translation; its Vaiṣṇava renunciant rules and some compressed quotations require specialist review."
+      ]
+    }
+  ]
+}

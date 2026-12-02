@@ -1,0 +1,217 @@
+{
+  "id": "jabala_yajur",
+  "order": 13,
+  "name_iast": "Jābāla",
+  "name_devanagari": "जाबाल उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "antigravity-jabala-standalone",
+    "edition": "Standalone Jābāla Upaniṣad text from the supplied Antigravity Sanskrit-only archive; witness file mixed__ebhAratI-sampat__upaniShadaH__anyAH_upaniShadaH__jAbAlopaniShat.txt",
+    "scan_pages": [
+      143,
+      144
+    ],
+    "printed_pages": [
+      130,
+      131
+    ],
+    "verification": "A complete six-section standalone Sanskrit witness was used as the working base. The 1917 Nirṇaya Sāgara scan OCR confirms the Jābāla title, six-section structure, narrative sequence and Atharvaveda colophon on printed pages 130–131 (scan pages 143–144), but differs in readings and the opening invocation. Collation to scan images remains flagged in every record.",
+    "source_boundaries": "The 1917 edition places Jābāla after Kaivalya and before Haṃsa, printed pp. 130–131. The archive witness includes title, benediction, six sections, closing peace formula, and colophon."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "jabala-opening",
+      "kind": "invocation",
+      "locator": "Title, introductory verse, and opening peace formula",
+      "original_sanskrit": "जाबालोपनिषत्\nजाबालोपनिषत्ख्यातं सन्न्यासज्ञानगोचरम्।\nवस्तुतस्त्रैपदं ब्रह्म स्वमात्रमवशिष्यते॥\nॐ भद्रं कर्णेभिरिति शान्तिः॥",
+      "synonyms": [
+        {
+          "term": "sannyāsa",
+          "meaning": "renunciation"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "śānti",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Jābāla Upaniṣad. Its subject is the knowledge of renunciation; ultimately, the threefold Brahman remains as one’s own measure alone. Om. Peace, with the formula “May auspiciousness reach our ears.”",
+      "review_flags": [
+        "The 1917 scan has a variant introductory verse and opens with the “Pūrṇam adaḥ” peace formula; this archive witness instead has a different verse and “Bhadraṃ karṇebhiḥ.” Collate against scan image before publication."
+      ],
+      "roman_transliteration": "jābālopaniṣat\njābālopaniṣatkhyātaṃ sannyāsajñānagocaram|\nvastutastraipadaṃ brahma svamātramavaśiṣyate||\noṃ bhadraṃ karṇebhiriti śāntiḥ||"
+    },
+    {
+      "id": "jabala-section-1",
+      "kind": "prose",
+      "locator": "Section 1",
+      "original_sanskrit": "ॐ बृहस्पतिरुवाच याज्ञवल्क्यं यदनु कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्। अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्। तस्माद्यत्र क्वचन गच्छति तदेव मन्येत तदविमुक्तमेव। इदं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्॥ अत्र हि जन्तोः प्राणेषूत्क्रममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृतीभूत्वा मोक्षीभवति तस्मादविमुक्तमेव निषेवेत अविमुक्तं न विमुञ्चेदेवमेवैतद्याज्ञवल्क्यः॥१॥\nइति प्रथमः खण्डः।",
+      "synonyms": [
+        {
+          "term": "Kurukṣetra",
+          "meaning": "the field of the Kurus, identified here with Avimukta"
+        },
+        {
+          "term": "Avimukta",
+          "meaning": "the place that is never abandoned; sacred locus of liberating instruction"
+        },
+        {
+          "term": "tāraka-brahman",
+          "meaning": "the liberating Brahman taught by Rudra at death"
+        }
+      ],
+      "english_translation": "Bṛhaspati asked Yājñavalkya: What is Kurukṣetra, the gods’ place of sacrifice and the dwelling of all beings? Yājñavalkya replied: Avimukta itself is Kurukṣetra, the gods’ place of sacrifice and the dwelling of all beings. Wherever one goes, one should regard that place as Avimukta. As a person’s vital breaths depart, Rudra teaches the liberating Brahman, by which that person becomes immortal and attains release. Therefore one should dwell in Avimukta and never abandon it. Thus spoke Yājñavalkya.",
+      "review_flags": [
+        "Working Sanskrit follows the supplied standalone archive witness; collate wording, sandhi, and section boundaries against the 1917 scan before final publication."
+      ],
+      "roman_transliteration": "oṃ bṛhaspatiruvāca yājñavalkyaṃ yadanu kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam| avimuktaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam| tasmādyatra kvacana gacchati tadeva manyeta tadavimuktameva| idaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam|| atra hi jantoḥ prāṇeṣūtkramamāṇeṣu rudrastārakaṃ brahma vyācaṣṭe yenāsāvamṛtībhūtvā mokṣībhavati tasmādavimuktameva niṣeveta avimuktaṃ na vimuñcedevamevaitadyājñavalkyaḥ||1||\niti prathamaḥ khaṇḍaḥ|"
+    },
+    {
+      "id": "jabala-section-2",
+      "kind": "prose",
+      "locator": "Section 2",
+      "original_sanskrit": "अथ हैनमत्रिः पप्रच्छ याज्ञवल्क्यं य एषोऽनन्तोऽव्यक्त आत्मा तं कथमहं विजानीयामिति॥ स होवाच याज्ञवल्क्यः सोऽविमुक्त उपास्यो य एषोऽनन्तोऽव्यक्त आत्मा सोऽविमुक्ते प्रतिष्ठित इति। सोऽविमुक्तः कस्मिन्प्रतिष्ठित इति। वरणायां नाश्यां च मध्ये प्रतिष्ठित इति। का वै वरणा का च नासीति सर्वानिन्द्रियकृतान्दोषान्वारयतीति तेन वरणा भवति सर्वानिन्द्रियकृतान्पापान्नाशयतीति तेन नासी भवतीति॥ कतमञ्चास्य स्थानं भवतीति। भ्रुवोर्घ्राणस्य च यः सन्धिः स एष द्यौर्लोकस्य परस्य च सन्धिर्भवतीति। एतद्वै सन्धिं सन्ध्यां ब्रह्मविद उपासत इति। सोऽविमुक्त उपास्य इति। सोऽविमुक्तं ज्ञानमाचष्टे यो वैतदेवं वेदेति॥२॥\nइति जाबालोपनिष्त्सु द्वितीयः खण्डः॥२॥",
+      "synonyms": [
+        {
+          "term": "Varaṇā",
+          "meaning": "that which wards off faults caused by the senses"
+        },
+        {
+          "term": "Nāśī",
+          "meaning": "that which destroys sins caused by the senses"
+        },
+        {
+          "term": "sandhyā",
+          "meaning": "the junction contemplated by knowers of Brahman"
+        }
+      ],
+      "english_translation": "Atri asked Yājñavalkya: How may I know the endless, unmanifest Self? He replied: The Self is to be contemplated as Avimukta, for it is established in Avimukta. Asked where Avimukta is established, he said: between Varaṇā and Nāśī. Varaṇā is so called because it wards off all faults caused by the senses; Nāśī because it destroys all sins caused by the senses. Its location is the meeting point of the eyebrows and the nose, the junction between this world and the world beyond. Know that the knowers of Brahman contemplate this junction at twilight. Avimukta is to be contemplated; whoever knows this knows Avimukta.",
+      "review_flags": [
+        "Working Sanskrit follows the supplied standalone archive witness; collate wording, sandhi, and section boundaries against the 1917 scan before final publication."
+      ],
+      "roman_transliteration": "atha hainamatriḥ papraccha yājñavalkyaṃ ya eṣo’nanto’vyakta ātmā taṃ kathamahaṃ vijānīyāmiti|| sa hovāca yājñavalkyaḥ so’vimukta upāsyo ya eṣo’nanto’vyakta ātmā so’vimukte pratiṣṭhita iti| so’vimuktaḥ kasminpratiṣṭhita iti| varaṇāyāṃ nāśyāṃ ca madhye pratiṣṭhita iti| kā vai varaṇā kā ca nāsīti sarvānindriyakṛtāndoṣānvārayatīti tena varaṇā bhavati sarvānindriyakṛtānpāpānnāśayatīti tena nāsī bhavatīti|| katamañcāsya sthānaṃ bhavatīti| bhruvorghrāṇasya ca yaḥ sandhiḥ sa eṣa dyaurlokasya parasya ca sandhirbhavatīti| etadvai sandhiṃ sandhyāṃ brahmavida upāsata iti| so’vimukta upāsya iti| so’vimuktaṃ jñānamācaṣṭe yo vaitadevaṃ vedeti||2||\niti jābālopaniṣtsu dvitīyaḥ khaṇḍaḥ||2||"
+    },
+    {
+      "id": "jabala-section-3",
+      "kind": "prose",
+      "locator": "Section 3",
+      "original_sanskrit": "अथ हैनं ब्रह्मचारिण ऊचुः किं जाप्येनामृतत्वं ब्रूहीति॥ स होवाच याज्ञवल्क्यः। शतरुद्रियेणेत्येतान्येव ह वा अमृतनामधेयान्येतैर्ह वा अमृतो भवतीति॥ एवमेवैतद्याज्ञवल्क्यः॥३॥\nइति जाबालोपनिष्त्सु तृतीयः खण्डः॥३॥",
+      "synonyms": [
+        {
+          "term": "Śatarudrīya",
+          "meaning": "the hymn of a hundred forms of Rudra"
+        },
+        {
+          "term": "amṛta",
+          "meaning": "immortality; the deathless state"
+        }
+      ],
+      "english_translation": "The students asked Yājñavalkya: By reciting what does one attain immortality? He replied: By reciting the Śatarudrīya. These indeed are names of the immortal; through them one becomes immortal. Thus spoke Yājñavalkya.",
+      "review_flags": [
+        "Working Sanskrit follows the supplied standalone archive witness; collate wording, sandhi, and section boundaries against the 1917 scan before final publication."
+      ],
+      "roman_transliteration": "atha hainaṃ brahmacāriṇa ūcuḥ kiṃ jāpyenāmṛtatvaṃ brūhīti|| sa hovāca yājñavalkyaḥ| śatarudriyeṇetyetānyeva ha vā amṛtanāmadheyānyetairha vā amṛto bhavatīti|| evamevaitadyājñavalkyaḥ||3||\niti jābālopaniṣtsu tṛtīyaḥ khaṇḍaḥ||3||"
+    },
+    {
+      "id": "jabala-section-4",
+      "kind": "prose",
+      "locator": "Section 4",
+      "original_sanskrit": "अथ ह जनको ह वैदेहो याज्ञवल्क्यमुपसमेत्योवाच भगवन्सन्न्यासं ब्रूहीति॥ स होवाच याज्ञवल्क्यो ब्रह्मचर्यं समाप्य गृही भवेत्, गृही भूत्वा वनी भवेत्, वनी भूत्वा प्रव्रजेत्॥ यदि वेतरथा ब्रह्मचर्यादेव प्रव्रजेद्गृहाद्वा वनाद्वा॥ अथ पुनरव्रती वा व्रती वा स्नातको वाऽस्नातको वा उत्सन्नग्निरनग्निको वा यदहरेव विरजेत्तदहरेव प्रव्रजेत्॥ तद्धैके प्राजापत्यामेवेष्टिं कुर्वन्ति। तदु तथा न कुर्यादाग्नेयीमेव कुर्यात्॥ अग्निर्ह वै प्राणः प्राणमेवै तथा करोति पञ्चत्रैधातवीयामेव कुर्यात्। एतयैव त्रयो धातवो यदुत सत्त्वं रजस्तम इति॥ अयं ते योनिर्ऋत्विजो यतो जातो अरोचथाः॥ तं जानन्नग्न आरोहाथा नो वर्धय रयिम् इत्यनेन मन्त्रेणाग्निमाजिघ्रेत्॥ एष वा अग्नेर्योनिर्यः प्राणः प्राणं गच्छ स्वाहेत्येवमेवैतदाह॥ ग्रामादग्निमाहृत्य पूर्वदग्निमाघ्रापयेत्॥ यद्यग्निं न विन्देदप्सु जुहुयात्। आपो वै सर्वा देवताः। ॐ सर्वाभ्यो देवताभ्यो जुहोमि स्वाहेति हुत्वा समुद्धृत्य प्राश्नीयात्साज्यं हविरनामयं मोक्षमन्त्रस्त्रय्यैवं वदेत्॥ एतद्ब्रह्मैतदुपासितव्यम्। एवमेवैतद्भगवन्निति वै याज्ञवल्क्यः॥४॥\nइति जाबालोपनिष्त्सु चतुर्थः खण्डः॥४॥",
+      "synonyms": [
+        {
+          "term": "viraja",
+          "meaning": "one who has become dispassionate"
+        },
+        {
+          "term": "āgneyī iṣṭi",
+          "meaning": "the rite to Agni prescribed in place of the Prajāpati rite"
+        },
+        {
+          "term": "tridhātu",
+          "meaning": "the three qualities: sattva, rajas, and tamas"
+        }
+      ],
+      "english_translation": "King Janaka of Videha approached Yājñavalkya and said, “Revered sir, teach me renunciation.” Yājñavalkya replied: “After completing studentship one may become a householder; after becoming a householder, a forest-dweller; after that, one may go forth. Or one may go forth directly from studentship, from home, or from the forest. Whether one has kept vows or not, completed study or not, maintained the sacred fires or not, one should go forth on the very day one becomes dispassionate. Some perform only the Prajāpati offering; one should not do so, but should perform the Agni offering. Agni indeed is breath; thus one makes breath itself [the offering]. One should perform the fivefold, three-element rite, for these three elements are sattva, rajas, and tamas. One should smell the fire while reciting: ‘This is your womb, O ritual priest, from which you were born and shone; knowing it, O Agni, mount it and increase our wealth.’ This is indeed the womb of Agni: breath. ‘Go to breath; svāhā’—thus it is said. Bringing fire from the village, one should cause it to be smelled by the former fire. If one cannot find fire, one should offer into water, for waters are all the deities, saying, ‘Om, I offer to all the deities; svāhā.’ Having offered, one should take up and eat the clarified, wholesome oblation. One should declare the threefold liberating formula. ‘This is Brahman; this is to be contemplated.’ ‘So it is, revered sir,’ said Yājñavalkya.”",
+      "review_flags": [
+        "Working Sanskrit follows the supplied standalone archive witness; collate wording, sandhi, and section boundaries against the 1917 scan before final publication."
+      ],
+      "roman_transliteration": "atha ha janako ha vaideho yājñavalkyamupasametyovāca bhagavansannyāsaṃ brūhīti|| sa hovāca yājñavalkyo brahmacaryaṃ samāpya gṛhī bhavet, gṛhī bhūtvā vanī bhavet, vanī bhūtvā pravrajet|| yadi vetarathā brahmacaryādeva pravrajedgṛhādvā vanādvā|| atha punaravratī vā vratī vā snātako vā’snātako vā utsannagniranagniko vā yadahareva virajettadahareva pravrajet|| taddhaike prājāpatyāmeveṣṭiṃ kurvanti| tadu tathā na kuryādāgneyīmeva kuryāt|| agnirha vai prāṇaḥ prāṇamevai tathā karoti pañcatraidhātavīyāmeva kuryāt| etayaiva trayo dhātavo yaduta sattvaṃ rajastama iti|| ayaṃ te yonirṛtvijo yato jāto arocathāḥ|| taṃ jānannagna ārohāthā no vardhaya rayim ityanena mantreṇāgnimājighret|| eṣa vā agneryoniryaḥ prāṇaḥ prāṇaṃ gaccha svāhetyevamevaitadāha|| grāmādagnimāhṛtya pūrvadagnimāghrāpayet|| yadyagniṃ na vindedapsu juhuyāt| āpo vai sarvā devatāḥ| oṃ sarvābhyo devatābhyo juhomi svāheti hutvā samuddhṛtya prāśnīyātsājyaṃ haviranāmayaṃ mokṣamantrastrayyaivaṃ vadet|| etadbrahmaitadupāsitavyam| evamevaitadbhagavanniti vai yājñavalkyaḥ||4||\niti jābālopaniṣtsu caturthaḥ khaṇḍaḥ||4||"
+    },
+    {
+      "id": "jabala-section-5",
+      "kind": "prose",
+      "locator": "Section 5",
+      "original_sanskrit": "अथ हैनमत्रिः पप्रच्छ॥ याज्ञवल्क्यं पृच्छामि त्वा याज्ञवल्क्य अयज्ञोपवीति कथं ब्राह्मण इति। स होवाच याज्ञवल्क्य इदमेवास्य तद्यज्ञोपवीतं य आत्मा प्राश्याचम्यायं विधिः परिव्राजकानाम्। वीराध्वाने वाऽनाशके वाऽपां प्रवेशे वा अग्निप्रवेशे वा महाप्रस्थाने वाऽथ परिव्राड् विवर्णवासा मुण्डोऽपरिग्रहः शुचिरद्रोही भैक्षाणो ब्रह्मभूयाय भवती॥ यद्यातुरः स्यान्मनसा वाचा सन्न्यसेत्॥ एष पन्था ब्रह्मणा हानुवित्तस्तेनैति सन्न्यासी ब्रह्मविदित्येवमेवैष भगवन्निति वै याज्ञवल्क्यः॥५॥\nइति जाबालोपनिष्त्सु पञ्चमः खण्डः॥५॥",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the Self, which replaces the external sacred thread"
+        },
+        {
+          "term": "parivrājaka",
+          "meaning": "a wandering renunciant"
+        },
+        {
+          "term": "bhikṣā",
+          "meaning": "alms on which the renunciant lives"
+        }
+      ],
+      "english_translation": "Atri asked Yājñavalkya: I ask you, Yājñavalkya—without the sacred thread, how is one a Brāhmaṇa? Yājñavalkya replied: The Self itself is that person’s sacred thread. This is the observance of renunciants. Whether one leaves by the hero’s path, through fasting, entering water or fire, or on the great journey, the wandering renunciant becomes fit for Brahman: clothed in faded garments, shaven, without possessions, pure, bearing no malice, and living on alms. If ill and dying, one may renounce mentally and verbally. This is the path discovered by Brahman; by it the renunciant who knows Brahman proceeds. Thus spoke Yājñavalkya.",
+      "review_flags": [
+        "Working Sanskrit follows the supplied standalone archive witness; collate wording, sandhi, and section boundaries against the 1917 scan before final publication."
+      ],
+      "roman_transliteration": "atha hainamatriḥ papraccha|| yājñavalkyaṃ pṛcchāmi tvā yājñavalkya ayajñopavīti kathaṃ brāhmaṇa iti| sa hovāca yājñavalkya idamevāsya tadyajñopavītaṃ ya ātmā prāśyācamyāyaṃ vidhiḥ parivrājakānām| vīrādhvāne vā’nāśake vā’pāṃ praveśe vā agnipraveśe vā mahāprasthāne vā’tha parivrāḍ vivarṇavāsā muṇḍo’parigrahaḥ śuciradrohī bhaikṣāṇo brahmabhūyāya bhavatī|| yadyāturaḥ syānmanasā vācā sannyaset|| eṣa panthā brahmaṇā hānuvittastenaiti sannyāsī brahmavidityevamevaiṣa bhagavanniti vai yājñavalkyaḥ||5||\niti jābālopaniṣtsu pañcamaḥ khaṇḍaḥ||5||"
+    },
+    {
+      "id": "jabala-section-6",
+      "kind": "prose",
+      "locator": "Section 6",
+      "original_sanskrit": "तत्र परमहंसा नाम संवर्तकारुणिश्वेतकेतुदुर्वासऋभुनिदाघजडभरतदत्तात्रेयरैवतकप्रभृतयोऽव्यक्तलिङ्गा अव्यक्ताचारा अनुन्मत्ता उन्मत्तवदाचरन्तस्त्रिदण्डं कमण्डलुं शिक्यं पात्रं जलपवित्रं शिखां यज्ञोपवीतं चेत्येतत्सर्वं भूःस्वाहेत्यप्सु परित्यज्यात्मानमन्विच्छेत्॥ यथा जातरूपधरो निर्ग्रन्थो निष्परिग्रहस्तत्तद्ब्रह्ममार्गे सम्यक्सम्पन्नः शुद्धमानसः प्राणसन्धारणार्थं यथोक्तकाले विमुक्तो भैक्षमाचरन्नुदरपात्रेण लाभालाभौ समौ भूत्वा\nशून्यागारदेवगृहतृणकूटवल्मीकवृक्षमूलकुलालशालाग्निहोत्रनदीपुलिनगिरिकुहरकन्दरकोटरनिर्झरस्थण्डिलेष्वनिकेतवास्य प्रयत्नो निर्ममः शुक्लध्यानपरायणोऽध्यात्मनिष्ठोऽशुभकर्मनिर्मूलनपरः सन्न्यासेन देहत्यागं करोति स परमहंसो नाम परमहंसो नामेति॥६॥\nइति जाबालोपनिष्त्सु षष्ठः खण्डः॥६॥",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "supreme swan; an advanced renunciant"
+        },
+        {
+          "term": "aniketavāsa",
+          "meaning": "dwelling without a fixed home"
+        },
+        {
+          "term": "śukla-dhyāna",
+          "meaning": "pure meditation"
+        }
+      ],
+      "english_translation": "Those called supreme swans include Saṃvartaka, Āruṇi, Śvetaketu, Durvāsas, Ṛbhu, Nidāgha, Jaḍabharata, Dattātreya, Raivata, and others. Their marks and conduct are unmanifest; though not mad, they behave like madmen. They should relinquish in water, with the formula “bhūḥ svāhā,” the triple staff, water pot, carrying sling, bowl, water strainer, tuft, sacred thread, and all such things, and seek the Self. Like one clothed only in the bare condition of birth, without bonds or possessions, established on the path of Brahman with a purified mind, they should beg at the proper times to sustain the breath, accepting gain and loss as equal and using the belly as their bowl. They dwell without a fixed home in empty houses, temples, heaps of grass, anthills, the roots of trees, potters’ sheds, sacrificial-fire shelters, riverbanks, sandy stretches, mountain caves, hollows, and beneath trees. Free of possessiveness and striving, devoted to pure meditation and grounded in the Self, intent on uprooting unwholesome action, they relinquish the body through renunciation. Such is the supreme swan; such indeed is the supreme swan.",
+      "review_flags": [
+        "Working Sanskrit follows the supplied standalone archive witness; collate wording, sandhi, and section boundaries against the 1917 scan before final publication."
+      ],
+      "roman_transliteration": "tatra paramahaṃsā nāma saṃvartakāruṇiśvetaketudurvāsaṛbhunidāghajaḍabharatadattātreyaraivatakaprabhṛtayo’vyaktaliṅgā avyaktācārā anunmattā unmattavadācarantastridaṇḍaṃ kamaṇḍaluṃ śikyaṃ pātraṃ jalapavitraṃ śikhāṃ yajñopavītaṃ cetyetatsarvaṃ bhūḥsvāhetyapsu parityajyātmānamanvicchet|| yathā jātarūpadharo nirgrantho niṣparigrahastattadbrahmamārge samyaksampannaḥ śuddhamānasaḥ prāṇasandhāraṇārthaṃ yathoktakāle vimukto bhaikṣamācarannudarapātreṇa lābhālābhau samau bhūtvā\nśūnyāgāradevagṛhatṛṇakūṭavalmīkavṛkṣamūlakulālaśālāgnihotranadīpulinagirikuharakandarakoṭaranirjharasthaṇḍileṣvaniketavāsya prayatno nirmamaḥ śukladhyānaparāyaṇo’dhyātmaniṣṭho’śubhakarmanirmūlanaparaḥ sannyāsena dehatyāgaṃ karoti sa paramahaṃso nāma paramahaṃso nāmeti||6||\niti jābālopaniṣtsu ṣaṣṭhaḥ khaṇḍaḥ||6||"
+    },
+    {
+      "id": "jabala-closing",
+      "kind": "invocation",
+      "locator": "Closing peace formula and colophon",
+      "original_sanskrit": "ॐ पूर्णमद इति शातिः॥\nइत्यथर्ववेदे जाबालोपनिषत्समाप्ता॥१४॥",
+      "synonyms": [
+        {
+          "term": "Atharvaveda",
+          "meaning": "Veda affiliation stated by the colophon"
+        },
+        {
+          "term": "śānti",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. Peace, with the formula “That is whole.” Here ends the Jābāla Upaniṣad of the Atharvaveda.",
+      "review_flags": [
+        "The archive witness gives a different section-numbering and colophon form from the 1917 scan."
+      ],
+      "roman_transliteration": "oṃ pūrṇamada iti śātiḥ||\nityatharvavede jābālopaniṣatsamāptā||14||"
+    }
+  ]
+}

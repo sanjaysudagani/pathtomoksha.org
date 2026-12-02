@@ -1,0 +1,112 @@
+{
+  "id": "pranagnihotra",
+  "order": 94,
+  "name_iast": "Prāṇāgnihotra",
+  "name_devanagari": "प्राणाग्निहोत्रोपनिषत्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      526,
+      528
+    ],
+    "printed_pages": [
+      512,
+      514
+    ],
+    "verification": "Title, first khaṇḍa, second khaṇḍa, body-sacrifice dialogue, and final colophon checked against scan images 526–528. Sanskrit-only archive witness assisted transcription; OCR folio marks removed.",
+    "source_boundaries": "Begins on scan page 526 (printed p. 512) and ends on scan page 528 (printed p. 514), before Gopālapūrvātāpinī Upaniṣad. Edition number 97; canonical Muktikā order 94."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "pranagnihotra-first",
+      "kind": "prose",
+      "locator": "Khaṇḍa 1: food offering and five vital breaths",
+      "original_sanskrit": "॥प्राणाग्निहोत्रोपनिषत् ॥ ९७ ॥शरीरयज्ञसंशुद्धचित्तसञ्जातबोधतः ।मुनयो\nयत्पदं यान्ति तद्रामपदमाश्रये ॥ १ ॥ॐ स ह नाववत्विति शान्तिः ॥हरिः\nॐ ॥ अथातः सर्वोपनिषत्सारं संसारज्ञानातीतमन्नसूत्रं शारीरं\nयज्ञंव्याख्यास्यामः । अस्मिन्नेव पुरुषशरीरे\nविनाप्यग्निहोत्रेण विनापि साङ्ख्ययोगेनसंसारविमुक्तिर्भवतीति । स्वेन\nविधिनाऽन्नं भूमौ निक्षिप्य या ओषधीःसोमराज्ञीरिति तिसृभिरन्नपत इति\nद्वाभ्यामनुमन्त्रयते । या ओषधयः सोम-राज्ञीर्बह्वीः\nशतविचक्षणाः । बृहस्पतिप्रसूतास्ता नो मुञ्चन्त्वंहसः ॥ १\n॥याः फलिनीर्या अफला अपुष्पा याश्च पुषिणीः । बृहस्पतिप्रसूतास्ता\nनोसुञ्चन्त्वंहसः ॥ २ ॥ जीवलां नवारिषां माते बध्नाम्योषधिम्\n। या त आयुरुपहरादप रक्षांसि चातयात् ॥ ३ ॥ अन्नपतेऽन्नस्य नो\nधेह्यनमीवस्यशुष्मिणः । प्रप्रदातारं तारिष\nऊर्जं नो धेहि द्विपदे चतुष्पदे ॥ ४ ॥ यदन्नमग्निबहुधा विराद्धम्\n। रुद्रैः प्रजग्धं यदि वा पिशाचैः । सर्वन्तदीशानो अभयङ्कृणोतु शिवमीशानाय\nस्वाहा ॥ ५ ॥ अन्तश्चरसि भूतेषु गुहायां विश्वतोमुखः\n।त्वं यज्ञस्त्वं ब्रह्मा त्वं रुद्रस्त्वं\nविष्णुस्त्वं वषट्कार आपो ज्योती रसोऽमृतं ब्रह्मभूर्भुवः सुस्वरॐ नमः ।\nआपः पुनन्तु पृथिवीं पृथिवी पूता पुनातु माम् ।पुनन्तु\nब्रह्मणस्पतिर्ब्रह्मपूता पुनातु माम्\n। यदुच्छिष्टमभ्योज्यं यद्वा दुश्चरितम्मम । सर्वं पुनन्तु तं ह्यापोऽसतां च\nप्रतिग्रहं । अमृतमस्यमृतोपस्तरणमस्य-मृतं प्राणे जुहोम्यमा शिष्यान्तोऽसि\n। प्राणाय स्वाहा । अपानाय स्वाहा ।व्यानाय स्वाहा । समानाय स्वाहा ।\nउदानाय स्वाहा इति कनिष्ठिकाङ्गुल्या-ङ्गुष्ठेन च प्राणे जुहोमि ।\nअनामिकयाऽपाने । मध्यमया व्याने । सर्वाभिरुदाने ।प्रदेशिन्या समाने ।\nतूष्णीमेकामेकऋषौ जुहोति । द्वे आहवनीये । एकान्दक्षिणाग्नौ । एकां\nगार्हपत्ये । एकां सर्वप्रायश्चित्तीये ।\nअथापिधानमस्यमृत-त्वायोपस्पृश्य\nपुनरादाय पुनरुपस्पृशेत् । सव्ये प्राणावापो गृहीत्वाहृदयमन्वालभ्य जपेत् ।\nप्राणोऽग्निः परमात्मा पञ्चवायुभिरावृतः । अभयंसर्वभूतेभ्यो न भवेदहं\nकदाचनेति ॥ १ ॥इत्याथर्वणीयप्राणाग्निहोत्रोपनिषत्सु प्रथमः\nखण्डः ॥ १ ॥",
+      "roman_transliteration": "||prāṇāgnihotropaniṣat || 97 ||śarīrayajñasaṃśuddhacittasañjātabodhataḥ |munayo\nyatpadaṃ yānti tadrāmapadamāśraye || 1 ||oṃ sa ha nāvavatviti śāntiḥ ||hariḥ\noṃ || athātaḥ sarvopaniṣatsāraṃ saṃsārajñānātītamannasūtraṃ śārīraṃ\nyajñaṃvyākhyāsyāmaḥ | asminneva puruṣaśarīre\nvināpyagnihotreṇa vināpi sāṅkhyayogenasaṃsāravimuktirbhavatīti | svena\nvidhinā’nnaṃ bhūmau nikṣipya yā oṣadhīḥsomarājñīriti tisṛbhirannapata iti\ndvābhyāmanumantrayate | yā oṣadhayaḥ soma-rājñīrbahvīḥ\nśatavicakṣaṇāḥ | bṛhaspatiprasūtāstā no muñcantvaṃhasaḥ || 1\n||yāḥ phalinīryā aphalā apuṣpā yāśca puṣiṇīḥ | bṛhaspatiprasūtāstā\nnosuñcantvaṃhasaḥ || 2 || jīvalāṃ navāriṣāṃ māte badhnāmyoṣadhim\n| yā ta āyurupaharādapa rakṣāṃsi cātayāt || 3 || annapate’nnasya no\ndhehyanamīvasyaśuṣmiṇaḥ | prapradātāraṃ tāriṣa\nūrjaṃ no dhehi dvipade catuṣpade || 4 || yadannamagnibahudhā virāddham\n| rudraiḥ prajagdhaṃ yadi vā piśācaiḥ | sarvantadīśāno abhayaṅkṛṇotu śivamīśānāya\nsvāhā || 5 || antaścarasi bhūteṣu guhāyāṃ viśvatomukhaḥ\n|tvaṃ yajñastvaṃ brahmā tvaṃ rudrastvaṃ\nviṣṇustvaṃ vaṣaṭkāra āpo jyotī raso’mṛtaṃ brahmabhūrbhuvaḥ susvaraoṃ namaḥ |\nāpaḥ punantu pṛthivīṃ pṛthivī pūtā punātu mām |punantu\nbrahmaṇaspatirbrahmapūtā punātu mām\n| yaducchiṣṭamabhyojyaṃ yadvā duścaritammama | sarvaṃ punantu taṃ hyāpo’satāṃ ca\npratigrahaṃ | amṛtamasyamṛtopastaraṇamasya-mṛtaṃ prāṇe juhomyamā śiṣyānto’si\n| prāṇāya svāhā | apānāya svāhā |vyānāya svāhā | samānāya svāhā |\nudānāya svāhā iti kaniṣṭhikāṅgulyā-ṅguṣṭhena ca prāṇe juhomi |\nanāmikayā’pāne | madhyamayā vyāne | sarvābhirudāne |pradeśinyā samāne |\ntūṣṇīmekāmekaṛṣau juhoti | dve āhavanīye | ekāndakṣiṇāgnau | ekāṃ\ngārhapatye | ekāṃ sarvaprāyaścittīye |\nathāpidhānamasyamṛta-tvāyopaspṛśya\npunarādāya punarupaspṛśet | savye prāṇāvāpo gṛhītvāhṛdayamanvālabhya japet |\nprāṇo’gniḥ paramātmā pañcavāyubhirāvṛtaḥ | abhayaṃsarvabhūtebhyo na bhavedahaṃ\nkadācaneti || 1 ||ityātharvaṇīyaprāṇāgnihotropaniṣatsu prathamaḥ\nkhaṇḍaḥ || 1 ||",
+      "synonyms": [
+        {
+          "term": "prāṇāgnihotra",
+          "meaning": "the inner fire offering made through the vital breaths"
+        },
+        {
+          "term": "Oṣadhīs",
+          "meaning": "plants, invoked here as Soma’s subjects"
+        },
+        {
+          "term": "pañcaprāṇa",
+          "meaning": "the five vital functions: prāṇa, apāna, vyāna, samāna, and udāna"
+        },
+        {
+          "term": "Vaiśvānara",
+          "meaning": "the universal fire present in beings"
+        }
+      ],
+      "english_translation": "I take refuge in the state of Rāma, to which sages go through the knowledge born of a purified mind, itself purified by the bodily sacrifice. Om. May he protect us both; may he nourish us both; may we work together with vigor; may our study be luminous; may we not hate one another. Om. Peace, peace, peace. Hariḥ Om. Now we shall explain the bodily sacrifice, the essence of all the Upaniṣads, the thread of food that transcends worldly knowledge. In this very human body, even without the external fire-offering and even without Sāṃkhya or Yoga, release from worldly existence is possible. According to one’s prescribed rite, place food on the ground and consecrate it with the three verses beginning “The plants, whose king is Soma,” and the two beginning “O Lord of food.” “May the many plants, whose king is Soma, discerning in a hundred ways and brought forth by Bṛhaspati, release us from distress. May the fruit-bearing, fruitless, flowerless, and flowering plants, brought forth by Bṛhaspati, release us from distress. Mother, I bind on the life-giving plant that has no new waters; may it bring you life and drive away the demons. O Lord of food, give us food that is free from sickness and strong; make the giver prosper; grant us vigor for biped and quadruped. Whatever food has been wrongly divided in many ways by fire, eaten by Rudras or goblins, may the Lord of all make it harmless; svāhā to the auspicious Lord.” You move within beings, facing everywhere in the secret heart. You are the sacrifice, Brahmā, Rudra, Viṣṇu, the vaṣaṭ-call, waters, light, essence, immortality, and Brahman; Bhūr Bhuvaḥ Svaḥ Om—homage. May the waters purify the earth; may the purified earth purify me. May the Lord of sacred utterance purify me; purified by Brahman, may I be purified. Whatever remnants or improper food there may be, and whatever wrong conduct is mine, may the waters purify it all, including the acceptance of gifts from the unworthy. You are immortality; you are the spread of immortality. I offer immortality into the vital breath. You are immortal and the end of desire. Svāhā to prāṇa; svāhā to apāna; svāhā to vyāna; svāhā to samāna; svāhā to udāna. With the little finger and thumb I offer to prāṇa; with the ring finger, to apāna; with the middle finger, to vyāna; with all the fingers, to udāna; with the index finger, to samāna. Silently, one offering is made to the single seer; two to the Āhavanīya; one to the southern fire; one to the household fire; one to the fire of universal expiation. Then, for the sake of immortality, touch the covering, take it again, and touch once more. Taking the vital breaths and waters in the left hand, touch the heart and recite: “Prāṇa is fire, the Supreme Self, surrounded by the five vital breaths. May I never be a source of fear to any being.” Thus ends the first section of the Atharvan Prāṇāgnihotra Upaniṣad.",
+      "review_flags": [
+        "First-pass translation. Ritual sequence and several inherited textual readings require specialist review."
+      ]
+    },
+    {
+      "id": "pranagnihotra-second",
+      "kind": "prose",
+      "locator": "Khaṇḍa 2: the inner fires",
+      "original_sanskrit": "विश्वोऽसि वैश्वानरो विश्वरूपं त्वया धार्यते जायमानम् ।\nविश्वं त्वाहुतयः सर्वा यत्र ब्रह्माऽमृतोऽसि । महानवोऽयं पुरुषो\nयोऽङ्गुष्ठाग्रे प्रतिष्ठितः । तमद्भिःप्रतिषिञ्चामि\nसोऽस्यान्ते अमृतायामृतयोनावित्येष एवात्मा ।\nध्यायेताग्नि-होत्रं जुहोमीति सर्वेषामेव\nसूनुर्भवति । अथ यज्ञपरिवृत आहुतीर्होम-यति । स्वे शरीरे यज्ञं\nपरिवर्तयामीति । चत्वारोऽग्नयस्ते किन्नामधेयाः ।\nतत्रसूर्योऽग्निर्नाम सूर्यमण्डलाकृतिः सहस्ररश्मिपरिवृत\nएकर्षिर्भूत्वा मूर्ध्नितिष्ठति यस्मादुक्तः । दर्शनाग्निर्नाम\nचतुराकृतिराहवनीयो भूत्वा मुखे तिष्ठति ।शारीरोऽग्निर्नाम जराप्रणुदा\nहविरवस्कन्दति । अर्धचन्द्राकृतिर्दक्षिणाग्निर्भूत्वाहृदये\nतिष्ठति तत्र कोष्ठाग्निर्नामाशितपीतलीढखादितानि सम्यग्\nव्यष्ट्यांश्रपयित्वा गार्हपत्यो भूत्वा नाभ्यां\nतिष्टति । प्रायश्चित्तयस्त्वधस्तात्तिर्यक्तिस्रो हिमांशुप्रभाभिः\nप्रजननकर्मा ॥इत्याथर्वणीयप्राणाग्निहोत्रोपनिषत्सु द्वितीयः खण्डः ॥ २ ॥",
+      "roman_transliteration": "viśvo’si vaiśvānaro viśvarūpaṃ tvayā dhāryate jāyamānam |\nviśvaṃ tvāhutayaḥ sarvā yatra brahmā’mṛto’si | mahānavo’yaṃ puruṣo\nyo’ṅguṣṭhāgre pratiṣṭhitaḥ | tamadbhiḥpratiṣiñcāmi\nso’syānte amṛtāyāmṛtayonāvityeṣa evātmā |\ndhyāyetāgni-hotraṃ juhomīti sarveṣāmeva\nsūnurbhavati | atha yajñaparivṛta āhutīrhoma-yati | sve śarīre yajñaṃ\nparivartayāmīti | catvāro’gnayaste kinnāmadheyāḥ |\ntatrasūryo’gnirnāma sūryamaṇḍalākṛtiḥ sahasraraśmiparivṛta\nekarṣirbhūtvā mūrdhnitiṣṭhati yasmāduktaḥ | darśanāgnirnāma\ncaturākṛtirāhavanīyo bhūtvā mukhe tiṣṭhati |śārīro’gnirnāma jarāpraṇudā\nhaviravaskandati | ardhacandrākṛtirdakṣiṇāgnirbhūtvāhṛdaye\ntiṣṭhati tatra koṣṭhāgnirnāmāśitapītalīḍhakhāditāni samyag\nvyaṣṭyāṃśrapayitvā gārhapatyo bhūtvā nābhyāṃ\ntiṣṭati | prāyaścittayastvadhastāttiryaktisro himāṃśuprabhābhiḥ\nprajananakarmā ||ityātharvaṇīyaprāṇāgnihotropaniṣatsu dvitīyaḥ khaṇḍaḥ || 2 ||",
+      "synonyms": [
+        {
+          "term": "Sūryāgni",
+          "meaning": "the sun-fire located at the crown"
+        },
+        {
+          "term": "darśanāgni",
+          "meaning": "the fire of perception located in the mouth"
+        },
+        {
+          "term": "śārīrāgni",
+          "meaning": "the bodily fire at the heart"
+        },
+        {
+          "term": "koṣṭhāgni",
+          "meaning": "the digestive fire at the navel"
+        }
+      ],
+      "english_translation": "“You are the universal fire; you bear the universal form that is born. All offerings are yours; in you the whole universe is established. You are immortal Brahman. This great Person is established at the tip of the thumb. I sprinkle him with waters; may he lead to immortality, the source of immortality. He alone is the Self. One should meditate, ‘I offer the fire-oblation.’ Thus one becomes the child of all. Then, surrounded by the sacrifice, one makes the offerings, saying, ‘I conduct the sacrifice in my own body.’ What are the names of the four fires? The sun is called the sun-fire, shaped like the solar orb and encircled by a thousand rays; becoming the single seer, it stands in the head, as has been declared. The perception-fire is fourfold; becoming the Āhavanīya, it stands in the mouth. The bodily fire, which drives away old age, consumes the oblation; shaped like a half-moon, it becomes the southern fire and stands in the heart. The digestive fire is called the Koṣṭhāgni: properly digesting the foods that are eaten, drunk, licked, and tasted, it becomes the household fire and stands in the navel. Below are three expiatory fires, lying crosswise, radiant like the moon, whose work is generation. Thus ends the second section of the Atharvan Prāṇāgnihotra Upaniṣad.",
+      "review_flags": [
+        "First-pass translation. Ritual sequence and several inherited textual readings require specialist review."
+      ]
+    },
+    {
+      "id": "pranagnihotra-third",
+      "kind": "prose",
+      "locator": "Khaṇḍa 3: the body as a Vedic sacrifice and conclusion",
+      "original_sanskrit": "अस्य\nशारीरयज्ञस्य यूपरशनाशोभितस्य को यजमानः । का पत्नी । के ऋत्विजः ।\nके सदस्याः । कानि यज्ञपात्राणि । कानि हवींषि । का वेदिः ।कोत्तरवेदिः ।\nको द्रोणकलशः । को रथः । कः पशुः । कोऽध्वर्युः । कोहोता । को\nब्राह्मणाच्छंसी । कः प्रतिप्रस्थाता । कः प्रस्तोता ।\nको मैत्रावरुणः ।क उद्गाता । का धारापोता । के दर्भाः । कः स्रुवः ।\nकाज्यस्थाली ।कावाघारौ । कावाज्यभागौ । के प्रयाजाः । के अनुयाजाः ।\nकेडा । कःसूक्तवाकः । कः शंयुवाकः । काऽहिंसा । के पत्नीसंयाजाः । को\nयूपः । कारशना । का इष्टयः । का दक्षिणा । किमवभृथमिति\n॥इत्याथर्वणीयप्राणाग्निहोत्रोपनिषत्सु तृतीयः\nखण्डः ॥ ३ ॥अस्य शारीरस्यज्ञस्य यूपरशनाशोभितस्यात्मा यजमानः ।\nबुद्धिः पत्नी ।वेदा महर्त्विजः । अहङ्कारोऽध्वर्युः । चित्तं होता\n। प्राणो ब्राह्मणाच्छंसी ।अपानः प्रतिप्रस्थाता । व्यानः प्रस्तोता ।\nसमानो मैत्रावरुणः । उदानौद्गाता । शरीरं वेदिः । नासिकोत्तरवेदिः ।\nमूर्धा द्रोणकलशः । पादो रथः ।दक्षिणहस्तः स्रुवः । सव्यहस्त आज्यस्थाली\n। श्रोत्रे आघारौ । चक्षुषी आज्य-भागौ । ग्रीवा धारापोता । तन्मात्राणि\nसदस्याः । महाभूतानि प्रयाजाः ।भूतान्यनुयाजाः । जिह्वेडा । दन्तोष्ठौ\nसूक्तवाकः । तालुः शंयुवाकः ।स्मृतिर्दया क्षान्तिरहिंसा पत्नीसंयाजाः ।\nॐकारो यूपः । आशा रशना ।मनो रथः । कामः पशुः । केशा दुर्भाः ।\nबुद्धीन्द्रियाणि यज्ञपात्राणि ।कर्मेन्द्रियाणि\nहवींषि । अहिंसा इष्टयः । त्यागो दक्षिणा । अवभृथं मरणात् ।सर्वा\nह्यस्मिन्देवताः शरीरेऽधिसमाहिताः । वाराणस्यां मृतो वापि इदं वाब्रह्म\nयः पठेत् । एकेन जन्मना जन्तुर्मोक्षं च प्राप्नुयादिति मोक्षं च\nप्राप्नुया-दित्युपनिषत् ॥ ३ ॥ ॐ सह नाववत्विति\nशान्तिः ॥ हरिः ॐ तत्सत् ॥इत्याथर्वणीया\nप्राणाग्निहोत्रोपनिषत्समाप्ता",
+      "roman_transliteration": "asya\nśārīrayajñasya yūparaśanāśobhitasya ko yajamānaḥ | kā patnī | ke ṛtvijaḥ |\nke sadasyāḥ | kāni yajñapātrāṇi | kāni havīṃṣi | kā vediḥ |kottaravediḥ |\nko droṇakalaśaḥ | ko rathaḥ | kaḥ paśuḥ | ko’dhvaryuḥ | kohotā | ko\nbrāhmaṇācchaṃsī | kaḥ pratiprasthātā | kaḥ prastotā |\nko maitrāvaruṇaḥ |ka udgātā | kā dhārāpotā | ke darbhāḥ | kaḥ sruvaḥ |\nkājyasthālī |kāvāghārau | kāvājyabhāgau | ke prayājāḥ | ke anuyājāḥ |\nkeḍā | kaḥsūktavākaḥ | kaḥ śaṃyuvākaḥ | kā’hiṃsā | ke patnīsaṃyājāḥ | ko\nyūpaḥ | kāraśanā | kā iṣṭayaḥ | kā dakṣiṇā | kimavabhṛthamiti\n||ityātharvaṇīyaprāṇāgnihotropaniṣatsu tṛtīyaḥ\nkhaṇḍaḥ || 3 ||asya śārīrasyajñasya yūparaśanāśobhitasyātmā yajamānaḥ |\nbuddhiḥ patnī |vedā mahartvijaḥ | ahaṅkāro’dhvaryuḥ | cittaṃ hotā\n| prāṇo brāhmaṇācchaṃsī |apānaḥ pratiprasthātā | vyānaḥ prastotā |\nsamāno maitrāvaruṇaḥ | udānaudgātā | śarīraṃ vediḥ | nāsikottaravediḥ |\nmūrdhā droṇakalaśaḥ | pādo rathaḥ |dakṣiṇahastaḥ sruvaḥ | savyahasta ājyasthālī\n| śrotre āghārau | cakṣuṣī ājya-bhāgau | grīvā dhārāpotā | tanmātrāṇi\nsadasyāḥ | mahābhūtāni prayājāḥ |bhūtānyanuyājāḥ | jihveḍā | dantoṣṭhau\nsūktavākaḥ | tāluḥ śaṃyuvākaḥ |smṛtirdayā kṣāntirahiṃsā patnīsaṃyājāḥ |\noṃkāro yūpaḥ | āśā raśanā |mano rathaḥ | kāmaḥ paśuḥ | keśā durbhāḥ |\nbuddhīndriyāṇi yajñapātrāṇi |karmendriyāṇi\nhavīṃṣi | ahiṃsā iṣṭayaḥ | tyāgo dakṣiṇā | avabhṛthaṃ maraṇāt |sarvā\nhyasmindevatāḥ śarīre’dhisamāhitāḥ | vārāṇasyāṃ mṛto vāpi idaṃ vābrahma\nyaḥ paṭhet | ekena janmanā janturmokṣaṃ ca prāpnuyāditi mokṣaṃ ca\nprāpnuyā-dityupaniṣat || 3 || oṃ saha nāvavatviti\nśāntiḥ || hariḥ oṃ tatsat ||ityātharvaṇīyā\nprāṇāgnihotropaniṣatsamāptā",
+      "synonyms": [
+        {
+          "term": "yajamāna",
+          "meaning": "the sacrificer; here identified with the Self"
+        },
+        {
+          "term": "ṛtvij",
+          "meaning": "a ritual priest; here identified with faculties of the body"
+        },
+        {
+          "term": "avabhṛtha",
+          "meaning": "the concluding ritual bath, here identified with death"
+        },
+        {
+          "term": "Vārāṇasī",
+          "meaning": "the sacred city; named in the liberation promise"
+        }
+      ],
+      "english_translation": "Then the question is asked: In this bodily sacrifice adorned with the altar-post and its cord, who is the sacrificer? Who is the wife? Who are the priests and assistants? What are the vessels, oblations, altars, chariot, and sacrificial animal? Who are the Adhvaryu, Hotṛ, Brahman-priest, Pratiprasthātṛ, Prastotṛ, Maitrāvaruṇa, Udgātṛ, and assistant? What are the sacred grass, ladle, ghee vessel, libations, preliminary and subsequent offerings, Iḍā, Sūktavāka, Śaṃyuvāka, nonviolence, wife-associated offerings, altar-post, cord, rites, fee, and concluding bath? This bodily sacrifice is as follows: the Self is the sacrificer; the intellect is his wife; the Vedas are the great priests; ego is the Adhvaryu; mind is the Hotṛ; prāṇa is the Brahman-priest; apāna is the Pratiprasthātṛ; vyāna is the Prastotṛ; samāna is the Maitrāvaruṇa; udāna is the Udgātṛ; the body is the altar; the nose is the upper altar; the head is the vessel; the feet are the chariot; the right hand is the ladle; the left hand is the ghee vessel; the ears are the libation vessels; the eyes are the portions of ghee; the neck is the stream-pourer; the subtle elements are the assistants; the great elements are the preliminary offerings; the elements are the subsequent offerings; the tongue is Iḍā; the teeth and lips are the Sūktavāka; the palate is the Śaṃyuvāka; memory, compassion, patience, and nonviolence are the wife-associated offerings. Om is the altar-post; aspiration is its cord; mind is the chariot; desire is the sacrificial animal; the hairs are sacred grass; the cognitive faculties are the vessels; the active faculties are the oblations; nonviolence is the ritual; renunciation is the fee; death is the concluding bath. All the deities are indeed established in this body. Whoever, even if dying in Vārāṇasī, reads this Brahman teaching, attains liberation in a single birth—attains liberation. Thus ends the Upaniṣad. Om. May he protect us both; may he nourish us both; may we work together with vigor; may our study be luminous; may we not hate one another. Om. Peace, peace, peace. Hariḥ Om. That is Truth. Here ends the Atharvan Prāṇāgnihotra Upaniṣad.",
+      "review_flags": [
+        "First-pass translation. Ritual sequence and several inherited textual readings require specialist review."
+      ]
+    }
+  ]
+}

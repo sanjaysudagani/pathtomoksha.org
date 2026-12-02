@@ -1,0 +1,100 @@
+{
+  "id": "dattatreya",
+  "order": 101,
+  "name_iast": "Dattātreya",
+  "name_devanagari": "दत्तात्रेय उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      555,
+      557
+    ],
+    "printed_pages": [
+      541,
+      543
+    ],
+    "verification": "Title, section sequence, closing recitation, and colophon checked against scan images 555–557. Archive Sanskrit witness used to assist transcription; folio markers 622–623 excluded.",
+    "source_boundaries": "Begins on scan page 555 (printed p. 541) and ends on scan page 557 (printed p. 543), before Gāruḍa Upaniṣad. Edition number 105; canonical Muktikā order 101. The text divides itself into three sections."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "dattatreya-first",
+      "kind": "prose",
+      "locator": "Opening meditation; Dattātreya’s one-, six-, eight-, twelve-, and sixteen-syllable vidyās; mantra recitation and nyāsa",
+      "original_sanskrit": "दत्तात्रेयोपनिषत् ॥ १०५॥दत्तात्रेयीब्रह्मविद्यासंवेद्यानन्दविग्रहम्।त्रिपान्नारायणाकारं दत्तात्रेयमुपास्महे ॥ १ ॥ॐ भद्रं कर्णेभिरितिशान्तिः ॥हरिः ॐ ॥ सत्यक्षेत्रे ब्रह्मा नारायणंमहासाम्राज्यं किं तारकं तन्नोब्रूहिभगवन्नित्युक्तःसत्यानन्दचिदात्मकं सात्त्विकं मामकंधामोपास्वेत्याह । सदादत्तोऽहमस्मीतिप्रत्येतत्संवदन्ति येन ते संसारिणो भवन्तिनारायणेनैवंविवक्षितो ब्रह्मा विश्वरूपधरं विष्णुं नारायणं दत्तात्रेयंध्यात्वा सद्वदति ।दमिति हंसः । दामिति दीर्घं तद्बीजं नाम बीजस्थम् ।दामित्येकाक्षरं भवति ।तदेतत्तारकं भवति । तदेवोपासितव्यं विज्ञेयंगर्भादितारणम् । गायत्रीछन्दः । सदाशिव ऋषिः । दत्तात्रेयोदेवता । वटबीजस्थमिव दत्तबीजस्थंसर्वं जगत् । एतदेवैकाक्षरंव्याख्यातम् । व्याख्यास्ये षडक्षरम् । ओमितिद्वितीयम् ।ह्रीमिति तृतीयम् । क्लीमिति चतुर्थम् । ग्लौमिति पञ्चमम्।द्रामिति षट्कम् । षडक्षरोऽयं भवति । योगानुभवो भवति ।गायत्री छन्दः ।सदाशिव ऋषिः । दत्तात्रेयो देवता । द्रमित्युक्त्वाद्रामित्युक्त्वा वा दत्तात्रेयाम नम इत्यष्टाक्षरः । दत्तात्रेयायेति सत्यानन्दचिदात्मकम् । नमइतिपूर्णानन्दकविग्रहम् । गायत्री छन्दः । सदाशिव ऋषिः । दत्तात्रेयोदेवता ।दत्तात्रेयायेति कीलकम् । तदेव बीजम् । नमः शक्तिर्भवति । ओमितिप्रथ-मम् । आमिति द्वितीयम् । ह्रीमिति तृतीयम् । क्रोमिति चतुर्थम् ।एहीतितदेव वदेत् । दत्तात्रेयेति स्वाहेति मन्त्रराजोऽयंद्वादशाक्षरः । जगती छन्दः ।सदाशिव ऋषिः । दत्तात्रेयोदेवता । ओमिति बीजम् । स्वाहेति शक्तिः ।सम्बुद्धिरिति कीलकम् ।द्रमिति हृदये । ह्रीं क्लीमिति शीर्षे । एहीति शिखा-याम् ।दत्तेति कवचे आत्रेयेति चक्षुषि । स्वाहेत्यस्त्रे । तन्मयोभवति । यएवं वेद । षोडशाक्षरं व्याख्यास्ये । प्राणं देयम् । मानं देयम्। चक्षुर्देयम् ।श्रोत्रं देयम् । षड्दशशिरश्छिनत्ति षोडशाक्षरमन्त्रो नदेयो भवति । अतिसे-वापरभक्तगुणवच्छिष्याय वदेत् । ओमिति प्रथमं भवति ।ऐमिति द्वितीयम् ।क्रोमिति तृतीयम् । क्लीमिति चतुर्थम् । क्लूमितिपञ्चमम् । ह्रामिति षष्ठम् ।ह्रीमिति सप्तमम् । ह्रूमित्यष्टमम् ।सौरिति नवमम् । दत्तात्रेयायेति चतुर्दशम् ।स्वाहेति षोडशम् ।गायत्री छन्दः । सदाशिव ऋषिः । दत्तात्रेयो देवता ।ॐ बीजम् । स्वाहाशक्तिः । चतुर्थ्यन्तं कीलकम् । ओमिति हृदये । क्लां क्लीङ्क्लूमितिशिखायाम् । सौरिति कवचे । चतुर्थ्यन्तं चक्षुषि ।स्वाहेत्यस्त्रे । योनित्यमधीयानःसच्चिदानन्दसुखी मोक्षी भवति । सौरित्यन्तेश्रीवैष्णव इत्यु-च्यते । तज्जापी विष्णुरूपी भवति । अनुष्टुप् छन्दोव्याख्यास्ये । सर्वत्र सम्बु-द्धिरिमानीत्युच्यन्ते । दत्तात्रेय हरे कृष्णउन्मत्तानन्ददायक । दिगम्बर मुनेबालपिशाच ज्ञानसागर ॥ १ ॥ इत्युपनिषत् ।अनुष्टुप् छन्दः । सदाशिवऋषिः । दत्तात्रेयो देवता दत्तात्रेयेतिहृदये । हरे कृष्णेति शीर्षे । उन्मत्ता-नन्देति शिखायाम् । दायकमुन इति कवचे । दिगम्बरेति चक्षुषि । पिशा-चज्ञानसागरेत्यस्त्रे ।अनुष्टुभोऽयं मयाधीतः । अब्रह्मजन्मदोषाश्च प्रण-श्यन्ति ।सर्वोपकारी मोक्षी भवति । य एवं वेदेत्युपनिषत् ॥ १ ॥इतिदत्तात्रेयोपनिषत्सु प्रथमः खण्डः ॥ १ ॥",
+      "roman_transliteration": "dattātreyopaniṣat || 105||dattātreyībrahmavidyāsaṃvedyānandavigraham|tripānnārāyaṇākāraṃ dattātreyamupāsmahe || 1 ||oṃ bhadraṃ karṇebhiritiśāntiḥ ||hariḥ oṃ || satyakṣetre brahmā nārāyaṇaṃmahāsāmrājyaṃ kiṃ tārakaṃ tannobrūhibhagavannityuktaḥsatyānandacidātmakaṃ sāttvikaṃ māmakaṃdhāmopāsvetyāha | sadādatto’hamasmītipratyetatsaṃvadanti yena te saṃsāriṇo bhavantinārāyaṇenaivaṃvivakṣito brahmā viśvarūpadharaṃ viṣṇuṃ nārāyaṇaṃ dattātreyaṃdhyātvā sadvadati |damiti haṃsaḥ | dāmiti dīrghaṃ tadbījaṃ nāma bījastham |dāmityekākṣaraṃ bhavati |tadetattārakaṃ bhavati | tadevopāsitavyaṃ vijñeyaṃgarbhāditāraṇam | gāyatrīchandaḥ | sadāśiva ṛṣiḥ | dattātreyodevatā | vaṭabījasthamiva dattabījasthaṃsarvaṃ jagat | etadevaikākṣaraṃvyākhyātam | vyākhyāsye ṣaḍakṣaram | omitidvitīyam |hrīmiti tṛtīyam | klīmiti caturtham | glaumiti pañcamam|drāmiti ṣaṭkam | ṣaḍakṣaro’yaṃ bhavati | yogānubhavo bhavati |gāyatrī chandaḥ |sadāśiva ṛṣiḥ | dattātreyo devatā | dramityuktvādrāmityuktvā vā dattātreyāma nama ityaṣṭākṣaraḥ | dattātreyāyeti satyānandacidātmakam | namaitipūrṇānandakavigraham | gāyatrī chandaḥ | sadāśiva ṛṣiḥ | dattātreyodevatā |dattātreyāyeti kīlakam | tadeva bījam | namaḥ śaktirbhavati | omitipratha-mam | āmiti dvitīyam | hrīmiti tṛtīyam | kromiti caturtham |ehītitadeva vadet | dattātreyeti svāheti mantrarājo’yaṃdvādaśākṣaraḥ | jagatī chandaḥ |sadāśiva ṛṣiḥ | dattātreyodevatā | omiti bījam | svāheti śaktiḥ |sambuddhiriti kīlakam |dramiti hṛdaye | hrīṃ klīmiti śīrṣe | ehīti śikhā-yām |datteti kavace ātreyeti cakṣuṣi | svāhetyastre | tanmayobhavati | yaevaṃ veda | ṣoḍaśākṣaraṃ vyākhyāsye | prāṇaṃ deyam | mānaṃ deyam| cakṣurdeyam |śrotraṃ deyam | ṣaḍdaśaśiraśchinatti ṣoḍaśākṣaramantro nadeyo bhavati | atise-vāparabhaktaguṇavacchiṣyāya vadet | omiti prathamaṃ bhavati |aimiti dvitīyam |kromiti tṛtīyam | klīmiti caturtham | klūmitipañcamam | hrāmiti ṣaṣṭham |hrīmiti saptamam | hrūmityaṣṭamam |sauriti navamam | dattātreyāyeti caturdaśam |svāheti ṣoḍaśam |gāyatrī chandaḥ | sadāśiva ṛṣiḥ | dattātreyo devatā |oṃ bījam | svāhāśaktiḥ | caturthyantaṃ kīlakam | omiti hṛdaye | klāṃ klīṅklūmitiśikhāyām | sauriti kavace | caturthyantaṃ cakṣuṣi |svāhetyastre | yonityamadhīyānaḥsaccidānandasukhī mokṣī bhavati | saurityanteśrīvaiṣṇava ityu-cyate | tajjāpī viṣṇurūpī bhavati | anuṣṭup chandovyākhyāsye | sarvatra sambu-ddhirimānītyucyante | dattātreya hare kṛṣṇaunmattānandadāyaka | digambara munebālapiśāca jñānasāgara || 1 || ityupaniṣat |anuṣṭup chandaḥ | sadāśivaṛṣiḥ | dattātreyo devatā dattātreyetihṛdaye | hare kṛṣṇeti śīrṣe | unmattā-nandeti śikhāyām | dāyakamuna iti kavace | digambareti cakṣuṣi | piśā-cajñānasāgaretyastre |anuṣṭubho’yaṃ mayādhītaḥ | abrahmajanmadoṣāśca praṇa-śyanti |sarvopakārī mokṣī bhavati | ya evaṃ vedetyupaniṣat || 1 ||itidattātreyopaniṣatsu prathamaḥ khaṇḍaḥ || 1 ||",
+      "synonyms": [
+        {
+          "term": "bīja",
+          "meaning": "seed syllable, the essential sound of a mantra"
+        },
+        {
+          "term": "nyāsa",
+          "meaning": "ritual placement of mantras on parts of the body"
+        },
+        {
+          "term": "avadhūta",
+          "meaning": "renunciant who has cast off worldly conventions"
+        }
+      ],
+      "english_translation": "“We worship Dattātreya, whose form is bliss, knowable through the Brahma-knowledge of Dattātreya, and whose form is Nārāyaṇa of three parts.” Om. Peace invocation. Hariḥ Om. In the holy field, Brahmā asked Nārāyaṇa: “Lord, tell us what is the great sovereign knowledge that carries one across.” He replied: “Meditate upon my pure abode, whose nature is truth, bliss, and consciousness.” Those who affirm, “I am always the giver,” become bound in saṃsāra. Thus instructed by Nārāyaṇa, Brahmā meditated on Viṣṇu, the all-formed Nārāyaṇa, as Dattātreya and spoke the truth. “Dam” is the haṃsa; “dām” is its lengthened form, the seed placed within the seed. “Dām” is the one syllable. This is the saving formula, to be worshiped and known, which carries one across beginning with the womb. Its meter is Gāyatrī, its seer Sadāśiva, and its deity Dattātreya. As the whole world is contained in the banyan seed, so it is contained in the seed of Datta. The one syllable has been explained; now the six syllables are explained: Om is second, Hrīm third, Klīm fourth, Glaum fifth, and Drām sixth. This is the six-syllabled mantra and brings yogic experience. Its meter is Gāyatrī, its seer Sadāśiva, and its deity Dattātreya. Whether one says Dram or Drām, followed by “Dattātreyāya namaḥ,” it is the eight-syllabled formula. “Dattātreyāya” is of the nature of truth, bliss, and consciousness; “namaḥ” has the form of complete bliss. Its meter is Gāyatrī, its seer Sadāśiva, and its deity Dattātreya. Dattātreya is its key, that itself is its seed, and obeisance is its power. First Om, second Ām, third Hrīm, fourth Krom; then one should say “ehi,” “Dattātreya,” and “svāhā.” This is the king of mantras of twelve syllables. Its meter is Jagatī, its seer Sadāśiva, its deity Dattātreya. Om is its seed, svāhā its power, and the vocative its key. Install Dram in the heart, Hrīm Klīm in the head, Ehi at the crown, Datta in the armor, Ātreya in the eyes, and Svāhā as the weapon. One becomes identified with it; such is the knowledge. Now the sixteen-syllabled mantra is explained. One should give up one’s breath, honor, sight, and hearing; one should not give this sixteen-syllabled mantra to an unworthy person. It should be taught to a devoted disciple endowed with the qualities of service. First Om, second Aim, third Krom, fourth Klīm, fifth Klūm, sixth Hrām, seventh Hrīm, eighth Hrūm, ninth Saum, fourteenth Dattātreyāya, and sixteenth Svāhā. Its meter is Gāyatrī, its seer Sadāśiva, its deity Dattātreya; Om is the seed, svāhā the power, and the dative ending the key. Place Om in the heart, Klāṃ Klīṅ Klūṃ at the crown, Saum in the armor, the dative ending in the eyes, and Svāhā as the weapon. Whoever continually studies it becomes happy in truth, consciousness, and bliss, and is liberated. At the end with Saum, one is called a Śrīvaiṣṇava; its reciter assumes the form of Viṣṇu. Now the anuṣṭubh meter is explained. The vocatives are used throughout: “Dattātreya, Hari, Kṛṣṇa, giver of ecstatic bliss, naked sage, O muni, [in the forms of] child and spirit, ocean of knowledge.” (1) This is the anuṣṭubh that I have learned. The faults of birth outside the Veda perish; one becomes a benefactor of all and liberated. Thus says the Upaniṣad. Here ends the first section of the Dattātreya Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; mantra phonetics, seed syllables, ritual nyāsa, and esoteric sections need specialist review."
+      ]
+    },
+    {
+      "id": "dattatreya-second",
+      "kind": "prose",
+      "locator": "Great Dattātreya invocation and protective mantra",
+      "original_sanskrit": "ओमिति व्याहरेत् । ॐनमो भगवते दत्तात्रेयाय स्मरणमात्रसन्तुष्टायमहाभयनिवारणायमहाज्ञानप्रदाय चिदानन्दात्मनेबालोन्मत्तपिशाचवेषा-येनिमहायोगिनेऽवधूनायेति अनसूयानन्दवधेनायात्रिपुत्रायेतिसर्वकामफलप्रदाय ओमिति व्याहरेत् ।भवबन्धमोचनायेति ह्रीमिति व्याहरेत् ।सकलविभूतिदायेति क्रोमिति व्याहरेत् ।साध्याकर्षणायेति सौरिति व्याहरेत् ।सर्वमनःक्षोभणायेति श्रीमिति व्याहरेत्। महोमिति व्याहरेत् । चिरञ्जीविनेवषडिति व्याहरेत् । वशीकुरु वशीकुरुवौषडिति व्याहरेत् । आकर्षयाकर्षयहुमिति व्याहरेत् । विद्वेषयविद्वेषय फडिति व्याहरेत् । उच्चाटयोच्चाटय ठठेतिव्याहरेत् । स्तम्भयस्तम्भय खखेति व्याहरेत् । मारय मारय नमः सम्पन्नायनमः सम्पन्नायस्वाहा पोषय पोषय परमन्त्रपरयन्त्रपरतन्त्रांश्छिन्धिच्छिन्धिग्रहान्निवारय निवारय व्याधीन्निवारयनिवारय दुःखं हरय हरय दारिद्र्यंविद्रावय विद्रावय देहं पोषय पोषयचित्तं तोषय तोषयेतिसर्वमन्त्रसर्वयन्त्र-सर्वतन्त्रसर्वपल्लवस्वरूपायेतिॐ नमः शिवायेत्युपनिषत् ॥ २ ॥इति दत्तात्रेयोपनिषत्सु द्वितीयः खण्डः ॥ २॥",
+      "roman_transliteration": "omiti vyāharet | oṃnamo bhagavate dattātreyāya smaraṇamātrasantuṣṭāyamahābhayanivāraṇāyamahājñānapradāya cidānandātmanebālonmattapiśācaveṣā-yenimahāyogine’vadhūnāyeti anasūyānandavadhenāyātriputrāyetisarvakāmaphalapradāya omiti vyāharet |bhavabandhamocanāyeti hrīmiti vyāharet |sakalavibhūtidāyeti kromiti vyāharet |sādhyākarṣaṇāyeti sauriti vyāharet |sarvamanaḥkṣobhaṇāyeti śrīmiti vyāharet| mahomiti vyāharet | cirañjīvinevaṣaḍiti vyāharet | vaśīkuru vaśīkuruvauṣaḍiti vyāharet | ākarṣayākarṣayahumiti vyāharet | vidveṣayavidveṣaya phaḍiti vyāharet | uccāṭayoccāṭaya ṭhaṭhetivyāharet | stambhayastambhaya khakheti vyāharet | māraya māraya namaḥ sampannāyanamaḥ sampannāyasvāhā poṣaya poṣaya paramantraparayantraparatantrāṃśchindhicchindhigrahānnivāraya nivāraya vyādhīnnivārayanivāraya duḥkhaṃ haraya haraya dāridryaṃvidrāvaya vidrāvaya dehaṃ poṣaya poṣayacittaṃ toṣaya toṣayetisarvamantrasarvayantra-sarvatantrasarvapallavasvarūpāyetioṃ namaḥ śivāyetyupaniṣat || 2 ||iti dattātreyopaniṣatsu dvitīyaḥ khaṇḍaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "yantra",
+          "meaning": "ritual diagram or instrument"
+        },
+        {
+          "term": "tantra",
+          "meaning": "ritual system or teaching"
+        },
+        {
+          "term": "vaṣaṭ",
+          "meaning": "a ritual exclamation used in offering"
+        }
+      ],
+      "english_translation": "One should utter Om: ‘Om, obeisance to the Blessed Dattātreya, who is pleased by mere remembrance, remover of great fear, giver of supreme knowledge, whose nature is consciousness and bliss, who takes the appearance of a child, madman, or spirit, the great yogin, the avadhūta, delight of Anasūyā, son of Atri, giver of all desired fruits.’” One should utter “Om” at the end. One should utter “Hrīm” for release from the bondage of existence; “Krom” for bestowal of every power; “Saum” for attraction of all; “Śrīm” for stirring every mind; “Mahom” after that; “vaṣaṭ” for long life; “vauṣaṭ” for bringing under control; “hum” for attracting; “phaṭ” for causing enmity; “ṭhaṭ” for driving away; “kha-kha” for immobilizing. “Salutation to the accomplished one, salutation to the accomplished one; svāhā. Nourish, nourish; cut, cut the hostile mantra, yantra, and tantra; ward off, ward off the spirits; remove, remove diseases; remove, remove suffering; dispel, dispel poverty; nourish, nourish the body; gladden, gladden the mind.” [This is] the form of all mantras, yantras, tantras, and their expansions. Thus is the Upaniṣad: “Om namaḥ śivāya.” Here ends the second section of the Dattātreya Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; mantra phonetics, seed syllables, ritual nyāsa, and esoteric sections need specialist review."
+      ]
+    },
+    {
+      "id": "dattatreya-third",
+      "kind": "prose",
+      "locator": "Recitation benefits, eligibility, and conclusion",
+      "original_sanskrit": "य एवं वेद । अनुष्टुप् छन्दः । सदाशिव ऋषिः । दत्तात्रेयो देवता।ओमिति बीजम् । स्वाहेति शक्तिः । द्रामिति कीलकम् ।अष्टमूर्त्यष्टमन्त्राभवन्ति । यो नित्यमधीतेवाय्वग्निसोमादित्यब्रह्मविष्णुरुद्रैः पूतो भवति।गायत्र्या शतसहस्रं जप्तं भवति । महारुद्रशतसहस्रजापि भवति। प्रणवायुत-कोटिजप्तो भवति । शतपूर्वाञ्छतापरान्पुनाति । स पङ्क्तिपावनोभवति ।ब्रह्महत्यादिपातकैर्मुक्तो भवति । गोहत्यादिपातकैर्मुक्तो भवति ।तुलापुरु-षादिदानैः प्रपापानतः पूतो भवति । अशेषपापान्मुक्तो भवति ।भक्ष्या-भक्ष्यपापैर्मुक्तो भवति । सर्वमन्त्रयोगपारीणो भवति । स एवब्राह्मणोभवति । तस्माच्छिष्यं भक्तं प्रतिगृह्णीयात् ।सोऽनन्तफलमश्नुते । स जीव-न्मुक्तो भवतीत्याहभगवान्नारायणो ब्रह्माणमित्युपनिषत् ॥ हरिः ॐ तत्सत्॥ॐ भद्रं कर्णेभिरिति शान्तिः ॥इति दत्तात्रेयोपनिषत्सु तृतीयः खण्डः ॥ ३॥इति दत्तात्रेयोपनिषत्समाप्ता ॥ १०५ ॥",
+      "roman_transliteration": "ya evaṃ veda | anuṣṭup chandaḥ | sadāśiva ṛṣiḥ | dattātreyo devatā|omiti bījam | svāheti śaktiḥ | drāmiti kīlakam |aṣṭamūrtyaṣṭamantrābhavanti | yo nityamadhītevāyvagnisomādityabrahmaviṣṇurudraiḥ pūto bhavati|gāyatryā śatasahasraṃ japtaṃ bhavati | mahārudraśatasahasrajāpi bhavati| praṇavāyuta-koṭijapto bhavati | śatapūrvāñchatāparānpunāti | sa paṅktipāvanobhavati |brahmahatyādipātakairmukto bhavati | gohatyādipātakairmukto bhavati |tulāpuru-ṣādidānaiḥ prapāpānataḥ pūto bhavati | aśeṣapāpānmukto bhavati |bhakṣyā-bhakṣyapāpairmukto bhavati | sarvamantrayogapārīṇo bhavati | sa evabrāhmaṇobhavati | tasmācchiṣyaṃ bhaktaṃ pratigṛhṇīyāt |so’nantaphalamaśnute | sa jīva-nmukto bhavatītyāhabhagavānnārāyaṇo brahmāṇamityupaniṣat || hariḥ oṃ tatsat||oṃ bhadraṃ karṇebhiriti śāntiḥ ||iti dattātreyopaniṣatsu tṛtīyaḥ khaṇḍaḥ || 3||iti dattātreyopaniṣatsamāptā || 105 ||",
+      "synonyms": [
+        {
+          "term": "tulāpuruṣa",
+          "meaning": "ceremonial gift of a person’s weight in valuables"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "jīvanmukta",
+          "meaning": "one liberated while living"
+        }
+      ],
+      "english_translation": "Whoever knows thus—the meter is Anuṣṭubh, the seer Sadāśiva, the deity Dattātreya, Om is the seed, Svāhā the power, and Drām the key—the eight forms and eight mantras come to be. Whoever studies this daily becomes purified by Vāyu, Agni, Soma, Āditya, Brahmā, Viṣṇu, and Rudra. It is as though one had repeated the Gāyatrī a hundred thousand times and the Mahārudra a hundred thousand times; one obtains the fruit of ten million repetitions of the praṇava. One purifies a hundred ancestors and a hundred descendants and becomes purifier of a lineage. One is freed from sins beginning with killing a Brahmin and from sins such as killing a cow. One becomes purified as though by gifts such as the tulāpuruṣa and by building rest houses; one is freed from every sin and from sins involving forbidden foods. One becomes proficient in all mantra-yoga; that person alone is a Brahmin. Therefore one should accept a devoted disciple; the teacher attains endless fruit. One becomes liberated while living. Thus the Blessed Nārāyaṇa spoke to Brahmā. Thus ends the Upaniṣad. Hariḥ Om. That is Truth. Om. Peace invocation. Here ends the third section of the Dattātreya Upaniṣad. Here ends the Dattātreya Upaniṣad.”",
+      "review_flags": [
+        "First-pass translation; mantra phonetics, seed syllables, ritual nyāsa, and esoteric sections need specialist review."
+      ]
+    }
+  ]
+}

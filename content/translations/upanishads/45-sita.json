@@ -1,0 +1,282 @@
+{
+  "id": "sita",
+  "order": 45,
+  "name_iast": "Sītā",
+  "name_devanagari": "सीता",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      303,
+      304,
+      305
+    ],
+    "printed_pages": [
+      289,
+      290,
+      291
+    ],
+    "verification": "The full root text, all invocations, and colophon have been transcribed against scan images of pp. 303–305 (printed pp. 289–291), including the continuation printed above the Yoga-cūḍāmaṇi title on p. 291. OCR/XML was used only to locate pages and the misplaced continuation; exact Sanskrit was checked directly against the scan. The editorial footnote on p. 289 is excluded. Several readings and interpretations remain flagged for review.",
+    "source_boundaries": "The Sītā Upaniṣad begins on scan p. 303 (printed p. 289), below the preceding Triśikhibrāhmaṇa text. Its prose continues on scan p. 304 (printed p. 290), then resumes in the upper portion of scan p. 305 (printed p. 291), ending with the closing peace invocation and colophon before the repeated Yoga-cūḍāmaṇi title lower on that page. The running head at the top of p. 291 names Yoga-cūḍāmaṇi although the upper text completes Sītā. All root text through the colophon is represented. The footnote beneath the p. 289 text is editorial and excluded.",
+    "title_as_printed": "सीतोपनिषत् ॥ ४७ ॥"
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "sita-edition-title",
+      "kind": "editorial_title",
+      "locator": "Printed p. 269, title and canon number",
+      "original_sanskrit": "सीतोपनिषत् ॥ ४७ ॥",
+      "roman_transliteration": "sītopaniṣat || 47 ||",
+      "synonyms": [
+        {
+          "term": "upaniṣad",
+          "meaning": "esoteric teaching"
+        }
+      ],
+      "english_translation": "Sītā Upaniṣad, no. 47.",
+      "review_flags": []
+    },
+    {
+      "id": "sita-edition-veda-label",
+      "kind": "editorial_formula",
+      "locator": "Printed p. 269, parenthetical Veda label",
+      "original_sanskrit": "(आथर्वणी)",
+      "roman_transliteration": "(ātharvaṇī)",
+      "synonyms": [
+        {
+          "term": "ātharvaṇī",
+          "meaning": "belonging to the Atharvaveda"
+        }
+      ],
+      "english_translation": "(An Atharvan text.)",
+      "review_flags": []
+    },
+    {
+      "id": "sita-opening-invocation",
+      "kind": "invocation",
+      "locator": "Printed p. 269, opening two pādas",
+      "original_sanskrit": "इच्छाज्ञानक्रियाशक्तित्रयं यद्भावसाधनम् ।\nतद्ब्रह्मसत्तासामान्यं सीतातत्त्वमुपास्महे ॥",
+      "roman_transliteration": "icchājñānakriyāśaktitrayaṃ yadbhāvasādhanam |\ntadbrahmasattāsāmānyaṃ sītātattvamupāsmahe ||",
+      "synonyms": [
+        {
+          "term": "icchā",
+          "meaning": "will"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "knowledge"
+        },
+        {
+          "term": "kriyā",
+          "meaning": "action"
+        },
+        {
+          "term": "śakti",
+          "meaning": "power"
+        }
+      ],
+      "english_translation": "We meditate upon Sītā’s reality, the common ground of Brahman, which is the means for realizing the triad of powers: will, knowledge, and action.",
+      "review_flags": [
+        "The compound yadbhāva-sādhanam and the relation of the three śaktis are syntactically compressed; translation is provisional."
+      ]
+    },
+    {
+      "id": "sita-closing-peace-invocation",
+      "kind": "invocation",
+      "locator": "Printed p. 269, immediately following opening verse",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिरिति शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiriti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "śānti",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May we hear what is auspicious with our ears”—thus the peace invocation.",
+      "review_flags": []
+    },
+    {
+      "id": "sita-ending-peace-invocation",
+      "kind": "invocation",
+      "locator": "Printed p. 291, closing peace invocation before the colophon",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिरिति शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiriti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "śānti",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May we hear what is auspicious with our ears”—thus the peace invocation.",
+      "review_flags": []
+    },
+    {
+      "id": "sita-colophon",
+      "kind": "colophon",
+      "locator": "Printed p. 291, final line of the Sītā text",
+      "original_sanskrit": "इति सीतोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "iti sītopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "samāpta",
+          "meaning": "concluded"
+        }
+      ],
+      "english_translation": "Thus the Sītā Upaniṣad is concluded.",
+      "review_flags": []
+    },
+    {
+      "id": "sita-prose-1",
+      "kind": "prose",
+      "locator": "Printed p. 289, prose beginning after the opening peace invocation",
+      "original_sanskrit": "देवा ह वै प्रजापतिमुवाचुः—सीता किं रूपमिति । सहोवाच प्रजापतिः—सा सीतेति । मूलप्रकृतिरूपत्वात्सा सीता प्रकृतिः स्मृता । प्रणवप्रकृतिरूपत्वात्सा सीता प्रकृतिरुच्यते । सीतेति त्रिवर्णात्मा साक्षान्मायामया भवेत् । विष्णुः प्रपञ्चबीजं च माया ईकार उच्यते । सकारः सत्यममृतं प्राप्निः सोमश्च कीर्त्यते । तकारस्तारलक्ष्म्या च वैराजः प्रस्तरः स्मृतः । ईकाररूपिणी सोमामृतावयवदिव्यालङ्कारशक्तिकाचाभरणालङ्कृता महामायाव्यक्तरूपिणी व्यक्ता भवति । प्रथमा शब्दब्रह्ममयी स्वाध्यायकाले प्रसन्ना उद्धावनकरी सात्त्विकी । द्वितीया भूतले हलाद्रे समुत्पन्ना । तृतीया ईकाररूपिणी अव्यक्तस्वरूपा भवतीति सीतेत्युदाहरन्ति शौनकीये । श्रीरामसान्निध्यवशाज्जगदानन्दकारिणी । उत्पत्तिस्थितिसंहारकारिणी सर्वदेहिनाम् । सीता भगवती ज्ञेया मूलप्रकृतिसंज्ञिता । प्रणवत्वात्प्रकृतिरिति वदन्ति ब्रह्मवादिन इति । अथातो ब्रह्मजिज्ञासेति च ।",
+      "roman_transliteration": "devā ha vai prajāpatimuvācuḥ—sītā kiṃ rūpamiti | sahovāca prajāpatiḥ—sā sīteti | mūlaprakṛtirūpatvātsā sītā prakṛtiḥ smṛtā | praṇavaprakṛtirūpatvātsā sītā prakṛtirucyate | sīteti trivarṇātmā sākṣānmāyāmayā bhavet | viṣṇuḥ prapañcabījaṃ ca māyā īkāra ucyate | sakāraḥ satyamamṛtaṃ prāpniḥ somaśca kīrtyate | takārastāralakṣmyā ca vairājaḥ prastaraḥ smṛtaḥ | īkārarūpiṇī somāmṛtāvayavadivyālaṅkāraśaktikācābharaṇālaṅkṛtā mahāmāyāvyaktarūpiṇī vyaktā bhavati | prathamā śabdabrahmamayī svādhyāyakāle prasannā uddhāvanakarī sāttvikī | dvitīyā bhūtale halādre samutpannā | tṛtīyā īkārarūpiṇī avyaktasvarūpā bhavatīti sītetyudāharanti śaunakīye | śrīrāmasānnidhyavaśājjagadānandakāriṇī | utpattisthitisaṃhārakāriṇī sarvadehinām | sītā bhagavatī jñeyā mūlaprakṛtisaṃjñitā | praṇavatvātprakṛtiriti vadanti brahmavādina iti | athāto brahmajijñāseti ca |",
+      "synonyms": [
+        {
+          "term": "mūlaprakṛti",
+          "meaning": "primordial nature"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "māyā",
+          "meaning": "manifesting power"
+        }
+      ],
+      "english_translation": "The gods asked Prajāpati, “What is Sītā’s form?” Prajāpati replied, “She is Sītā.” Because she has the form of the primordial nature, Sītā is remembered as Prakṛti; because she has the form of the primordial nature of the praṇava, she is called Prakṛti. Sītā, consisting of three syllables, is directly constituted of māyā. Viṣṇu is the seed of the manifest universe, and māyā is said to be the syllable ī. The syllable sa is said to be truth, immortality, and attainment; Soma too is celebrated. The syllable ta is said to be Tārā-Lakṣmī and the cosmic expanse. She, in the form of ī, adorned with the divine ornaments and powers that are the constituents of Soma’s nectar, is the Great Māyā, both unmanifest and manifest. The first is made of the Word-Brahman, gracious at the time of recitation, uplifting and sattvic. The second arose on the earth at Halādri. The third, in the form of ī, is of unmanifest nature; thus Sītā is described in the Śaunakīya text. By the presence of Śrī Rāma she brings joy to the world; she causes the arising, continuance, and dissolution of all embodied beings. The blessed Sītā is to be known as the one named Primordial Nature. The knowers of Brahman say that she is Prakṛti because she is the praṇava. “Now, therefore, the desire to know Brahman.”",
+      "review_flags": [
+        "The scan has several difficult or possibly corrupt readings in the letter symbolism (including प्राप्निः, तारलक्ष्म्या, and हलाद्रे); they are retained conservatively and flagged for review."
+      ]
+    },
+    {
+      "id": "sita-prose-2",
+      "kind": "prose",
+      "locator": "Printed pp. 289–290, Sītā as universal nature and her three forms",
+      "original_sanskrit": "सा सर्ववेदमयी सर्वदेवमयी सर्वलोकमयी सर्वकीर्तिमयी स्वधर्ममयी स्वाधारकार्यकारणमयी महालक्ष्मीर्देवेशस्य भिन्नाभिन्नरूपा चेतनाचेतनात्मिका ब्रह्मस्थावरात्मा तद्गुणकर्मविभागभेदाच्छरीररूपा देवर्षिमनुष्यगन्धर्वरूपा असुरराक्षसभूतप्रेतपिशाचभूतादिभूतशरीररूपा भूतेन्द्रियमनोःप्राणरूपेति च विज्ञायते । सा देवी त्रिविधा भवति—शक्त्यासन इच्छाशक्तिः क्रियाशक्तिः साक्षाच्छक्तिरिति । इच्छाशक्तिस्त्रिविधा भवति । श्रीभूमिनीलात्मिका भद्ररूपिणी प्रभावरूपिणी सोमसूर्याग्निरूपा भवति । सोमात्मिका ओषधीनां प्रभवति कल्पवृक्षपुष्पफललतागुल्मात्मिका औषधभेषजात्मिका अमृतरूपा देवानां महास्तोमफलप्रदा अमृतेन तृप्तिं जनयन्ती देवानामन्नेन पशूनां तृणेन तत्तज्जीवानां सूर्यादिसकलभुवनप्रकाशिनी दिवा च रात्रिः कालकलानिमेषमारभ्य घटिकाष्टयामादिवसवाररात्रिभेदेन पक्षमासर्त्वयनसंवत्सरभेदेन मनुष्याणां शतायुःकल्पनया प्रकाशमाना विरञ्चिप्रव्यपदेशेन निमेषमारभ्य प्रलयपर्यन्तं कालचक्रं जगच्चक्रमित्यादिप्रकारेण चक्रवत्परिवर्तमाना ।",
+      "roman_transliteration": "sā sarvavedamayī sarvadevamayī sarvalokamayī sarvakīrtimayī svadharmamayī svādhārakāryakāraṇamayī mahālakṣmīrdeveśasya bhinnābhinnarūpā cetanācetanātmikā brahmasthāvarātmā tadguṇakarmavibhāgabhedāccharīrarūpā devarṣimanuṣyagandharvarūpā asurarākṣasabhūtapretapiśācabhūtādibhūtaśarīrarūpā bhūtendriyamanoḥprāṇarūpeti ca vijñāyate | sā devī trividhā bhavati—śaktyāsana icchāśaktiḥ kriyāśaktiḥ sākṣācchaktiriti | icchāśaktistrividhā bhavati | śrībhūminīlātmikā bhadrarūpiṇī prabhāvarūpiṇī somasūryāgnirūpā bhavati | somātmikā oṣadhīnāṃ prabhavati kalpavṛkṣapuṣpaphalalatāgulmātmikā auṣadhabheṣajātmikā amṛtarūpā devānāṃ mahāstomaphalapradā amṛtena tṛptiṃ janayantī devānāmannena paśūnāṃ tṛṇena tattajjīvānāṃ sūryādisakalabhuvanaprakāśinī divā ca rātriḥ kālakalānimeṣamārabhya ghaṭikāṣṭayāmādivasavārarātribhedena pakṣamāsartvayanasaṃvatsarabhedena manuṣyāṇāṃ śatāyuḥkalpanayā prakāśamānā virañcipravyapadeśena nimeṣamārabhya pralayaparyantaṃ kālacakraṃ jagaccakramityādiprakāreṇa cakravatparivartamānā |",
+      "synonyms": [
+        {
+          "term": "mahālakṣmī",
+          "meaning": "great Lakṣmī"
+        },
+        {
+          "term": "sarvavedamayī",
+          "meaning": "she who consists of all the Vedas"
+        },
+        {
+          "term": "icchāśakti",
+          "meaning": "power of will"
+        }
+      ],
+      "english_translation": "She is made of all the Vedas, all the gods, all the worlds, all renown, and sacred duty; she is the cause and ground of all. Mahālakṣmī is the Lord of the gods’ form, both distinct and non-distinct, consisting of conscious and unconscious reality, Brahman and the immovable. By distinctions of qualities and actions she assumes bodies: those of gods, seers, humans, and gandharvas, and bodies among asuras, rākṣasas, beings, ghosts, piśācas, and others; she is also known as the elements, senses, mind, and life-breath. The Goddess is threefold: इच्छा-śakti, the power of action, and the immediate power. The power of will is itself threefold. She is Śrī, Bhū, and Nīlā; she has auspicious and radiant forms and takes the forms of Soma, Sun, and Fire. As Soma she is the source of herbs, embodied as wish-fulfilling trees, flowers, fruits, creepers, shrubs, and medicinal plants; she is nectar, bestows the great fruits of praise upon the gods, and gives them satisfaction through nectar, animals through food, and each living kind through its own nourishment. As the Sun she illuminates all the worlds by day and night. Beginning with instants and time-units, and extending through watches, days, nights, fortnights, months, seasons, half-years, and years, she manifests as the reckoning of the human lifespan of a hundred years. Under the designation of Vir añci she revolves like a wheel from an instant to dissolution, as the wheel of time and the cycle of the world.",
+      "review_flags": [
+        "Some compounds and readings on the scan are uncertain, especially the description of the three śaktis and the phrase कालचक्रं जगच्चक्रम्; translation is provisional."
+      ]
+    },
+    {
+      "id": "sita-prose-3",
+      "kind": "prose",
+      "locator": "Printed p. 290, cosmic forms of Śrī, Bhū, and Nīlā",
+      "original_sanskrit": "सर्वस्यैतस्यैव कालस्य विभागविशेषाः प्रकाशरूपाः कालरूपा भवन्ति । अभिरूपा अन्नपानादिप्राणिनां शुचिचेष्टात्मिका देवानां सुखरूपा वनोषधीनां शीतोष्णरूपा काष्ठेष्वन्तर्बहिश्च नित्यानिलयरूपा भवति । श्रीदेवी त्रिविधं रूपं कृत्वा भगवत्संकल्पानुगुण्येन लोकसंरक्षणार्थं रूपं धारयति । श्रीरिति लक्ष्मीरिति लक्ष्यमाणा भवतीति विज्ञायते । भूदेवी ससागराम्भःसप्तद्वीपा वसुन्धरा भूरादिचतुर्दशभुवनानामाधाराधेया प्रणवात्मिका भवति । नीला च सुखविद्युन्मालिनी सर्वौषधीनां सर्वप्राणिनां पोषणार्थं सर्वरूपा भवति । समस्तभुवनस्याधोभागे जलाकारात्मिका मण्डूकमयेति भुवनाधारेति विज्ञायते ॥",
+      "roman_transliteration": "sarvasyaitasyaiva kālasya vibhāgaviśeṣāḥ prakāśarūpāḥ kālarūpā bhavanti | abhirūpā annapānādiprāṇināṃ śuciceṣṭātmikā devānāṃ sukharūpā vanoṣadhīnāṃ śītoṣṇarūpā kāṣṭheṣvantarbahiśca nityānilayarūpā bhavati | śrīdevī trividhaṃ rūpaṃ kṛtvā bhagavatsaṃkalpānuguṇyena lokasaṃrakṣaṇārthaṃ rūpaṃ dhārayati | śrīriti lakṣmīriti lakṣyamāṇā bhavatīti vijñāyate | bhūdevī sasāgarāmbhaḥsaptadvīpā vasundharā bhūrādicaturdaśabhuvanānāmādhārādheyā praṇavātmikā bhavati | nīlā ca sukhavidyunmālinī sarvauṣadhīnāṃ sarvaprāṇināṃ poṣaṇārthaṃ sarvarūpā bhavati | samastabhuvanasyādhobhāge jalākārātmikā maṇḍūkamayeti bhuvanādhāreti vijñāyate ||",
+      "synonyms": [
+        {
+          "term": "śrī",
+          "meaning": "prosperity; Lakṣmī"
+        },
+        {
+          "term": "bhūdevī",
+          "meaning": "Earth Goddess"
+        },
+        {
+          "term": "nīlā",
+          "meaning": "the blue goddess"
+        }
+      ],
+      "english_translation": "The particular divisions of all this time become forms of radiance and forms of time. She is beautiful and is the nature of pure activity for creatures sustained by food and drink; she is the source of happiness for the gods, the forms of cold and heat for plants and herbs, and the abiding life within and without wood. The Goddess Śrī assumes three forms, taking them in accordance with the Lord’s will for the protection of the world. She is known as Śrī and Lakṣmī, the one who is marked out and sought. Bhūdevī is the earth with its ocean waters and seven continents, the support of the fourteen worlds beginning with Bhū; she is grounded in the praṇava. Nīlā, adorned with a garland of auspicious lightning, assumes every form to nourish all herbs and all living beings. At the lower part of the entire world, she is water-shaped and frog-formed; thus she is known as the support of the worlds.",
+      "review_flags": [
+        "The reading मण्डूकमयेति is clear in the scan but its intended cosmological sense is uncertain."
+      ]
+    },
+    {
+      "id": "sita-prose-4",
+      "kind": "prose",
+      "locator": "Printed p. 290, action-power, Veda branches, and ancillary disciplines",
+      "original_sanskrit": "क्रियाशक्तिस्वरूपं हरेर्मुखादानादः । तन्नादादिन्दुः । बिन्दोरोंकारः । ओंकारात्परतो राम वैखानसपर्वतः । तत्पर्वते कर्मज्ञानमयीभिर्बह्वशाखा भवन्ति । तत्र त्रयीमयं शाक्यमाद्यं सर्वार्थदर्शनम् । ऋग्यजुःसामरूपा त्रयीति परिकीर्तिता । ... कार्यसिद्धेन चतुर्धा परिकीर्तिता । ऋचो यजूंषि सामानि अथर्वाङ्गिरसस्तथा । चातुर्होत्रप्रधानत्वाद्विङ्गादिचितयं त्रयी । अथर्वाङ्गिरसं रूपं सामऋग्यजुरात्मकम् । तथा दिशानयाभिचारसामान्येन पृथक्पृथक् । एकविंशतिशाखायुक्तो ऋग्वेदः परिकीर्तितः । शतं च नवशाखासु यजुषामेव जन्मनाम् । साम्नः सहस्रशाखाः स्युः पञ्चशाखा अथर्वणः । वैखानसमतस्तस्मिन्नादौ प्रत्यक्षदर्शनम् । स्मर्यते मुनिभिर्नित्यं वैखानसमतः परम् । कल्पो व्याकरणं शिक्षा निरुक्तं ज्योतिषं छन्द एतानि षडङ्गानि । उपाङ्गमयनं चैव मीमांसान्यायविस्तरः । धर्मशास्त्रसेवितार्थं च वेदवेदाङ्गिकं तथा । निबन्धाः सर्वशाखाश्च समयाचारसंगतिः । धर्मशास्त्रं महर्षीणामन्तःकरणसंभृतम् । इतिहासपुराणाभ्यां च प्रकीर्तितम् । वास्तुवेदो धनुर्वेदो गान्धर्वश्च तथा मुने । आयुर्वेदश्च पञ्चैते उपवेदाः प्रकीर्तिताः । दण्डो नीतिश्च वार्ता च विद्या वायुजयः परः । एकविंशतिभेदोऽयं स्वप्रकाशः प्रकीर्तितः ।",
+      "roman_transliteration": "kriyāśaktisvarūpaṃ harermukhādānādaḥ | tannādādinduḥ | bindoroṃkāraḥ | oṃkārātparato rāma vaikhānasaparvataḥ | tatparvate karmajñānamayībhirbahvaśākhā bhavanti | tatra trayīmayaṃ śākyamādyaṃ sarvārthadarśanam | ṛgyajuḥsāmarūpā trayīti parikīrtitā | ... kāryasiddhena caturdhā parikīrtitā | ṛco yajūṃṣi sāmāni atharvāṅgirasastathā | cāturhotrapradhānatvādviṅgādicitayaṃ trayī | atharvāṅgirasaṃ rūpaṃ sāmaṛgyajurātmakam | tathā diśānayābhicārasāmānyena pṛthakpṛthak | ekaviṃśatiśākhāyukto ṛgvedaḥ parikīrtitaḥ | śataṃ ca navaśākhāsu yajuṣāmeva janmanām | sāmnaḥ sahasraśākhāḥ syuḥ pañcaśākhā atharvaṇaḥ | vaikhānasamatastasminnādau pratyakṣadarśanam | smaryate munibhirnityaṃ vaikhānasamataḥ param | kalpo vyākaraṇaṃ śikṣā niruktaṃ jyotiṣaṃ chanda etāni ṣaḍaṅgāni | upāṅgamayanaṃ caiva mīmāṃsānyāyavistaraḥ | dharmaśāstrasevitārthaṃ ca vedavedāṅgikaṃ tathā | nibandhāḥ sarvaśākhāśca samayācārasaṃgatiḥ | dharmaśāstraṃ maharṣīṇāmantaḥkaraṇasaṃbhṛtam | itihāsapurāṇābhyāṃ ca prakīrtitam | vāstuvedo dhanurvedo gāndharvaśca tathā mune | āyurvedaśca pañcaite upavedāḥ prakīrtitāḥ | daṇḍo nītiśca vārtā ca vidyā vāyujayaḥ paraḥ | ekaviṃśatibhedo’yaṃ svaprakāśaḥ prakīrtitaḥ |",
+      "synonyms": [
+        {
+          "term": "trayī",
+          "meaning": "the three Vedas"
+        },
+        {
+          "term": "vedāṅga",
+          "meaning": "limb of the Veda"
+        },
+        {
+          "term": "upaveda",
+          "meaning": "subsidiary Veda"
+        }
+      ],
+      "english_translation": "The form of the power of action is the sound arising from Hari’s mouth. From that sound comes the moon; from the bindu comes the syllable Oṃ. Beyond Oṃ is Rāma, the Vaikhānasa mountain. Upon that mountain are many branches, consisting of ritual action and knowledge. There the Vedic triad is the first, revealing all purposes; it is declared to consist of Ṛg, Yajus, and Sāman. [The text then enumerates its divisions.] For the accomplishment of its purposes it is described as fourfold: Ṛc verses, Yajus formulas, Sāman chants, and the Atharvāṅgirasa. Because it is chiefly concerned with the four priestly functions, the triad is divided in further ways. The Atharvāṅgirasa has the character of Sāman, Ṛg, and Yajus, and is separately arranged according to directional rites and incantations. The Ṛgveda is said to have twenty-one branches; the Yajurveda, one hundred and nine; the Sāmaveda, a thousand; and the Atharvan, five. The Vaikhānasa tradition is said to provide direct vision at the beginning and is continually remembered by sages as supreme. Kalpa, grammar, phonetics, etymology, astronomy, and meter are the six Vedāṅgas. The subsidiary disciplines include Mīmāṃsā and an extended treatment of logic. The ancillary texts serve the purposes of Dharmaśāstra and the Vedas; compilations, all the branches, and customary practice are also included. Dharmaśāstra is held within the hearts of great seers and is taught through the epics and Purāṇas. Architecture, archery, music, and Ayurveda are declared the four Upavedas. The disciplines include punishment and governance, commerce, and the knowledge of mastery over the breath; this is declared to have twenty-one divisions and to be self-luminous.",
+      "review_flags": [
+        "The scan contains an ellipsis after त्रयीति परिकीर्तिता and several difficult or corrupt phrases in the classification of Vedas and disciplines; ellipsis retained as printed, translation is provisional."
+      ]
+    },
+    {
+      "id": "sita-prose-5",
+      "kind": "prose",
+      "locator": "Printed pp. 290–291, Vaikhānasa account and the immediate power",
+      "original_sanskrit": "वैखानसऋषेः पूर्वं विष्णोर्वाणी सुदुर्भवेत् । त्रयी रूपेण संकल्प्य इदं देही विजृम्भते । संख्यारूपेण संकल्प्य वैखानसऋषेः पुरा । उदितो याच्यः पूर्वं तादृशं शृणु मेऽखिलम् । शाश्वद्ब्रह्ममयं रूपं क्रियाशक्तिर्दृढाहृता । साक्षाच्छक्तिर्भगवतः स्मरणमात्ररूपाविर्भावप्रादुर्भावात्मिका निग्रहानुग्रहरूपा शान्तितेजोरूपा व्यक्ताव्यक्तकारणचरणसमभावयवसुखवर्णभेदाभेदरूपा भगवत्सहचारिणी अनपायिनी अनवरतसहाश्रयिणी उदितानुदिताकारा निमेषोन्मेषसृष्टिस्थितिसंहारतिरोधानानुग्रहादिसर्वशक्तिसामर्थ्यात्साक्षाच्छक्तिरिति गीयते । इच्छा-",
+      "roman_transliteration": "vaikhānasaṛṣeḥ pūrvaṃ viṣṇorvāṇī sudurbhavet | trayī rūpeṇa saṃkalpya idaṃ dehī vijṛmbhate | saṃkhyārūpeṇa saṃkalpya vaikhānasaṛṣeḥ purā | udito yācyaḥ pūrvaṃ tādṛśaṃ śṛṇu me’khilam | śāśvadbrahmamayaṃ rūpaṃ kriyāśaktirdṛḍhāhṛtā | sākṣācchaktirbhagavataḥ smaraṇamātrarūpāvirbhāvaprādurbhāvātmikā nigrahānugraharūpā śāntitejorūpā vyaktāvyaktakāraṇacaraṇasamabhāvayavasukhavarṇabhedābhedarūpā bhagavatsahacāriṇī anapāyinī anavaratasahāśrayiṇī uditānuditākārā nimeṣonmeṣasṛṣṭisthitisaṃhāratirodhānānugrahādisarvaśaktisāmarthyātsākṣācchaktiriti gīyate | icchā-",
+      "synonyms": [
+        {
+          "term": "vaikhānasa",
+          "meaning": "Vaikhānasa tradition"
+        },
+        {
+          "term": "kriyāśakti",
+          "meaning": "power of action"
+        },
+        {
+          "term": "sākṣācchakti",
+          "meaning": "immediate power"
+        }
+      ],
+      "english_translation": "Before the sage Vaikhānasa, Viṣṇu’s utterance arose. Having conceived it in the form of the three Vedas, the embodied world expands. Having conceived it numerically, in the presence of the sage Vaikhānasa of old—hear from me fully what was first requested in that way. The eternal form, made of Brahman, is firmly declared to be the power of action. The Lord’s immediate power appears and manifests through mere remembrance; it takes the forms of restraint and favor, peace and radiance, and the equal presence of the manifest and unmanifest, cause and its first step, sameness and difference in attributes, pleasure, and color. It is the Lord’s companion, never departing, and continually abiding with him. It has the form of rising and setting, and is praised as the immediate power through its capacity for all powers: creation, maintenance, dissolution, concealment, and grace, in the opening and closing of each instant. The text continues with “will-power…”",
+      "review_flags": [
+        "This passage is especially corrupt and syntactically compressed in the scan; the sentence continues across the page break into the next printed page. The em-dash/continuation marker reflects the printed split after इच्छाशक्ति-."
+      ]
+    },
+    {
+      "id": "sita-prose-6",
+      "kind": "prose",
+      "locator": "Printed p. 291, continuation from the preceding page through Vīralakṣmī’s description",
+      "original_sanskrit": "शक्तिर्विविधा प्रख्यावस्थायां विश्रमणार्थं भगवतो दक्षिणवक्षःस्थले श्रीवत्साकृतिर्भूत्वा विश्राम्यतीति सा योगशक्तिः । भोगशक्तिर्भोगरूपा कल्पद्रुकामधेनुचिन्तामणिचाङ्कपद्मनिध्यादिनवनिधिसमाश्रिता भगवदुपासकानां कामनया अकामनया वा भक्तियुक्ता नरं नित्यनैमित्तिककर्मभिरग्निहोत्रादिभिर्यमनियमासनप्राणायामप्रत्याहारध्यानधारणासमाधिभिर्विमानादिभिः सह भगवद्विग्रहपूजोपकरणैरर्चनैः स्नानादिभिर्विविधपूजादिभिरन्नपानादिभिर्भगवत्प्रीत्यर्थमुक्त्वा सर्वं क्रियते । अथातो वीरशक्तिश्चतुर्भुजाऽभयवरदपद्मधरा किरीटाभरणयुता सर्वदेवपरिवृता कल्पतरुमूले चतुर्भिर्गजै रत्नघटैरमृतजलैरभिषिच्यमाना सर्वदेवताब्रह्मादिभिर्वन्द्यमाना अणिमाद्यष्टैश्वर्ययुक्ता सम्मुखे कामधेनुना स्तूयमाना वेदशाखादिभिः स्तूयमाना जयाद्यप्सरस्स्त्रीभिः परिचर्यमाणा आदित्यसोमाभ्यां दीपाभ्यां प्रकाश्यमाना तुम्बुरुनारदादिभिर्गीयमाना राकासिनीवालीभ्यां छत्रेण छादिनीमायाभ्यां चामरेण स्वाहास्वधाभ्यां व्यजनेन शङ्खपुण्यादिभिरभ्यर्च्यमाना देवी दिव्यसिंहासने पद्मासनारूढा सकलकारणकार्यकरी लक्ष्मीर्देवस्य पृथग्भवनकल्पना । अलङ्कारस्थिरा प्रसन्नलोचना सर्वदेवतेः पूज्यमाना वीरलक्ष्मीति विज्ञायते ।",
+      "roman_transliteration": "śaktirvividhā prakhyāvasthāyāṃ viśramaṇārthaṃ bhagavato dakṣiṇavakṣaḥsthale śrīvatsākṛtirbhūtvā viśrāmyatīti sā yogaśaktiḥ | bhogaśaktirbhogarūpā kalpadrukāmadhenucintāmaṇicāṅkapadmanidhyādinavanidhisamāśritā bhagavadupāsakānāṃ kāmanayā akāmanayā vā bhaktiyuktā naraṃ nityanaimittikakarmabhiragnihotrādibhiryamaniyamāsanaprāṇāyāmapratyāhāradhyānadhāraṇāsamādhibhirvimānādibhiḥ saha bhagavadvigrahapūjopakaraṇairarcanaiḥ snānādibhirvividhapūjādibhirannapānādibhirbhagavatprītyarthamuktvā sarvaṃ kriyate | athāto vīraśaktiścaturbhujā’bhayavaradapadmadharā kirīṭābharaṇayutā sarvadevaparivṛtā kalpatarumūle caturbhirgajai ratnaghaṭairamṛtajalairabhiṣicyamānā sarvadevatābrahmādibhirvandyamānā aṇimādyaṣṭaiśvaryayuktā sammukhe kāmadhenunā stūyamānā vedaśākhādibhiḥ stūyamānā jayādyapsarasstrībhiḥ paricaryamāṇā ādityasomābhyāṃ dīpābhyāṃ prakāśyamānā tumburunāradādibhirgīyamānā rākāsinīvālībhyāṃ chatreṇa chādinīmāyābhyāṃ cāmareṇa svāhāsvadhābhyāṃ vyajanena śaṅkhapuṇyādibhirabhyarcyamānā devī divyasiṃhāsane padmāsanārūḍhā sakalakāraṇakāryakarī lakṣmīrdevasya pṛthagbhavanakalpanā | alaṅkārasthirā prasannalocanā sarvadevateḥ pūjyamānā vīralakṣmīti vijñāyate |",
+      "synonyms": [
+        {
+          "term": "yogaśakti",
+          "meaning": "power of yoga"
+        },
+        {
+          "term": "bhogaśakti",
+          "meaning": "power of enjoyment"
+        },
+        {
+          "term": "vīralakṣmī",
+          "meaning": "heroic Lakṣmī"
+        }
+      ],
+      "english_translation": "The power is manifold. In its manifest state, for repose at the Lord’s right breast, it takes the form of the Śrīvatsa and rests there; that is the power of yoga. The power of enjoyment takes the form of pleasure and abides with the nine treasures, including the wish-fulfilling tree, wish-fulfilling cow, wish-granting gem, and the treasure of lotuses. Whether acting from desire or without desire, a person devoted to the Lord performs everything for his pleasure: daily and occasional rites such as the Agnihotra; restraints and observances; posture, breath-control, withdrawal, meditation, concentration, and absorption; worship of the Lord’s image with its implements, bathing, varied forms of worship, food and drink, and the like. Next is the power of heroism: four-armed, bearing gestures of protection and favor and a lotus, adorned with a crown and ornaments, surrounded by all the gods. At the foot of the wish-fulfilling tree she is bathed by four elephants with jeweled vessels of nectar-water, honored by all deities beginning with Brahmā, endowed with the eight powers beginning with aṇimā, praised by the wish-fulfilling cow before her, praised by the branches of the Veda, attended by the apsarases beginning with Jayā, illuminated by the Sun and Moon as lamps, sung by Tumburu and Nārada, shaded by Rākā, Sinīvālī, and Kuhū, fanned by Māyā and Chādinī, and served with fly-whisks by Svāhā and Svadha and with conches and auspicious objects. The Goddess, seated in the lotus posture upon a divine throne, brings about all causes and effects; she is the conception of Lakṣmī as distinct from the Lord. Firm in adornment and gracious in countenance, she is honored by all the deities and is known as Vīralakṣmī.",
+      "review_flags": [
+        "Some names and ritual details are difficult to read; the scan’s readings are preserved where possible. The page begins with the continuation of इच्छाशक्तिर्विविधा from p. 290. The phrase पृथग्भवनकल्पना is uncertain."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1298 @@
+{
+  "id": "brahma",
+  "order": 11,
+  "name_iast": "Brahma Upaniṣad",
+  "name_devanagari": "ब्रह्मोपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      165,
+      166
+    ],
+    "printed_pages": [
+      151,
+      152
+    ],
+    "verification": "Complete Brahma text checked directly against scan pages 165–166; OCR used only for navigation. The text starts after the Paramahaṃsa colophon on page 165 and ends before the Amṛtanāda title on page 166.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_note": "The Muktikā list classifies Brahma under Kṛṣṇa Yajurveda; the edition ends with a plain colophon and gives no different Veda attribution. The listing-count phrase after the opening verse is unclear and retained as printed."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "brahma-opening-shanti",
+      "kind": "invocation_incipt",
+      "locator": "Opening śānti formula as printed",
+      "original_sanskrit": "ॐ सह नाववतु इति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāvavatu iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may He protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; the formula beginning “May He protect us both”"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May He protect us both”—thus the peace invocation.",
+      "review_flags": [
+        "The edition prints only the incipit “saha nāv avatu,” not the full prayer; no unprinted words are supplied."
+      ]
+    },
+    {
+      "id": "brahma-1",
+      "kind": "mantra",
+      "locator": "1",
+      "original_sanskrit": "ब्रह्मकैवल्यजाबालः श्वेताश्वो हंस आरुणिः । गर्भो नारायणो हंसो बिन्दुनादशिरः शिखा ॥ १॥",
+      "roman_transliteration": "brahmakaivalyajābālaḥ śvetāśvo haṃsa āruṇiḥ | garbho nārāyaṇo haṃso bindunādaśiraḥ śikhā || 1||",
+      "synonyms": [
+        {
+          "term": "brahma",
+          "meaning": "Brahma Upaniṣad"
+        },
+        {
+          "term": "kaivalya",
+          "meaning": "Kaivalya Upaniṣad"
+        },
+        {
+          "term": "jābāla",
+          "meaning": "Jābāla Upaniṣad"
+        },
+        {
+          "term": "śvetāśva",
+          "meaning": "Śvetāśvatara Upaniṣad (abbreviated name)"
+        },
+        {
+          "term": "haṃsa",
+          "meaning": "Haṃsa Upaniṣad"
+        },
+        {
+          "term": "āruṇi",
+          "meaning": "Āruṇi Upaniṣad"
+        },
+        {
+          "term": "garbha",
+          "meaning": "Garbha Upaniṣad"
+        },
+        {
+          "term": "nārāyaṇa",
+          "meaning": "Nārāyaṇa Upaniṣad"
+        },
+        {
+          "term": "bindu",
+          "meaning": "Bindu Upaniṣad"
+        },
+        {
+          "term": "nāda",
+          "meaning": "Nāda Upaniṣad"
+        },
+        {
+          "term": "śiras",
+          "meaning": "Śiras Upaniṣad"
+        },
+        {
+          "term": "śikhā",
+          "meaning": "Śikhā Upaniṣad"
+        }
+      ],
+      "english_translation": "Brahma, Kaivalya, Jābāla, Śvetāśva, Haṃsa, and Āruṇi; Garbha, Nārāyaṇa, Haṃsa, Bindu, Nāda, Śiras, and Śikhā.",
+      "review_flags": [
+        "The verse names the included Upaniṣads, but the listed titles and the following count statement do not transparently match the Muktikā canon; spellings follow this edition."
+      ]
+    },
+    {
+      "id": "brahma-prose-1",
+      "kind": "prose",
+      "locator": "Four seats and four states",
+      "original_sanskrit": "एताश्चैकोदश ॐ ॥ अथास्य पुरुषस्य चत्वारि स्थानानि भवन्ति । नाभिर्हृदयं कण्ठं मूर्धा च । तत्र चतुष्पादं ब्रह्म विभाति । जागरिते ब्रह्मा स्वप्ने विष्णुः सुषुप्तौ रुद्रस्तुरीयमक्षरम् । स आदित्यो विष्णुरीश्वरश्च । स्वयममनस्कमश्रोत्रमपाणिपादं ज्योतिर्विदितम् ।",
+      "roman_transliteration": "etāścaikodaśa oṃ || athāsya puruṣasya catvāri sthānāni bhavanti | nābhirhṛdayaṃ kaṇṭhaṃ mūrdhā ca | tatra catuṣpādaṃ brahma vibhāti | jāgarite brahmā svapne viṣṇuḥ suṣuptau rudrasturīyamakṣaram | sa ādityo viṣṇurīśvaraśca | svayamamanaskamaśrotramapāṇipādaṃ jyotirviditam |",
+      "synonyms": [
+        {
+          "term": "etāḥ",
+          "meaning": "these (feminine plural, referring to the named Upaniṣads)"
+        },
+        {
+          "term": "ekādaśa",
+          "meaning": "eleven"
+        },
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable"
+        },
+        {
+          "term": "atha",
+          "meaning": "now, then"
+        },
+        {
+          "term": "asya puruṣasya",
+          "meaning": "of this person"
+        },
+        {
+          "term": "catvāri sthānāni",
+          "meaning": "four seats, locations"
+        },
+        {
+          "term": "nābhiḥ",
+          "meaning": "navel"
+        },
+        {
+          "term": "hṛdayam",
+          "meaning": "heart"
+        },
+        {
+          "term": "kaṇṭham",
+          "meaning": "throat"
+        },
+        {
+          "term": "mūrdhā",
+          "meaning": "head, crown"
+        },
+        {
+          "term": "catuṣpādam brahma",
+          "meaning": "four-footed Brahman"
+        },
+        {
+          "term": "jāgarite",
+          "meaning": "in the waking state"
+        },
+        {
+          "term": "svapne",
+          "meaning": "in dream"
+        },
+        {
+          "term": "suṣuptau",
+          "meaning": "in deep sleep"
+        },
+        {
+          "term": "turīye akṣaram",
+          "meaning": "in the fourth, the Imperishable"
+        },
+        {
+          "term": "ādityaḥ",
+          "meaning": "the Sun"
+        },
+        {
+          "term": "īśvaraḥ",
+          "meaning": "the Lord"
+        },
+        {
+          "term": "svayam",
+          "meaning": "of itself, self-"
+        },
+        {
+          "term": "amanaskam",
+          "meaning": "without mind"
+        },
+        {
+          "term": "aśrotram",
+          "meaning": "without ears"
+        },
+        {
+          "term": "apāṇi-pādam",
+          "meaning": "without hands and feet"
+        },
+        {
+          "term": "jyotiḥ viditam",
+          "meaning": "known as light"
+        }
+      ],
+      "english_translation": "These are said to be eleven. Om. Now, this person has four seats: the navel, the heart, the throat, and the head. There Brahman shines as four-footed. In waking, it is Brahmā; in dream, Viṣṇu; in deep sleep, Rudra; in the fourth, the Imperishable. It is Āditya, Viṣṇu, and Īśvara. It is self-luminous, without mind or ears, without hands or feet, known as light.",
+      "review_flags": [
+        "“These are said to be eleven” is the apparent reading; the enumeration in the preceding verse does not clearly yield eleven. The description of Brahman as self-luminous and without faculties is syntactically compressed in the source."
+      ]
+    },
+    {
+      "id": "brahma-prose-2",
+      "kind": "prose",
+      "locator": "The transcendent state",
+      "original_sanskrit": "यत्र लोका न लोकादेवा न देवा वेदा न वेदा यज्ञा न यज्ञा माता न माता पिता न पिता स्नुषा न स्नुषा चाण्डालो न चाण्डालः पौल्कसो न पौल्कसः श्रमणो न श्रमणस्तापसो न तापसः । एकमेव तत्परं ब्रह्म विभाति निर्वाणम् ॥",
+      "roman_transliteration": "yatra lokā na lokādevā na devā vedā na vedā yajñā na yajñā mātā na mātā pitā na pitā snuṣā na snuṣā cāṇḍālo na cāṇḍālaḥ paulkaso na paulkasaḥ śramaṇo na śramaṇastāpaso na tāpasaḥ | ekameva tatparaṃ brahma vibhāti nirvāṇam ||",
+      "synonyms": [
+        {
+          "term": "yatra",
+          "meaning": "where"
+        },
+        {
+          "term": "lokāḥ",
+          "meaning": "worlds"
+        },
+        {
+          "term": "loka-devāḥ",
+          "meaning": "beings or deities of the worlds"
+        },
+        {
+          "term": "vedāḥ",
+          "meaning": "Vedas"
+        },
+        {
+          "term": "yajñāḥ",
+          "meaning": "sacrifices"
+        },
+        {
+          "term": "mātā/pitā",
+          "meaning": "mother/father"
+        },
+        {
+          "term": "snūṣā",
+          "meaning": "daughter-in-law"
+        },
+        {
+          "term": "cāṇḍālaḥ",
+          "meaning": "outcaste"
+        },
+        {
+          "term": "paulkasaḥ",
+          "meaning": "Pulkasa, a socially marginalized group"
+        },
+        {
+          "term": "śramaṇaḥ",
+          "meaning": "renunciant, ascetic"
+        },
+        {
+          "term": "tāpasaḥ",
+          "meaning": "ascetic practicing austerity"
+        },
+        {
+          "term": "ekam eva tat param brahma",
+          "meaning": "that one supreme Brahman alone"
+        },
+        {
+          "term": "vibhāti",
+          "meaning": "shines, appears"
+        },
+        {
+          "term": "nirvāṇam",
+          "meaning": "extinction of bondage; liberation"
+        }
+      ],
+      "english_translation": "Where there are no worlds, no beings of the worlds, no gods, no Vedas, no sacrifices, no mother, no father, no daughter-in-law, no outcaste, no Pulkasa, no ascetic, and no tapasvin, there the one supreme Brahman alone shines as nirvāṇa.",
+      "review_flags": [
+        "The source repeats negated social and ritual categories; “beings of the worlds” renders the compressed lokā-devāḥ."
+      ]
+    },
+    {
+      "id": "brahma-prose-3",
+      "kind": "prose",
+      "locator": "Brahman in the heart",
+      "original_sanskrit": "न तत्र देवा ऋषयः पितर ईशते प्रतिबुद्धाः सर्वं विदन्ति । हृदि स्था देवताः सर्वा हृदि प्राणाः प्रतिष्ठिताः । हृदि प्राणाश्च ज्योतिश्च त्रिवृत्सूत्रं च तद्विदुः ।",
+      "roman_transliteration": "na tatra devā ṛṣayaḥ pitara īśate pratibuddhāḥ sarvaṃ vidanti | hṛdi sthā devatāḥ sarvā hṛdi prāṇāḥ pratiṣṭhitāḥ | hṛdi prāṇāśca jyotiśca trivṛtsūtraṃ ca tadviduḥ |",
+      "synonyms": [
+        {
+          "term": "na tatra",
+          "meaning": "there not"
+        },
+        {
+          "term": "devāḥ",
+          "meaning": "gods"
+        },
+        {
+          "term": "ṛṣayaḥ",
+          "meaning": "seers"
+        },
+        {
+          "term": "pitaraḥ",
+          "meaning": "ancestors, fathers"
+        },
+        {
+          "term": "īśate",
+          "meaning": "rule, hold sway"
+        },
+        {
+          "term": "pratibuddhāḥ",
+          "meaning": "the awakened"
+        },
+        {
+          "term": "sarvam vidanti",
+          "meaning": "know all"
+        },
+        {
+          "term": "hṛdi sthāḥ",
+          "meaning": "abiding in the heart"
+        },
+        {
+          "term": "devatāḥ",
+          "meaning": "deities"
+        },
+        {
+          "term": "prāṇāḥ",
+          "meaning": "vital breaths"
+        },
+        {
+          "term": "pratiṣṭhitāḥ",
+          "meaning": "established"
+        },
+        {
+          "term": "jyotiḥ",
+          "meaning": "light"
+        },
+        {
+          "term": "trivṛt-sūtram",
+          "meaning": "threefold thread"
+        },
+        {
+          "term": "tat viduḥ",
+          "meaning": "they know that"
+        }
+      ],
+      "english_translation": "There the gods, seers, and ancestors do not hold sway; the awakened know all. All the deities abide in the heart; all the vital breaths are established in the heart. The vital breaths and the light are in the heart, and the threefold thread is known there.",
+      "review_flags": [
+        "The first sentence is difficult to parse in this edition; the OCR is unclear at the sandhi around pratibuddhāḥ/sarvaṃ vidanti, so the wording is flagged."
+      ]
+    },
+    {
+      "id": "brahma-prose-4",
+      "kind": "prose",
+      "locator": "The inner sacred thread",
+      "original_sanskrit": "हृदि चैतन्ये तिष्ठति यज्ञोपवीतं परमं पवित्रं प्रजापतेर्यत्सहजं पुरस्तात् । आयुष्यमग्र्यं प्रतिमुञ्च शुभ्रं यज्ञोपवीतं बलमस्तु तेजः ॥",
+      "roman_transliteration": "hṛdi caitanye tiṣṭhati yajñopavītaṃ paramaṃ pavitraṃ prajāpateryatsahajaṃ purastāt | āyuṣyamagryaṃ pratimuñca śubhraṃ yajñopavītaṃ balamastu tejaḥ ||",
+      "synonyms": [
+        {
+          "term": "hṛdi",
+          "meaning": "in the heart"
+        },
+        {
+          "term": "caitanye",
+          "meaning": "in consciousness"
+        },
+        {
+          "term": "tiṣṭhati",
+          "meaning": "stands, abides"
+        },
+        {
+          "term": "yajñopavītam",
+          "meaning": "sacred thread"
+        },
+        {
+          "term": "paramam pavitram",
+          "meaning": "supreme, pure"
+        },
+        {
+          "term": "prajāpateḥ",
+          "meaning": "of Prajāpati"
+        },
+        {
+          "term": "sahajam",
+          "meaning": "born together, innate"
+        },
+        {
+          "term": "purastāt",
+          "meaning": "from the beginning"
+        },
+        {
+          "term": "āyuṣyam",
+          "meaning": "life-giving"
+        },
+        {
+          "term": "agryam",
+          "meaning": "excellent, foremost"
+        },
+        {
+          "term": "pratimuñca",
+          "meaning": "put on, wear"
+        },
+        {
+          "term": "śubhram",
+          "meaning": "bright, pure"
+        },
+        {
+          "term": "balam",
+          "meaning": "strength"
+        },
+        {
+          "term": "tejaḥ",
+          "meaning": "radiance, vigor"
+        }
+      ],
+      "english_translation": "In the heart, in consciousness, stands the sacred thread: supreme and pure, born with Prajāpati from the beginning. “Wear this bright sacred thread, excellent and life-giving; may it bring strength and radiance.”",
+      "review_flags": [
+        "The first sentence presents the inner thread as innate; the quoted blessing is not explicitly marked as a quotation in the print."
+      ]
+    },
+    {
+      "id": "brahma-verse-2",
+      "kind": "verse",
+      "locator": "Unnumbered verse after the inner-thread teaching",
+      "original_sanskrit": "सशिखं वपनं कृत्वा बहिःसूत्रं त्यजेद्बुधः । यदक्षरं परं ब्रह्म तत्सूत्रमिति धारयेत् ॥",
+      "roman_transliteration": "saśikhaṃ vapanaṃ kṛtvā bahiḥsūtraṃ tyajedbudhaḥ | yadakṣaraṃ paraṃ brahma tatsūtramiti dhārayet ||",
+      "synonyms": [
+        {
+          "term": "sa-śikham",
+          "meaning": "with the hair tuft"
+        },
+        {
+          "term": "vapanam kṛtvā",
+          "meaning": "having shaved"
+        },
+        {
+          "term": "bahiḥ-sūtram",
+          "meaning": "external thread"
+        },
+        {
+          "term": "tyajet",
+          "meaning": "should relinquish"
+        },
+        {
+          "term": "budhaḥ",
+          "meaning": "the wise person"
+        },
+        {
+          "term": "yat akṣaram",
+          "meaning": "that Imperishable"
+        },
+        {
+          "term": "param brahma",
+          "meaning": "supreme Brahman"
+        },
+        {
+          "term": "tat sūtram iti",
+          "meaning": "that as the thread"
+        },
+        {
+          "term": "dhārayet",
+          "meaning": "one should hold, wear"
+        }
+      ],
+      "english_translation": "Having shaved the tuft, the wise person should relinquish the external thread. One should wear as the thread that Imperishable which is supreme Brahman.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-3",
+      "kind": "verse",
+      "locator": "Unnumbered verse on the thread as the supreme goal",
+      "original_sanskrit": "सूचनात्सूत्रमित्याहुः सूत्रं नाम परं पदम् । तत्सूत्रं विदितं येन स विप्रो वेदपारगः ॥",
+      "roman_transliteration": "sūcanātsūtramityāhuḥ sūtraṃ nāma paraṃ padam | tatsūtraṃ viditaṃ yena sa vipro vedapāragaḥ ||",
+      "synonyms": [
+        {
+          "term": "sūcanāt",
+          "meaning": "because it indicates, points to"
+        },
+        {
+          "term": "sūtram iti āhuḥ",
+          "meaning": "they call it a thread"
+        },
+        {
+          "term": "param padam",
+          "meaning": "the supreme state"
+        },
+        {
+          "term": "tat sūtram",
+          "meaning": "that thread"
+        },
+        {
+          "term": "viditam yena",
+          "meaning": "known by whom"
+        },
+        {
+          "term": "saḥ vipraḥ",
+          "meaning": "that inspired knower, brāhmaṇa"
+        },
+        {
+          "term": "veda-pāragaḥ",
+          "meaning": "one who has crossed beyond the Vedas"
+        }
+      ],
+      "english_translation": "They call it a thread because it indicates. The thread is the supreme state. Whoever knows that thread is a brāhmaṇa who has crossed the Vedas.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-4",
+      "kind": "verse",
+      "locator": "Unnumbered verse on the cosmic thread",
+      "original_sanskrit": "येन सर्वमिदं प्रोतं सूत्रे मणिगणा इव । तत्सूत्रं धारयेद्योगी योगवित्तत्त्वदर्शनः ॥",
+      "roman_transliteration": "yena sarvamidaṃ protaṃ sūtre maṇigaṇā iva | tatsūtraṃ dhārayedyogī yogavittattvadarśanaḥ ||",
+      "synonyms": [
+        {
+          "term": "yena",
+          "meaning": "by which"
+        },
+        {
+          "term": "sarvam idam",
+          "meaning": "all this"
+        },
+        {
+          "term": "protam",
+          "meaning": "is strung, woven"
+        },
+        {
+          "term": "sūtre",
+          "meaning": "on a thread"
+        },
+        {
+          "term": "maṇi-gaṇāḥ iva",
+          "meaning": "like groups of jewels"
+        },
+        {
+          "term": "dhārayet",
+          "meaning": "should wear, hold"
+        },
+        {
+          "term": "yogī",
+          "meaning": "yogin"
+        },
+        {
+          "term": "yoga-vit",
+          "meaning": "knower of yoga"
+        },
+        {
+          "term": "tattva-darśanaḥ",
+          "meaning": "one who sees reality"
+        }
+      ],
+      "english_translation": "By that, all this is strung together like clusters of jewels on a thread. The yogin who knows yoga and sees reality should wear that thread.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-prose-5",
+      "kind": "prose",
+      "locator": "Renunciation of the external thread",
+      "original_sanskrit": "बहिःसूत्रं त्यजेद्विद्वान्योगमुत्तममास्थितः । ब्रह्मभावमिदं सूत्रं धारयेद्यः स चेतनः । धारणात्तस्य सूत्रस्य नोच्छिष्टो नाशुचिर्भवेत् ॥",
+      "roman_transliteration": "bahiḥsūtraṃ tyajedvidvānyogamuttamamāsthitaḥ | brahmabhāvamidaṃ sūtraṃ dhārayedyaḥ sa cetanaḥ | dhāraṇāttasya sūtrasya nocchiṣṭo nāśucirbhavet ||",
+      "synonyms": [
+        {
+          "term": "bahiḥ-sūtram",
+          "meaning": "external thread"
+        },
+        {
+          "term": "tyajet",
+          "meaning": "should relinquish"
+        },
+        {
+          "term": "vidvān",
+          "meaning": "the wise person"
+        },
+        {
+          "term": "uttamam yogam āsthitaḥ",
+          "meaning": "established in the highest yoga"
+        },
+        {
+          "term": "brahma-bhāvam",
+          "meaning": "the state or nature of Brahman"
+        },
+        {
+          "term": "idam sūtram",
+          "meaning": "this thread"
+        },
+        {
+          "term": "dhārayet",
+          "meaning": "should wear"
+        },
+        {
+          "term": "yaḥ saḥ cetanaḥ",
+          "meaning": "whoever is conscious"
+        },
+        {
+          "term": "dhāraṇāt",
+          "meaning": "through holding, wearing"
+        },
+        {
+          "term": "ucchiṣṭaḥ",
+          "meaning": "defiled by food remnants"
+        },
+        {
+          "term": "aśuciḥ",
+          "meaning": "impure"
+        }
+      ],
+      "english_translation": "The wise person established in the highest yoga should relinquish the external thread. The conscious person should wear this thread, which is the state of Brahman. By bearing that thread, one is neither defiled by remnants nor made impure.",
+      "review_flags": [
+        "The phrase no-ucchiṣṭaḥ is rendered in the ritual sense of food remnants; the line contrasts inner realization with external purity rules."
+      ]
+    },
+    {
+      "id": "brahma-verse-5",
+      "kind": "verse",
+      "locator": "Unnumbered verse on the internal thread",
+      "original_sanskrit": "सूत्रमन्तर्गतं येषां ज्ञानयज्ञोपवीतिनाम् । ते वै सूत्रविदो लोके ते च यज्ञोपवीतिनः ॥",
+      "roman_transliteration": "sūtramantargataṃ yeṣāṃ jñānayajñopavītinām | te vai sūtravido loke te ca yajñopavītinaḥ ||",
+      "synonyms": [
+        {
+          "term": "sūtram antargatam",
+          "meaning": "the thread within"
+        },
+        {
+          "term": "yeṣām",
+          "meaning": "those whose"
+        },
+        {
+          "term": "jñāna-yajñopavītinām",
+          "meaning": "whose sacred thread is knowledge as sacrifice"
+        },
+        {
+          "term": "te vai",
+          "meaning": "they indeed"
+        },
+        {
+          "term": "sūtra-vidaḥ",
+          "meaning": "knowers of the thread"
+        },
+        {
+          "term": "loke",
+          "meaning": "in the world"
+        },
+        {
+          "term": "yajñopavītinaḥ",
+          "meaning": "wearers of the sacred thread"
+        }
+      ],
+      "english_translation": "Those whose thread is internal, whose sacred thread is the sacrifice of knowledge, are the true knowers of the thread in the world; they are the true wearers of the sacred thread.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-6",
+      "kind": "verse",
+      "locator": "Unnumbered verse on knowledge as purity",
+      "original_sanskrit": "ज्ञानशिखिनो ज्ञाननिष्ठा ज्ञानयज्ञोपवीतिनः । ज्ञानमेव परं तेषां पवित्रं ज्ञानमुच्यते ॥",
+      "roman_transliteration": "jñānaśikhino jñānaniṣṭhā jñānayajñopavītinaḥ | jñānameva paraṃ teṣāṃ pavitraṃ jñānamucyate ||",
+      "synonyms": [
+        {
+          "term": "jñāna-śikhinaḥ",
+          "meaning": "those whose tuft is knowledge"
+        },
+        {
+          "term": "jñāna-niṣṭhāḥ",
+          "meaning": "established in knowledge"
+        },
+        {
+          "term": "jñāna-yajñopavītinaḥ",
+          "meaning": "whose sacred thread is knowledge as sacrifice"
+        },
+        {
+          "term": "jñānam eva",
+          "meaning": "knowledge alone"
+        },
+        {
+          "term": "param",
+          "meaning": "supreme"
+        },
+        {
+          "term": "teṣām",
+          "meaning": "for them"
+        },
+        {
+          "term": "pavitram",
+          "meaning": "purity, purifier"
+        },
+        {
+          "term": "jñānam ucyate",
+          "meaning": "is called knowledge"
+        }
+      ],
+      "english_translation": "Those whose tuft is knowledge, who are established in knowledge, whose sacred thread is the sacrifice of knowledge: knowledge alone is their supreme purity; this is called knowledge.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-7",
+      "kind": "verse",
+      "locator": "Unnumbered verse on the tuft of knowledge",
+      "original_sanskrit": "अग्नेरिव शिखा नान्या यस्य ज्ञानमयी शिखा । स शिखी उच्यते विद्वाननेतरे केशधारिणः ॥",
+      "roman_transliteration": "agneriva śikhā nānyā yasya jñānamayī śikhā | sa śikhī ucyate vidvānanetare keśadhāriṇaḥ ||",
+      "synonyms": [
+        {
+          "term": "agneḥ iva",
+          "meaning": "as of fire"
+        },
+        {
+          "term": "śikhā",
+          "meaning": "flame, tuft"
+        },
+        {
+          "term": "na anyā",
+          "meaning": "no other"
+        },
+        {
+          "term": "yasya",
+          "meaning": "whose"
+        },
+        {
+          "term": "jñānamayī",
+          "meaning": "made of knowledge"
+        },
+        {
+          "term": "saḥ śikhī ucyate",
+          "meaning": "he is called one with a tuft"
+        },
+        {
+          "term": "vidvān",
+          "meaning": "the wise person"
+        },
+        {
+          "term": "an-itare",
+          "meaning": "the others"
+        },
+        {
+          "term": "keśa-dhāriṇaḥ",
+          "meaning": "wearers of hair"
+        }
+      ],
+      "english_translation": "As fire has its flame, so the wise person whose tuft is made of knowledge has no other tuft. He is called one with a tuft; the others merely wear hair.",
+      "review_flags": [
+        "The scan reads anetare; the compound is interpreted as an-itare, “the others,” and should be checked against another witness."
+      ]
+    },
+    {
+      "id": "brahma-verse-8",
+      "kind": "verse",
+      "locator": "Unnumbered verse on ritual eligibility",
+      "original_sanskrit": "कर्मण्यधिक्रता ये तु वैदिके ब्राह्मणादयः । तेषामर्थमिदं सूत्रं क्रियाङ्गं तद्धि वै स्मृतम् ॥",
+      "roman_transliteration": "karmaṇyadhikratā ye tu vaidike brāhmaṇādayaḥ | teṣāmarthamidaṃ sūtraṃ kriyāṅgaṃ taddhi vai smṛtam ||",
+      "synonyms": [
+        {
+          "term": "karmaṇi adhikṛtāḥ",
+          "meaning": "entitled to action or ritual"
+        },
+        {
+          "term": "ye tu",
+          "meaning": "those who"
+        },
+        {
+          "term": "vaidike",
+          "meaning": "in Vedic rites"
+        },
+        {
+          "term": "brāhmaṇa-ādayaḥ",
+          "meaning": "brāhmaṇas and others"
+        },
+        {
+          "term": "teṣām artham",
+          "meaning": "for their sake, for their use"
+        },
+        {
+          "term": "idam sūtram",
+          "meaning": "this thread"
+        },
+        {
+          "term": "kriyā-aṅgam",
+          "meaning": "an auxiliary limb of ritual"
+        },
+        {
+          "term": "tat hi vai smṛtam",
+          "meaning": "that is indeed held in tradition"
+        }
+      ],
+      "english_translation": "Those who are entitled to Vedic rites—brāhmaṇas and others—have this thread for their use; it is indeed remembered as an accessory to ritual action.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-9",
+      "kind": "verse",
+      "locator": "Unnumbered verse on the knower’s sacred thread",
+      "original_sanskrit": "शिखा ज्ञानमयी यस्य उपवीतं च तन्मयम् । ब्राह्मण्यं सकलं तस्य इति ब्रह्मविदो विदुः ॥",
+      "roman_transliteration": "śikhā jñānamayī yasya upavītaṃ ca tanmayam | brāhmaṇyaṃ sakalaṃ tasya iti brahmavido viduḥ ||",
+      "synonyms": [
+        {
+          "term": "śikhā jñānamayī",
+          "meaning": "tuft made of knowledge"
+        },
+        {
+          "term": "yasya",
+          "meaning": "whose"
+        },
+        {
+          "term": "upavītam",
+          "meaning": "sacred thread"
+        },
+        {
+          "term": "tat-mayam",
+          "meaning": "made of that"
+        },
+        {
+          "term": "brāhmaṇyam sakalam",
+          "meaning": "complete brāhmaṇahood"
+        },
+        {
+          "term": "tasya",
+          "meaning": "belongs to that person"
+        },
+        {
+          "term": "brahma-vidaḥ viduḥ",
+          "meaning": "the knowers of Brahman declare"
+        }
+      ],
+      "english_translation": "For one whose tuft is made of knowledge, whose sacred thread is made of that same knowledge, complete brāhmaṇahood belongs to that person—so say the knowers of Brahman.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-10",
+      "kind": "verse",
+      "locator": "Unnumbered verse on the supreme sacred thread",
+      "original_sanskrit": "इदं यज्ञोपवीतं तु परमं यत्परायणम् । स विद्वान्यज्ञोपवीती स्यात्स यज्वानं विदुः ॥",
+      "roman_transliteration": "idaṃ yajñopavītaṃ tu paramaṃ yatparāyaṇam | sa vidvānyajñopavītī syātsa yajvānaṃ viduḥ ||",
+      "synonyms": [
+        {
+          "term": "idam yajñopavītam",
+          "meaning": "this sacred thread"
+        },
+        {
+          "term": "paramam",
+          "meaning": "supreme"
+        },
+        {
+          "term": "yat parāyaṇam",
+          "meaning": "which is the final refuge"
+        },
+        {
+          "term": "saḥ vidvān",
+          "meaning": "that knower"
+        },
+        {
+          "term": "yajñopavītī syāt",
+          "meaning": "should be the sacred-thread wearer"
+        },
+        {
+          "term": "yajvānam viduḥ",
+          "meaning": "they know him as the sacrificer"
+        }
+      ],
+      "english_translation": "This sacred thread is supreme, the ultimate refuge. The knower is the true wearer of the sacred thread; him they recognize as the sacrificer.",
+      "review_flags": [
+        "The final half-line is difficult in this witness and may read yajñastadviduḥ in other transcriptions; the scan is retained and the construal flagged."
+      ]
+    },
+    {
+      "id": "brahma-verse-11",
+      "kind": "verse",
+      "locator": "The indwelling Lord",
+      "original_sanskrit": "एको देवः सर्वभूतेषु गूढः सर्वव्यापी सर्वभूतान्तरात्मा । कर्माध्यक्षः सर्वभूताधिवासः साक्षी चेता केवलो निर्गुणश्च ॥",
+      "roman_transliteration": "eko devaḥ sarvabhūteṣu gūḍhaḥ sarvavyāpī sarvabhūtāntarātmā | karmādhyakṣaḥ sarvabhūtādhivāsaḥ sākṣī cetā kevalo nirguṇaśca ||",
+      "synonyms": [
+        {
+          "term": "ekaḥ devaḥ",
+          "meaning": "the one God"
+        },
+        {
+          "term": "sarva-bhūteṣu gūḍhaḥ",
+          "meaning": "hidden in all beings"
+        },
+        {
+          "term": "sarva-vyāpī",
+          "meaning": "all-pervading"
+        },
+        {
+          "term": "sarva-bhūta-antarātmā",
+          "meaning": "inner Self of all beings"
+        },
+        {
+          "term": "karma-adhi-akṣaḥ",
+          "meaning": "overseer of action"
+        },
+        {
+          "term": "sarva-bhūta-adhivāsaḥ",
+          "meaning": "abode of all beings"
+        },
+        {
+          "term": "sākṣī",
+          "meaning": "witness"
+        },
+        {
+          "term": "cetā",
+          "meaning": "conscious knower"
+        },
+        {
+          "term": "kevalaḥ",
+          "meaning": "alone, nondual"
+        },
+        {
+          "term": "nirguṇaḥ",
+          "meaning": "without qualities"
+        }
+      ],
+      "english_translation": "The one God is hidden in all beings, all-pervading, the inner Self of all beings, the overseer of actions, the dwelling-place of all beings, the witness, the conscious one, solitary and beyond qualities.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-12",
+      "kind": "verse",
+      "locator": "The one form appearing manifold",
+      "original_sanskrit": "एकं रूपं बहुधा यः करोति । तमात्मस्थं येऽनुपश्यन्ति धीरास्तेषां सुखं शाश्वतं नेतरेषाम् ॥",
+      "roman_transliteration": "ekaṃ rūpaṃ bahudhā yaḥ karoti | tamātmasthaṃ ye’nupaśyanti dhīrāsteṣāṃ sukhaṃ śāśvataṃ netareṣām ||",
+      "synonyms": [
+        {
+          "term": "ekam rūpam",
+          "meaning": "one form"
+        },
+        {
+          "term": "bahudhā",
+          "meaning": "in many ways, manifold"
+        },
+        {
+          "term": "yaḥ karoti",
+          "meaning": "who makes"
+        },
+        {
+          "term": "tam ātma-stham",
+          "meaning": "Him abiding in the Self"
+        },
+        {
+          "term": "ye anupaśyanti",
+          "meaning": "those who discern"
+        },
+        {
+          "term": "dhīrāḥ",
+          "meaning": "the wise"
+        },
+        {
+          "term": "teṣām",
+          "meaning": "for them"
+        },
+        {
+          "term": "sukham śāśvatam",
+          "meaning": "everlasting happiness"
+        },
+        {
+          "term": "na itareṣām",
+          "meaning": "not for the others"
+        }
+      ],
+      "english_translation": "He who makes the one form manifold—the wise who see Him abiding in themselves attain everlasting happiness; others do not.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-13",
+      "kind": "verse",
+      "locator": "Self as the fire-stick",
+      "original_sanskrit": "आत्मानमरणिं कृत्वा प्रणवं चोत्तरारणिम् । ध्याननिर्मथनाभ्यासादेवं पश्येन्निगूढवत् ॥",
+      "roman_transliteration": "ātmānamaraṇiṃ kṛtvā praṇavaṃ cottarāraṇim | dhyānanirmathanābhyāsādevaṃ paśyennigūḍhavat ||",
+      "synonyms": [
+        {
+          "term": "ātmānam araṇim kṛtvā",
+          "meaning": "making the Self the lower fire-stick"
+        },
+        {
+          "term": "praṇavam",
+          "meaning": "Oṃ"
+        },
+        {
+          "term": "uttara-araṇim",
+          "meaning": "the upper fire-stick"
+        },
+        {
+          "term": "dhyāna-nirmathana",
+          "meaning": "churning through meditation"
+        },
+        {
+          "term": "abhyāsāt",
+          "meaning": "through practice"
+        },
+        {
+          "term": "evam paśyet",
+          "meaning": "one should thus see"
+        },
+        {
+          "term": "nigūḍhavat",
+          "meaning": "as the hidden one"
+        }
+      ],
+      "english_translation": "Making the Self the lower fire-stick and Oṃ the upper fire-stick, through the practice of churning by meditation one should thus see the hidden (Self).",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-14",
+      "kind": "verse",
+      "locator": "The Self revealed by truth and austerity",
+      "original_sanskrit": "तिलेṣu तैलं दधनीव सर्पिरापः स्रोतःस्वरणिषु चाग्निः । एवमात्मात्मनि गृह्यते सत्येन तपसा योऽनुपश्यति ॥",
+      "roman_transliteration": "tileṣu tailaṃ dadhanīva sarpirāpaḥ srotaḥsvaraṇiṣu cāgniḥ | evamātmātmani gṛhyate satyena tapasā yo’nupaśyati ||",
+      "synonyms": [
+        {
+          "term": "tileṣu tailam",
+          "meaning": "oil in sesame seeds"
+        },
+        {
+          "term": "dadhani iva sarpiḥ",
+          "meaning": "clarified butter in curds"
+        },
+        {
+          "term": "āpaḥ srotaḥsu",
+          "meaning": "water in streams"
+        },
+        {
+          "term": "araṇiṣu agniḥ",
+          "meaning": "fire in fire-sticks"
+        },
+        {
+          "term": "evam",
+          "meaning": "thus"
+        },
+        {
+          "term": "ātmā ātmani gṛhyate",
+          "meaning": "the Self is grasped within oneself"
+        },
+        {
+          "term": "satyena",
+          "meaning": "through truth"
+        },
+        {
+          "term": "tapasā",
+          "meaning": "through austerity"
+        },
+        {
+          "term": "yaḥ anupaśyati",
+          "meaning": "whoever sees clearly"
+        }
+      ],
+      "english_translation": "As oil is in sesame seeds, as clarified butter is in curds, as water is in streams, and as fire is in kindling sticks, so the Self is grasped within oneself by one who sees through truth and austerity.",
+      "review_flags": [
+        "The manuscript reading for the water/stream and fire-stick compounds is compact; lexical divisions are supplied contextually."
+      ]
+    },
+    {
+      "id": "brahma-verse-15",
+      "kind": "verse",
+      "locator": "The spider and the living self",
+      "original_sanskrit": "ऊर्णनाभिर्यथा तन्तून् सृजते संहरत्यपि । जाग्रत्स्वप्ने तथा जीवो गच्छत्यागच्छते पुनः ॥",
+      "roman_transliteration": "ūrṇanābhiryathā tantūn sṛjate saṃharatyapi | jāgratsvapne tathā jīvo gacchatyāgacchate punaḥ ||",
+      "synonyms": [
+        {
+          "term": "ūrṇanābhiḥ",
+          "meaning": "spider"
+        },
+        {
+          "term": "yathā",
+          "meaning": "as"
+        },
+        {
+          "term": "tantūn",
+          "meaning": "threads"
+        },
+        {
+          "term": "sṛjate",
+          "meaning": "spins out, creates"
+        },
+        {
+          "term": "saṃharati api",
+          "meaning": "and also draws back"
+        },
+        {
+          "term": "jāgrat-svapne",
+          "meaning": "in waking and dream"
+        },
+        {
+          "term": "jīvaḥ",
+          "meaning": "the living self"
+        },
+        {
+          "term": "gacchati āgacchate punaḥ",
+          "meaning": "goes and comes again"
+        }
+      ],
+      "english_translation": "As a spider spins out and draws back its threads, so the living self in waking and dream goes forth and returns again.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-16",
+      "kind": "verse",
+      "locator": "The four states and their seats",
+      "original_sanskrit": "नेत्रस्थं जागरितं विद्यात्कण्ठे स्वप्नं समाविशेत् । सुषुप्तं हृदयस्थं तु तुरीयं मूर्ध्नि संस्थितम् ॥",
+      "roman_transliteration": "netrasthaṃ jāgaritaṃ vidyātkaṇṭhe svapnaṃ samāviśet | suṣuptaṃ hṛdayasthaṃ tu turīyaṃ mūrdhni saṃsthitam ||",
+      "synonyms": [
+        {
+          "term": "netra-stham",
+          "meaning": "situated in the eye"
+        },
+        {
+          "term": "jāgaritam",
+          "meaning": "the waking state"
+        },
+        {
+          "term": "vidyāt",
+          "meaning": "one should know"
+        },
+        {
+          "term": "kaṇṭhe",
+          "meaning": "in the throat"
+        },
+        {
+          "term": "svapnam",
+          "meaning": "dream"
+        },
+        {
+          "term": "samāviśet",
+          "meaning": "enters, is situated"
+        },
+        {
+          "term": "suṣuptam",
+          "meaning": "deep sleep"
+        },
+        {
+          "term": "hṛdaya-stham",
+          "meaning": "situated in the heart"
+        },
+        {
+          "term": "turīyam",
+          "meaning": "the fourth state"
+        },
+        {
+          "term": "mūrdhni saṃsthitam",
+          "meaning": "established in the head"
+        }
+      ],
+      "english_translation": "Know waking as seated in the eye; dream enters the throat. Deep sleep is seated in the heart, while the fourth state is established in the head.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-17",
+      "kind": "verse",
+      "locator": "The bliss beyond speech and mind",
+      "original_sanskrit": "यतो वाचो निवर्तन्ते अप्राप्य मनसा सह । आनन्दमेतज्जीवस्य यज्ज्ञात्वा मुच्यते बुधः ॥",
+      "roman_transliteration": "yato vāco nivartante aprāpya manasā saha | ānandametajjīvasya yajjñātvā mucyate budhaḥ ||",
+      "synonyms": [
+        {
+          "term": "yataḥ",
+          "meaning": "from which"
+        },
+        {
+          "term": "vācaḥ",
+          "meaning": "speech, words"
+        },
+        {
+          "term": "nivartante",
+          "meaning": "turn back"
+        },
+        {
+          "term": "aprāpya",
+          "meaning": "without attaining"
+        },
+        {
+          "term": "manasā saha",
+          "meaning": "together with the mind"
+        },
+        {
+          "term": "ānandam etat jīvasya",
+          "meaning": "this is the bliss of the living self"
+        },
+        {
+          "term": "yat jñātvā",
+          "meaning": "which, having known"
+        },
+        {
+          "term": "mucyate",
+          "meaning": "is released"
+        },
+        {
+          "term": "budhaḥ",
+          "meaning": "the wise one"
+        }
+      ],
+      "english_translation": "From which speech turns back, together with the mind, without reaching it: this is the bliss of the living self. Knowing it, the wise person is released.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-verse-18",
+      "kind": "verse",
+      "locator": "The concluding Brahman teaching",
+      "original_sanskrit": "सर्वव्यापिनमात्मानं क्षीरे सर्पिरिवार्पितम् । आत्मविद्यातपोमूलं तद्ब्रह्मोपनिषत्पदं तद्ब्रह्मोपनिषत्पदमिति ॥",
+      "roman_transliteration": "sarvavyāpinamātmānaṃ kṣīre sarpirivārpitam | ātmavidyātapomūlaṃ tadbrahmopaniṣatpadaṃ tadbrahmopaniṣatpadamiti ||",
+      "synonyms": [
+        {
+          "term": "sarva-vyāpinam ātmānam",
+          "meaning": "the all-pervading Self"
+        },
+        {
+          "term": "kṣīre sarpiḥ iva",
+          "meaning": "like clarified butter in milk"
+        },
+        {
+          "term": "arpitam",
+          "meaning": "embedded, contained"
+        },
+        {
+          "term": "ātma-vidyā",
+          "meaning": "knowledge of the Self"
+        },
+        {
+          "term": "tapas-mūlam",
+          "meaning": "rooted in austerity"
+        },
+        {
+          "term": "tat brahma-upaniṣat-padam",
+          "meaning": "that state/teaching of the Brahma Upaniṣad"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        }
+      ],
+      "english_translation": "The Self pervading all is embedded like clarified butter in milk. Rooted in knowledge of the Self and austerity, that is the state taught by the Brahma Upaniṣad—indeed, that is the state taught by the Brahma Upaniṣad.",
+      "review_flags": []
+    },
+    {
+      "id": "brahma-closing-shanti",
+      "kind": "invocation_incipt",
+      "locator": "Closing śānti formula as printed",
+      "original_sanskrit": "ॐ सह नाववतु इति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāvavatu iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may He protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; the formula beginning “May He protect us both”"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May He protect us both”—thus the peace invocation.",
+      "review_flags": [
+        "The edition prints only the incipit “saha nāv avatu,” not the full prayer; no unprinted words are supplied."
+      ]
+    },
+    {
+      "id": "brahma-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति ब्रह्मोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "iti brahmopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "brahma-upaniṣat",
+          "meaning": "Brahma Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is completed, has ended"
+        }
+      ],
+      "english_translation": "Thus the Brahma Upaniṣad is complete.",
+      "review_flags": []
+    }
+  ]
+}

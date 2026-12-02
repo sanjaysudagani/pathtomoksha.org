@@ -239,3 +239,13 @@ a { color: var(--accent); }
   .ramayana-reader .layers { display: none; }
   .ramayana-reader .ramayana-layer { display: block !important; }
 }
+
+/* Muktikā Upaniṣad index. */
+.upanishad-list { list-style: none; padding: 0; margin: 1rem 0; border-top: 1px solid var(--line); }
+.upanishad-list li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr) minmax(12rem, 1.15fr); align-items: center; gap: .4rem 1rem; padding: .75rem .5rem; border-bottom: 1px solid var(--line); }
+.upanishad-list li:nth-child(even) { background: color-mix(in srgb, var(--surface) 58%, transparent); }
+.upanishad-list-meta { color: var(--muted); font-size: .86rem; }
+@media (max-width: 650px) {
+  .upanishad-list li { grid-template-columns: 2.7rem minmax(0, 1fr); gap: .2rem .65rem; }
+  .upanishad-list-meta { grid-column: 2; }
+}

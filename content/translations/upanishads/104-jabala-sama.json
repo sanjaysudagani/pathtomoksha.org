@@ -1,0 +1,80 @@
+{
+  "id": "jabala_sama",
+  "order": 104,
+  "name_iast": "Jābāla (Sāmaveda)",
+  "name_devanagari": "जाबाल्युपनिषत्",
+  "veda": "Sāmaveda",
+  "source": {
+    "source_id": "antigravity-jabala-sama-ebharati",
+    "edition": "Standalone Jābālī witness from supplied eBhāratī archive; provenance unverified",
+    "archive_path": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/mixed__ebhAratI-sampat__upaniShadaH__upaniShadasambaddhapustakAni__jAbAlyupaniShat.txt",
+    "verification": "This witness presents a Pāśupati and sacred-ash teaching distinct from the Yajurvedic Jābāla dialogue. It includes the opening/closing Āpyāyantu peace formulas and colophon; selected 1917 scan alignment remains unverified."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "section-1",
+      "kind": "text",
+      "locator": "Opening peace invocation",
+      "original_sanskrit": "जाबाल्युपनिषत्\nजाबाल्युपनिषद्वेद्यपदतत्त्वस्वरूपकम् ।\nपारमैश्वर्यविभवं रामचन्द्रपदं भजे ॥\nॐ आप्यायन्तु मामाङ्गानि वाक्प्राणश्चक्शुः\nश्रोत्रमथो बलमिन्द्रियाणि च ॥ सर्वाणि सर्वं\nब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा\nब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं मेस्तु\nतदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ ॥",
+      "roman_transliteration": "jābālyupaniṣat\njābālyupaniṣadvedyapadatattvasvarūpakam |\npāramaiśvaryavibhavaṃ rāmacandrapadaṃ bhaje ||\noṃ āpyāyantu māmāṅgāni vākprāṇaścakśuḥ\nśrotramatho balamindriyāṇi ca || sarvāṇi sarvaṃ\nbrahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā\nbrahma nirākarodanirākaraṇamastvanirākaraṇaṃ mestu\ntadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ ||",
+      "synonyms": [
+        {
+          "term": "Paśupati",
+          "meaning": "Lord of bound creatures"
+        },
+        {
+          "term": "Tripuṇḍra",
+          "meaning": "three horizontal sacred ash lines"
+        }
+      ],
+      "english_translation": "The Jābālī Upaniṣad. I bow to Rāmacandra, whose nature is the truth of the reality known through Jābālī. Om. May my limbs, speech, breath, sight, hearing, strength, and all the senses be nourished. May all be Brahman, the Upaniṣad. May I never reject Brahman, nor Brahman reject me. May there be no rejection; may the virtues declared in the Upaniṣads abide in me, devoted to the Self. Peace, peace, peace. Hariḥ Om.",
+      "review_flags": [
+        "First-pass translation from supplied Sanskrit witness; OCR spellings, source provenance, and selected 1917 scan alignment remain open."
+      ]
+    },
+    {
+      "id": "section-2",
+      "kind": "text",
+      "locator": "Dialogue on Paśupati, sacred ash, Tripuṇḍra, and liberation",
+      "original_sanskrit": "अथ हैनं भगवन्तं जाबालिं पैप्पलादिः\nपप्रच्च्ह भगवन्मे ब्रूहि परमतत्त्वरहस्यम् । किं\nतत्त्वं को जीवः कः पशुः क ईशः को मोक्शोपाय इति ।\nस तं होवाच साधु पृष्टं सर्वं निवेदयामि\nयथाज्ञातमिति । पुनः स तमुवाच कुतस्त्वया ज्ञातमिति ।\nपुनः स तमुवाच षडाननादिति । पुनः स तमुवाच\nतेनाथ कुतो ज्ञातमिति । पुनः स तमुवाच तेनेशानादिति ।\nपुनः स तमुवाच कथं तस्मात्तेन ज्ञातमिति । पुनः स\nतमुवाच तदुपासनादिति । पुनः स तमुवाच भगवन्कृपया\nमे सरहस्यं सर्वं निवेदयेति । स तेन पृष्टः सर्वं\nनिवेदयामास तत्त्वम् । पशुपतिरहङ्काराविष्टः\nसंसारी जीवः स एव पशुः । सर्वज्ञः पञ्चकृत्यसम्पन्नः\nसर्वेश्वर ईशः पशुपतिः । के पशव इति पुनः स तमुवाच जीवाः\nपशव उक्ताः । तत्पतित्वात्पशुपतिः । स पुनस्तं होवाच कथं\nजीवाः पशव इति । कथं तत्पतिरिति । स तमुवाच यथा तृणाशिनो\nविवेकहीनाः परप्रेष्याः कृष्यादिकर्मसु नियुक्ताः\nसकलदुःखसहाः स्वस्वामिबध्यमाना गवादयः पशवः ।\nयथा तत्स्वामिन इव सर्वज्ञ ईशः पशुपतिः । तज्ज्ञानं\nकेनोपायेन जायते । पुनः स तमुवाच विभूतिधारणादेव ।\nतत्प्रकारः कथमिति । कुत्रकुत्र धार्यम् । पुनः स तमुवाच\nसद्योजातादिपञ्चब्रह्ममन्त्रैर्भस्म सङ्गृह्याग्निरिति\nभस्मेत्यनेनाभिमन्त्र्य मानस्तोक इति समुद्धृत्य जलेन\nसंसृज्य त्र्यायुपमिति शिरोललाटवक्शःस्कन्धेष्विति\nतिसृभिस्त्र्यायुपैस्त्रियम्बकैस्तिस्रो रेखाः प्रकुर्वीत ।\nव्रतमेतच्च्हाम्भवं सर्वेषु वेदेषु वेदवादिभिरुक्तं\nभवति । तत्समाचरेन्मुमुक्शुर्न पुनर्भवाय । अथ\nसनत्कुमारः प्रमाणं पृच्च्हति । त्रिपुण्ड्रधारणस्य\nत्रिधः रेखा आललाटादाचक्शुषोराभ्रुवोर्मध्यतश्च ।\nयास्य प्रथमा रेखा सा गार्हपत्यश्चाकारो रजो भूर्लोकः\nस्वात्मा क्रियाशक्तिः ऋग्वेदः प्रातःसवनं प्रजापतिर्देवो\nदेवतेति । यास्य द्वितीया रेखा सा दक्शिणाग्निरुकारः\nसत्वमन्तरिक्शमन्तरात्मा चेच्च्हाशक्तिर्यजुर्वेदो\nमाध्यन्दिनसवनं विष्णुर्देवो देवतेति । यास्य तृतीया रेखा\nसाहवनीयो मकारस्तमो द्यौर्लोकः परमात्मा ज्ञानशक्तिः\nसामवेदस्तृतीयसवनं महादेवो देवतेति त्रिपुण्ड्रं भस्मना\nकरोति । यो विद्वान्ब्रह्मचारी गृही वानप्रस्थो यतिर्वा स\nमहापातकोपपातकेभ्यः पूतो भवति । स सर्वान्देवान्ध्यातो\nभवति । स सर्वेषु तीर्थेषु स्नातो भवति । स सकलरुद्रमन्त्रजापी\nभवति । न स पुनरावर्तते न स पुनरावर्तते ॥ इति । ॐ सत्यमित्युपनिषत् ॥",
+      "roman_transliteration": "atha hainaṃ bhagavantaṃ jābāliṃ paippalādiḥ\npapraccha bhagavanme brūhi paramatattvarahasyam | kiṃ\ntattvaṃ ko jīvaḥ kaḥ paśuḥ ka īśaḥ ko mokśopāya iti |\nsa taṃ hovāca sādhu pṛṣṭaṃ sarvaṃ nivedayāmi\nyathājñātamiti | punaḥ sa tamuvāca kutastvayā jñātamiti |\npunaḥ sa tamuvāca ṣaḍānanāditi | punaḥ sa tamuvāca\ntenātha kuto jñātamiti | punaḥ sa tamuvāca teneśānāditi |\npunaḥ sa tamuvāca kathaṃ tasmāttena jñātamiti | punaḥ sa\ntamuvāca tadupāsanāditi | punaḥ sa tamuvāca bhagavankṛpayā\nme sarahasyaṃ sarvaṃ nivedayeti | sa tena pṛṣṭaḥ sarvaṃ\nnivedayāmāsa tattvam | paśupatirahaṅkārāviṣṭaḥ\nsaṃsārī jīvaḥ sa eva paśuḥ | sarvajñaḥ pañcakṛtyasampannaḥ\nsarveśvara īśaḥ paśupatiḥ | ke paśava iti punaḥ sa tamuvāca jīvāḥ\npaśava uktāḥ | tatpatitvātpaśupatiḥ | sa punastaṃ hovāca kathaṃ\njīvāḥ paśava iti | kathaṃ tatpatiriti | sa tamuvāca yathā tṛṇāśino\nvivekahīnāḥ parapreṣyāḥ kṛṣyādikarmasu niyuktāḥ\nsakaladuḥkhasahāḥ svasvāmibadhyamānā gavādayaḥ paśavaḥ |\nyathā tatsvāmina iva sarvajña īśaḥ paśupatiḥ | tajjñānaṃ\nkenopāyena jāyate | punaḥ sa tamuvāca vibhūtidhāraṇādeva |\ntatprakāraḥ kathamiti | kutrakutra dhāryam | punaḥ sa tamuvāca\nsadyojātādipañcabrahmamantrairbhasma saṅgṛhyāgniriti\nbhasmetyanenābhimantrya mānastoka iti samuddhṛtya jalena\nsaṃsṛjya tryāyupamiti śirolalāṭavakśaḥskandheṣviti\ntisṛbhistryāyupaistriyambakaistisro rekhāḥ prakurvīta |\nvratametacchāmbhavaṃ sarveṣu vedeṣu vedavādibhiruktaṃ\nbhavati | tatsamācarenmumukśurna punarbhavāya | atha\nsanatkumāraḥ pramāṇaṃ pṛcchati | tripuṇḍradhāraṇasya\ntridhaḥ rekhā ālalāṭādācakśuṣorābhruvormadhyataśca |\nyāsya prathamā rekhā sā gārhapatyaścākāro rajo bhūrlokaḥ\nsvātmā kriyāśaktiḥ ṛgvedaḥ prātaḥsavanaṃ prajāpatirdevo\ndevateti | yāsya dvitīyā rekhā sā dakśiṇāgnirukāraḥ\nsatvamantarikśamantarātmā cecchāśaktiryajurvedo\nmādhyandinasavanaṃ viṣṇurdevo devateti | yāsya tṛtīyā rekhā\nsāhavanīyo makārastamo dyaurlokaḥ paramātmā jñānaśaktiḥ\nsāmavedastṛtīyasavanaṃ mahādevo devateti tripuṇḍraṃ bhasmanā\nkaroti | yo vidvānbrahmacārī gṛhī vānaprastho yatirvā sa\nmahāpātakopapātakebhyaḥ pūto bhavati | sa sarvāndevāndhyāto\nbhavati | sa sarveṣu tīrtheṣu snāto bhavati | sa sakalarudramantrajāpī\nbhavati | na sa punarāvartate na sa punarāvartate || iti | oṃ satyamityupaniṣat ||",
+      "synonyms": [
+        {
+          "term": "Paśupati",
+          "meaning": "Lord of bound creatures"
+        },
+        {
+          "term": "Tripuṇḍra",
+          "meaning": "three horizontal sacred ash lines"
+        }
+      ],
+      "english_translation": "Paippalādi asked the venerable Jābāli: “Lord, teach me the secret of the highest reality. What is reality? Who is the individual? What is the bound creature? Who is the Lord? What is the means to liberation?” Jābāli said: “You have asked well; I shall explain all that I know.” Asked how he knew it, he replied that he learned it from Ṣaṇmukha; asked again, he said from Īśāna; and when asked how he learned from him, he said through worship. Paippalādi then asked him to explain everything, with its secret.\n\nJābāli taught: “The individual, overpowered by ego and wandering in saṃsāra, is the bound creature. The all-knowing Lord, endowed with the five acts, is the ruler of all, Paśupati. Who are the bound creatures? Living beings are called the paśus, the creatures. Because he is their lord, he is Paśupati.” Asked how living beings are bound creatures and how the Lord is their master, he explained: “As cattle that eat grass without discernment, are sent to labor in plowing and other work, endure suffering, and are bound by their owners, so are creatures. Like their owner is the all-knowing Lord, Paśupati.”\n\n“How does knowledge of this arise?” “By wearing sacred ash alone.” “How is that done, and where is it applied?” Jābāli said: “Gather the ash with the five Brahman mantras beginning with Sadyojāta. Consecrate it with ‘Agni is ash’; take it up with ‘Mā no stoke’; mix it with water. With the three ‘Tryāyuṣa’ formulas and the three Tryambaka formulas, make three lines on the head, forehead, chest, and shoulders. This is the Śāmbhava observance, taught by those who speak of the Veda in all the Vedas. A seeker of liberation should practice it and not return to rebirth.”\n\nSanatkumāra then asked for the authority concerning Tripuṇḍra. Its three lines are drawn across the forehead, from the eyes to the space between the brows. The first line is Gārhapatya fire, the sound A, the quality rajas, the earth-world, the individual self, the power of action, the Ṛgveda, the morning pressing, and Prajāpati as deity. The second is the southern fire, the sound U, sattva, the mid-region, the inner self, the power of consciousness, the Yajurveda, the midday pressing, and Viṣṇu as deity. The third is Āhavanīya fire, the sound M, tamas, the heaven-world, the supreme Self, the power of knowledge, the Sāmaveda, the third pressing, and Mahādeva as deity.\n\nWhoever knows this—whether student, householder, forest-dweller, or renouncer—is purified from great and lesser sins, has meditated upon all the gods, and has bathed in all sacred fords. Such a one has recited all the Rudra mantras and does not return again; does not return again. Thus it is declared. Om. Truth.",
+      "review_flags": [
+        "First-pass translation from supplied Sanskrit witness; OCR spellings, source provenance, and selected 1917 scan alignment remain open."
+      ]
+    },
+    {
+      "id": "section-3",
+      "kind": "text",
+      "locator": "Closing peace invocation and colophon",
+      "original_sanskrit": "ॐ आप्यायन्तु मामाङ्गानि वाक्प्राणश्चक्शुः\nश्रोत्रमथो बलमिन्द्रियाणि च ॥ सर्वाणि सर्वं\nब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा\nब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं मेस्तु\nतदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥\nइति श्रीजाबाल्युपनिषत्समाप्ता ॥",
+      "roman_transliteration": "oṃ āpyāyantu māmāṅgāni vākprāṇaścakśuḥ\nśrotramatho balamindriyāṇi ca || sarvāṇi sarvaṃ\nbrahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā\nbrahma nirākarodanirākaraṇamastvanirākaraṇaṃ mestu\ntadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu ||\noṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||\niti śrījābālyupaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "Paśupati",
+          "meaning": "Lord of bound creatures"
+        },
+        {
+          "term": "Tripuṇḍra",
+          "meaning": "three horizontal sacred ash lines"
+        }
+      ],
+      "english_translation": "Om. May my limbs, speech, breath, sight, hearing, strength, and all the senses be nourished. May all be Brahman, the Upaniṣad. May I never reject Brahman, nor Brahman reject me. May there be no rejection; may the virtues declared in the Upaniṣads abide in me, devoted to the Self. Peace, peace, peace. Hariḥ Om Tat Sat. Thus ends the Jābālī Upaniṣad.",
+      "review_flags": [
+        "First-pass translation from supplied Sanskrit witness; OCR spellings, source provenance, and selected 1917 scan alignment remain open."
+      ]
+    }
+  ]
+}

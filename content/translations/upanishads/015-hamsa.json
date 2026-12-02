@@ -1,0 +1,129 @@
+{
+  "id": "hamsa",
+  "order": 15,
+  "name_iast": "Haṃsa",
+  "name_devanagari": "हंस उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "antigravity-hamsa-standalone",
+    "edition": "Standalone Haṃsa Upaniṣad witness in the supplied Antigravity Sanskrit-only archive; witness file mixed__ebhAratI-sampat__upaniShadaH__upaniShadasambaddhapustakAni__haMsopaniShat.txt",
+    "scan_pages": [
+      147,
+      148
+    ],
+    "printed_pages": [
+      132,
+      133
+    ],
+    "verification": "A complete standalone witness with opening verse, dialogue, two numbered sections, closing peace formula, and colophon was used as the working text. The 1917 Nirṇaya Sāgara scan OCR confirms the boundary, title, structure, and Atharvaveda colophon at printed pp. 132–133 (scan pp. 147–148), but exact wording was not yet collated against page images.",
+    "source_boundaries": "The text follows Jābāla and precedes Āruṇika in the selected 1917 edition, printed pp. 132–133."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "hamsa-opening",
+      "kind": "invocation and verses",
+      "locator": "Title, introductory verse, peace formula, and opening dialogue (verses 1–3)",
+      "original_sanskrit": "॥ हंसोपनिषत् ॥\nहंसाख्योपनिषत्प्रोक्तनादालिर्यत्र विश्रमेत् ।\nतदाधारं निराधारं ब्रह्ममात्रमहं महः ॥\nॐ पूर्णमद इति शान्तिः ॥\nगौतम उवाच ।\nभगवन्सर्वधर्मज्ञ सर्वशास्त्रविशारद ।\nब्रह्मविद्याप्रबोधो हि केनोपायेन जायते ॥ १॥\nसनत्कुमार उवाच ।\nविचार्य सर्ववेदेषु मतं ज्ञात्वा पिनाकिनः ।\nपार्वत्या कथितं तत्त्वं शृणु गौतम तन्मम ॥ २॥\nअनाख्येयमिदं गुह्यं योगिनां कोशसन्निभम् ।\nहंसस्याकृतिविस्तारं भुक्तिमुक्तिफलप्रदम् ॥ ३॥",
+      "roman_transliteration": "|| haṃsopaniṣat ||\nhaṃsākhyopaniṣatproktanādāliryatra viśramet |\ntadādhāraṃ nirādhāraṃ brahmamātramahaṃ mahaḥ ||\noṃ pūrṇamada iti śāntiḥ ||\ngautama uvāca |\nbhagavansarvadharmajña sarvaśāstraviśārada |\nbrahmavidyāprabodho hi kenopāyena jāyate || 1||\nsanatkumāra uvāca |\nvicārya sarvavedeṣu mataṃ jñātvā pinākinaḥ |\npārvatyā kathitaṃ tattvaṃ śṛṇu gautama tanmama || 2||\nanākhyeyamidaṃ guhyaṃ yogināṃ kośasannibham |\nhaṃsasyākṛtivistāraṃ bhuktimuktiphalapradam || 3||",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "supreme swan; name of the liberated renunciant"
+        },
+        {
+          "term": "nāda",
+          "meaning": "inner sound"
+        },
+        {
+          "term": "brahmavidyā",
+          "meaning": "knowledge of Brahman"
+        }
+      ],
+      "english_translation": "Haṃsa Upaniṣad. May I, the radiant one, become Brahman alone, the foundation that is itself without foundation, where the flock of sounds taught in the Haṃsa Upaniṣad comes to rest. Om. Peace, with the formula “That is whole.” Gautama asked Sanatkumāra: By what means does awakening to the knowledge of Brahman arise? Sanatkumāra replied: Hear from me the truth taught by Pinākin to Pārvatī after examining the Vedas. This is a secret beyond description, a treasure of yogins, explaining the expansive form of the Haṃsa and granting enjoyment and liberation.",
+      "review_flags": [
+        "The working witness is the supplied standalone archive transcription. Collate variant readings and the potentially corrupt technical instructions against scan images before final publication."
+      ]
+    },
+    {
+      "id": "hamsa-practice",
+      "kind": "prose",
+      "locator": "The supreme Haṃsa and the inner sound (section 1)",
+      "original_sanskrit": "अथ हंसपरमहंसनिर्णयं व्याख्यास्यामः ।\nब्रह्मचारिणे शान्ताय दान्ताय गुरुभक्ताय ।\nहंसहंसेति सदा ध्यायन्सर्वेषु देहेषु व्याप्य वर्तते ॥\nयथा ह्यग्निः काष्ठेषु तिलेषु तैलमिव तं विदित्वा\nमृत्युमत्येति ।\nगुदमवष्टभ्याधाराद्वायुमुत्थाप्यस्वाधिष्ठां त्रिः\nप्रदिक्षिणीकृत्य मणिपूरकं च गत्वा अनाहतमतिक्रम्य\nविशुद्धौ\nप्राणान्निरुध्याज्ञामनुध्यायन्ब्रह्मरन्ध्रं ध्यायन्\nत्रिमात्रोऽहमित्येवं सर्वदा ध्यायन् । अथो\nनादमाधाराद्ब्रह्मरन्ध्रपर्यन्तं शुद्धस्फटिकसङ्काशं\nस वै ब्रह्म परमात्मेत्युच्यते ॥ १॥",
+      "roman_transliteration": "atha haṃsaparamahaṃsanirṇayaṃ vyākhyāsyāmaḥ |\nbrahmacāriṇe śāntāya dāntāya gurubhaktāya |\nhaṃsahaṃseti sadā dhyāyansarveṣu deheṣu vyāpya vartate ||\nyathā hyagniḥ kāṣṭheṣu tileṣu tailamiva taṃ viditvā\nmṛtyumatyeti |\ngudamavaṣṭabhyādhārādvāyumutthāpyasvādhiṣṭhāṃ triḥ\npradikṣiṇīkṛtya maṇipūrakaṃ ca gatvā anāhatamatikramya\nviśuddhau\nprāṇānnirudhyājñāmanudhyāyanbrahmarandhraṃ dhyāyan\ntrimātro’hamityevaṃ sarvadā dhyāyan | atho\nnādamādhārādbrahmarandhraparyantaṃ śuddhasphaṭikasaṅkāśaṃ\nsa vai brahma paramātmetyucyate || 1||",
+      "synonyms": [
+        {
+          "term": "ādhāra",
+          "meaning": "support or foundation"
+        },
+        {
+          "term": "suṣumṇā",
+          "meaning": "central channel, implied in the ascent through the centers"
+        },
+        {
+          "term": "brahmarandhra",
+          "meaning": "the aperture at the crown"
+        },
+        {
+          "term": "aham",
+          "meaning": "“I”; the contemplative identity formula"
+        }
+      ],
+      "english_translation": "Now we explain the discernment of the Haṃsa and supreme Haṃsa. It should be taught to a peaceful, self-controlled student devoted to the teacher. Constantly contemplating “Haṃsa, Haṃsa,” it pervades and abides in every body. Knowing it, as fire hidden in wood and oil in sesame, one passes beyond death. Closing the lower gate, raise the breath from the base, carry it around the foundation three times, pass through the navel center and the heart, restrain the breaths at the throat, contemplate the command center, and meditate on the crown aperture, continually contemplating “I am three measures.” Then the inner sound, extending from the base to the crown, appears like pure crystal. That is called Brahman, the supreme Self.",
+      "review_flags": [
+        "The working witness is the supplied standalone archive transcription. Collate variant readings and the potentially corrupt technical instructions against scan images before final publication."
+      ]
+    },
+    {
+      "id": "hamsa-ritual-and-sounds",
+      "kind": "prose",
+      "locator": "Mantra, visualization, and ten inner sounds (section 2)",
+      "original_sanskrit": "अथ हंस ऋषिः । अव्यक्ता गायत्री च्हन्दः । परमहंसो\nदेवता । अहमिति बीजम् । स इति शक्तिः ।\nसोऽहमिति कीलकम् । षट् सङ्ख्यया\nअहोरात्रयोरेकविंशतिसहस्राणि षट् शतान्यधिकानि\nभवन्ति ।\nसूर्याय सोमाय निरञ्जनाय निराभासाय तनु सूक्ष्मं\nप्रचोदयादिति अग्नीषोमाभ्यां वौषट्\nहृदयाद्यङ्गन्यासकरन्यासौ भवतः । एवं कृत्वा हृदये\nअष्टदले हंसात्मानं ध्यायेत् । अग्नीषोमौ\nपक्षावोङ्कारः शिरो बिन्दुस्तु नेत्रं मुखं रुद्रो रुद्राणी\nचरणौ बाहू कालश्चाग्निश्चोभे पार्श्वे भवतः ।\nपश्यत्यनागारश्च शिष्टोभयपार्श्वे भवतः । एषोऽसौ\nपरमहंसो भानुकोटिप्रतीकाशः । येनेदं व्याप्तम् ।\nतस्याष्टधा वृत्तिर्भवति । पूर्वदले पुण्ये मतिः आग्नेये\nनिद्रालस्यादयो भवन्ति याम्ये क्रूरे मतिः नैरृते पापे\nमनीषा वारुण्यां क्रीडा वायव्ये गमनादौ बुद्धिः सौम्ये\nरतिप्रीतिः ईशाने द्रव्यादानं मध्ये वैराग्यं केसरे\nजाग्रदवस्था कर्णिकायां स्वप्नं लिङ्गे सुषुप्तिः पद्मत्यागे\nतुरीयं यदा हंसो नादे लीनो भवति तदा\nतुर्यातीतमुन्मननमजपोपसंहारमित्यभिधीयते । एवं सर्वं\nहंसवशात्तस्मान्मनो हंसो विचार्यते । स एव जपकोट्या\nनादमनुभवति एवं सर्वं हंसवशान्नादो दशविधो जायते\n। चिणीति प्रथमः । चिञ्चिणीति द्वितीयः ।\nघण्टानादस्तृतीयः । शङ्खनादश्चतुर्थः ।\nपञ्चमतन्त्रीनादः । षष्ठस्तालनादः । सप्तमो वेणुनादः\n। अष्टमो मृदङ्गनादः । नवमो भेरीनादः ।\nदशमो मेघनादः । नवमं परित्यज्य दशममेवाभ्यसेत् ।\nप्रथमे चिञ्चिणीगात्रं द्वितीये गात्रभञ्जनम् । तृतीये\nखेदनं याति चतुर्थे कम्पते शिरः ॥\nपञ्चमे स्रवते तालु षष्ठेऽमृतनिषेवणम् । सप्तमे\nगूढविज्ञानं परा वाचा तथाष्टमे ॥\nअदृश्यं नवमे देहं दिव्यं चक्षुस्तथामलम् । दशमे\nपरमं ब्रह्म भवेद्ब्रह्मात्मसन्निधौ ॥\nतस्मिन्मनो विलीयते मनसि सङ्कल्पविकल्पे दग्धे पुण्यपापे\nसदाशिवः शक्त्यात्मा सर्वत्रावस्थितः स्वयञ्ज्योतिः शुद्धो\nबुद्धो नित्यो निरञ्जनः शान्तः प्रकाशत इति ॥",
+      "roman_transliteration": "atha haṃsa ṛṣiḥ | avyaktā gāyatrī chandaḥ | paramahaṃso\ndevatā | ahamiti bījam | sa iti śaktiḥ |\nso’hamiti kīlakam | ṣaṭ saṅkhyayā\nahorātrayorekaviṃśatisahasrāṇi ṣaṭ śatānyadhikāni\nbhavanti |\nsūryāya somāya nirañjanāya nirābhāsāya tanu sūkṣmaṃ\npracodayāditi agnīṣomābhyāṃ vauṣaṭ\nhṛdayādyaṅganyāsakaranyāsau bhavataḥ | evaṃ kṛtvā hṛdaye\naṣṭadale haṃsātmānaṃ dhyāyet | agnīṣomau\npakṣāvoṅkāraḥ śiro bindustu netraṃ mukhaṃ rudro rudrāṇī\ncaraṇau bāhū kālaścāgniścobhe pārśve bhavataḥ |\npaśyatyanāgāraśca śiṣṭobhayapārśve bhavataḥ | eṣo’sau\nparamahaṃso bhānukoṭipratīkāśaḥ | yenedaṃ vyāptam |\ntasyāṣṭadhā vṛttirbhavati | pūrvadale puṇye matiḥ āgneye\nnidrālasyādayo bhavanti yāmye krūre matiḥ nairṛte pāpe\nmanīṣā vāruṇyāṃ krīḍā vāyavye gamanādau buddhiḥ saumye\nratiprītiḥ īśāne dravyādānaṃ madhye vairāgyaṃ kesare\njāgradavasthā karṇikāyāṃ svapnaṃ liṅge suṣuptiḥ padmatyāge\nturīyaṃ yadā haṃso nāde līno bhavati tadā\nturyātītamunmananamajapopasaṃhāramityabhidhīyate | evaṃ sarvaṃ\nhaṃsavaśāttasmānmano haṃso vicāryate | sa eva japakoṭyā\nnādamanubhavati evaṃ sarvaṃ haṃsavaśānnādo daśavidho jāyate\n| ciṇīti prathamaḥ | ciñciṇīti dvitīyaḥ |\nghaṇṭānādastṛtīyaḥ | śaṅkhanādaścaturthaḥ |\npañcamatantrīnādaḥ | ṣaṣṭhastālanādaḥ | saptamo veṇunādaḥ\n| aṣṭamo mṛdaṅganādaḥ | navamo bherīnādaḥ |\ndaśamo meghanādaḥ | navamaṃ parityajya daśamamevābhyaset |\nprathame ciñciṇīgātraṃ dvitīye gātrabhañjanam | tṛtīye\nkhedanaṃ yāti caturthe kampate śiraḥ ||\npañcame sravate tālu ṣaṣṭhe’mṛtaniṣevaṇam | saptame\ngūḍhavijñānaṃ parā vācā tathāṣṭame ||\nadṛśyaṃ navame dehaṃ divyaṃ cakṣustathāmalam | daśame\nparamaṃ brahma bhavedbrahmātmasannidhau ||\ntasminmano vilīyate manasi saṅkalpavikalpe dagdhe puṇyapāpe\nsadāśivaḥ śaktyātmā sarvatrāvasthitaḥ svayañjyotiḥ śuddho\nbuddho nityo nirañjanaḥ śāntaḥ prakāśata iti ||",
+      "synonyms": [
+        {
+          "term": "ajapā-japa",
+          "meaning": "the unvoiced repetition of the mantra with the breath"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state of consciousness"
+        },
+        {
+          "term": "turīyātīta",
+          "meaning": "that which is beyond the fourth state"
+        },
+        {
+          "term": "saṅkalpa-vikalpa",
+          "meaning": "constructive and discriminative thought"
+        }
+      ],
+      "english_translation": "The Haṃsa is the seer; the unmanifest Gāyatrī is its meter; the supreme Haṃsa is the deity. “Aham” is its seed, “sa” its power, and “so’ham” its key. By this sixfold reckoning there are 21,600 breaths in a day and night. The mantra invokes the stainless, formless Sun and Moon: “May [the subtle one] impel”; with the oblations to Agni and Soma it is used in the placing of the limbs and hands, beginning with the heart. Having performed this, one should meditate on the Haṃsa-self in the eight-petaled heart. Agni and Soma are its wings, Om its head, the bindu its eye; Rudra and Rudrāṇī are its mouth and feet, while time and fire are its two sides. The witness has an unclear phrase about a further feature on both sides. This supreme Haṃsa shines like ten million suns and pervades all. Its activity is eightfold: on the eastern petal is the disposition to virtue; on the southeast are sleep, laziness, and the like; on the south, a fierce disposition; on the southwest, thought of sin; on the west, play; on the northwest, the impulse to movement; on the north, love and delight; on the northeast, the taking of possessions. Detachment is in the center. The waking state is in the filaments, dream in the seed-pod, deep sleep in the mark, and the fourth state when the lotus is left. When the Haṃsa dissolves into sound, the state beyond the fourth is called mind-transcendence and the ending of unvoiced recitation. The mind is considered the Haṃsa, and through countless repetitions it experiences sound. From the Haṃsa arise ten kinds of inner sound: first a faint chirping, second a sharper chirping, third a bell, fourth a conch, fifth a lute, sixth cymbals, seventh a flute, eighth a drum, ninth a kettledrum, and tenth thunder. One should leave aside the ninth and practice the tenth. At the first, the body makes a chirping sound; at the second, the body is shaken; at the third, one sweats; at the fourth, the head trembles. At the fifth, the palate secretes; at the sixth, one partakes of nectar; at the seventh, hidden knowledge arises; at the eighth, there is supreme speech. At the ninth the body becomes invisible and vision divine and pure; at the tenth one becomes supreme Brahman, in the presence of Brahman and the Self. In that, the mind dissolves. When thought and counterthought are burned away, merit and demerit are consumed, and the ever-auspicious, power-filled, self-luminous, pure, awakened, eternal, stainless, peaceful reality shines everywhere.",
+      "review_flags": [
+        "The standalone witness contains an unclear phrase in the iconographic description (“paśyaty anāgāraś ca śiṣṭobhayapārśve”); it is identified rather than silently translated. Collate technical readings and meditation instructions against scan images before final publication."
+      ]
+    },
+    {
+      "id": "hamsa-closing",
+      "kind": "invocation and colophon",
+      "locator": "Closing peace formula and colophon",
+      "original_sanskrit": "ॐ पूर्णमद इति शान्तिः ॥\nइति हंसोपनिषत्समाप्ता ॥\n ------------------------",
+      "roman_transliteration": "oṃ pūrṇamada iti śāntiḥ ||\niti haṃsopaniṣatsamāptā ||\n ------------------------",
+      "synonyms": [
+        {
+          "term": "Veda-pravacana",
+          "meaning": "transmission or recitation of Vedic teaching"
+        },
+        {
+          "term": "Atharvaveda",
+          "meaning": "Veda named by this edition’s colophon"
+        }
+      ],
+      "english_translation": "Thus ends the Vedic teaching, the Vedic teaching. Om. Peace, with the formula “That is whole.” Here ends the Haṃsa Upaniṣad of the Atharvaveda.",
+      "review_flags": [
+        "The standalone witness and scan OCR agree on the Atharvaveda colophon; collation against the page image remains pending."
+      ]
+    }
+  ]
+}

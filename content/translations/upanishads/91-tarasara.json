@@ -1,0 +1,111 @@
+{
+  "id": "tarasara",
+  "order": 91,
+  "name_iast": "Tārasāra",
+  "name_devanagari": "तारसारोपनिषत्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      521,
+      522
+    ],
+    "printed_pages": [
+      507,
+      508
+    ],
+    "verification": "Title, first quarter, second quarter, final mantra, and colophon checked against scan images 521–522. Archive Sanskrit mūla used as transcription aid; commentary/editorial notes excluded.",
+    "source_boundaries": "Begins on scan page 521 (printed p. 507) and ends on scan page 522 (printed p. 508), before Mahāvākya Upaniṣad. Edition number 94; canonical Muktikā order 91. The text itself labels its three padas Ṛgveda, Yajurveda, and Sāmaveda."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "tarasara-first",
+      "kind": "verse",
+      "locator": "Pāda 1: Avimukta and the tāraka mantra",
+      "original_sanskrit": "तारसारोपनिषत्॥ ९४ ॥\nयन्नारायणतारार्थसत्यज्ञानसुखाकृति।\nत्रिपान्नारायणाकारं तद्ब्रह्मैवास्मि केवलम्॥ १ ॥\nॐ पूर्णमद इति शान्तिः॥\nहरिः ॐ॥ बृहस्पतिरुवाच याज्ञवल्क्यं यदनु कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनं तस्माद्यत्र क्वचन गच्छेत्तदेव मन्येतेति। इदं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनमविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम्। अत्र हि जन्तोः प्राणेषूत्क्रममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृतीभूत्वा मोक्षी भवति। तस्मादविमुक्तमेव निषेवेत। अविमुक्तं न विमुञ्चेत्। एवमेवैष भगवन्निति वै याज्ञवल्क्यः॥ १ ॥ अथ हैनं भारद्वाजः पप्रच्छ याज्ञवल्क्यं किं तारकम्। किं तारयतीति। स होवाच याज्ञवल्क्यः। ॐ नमो नारायणायेति तारकं चिदात्मकमित्युपासितव्यम्। ओमित्येकाक्षरमात्मस्वरूपम्। नम इति द्व्यक्षरं प्रकृतिस्वरूपम्। नारायणायेति पञ्चाक्षरं परं ब्रह्मस्वरूपम्। इति य एवं वेद। सोऽमृतो भवति। ओमिति ब्रह्मा भवति। नकारो विष्णुर्भवति। मकारो रुद्रो भवति। नकार ईश्वरो भवति। रकारोऽण्डं विराडू भवति। यकारः पुरुषो भवति। णकारो भगवान्भवति। यकारः परमात्मा भवति। एतद्वै नारायणस्याष्टाक्षरं वेद परमपुरुषो भवति। अयमृग्वेदः प्रथमः पादः॥ १ ॥",
+      "roman_transliteration": "tārasāropaniṣat|| 94 ||\nyannārāyaṇatārārthasatyajñānasukhākṛti|\ntripānnārāyaṇākāraṃ tadbrahmaivāsmi kevalam|| 1 ||\noṃ pūrṇamada iti śāntiḥ||\nhariḥ oṃ|| bṛhaspatiruvāca yājñavalkyaṃ yadanu kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanaṃ tasmādyatra kvacana gacchettadeva manyeteti| idaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanamavimuktaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam| atra hi jantoḥ prāṇeṣūtkramamāṇeṣu rudrastārakaṃ brahma vyācaṣṭe yenāsāvamṛtībhūtvā mokṣī bhavati| tasmādavimuktameva niṣeveta| avimuktaṃ na vimuñcet| evamevaiṣa bhagavanniti vai yājñavalkyaḥ|| 1 || atha hainaṃ bhāradvājaḥ papraccha yājñavalkyaṃ kiṃ tārakam| kiṃ tārayatīti| sa hovāca yājñavalkyaḥ| oṃ namo nārāyaṇāyeti tārakaṃ cidātmakamityupāsitavyam| omityekākṣaramātmasvarūpam| nama iti dvyakṣaraṃ prakṛtisvarūpam| nārāyaṇāyeti pañcākṣaraṃ paraṃ brahmasvarūpam| iti ya evaṃ veda| so’mṛto bhavati| omiti brahmā bhavati| nakāro viṣṇurbhavati| makāro rudro bhavati| nakāra īśvaro bhavati| rakāro’ṇḍaṃ virāḍū bhavati| yakāraḥ puruṣo bhavati| ṇakāro bhagavānbhavati| yakāraḥ paramātmā bhavati| etadvai nārāyaṇasyāṣṭākṣaraṃ veda paramapuruṣo bhavati| ayamṛgvedaḥ prathamaḥ pādaḥ|| 1 ||",
+      "synonyms": [
+        {
+          "term": "Avimukta",
+          "meaning": "the “Never-Forsaken” sacred place, identified here with Kurukṣetra"
+        },
+        {
+          "term": "tāraka Brahman",
+          "meaning": "the liberating Brahman-word imparted at death"
+        },
+        {
+          "term": "Nārāyaṇa aṣṭākṣara",
+          "meaning": "the eight-syllable formula oṃ namo nārāyaṇāya"
+        }
+      ],
+      "english_translation": "Tārasāra Upaniṣad. I am that Brahman, whose form is truth, knowledge, and bliss, the essence of the saving meaning of Nārāyaṇa, whose form is the three-footed Nārāyaṇa. Om. This is the peace invocation. Hariḥ Om. Bṛhaspati said to Yājñavalkya: “One should regard whatever place one goes to as Kurukṣetra, the gods’ place of sacrifice and the abode of all beings’ Brahman.” Yājñavalkya replied: “This indeed is Kurukṣetra, the gods’ place of sacrifice and the abode of all beings’ Brahman: Avimukta is Kurukṣetra, the gods’ place of sacrifice and the abode of all beings’ Brahman. For here, as a creature’s vital breaths are departing, Rudra explains the liberating Brahman, by which that person becomes immortal and liberated. Therefore one should resort to Avimukta alone; one should never leave Avimukta.” “Indeed so, revered sir,” said Yājñavalkya. Then Bhāradvāja asked Yājñavalkya: “What is the tāraka, and what does it carry across?” Yājñavalkya said: “The tāraka, of the nature of consciousness, should be contemplated as ‘Om, homage to Nārāyaṇa.’ The single syllable Om is the nature of the Self; ‘namaḥ’—two syllables—is the nature of primordial matter; ‘Nārāyaṇāya’—five syllables—is the nature of supreme Brahman. Whoever knows this becomes immortal. Om is Brahmā; the syllable na is Viṣṇu; ma is Rudra; nā is Īśvara; rā is the cosmic egg, Virāṭ; ya is the person; ṇa is the Blessed Lord; and ya is the Supreme Self. Whoever knows this eight-syllable formula of Nārāyaṇa becomes the Supreme Person. This is the first quarter, the Ṛgveda.”",
+      "review_flags": [
+        "First-pass translation; the equation of Om syllable-components with Rāma and his family is a tradition-specific theological mapping and merits specialist review.",
+        "Some edition-specific readings differ among witnesses; the archive footnote variant “tenāsau” was adopted where marked."
+      ]
+    },
+    {
+      "id": "tarasara-second",
+      "kind": "verse",
+      "locator": "Pāda 2: The eightfold Om and Rāma correspondences",
+      "original_sanskrit": "ॐ मित्येतदक्षरं परं ब्रह्म। तदेवोपासितव्यम्। एतदेव सूक्ष्माष्टाक्षरं भवति। तदेतदष्टात्मकोऽष्टधा भवति। अकारः प्रथमाक्षरो भवति। उकारो द्वितीयाक्षरो भवति। मकारस्तृतीयाक्षरो भवति। बिन्दुस्तुरीयाक्षरो भवति। नादः पञ्चमाक्षरो भवति। कला पष्ठाक्षरो भवति। कलातीता सप्तमाक्षरो भवति। तत्परश्चाष्टमाक्षरो भवति। तारकत्वात्तारको भवति। तदेव तारकं ब्रह्म त्वं विद्धि। तदेवोपासितव्यम्॥ अत्रैते श्लोका भवन्ति॥ अकारादभवद्ब्रह्मा जाम्बवानितिसञ्ज्ञकः। उकाराक्षरसम्भूत उपेन्द्रो हरिनायकः॥ १ ॥ मकाराक्षरसम्भूतः शिवस्तु हनुमान्स्मृतः। बिन्दुरीश्वरसञ्ज्ञस्तु शत्रुघ्नश्चक्रराट् स्वयम्॥ २ ॥ नादो महाप्रभुर्ज्ञेयो भरतः शङ्खनामकः। कलायाः पुरुषः साक्षाल्लक्ष्मणो धरणीधरः॥ ३ ॥ कलातीता भगवती स्वयं सीतेति सञ्ज्ञिता। तत्परः परमात्मा च श्रीरामः पुरुषोत्तमः॥४॥ ओमित्येतदक्षरमिदं सर्वम्। तस्योपव्याख्यानं भूतं भव्यं भविष्यद्यच्चान्यत्तत्त्वमन्त्रवर्णदेवताछन्दोऋक्कलाशक्तिसृष्ट्यात्मकमिति। य एवं वेद। यजुर्वेदो द्वितीयः पादः॥ २ ॥",
+      "roman_transliteration": "oṃ mityetadakṣaraṃ paraṃ brahma| tadevopāsitavyam| etadeva sūkṣmāṣṭākṣaraṃ bhavati| tadetadaṣṭātmako’ṣṭadhā bhavati| akāraḥ prathamākṣaro bhavati| ukāro dvitīyākṣaro bhavati| makārastṛtīyākṣaro bhavati| bindusturīyākṣaro bhavati| nādaḥ pañcamākṣaro bhavati| kalā paṣṭhākṣaro bhavati| kalātītā saptamākṣaro bhavati| tatparaścāṣṭamākṣaro bhavati| tārakatvāttārako bhavati| tadeva tārakaṃ brahma tvaṃ viddhi| tadevopāsitavyam|| atraite ślokā bhavanti|| akārādabhavadbrahmā jāmbavānitisañjñakaḥ| ukārākṣarasambhūta upendro harināyakaḥ|| 1 || makārākṣarasambhūtaḥ śivastu hanumānsmṛtaḥ| bindurīśvarasañjñastu śatrughnaścakrarāṭ svayam|| 2 || nādo mahāprabhurjñeyo bharataḥ śaṅkhanāmakaḥ| kalāyāḥ puruṣaḥ sākṣāllakṣmaṇo dharaṇīdharaḥ|| 3 || kalātītā bhagavatī svayaṃ sīteti sañjñitā| tatparaḥ paramātmā ca śrīrāmaḥ puruṣottamaḥ||4|| omityetadakṣaramidaṃ sarvam| tasyopavyākhyānaṃ bhūtaṃ bhavyaṃ bhaviṣyadyaccānyattattvamantravarṇadevatāchandoṛkkalāśaktisṛṣṭyātmakamiti| ya evaṃ veda| yajurvedo dvitīyaḥ pādaḥ|| 2 ||",
+      "synonyms": [
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "bindu",
+          "meaning": "the nasal point or resonance"
+        },
+        {
+          "term": "nāda",
+          "meaning": "the subtle sound"
+        },
+        {
+          "term": "kalā",
+          "meaning": "the constituent power or phase"
+        },
+        {
+          "term": "Jāmbavān, Upendra, Hanumān, Śatrughna, Bharata, Lakṣmaṇa, Sītā, Rāma",
+          "meaning": "figures identified with the eight components of Om in this text"
+        }
+      ],
+      "english_translation": "“This syllable Om is supreme Brahman and alone should be contemplated. It is the subtle eight-syllable formula, eightfold in nature: A is the first component, U the second, M the third, the bindu the fourth, nāda the fifth, kalā the sixth, that which is beyond kalā the seventh, and the Transcendent the eighth. Because it carries across, it is called the tāraka. Know that very tāraka as Brahman; that alone should be contemplated. Here are the verses: From the sound A arose Brahmā, known as Jāmbavān. From the sound U arose Upendra, the leader of Hari’s hosts. From M arose Śiva, remembered as Hanumān. Bindu is known as Īśvara, Śatrughna himself, wielder of the discus. Nāda is the great Lord, known as Bharata, bearing the conch. From kalā arose the manifest Person, Lakṣmaṇa, bearer of the earth. The Goddess beyond kalā is herself named Sītā. The Transcendent is the Supreme Self, Śrī Rāma, the highest Person. This syllable Om is all this. Its explanation comprises what was, what is, and what will be, along with all else that is the nature of reality, mantra, sound, deity, meter, ṛc, constituent, power, and creation. Whoever knows this knows the second quarter, the Yajurveda.”",
+      "review_flags": [
+        "First-pass translation; the equation of Om syllable-components with Rāma and his family is a tradition-specific theological mapping and merits specialist review.",
+        "Some edition-specific readings differ among witnesses; the archive footnote variant “tenāsau” was adopted where marked."
+      ]
+    },
+    {
+      "id": "tarasara-third",
+      "kind": "prose",
+      "locator": "Pāda 3: Mantras, recitation fruits, and conclusion",
+      "original_sanskrit": "अथ हैनं भारद्वाजो याज्ञवल्क्यमुवाचाथ कैर्मन्त्रैः परमात्मा प्रीतो भवति स्वात्मानं दर्शयति तन्नो ब्रूहि भगव इति। स होवाच याज्ञवल्क्यः। ॐ यो वै श्रीपरमात्मा नारायणः स भगवानकारवाच्यो जाम्बवान्भूर्भुवः सुवस्तस्मै वै नमोनमः॥ १ ॥ ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवानुकारवाच्य उपेन्द्रस्वरूपो हरिनायको भूर्भुवः सुवस्तस्मै वै नमोनमः॥ २ ॥ ॐ यो ह वै परमात्मा नारायणः स भगवान्मकारवाच्यः शिवस्वरूपो हनूमान्भूर्भुवः सुवस्तस्मै वै नमोनमः॥ ३ ॥ ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवान्बिन्दुस्वरूपः शत्रुघ्नो भूर्भुवः सुवस्तस्मै वै नमोनमः॥४॥ ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवान्नादस्वरूपो भरतो भूर्भुवः सुवस्तस्मै वै नमोनमः॥५॥ ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवान्कलास्वरूपो लक्ष्मणो भूर्भुवः सुवस्तस्मै वै नमोनमः॥६॥ ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवान्कलातीता भगवती सीता चित्स्वरूपा भूर्भुवः सुवस्तस्मै वै नमोनमः॥७॥ यथा प्रथममन्त्रोक्तावाद्यन्तौ तथा सर्वमन्त्रेषु द्रष्टव्यम्। उकारवाच्य उपेन्द्रस्वरूपो हरिनायकः २ मकारवाच्यः शिवस्वरूपो हनुमान् ३ बिन्दुस्वरूपः शत्रुघ्नः ४ नादस्वरूपो भरतः ५ कलास्वरूपो लक्ष्मणः ६ कलातीता भगवती सीता चित्स्वरूपा ७ ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवांस्तत्परः परमपुरुषः पुराणपुरुषोत्तमो नित्यशुद्धबुद्धमुक्तसत्यपरमानन्ताद्वयपरिपूर्णः परमात्मा ब्रह्मैवाहं रामोऽस्मि भूर्भुवः सुवस्तस्मै नमोनमः॥८॥ एतदष्टविधमन्त्रं योऽधीते सोऽग्निपूतो भवति। स वायुपूतो भवति। स आदित्यपूतो भवति। स स्थाणुपूतो भवति। स सर्वैर्देवैर्ज्ञातो भवति। तेनेतिहासपुराणानां रुद्राणां शतसहस्राणि जप्तानि फलानि भवन्ति। श्रीमन्नारायणाष्टाक्षरानुस्मरणेन गायत्र्याः शतसहस्रं जप्तं भवति। प्रणवानामयुतं जप्तं भवति। दशपूर्वान्दशोत्तरान्पुनाति। नारायणपदमवाप्नोति य एवं वेद। तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः। दिवीव चक्षुराततम्। तद्विप्रासो विपन्यवो जागृवांसः समिन्धते। विष्णोर्यत्परमं पदम्॥ इत्युपनिषत्॥ सामवेदस्तृतीयः पादः॥ ३ ॥ ॐ पूर्णमद इति शान्तिः॥ हरिः ॐ तत्सत्॥\nइति तारसारोपनिषत्समाप्ता॥",
+      "roman_transliteration": "atha hainaṃ bhāradvājo yājñavalkyamuvācātha kairmantraiḥ paramātmā prīto bhavati svātmānaṃ darśayati tanno brūhi bhagava iti| sa hovāca yājñavalkyaḥ| oṃ yo vai śrīparamātmā nārāyaṇaḥ sa bhagavānakāravācyo jāmbavānbhūrbhuvaḥ suvastasmai vai namonamaḥ|| 1 || oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavānukāravācya upendrasvarūpo harināyako bhūrbhuvaḥ suvastasmai vai namonamaḥ|| 2 || oṃ yo ha vai paramātmā nārāyaṇaḥ sa bhagavānmakāravācyaḥ śivasvarūpo hanūmānbhūrbhuvaḥ suvastasmai vai namonamaḥ|| 3 || oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavānbindusvarūpaḥ śatrughno bhūrbhuvaḥ suvastasmai vai namonamaḥ||4|| oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavānnādasvarūpo bharato bhūrbhuvaḥ suvastasmai vai namonamaḥ||5|| oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavānkalāsvarūpo lakṣmaṇo bhūrbhuvaḥ suvastasmai vai namonamaḥ||6|| oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavānkalātītā bhagavatī sītā citsvarūpā bhūrbhuvaḥ suvastasmai vai namonamaḥ||7|| yathā prathamamantroktāvādyantau tathā sarvamantreṣu draṣṭavyam| ukāravācya upendrasvarūpo harināyakaḥ 2 makāravācyaḥ śivasvarūpo hanumān 3 bindusvarūpaḥ śatrughnaḥ 4 nādasvarūpo bharataḥ 5 kalāsvarūpo lakṣmaṇaḥ 6 kalātītā bhagavatī sītā citsvarūpā 7 oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavāṃstatparaḥ paramapuruṣaḥ purāṇapuruṣottamo nityaśuddhabuddhamuktasatyaparamānantādvayaparipūrṇaḥ paramātmā brahmaivāhaṃ rāmo’smi bhūrbhuvaḥ suvastasmai namonamaḥ||8|| etadaṣṭavidhamantraṃ yo’dhīte so’gnipūto bhavati| sa vāyupūto bhavati| sa ādityapūto bhavati| sa sthāṇupūto bhavati| sa sarvairdevairjñāto bhavati| tenetihāsapurāṇānāṃ rudrāṇāṃ śatasahasrāṇi japtāni phalāni bhavanti| śrīmannārāyaṇāṣṭākṣarānusmaraṇena gāyatryāḥ śatasahasraṃ japtaṃ bhavati| praṇavānāmayutaṃ japtaṃ bhavati| daśapūrvāndaśottarānpunāti| nārāyaṇapadamavāpnoti ya evaṃ veda| tadviṣṇoḥ paramaṃ padaṃ sadā paśyanti sūrayaḥ| divīva cakṣurātatam| tadviprāso vipanyavo jāgṛvāṃsaḥ samindhate| viṣṇoryatparamaṃ padam|| ityupaniṣat|| sāmavedastṛtīyaḥ pādaḥ|| 3 || oṃ pūrṇamada iti śāntiḥ|| hariḥ oṃ tatsat||\niti tārasāropaniṣatsamāptā||",
+      "synonyms": [
+        {
+          "term": "Bhāradvāja",
+          "meaning": "the sage who asks Yājñavalkya about the mantras"
+        },
+        {
+          "term": "paramapada",
+          "meaning": "the highest abode of Viṣṇu"
+        },
+        {
+          "term": "Sāma Veda",
+          "meaning": "the third Vedic quarter assigned by the colophon"
+        }
+      ],
+      "english_translation": "Then Bhāradvāja said to Yājñavalkya: “Tell us, revered sir, by which mantras the Supreme Self is pleased and reveals itself.” Yājñavalkya replied: “The Supreme Self Nārāyaṇa, the Lord expressed by A, in the form of Jāmbavān, is Bhūr Bhuvaḥ Svaḥ; homage again and again to him. The Supreme Self Nārāyaṇa, the Lord expressed by U, in the form of Upendra, leader of Hari’s hosts, is Bhūr Bhuvaḥ Svaḥ; homage again and again. The Supreme Self Nārāyaṇa, expressed by M, in the form of Śiva, Hanumān, is Bhūr Bhuvaḥ Svaḥ; homage again and again. The Supreme Self Nārāyaṇa, in the form of bindu, Śatrughna, is Bhūr Bhuvaḥ Svaḥ; homage again and again. The Supreme Self Nārāyaṇa, in the form of nāda, Bharata, is Bhūr Bhuvaḥ Svaḥ; homage again and again. The Supreme Self Nārāyaṇa, in the form of kalā, Lakṣmaṇa, is Bhūr Bhuvaḥ Svaḥ; homage again and again. The Supreme Self Nārāyaṇa, beyond kalā, the Goddess Sītā, whose nature is consciousness, is Bhūr Bhuvaḥ Svaḥ; homage again and again.” The beginning and ending of the first mantra are to be understood in all the mantras. “The Supreme Self Nārāyaṇa is the Transcendent, the Supreme Person, the ancient and highest Person, eternally pure, conscious, liberated, true, supreme, blissful, nondual, and complete. I am Brahman; I am Rāma. Bhūr Bhuvaḥ Svaḥ—homage to him.” Whoever studies this eightfold mantra becomes purified by fire, air, the sun, and the Lord who stands firm; becomes known by all the gods; and gains the fruits of reciting hundreds of thousands of Itihāsas, Purāṇas, and Rudra hymns. By remembrance of the eight-syllable formula of glorious Nārāyaṇa, one gains the fruit of one hundred thousand Gāyatrī recitations and ten thousand repetitions of the Praṇava, and purifies ten ancestors and ten descendants. One who knows this attains the abode of Nārāyaṇa. “That supreme abode of Viṣṇu the seers always behold, spread out like an eye in heaven. The wise and vigilant brāhmaṇas kindle it; that is the highest abode of Viṣṇu.” Thus ends the third quarter, the Sāma Veda. Om. This is the peace invocation. Hariḥ Om. That is Truth. Thus ends the Tārasāra Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; the equation of Om syllable-components with Rāma and his family is a tradition-specific theological mapping and merits specialist review.",
+        "Some edition-specific readings differ among witnesses; the archive footnote variant “tenāsau” was adopted where marked."
+      ]
+    }
+  ]
+}

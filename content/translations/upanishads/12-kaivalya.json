@@ -1,0 +1,1408 @@
+{
+  "id": "kaivalya",
+  "order": 12,
+  "name_iast": "Kaivalya Upaniṣad",
+  "name_devanagari": "कैवल्योपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      142,
+      143
+    ],
+    "printed_pages": [
+      128,
+      129
+    ],
+    "verification": "Root text, section divisions, invocatory formulae, and colophon checked directly against scan pages 142–143; OCR used only for navigation.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_note": "The Muktikā list classifies Kaivalya under the Kṛṣṇa Yajurveda, while this edition's colophon calls it Atharvavedīya. Both attributions are retained as source-specific information."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "kaivalya-preface-verse",
+      "kind": "edition_preface_verse",
+      "locator": "Prefatory verse (outside numbered root text)",
+      "original_sanskrit": "कैवल्योपनिषदेयं कैवल्यानन्दतुन्दिलम् । कैवल्यगिरिजारामं स्वमात्रं कलयेऽन्वहम् ॥",
+      "roman_transliteration": "kaivalyopaniṣad eyaṃ kaivalyānanda-tundilam | kaivalya-girijā-rāmaṃ svamātraṃ kalaye'nvaham ||",
+      "synonyms": [
+        {
+          "term": "kaivalya-upaniṣad iyam",
+          "meaning": "this Kaivalya Upaniṣad"
+        },
+        {
+          "term": "kaivalya-ānanda",
+          "meaning": "the bliss of liberation"
+        },
+        {
+          "term": "tundilam",
+          "meaning": "swollen, full, abundant"
+        },
+        {
+          "term": "kaivalya-girijā-rāmam",
+          "meaning": "the delight of Girijā, associated with liberation (compound uncertain)"
+        },
+        {
+          "term": "svamātram",
+          "meaning": "the Self alone, nothing but oneself"
+        },
+        {
+          "term": "kalaye",
+          "meaning": "I contemplate, meditate upon"
+        },
+        {
+          "term": "anvaham",
+          "meaning": "each day, continually"
+        }
+      ],
+      "english_translation": "This Kaivalya Upaniṣad is filled with the bliss of liberation. Each day I contemplate the One who delights Girijā, the Self alone.",
+      "review_flags": [
+        "The edition prints this verse before the root text; its compound kaivalya-girijā-rāmam is uncertain and it is treated as prefatory, not as a numbered Upaniṣadic verse."
+      ]
+    },
+    {
+      "id": "kaivalya-opening-shanti",
+      "kind": "invocation_incipt",
+      "locator": "Opening śānti formula as printed",
+      "original_sanskrit": "ॐ सह नाववतु इति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāv avatu iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may He protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; the formula beginning ‘May He protect us both’"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. ‘May He protect us both’—thus the peace invocation.",
+      "review_flags": [
+        "The edition gives only this incipit and does not print the full Saha Nāvavatu prayer here; no unprinted words have been supplied."
+      ]
+    },
+    {
+      "id": "kaivalya-1",
+      "kind": "mantra",
+      "locator": "1",
+      "original_sanskrit": "ॐ यथाश्वलायनो भगवन्तं परमेष्ठिनमुपसमेत्योवाच । अधीहि भगवन् ब्रह्मविद्यां वरिष्ठां सदा सद्भिः सेव्यमानां निगूढाम् । यथाचिरात्सर्वपापं व्यपोह्य परात्परं पुरुषं याति विद्वान् ॥ १॥",
+      "roman_transliteration": "oṃ yathāśvalāyano bhagavantaṃ parameṣṭhinam upasametyovāca | adhīhi bhagavan brahmavidyāṃ variṣṭhāṃ sadā sadbhiḥ sevyamānāṃ nigūḍhām | yathācirāt sarvapāpaṃ vyapohya parātparaṃ puruṣaṃ yāti vidvān || 1 ||",
+      "synonyms": [
+        {
+          "term": "yathāśvalāyanaḥ",
+          "meaning": "Yathāśvalāyana (the seeker; also transmitted as Aśvalāyana)"
+        },
+        {
+          "term": "bhagavantam parameṣṭhinam",
+          "meaning": "the revered Supreme Lord, Brahmā"
+        },
+        {
+          "term": "upasametya uvāca",
+          "meaning": "having approached, he said"
+        },
+        {
+          "term": "adhīhi",
+          "meaning": "teach, instruct"
+        },
+        {
+          "term": "brahmavidyām variṣṭhām",
+          "meaning": "the highest knowledge of Brahman"
+        },
+        {
+          "term": "sadā sadbhiḥ sevyamānām",
+          "meaning": "always pursued by the good, the wise"
+        },
+        {
+          "term": "nigūḍhām",
+          "meaning": "hidden, profound"
+        },
+        {
+          "term": "yathācirāt",
+          "meaning": "how, in a short time"
+        },
+        {
+          "term": "sarvapāpam vyapohya",
+          "meaning": "having cast away all evil"
+        },
+        {
+          "term": "parātparam puruṣam",
+          "meaning": "the Person beyond the highest"
+        },
+        {
+          "term": "yāti vidvān",
+          "meaning": "the knower reaches"
+        }
+      ],
+      "english_translation": "Om. Yathāśvalāyana approached the revered Supreme Lord and said: ‘Teach me, Lord, the highest knowledge of Brahman, profound and always sought by the wise—the knowledge by which a knower quickly casts off all evil and reaches the Person beyond the highest.’",
+      "review_flags": [
+        "The name is printed as Yathāśvalāyana in this edition; other witnesses commonly have Aśvalāyana. The relative phrase yathācirāt is rendered from its question context."
+      ]
+    },
+    {
+      "id": "kaivalya-2",
+      "kind": "mantra",
+      "locator": "2",
+      "original_sanskrit": "तस्मै स होवाच पितामहश्च श्रद्धाभक्तिध्यानयोगादवैहि ॥ २॥",
+      "roman_transliteration": "tasmai sa hovāca pitāmahaś ca śraddhā-bhakti-dhyāna-yogād avaihi || 2 ||",
+      "synonyms": [
+        {
+          "term": "tasmai",
+          "meaning": "to him"
+        },
+        {
+          "term": "saḥ hovāca",
+          "meaning": "He indeed said"
+        },
+        {
+          "term": "pitāmahaḥ",
+          "meaning": "the Grandfather, Brahmā"
+        },
+        {
+          "term": "śraddhā",
+          "meaning": "faith, trust"
+        },
+        {
+          "term": "bhakti",
+          "meaning": "devotion"
+        },
+        {
+          "term": "dhyāna-yogāt",
+          "meaning": "through the discipline of meditation"
+        },
+        {
+          "term": "avaihi",
+          "meaning": "know, realize"
+        }
+      ],
+      "english_translation": "To him the Grandfather said: ‘Know it through faith, devotion, and the discipline of meditation.’",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-3",
+      "kind": "mantra",
+      "locator": "3",
+      "original_sanskrit": "न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः । परेण नाकं निहितं गुहायां विभ्राजते यद्यतयो विशन्ति ॥ ३॥",
+      "roman_transliteration": "na karmaṇā na prajayā dhanena tyāgenaike amṛtatvam ānaśuḥ | pareṇa nākaṃ nihitaṃ guhāyāṃ vibhrājate yad yatayo viśanti || 3 ||",
+      "synonyms": [
+        {
+          "term": "na karmaṇā",
+          "meaning": "not by ritual action or works"
+        },
+        {
+          "term": "na prajayā",
+          "meaning": "not by offspring"
+        },
+        {
+          "term": "na dhanena",
+          "meaning": "not by wealth"
+        },
+        {
+          "term": "tyāgena eke",
+          "meaning": "some attain through renunciation alone"
+        },
+        {
+          "term": "amṛtatvam ānaśuḥ",
+          "meaning": "they attained immortality"
+        },
+        {
+          "term": "pareṇa nākam",
+          "meaning": "the highest heaven, beyond the world"
+        },
+        {
+          "term": "nihitam guhāyām",
+          "meaning": "placed in the secret cave of the heart"
+        },
+        {
+          "term": "vibhrājate",
+          "meaning": "shines forth"
+        },
+        {
+          "term": "yatayaḥ",
+          "meaning": "strivers, renunciants"
+        },
+        {
+          "term": "viśanti",
+          "meaning": "enter"
+        }
+      ],
+      "english_translation": "Not by works, not by offspring, nor by wealth: through renunciation alone some attained immortality. The highest realm shines, hidden in the heart’s cave; the strivers enter it.",
+      "review_flags": [
+        "Nāka can denote heaven or the highest state; the translation preserves both the transcendent and inward imagery."
+      ]
+    },
+    {
+      "id": "kaivalya-4",
+      "kind": "mantra",
+      "locator": "4",
+      "original_sanskrit": "वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद्यतयः शुद्धसत्त्वाः । ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे ॥ ४॥",
+      "roman_transliteration": "vedānta-vijñāna-suniścitārthāḥ saṃnyāsa-yogād yatayaḥ śuddha-sattvāḥ | brahmalokeṣu parāntakāle parāmṛtāḥ parimucyanti sarve || 4 ||",
+      "synonyms": [
+        {
+          "term": "vedānta-vijñāna",
+          "meaning": "knowledge of the Vedānta, the culmination of Vedic wisdom"
+        },
+        {
+          "term": "suniścitārthāḥ",
+          "meaning": "those whose understanding is firmly settled"
+        },
+        {
+          "term": "sannyāsa-yogāt",
+          "meaning": "through the discipline of renunciation"
+        },
+        {
+          "term": "yatayaḥ",
+          "meaning": "strivers, ascetics"
+        },
+        {
+          "term": "śuddha-sattvāḥ",
+          "meaning": "pure in being, of purified mind"
+        },
+        {
+          "term": "brahmalokeṣu",
+          "meaning": "in the worlds of Brahman"
+        },
+        {
+          "term": "parānta-kāle",
+          "meaning": "at the end of the highest term, at the final time"
+        },
+        {
+          "term": "parāmṛtāḥ",
+          "meaning": "supremely immortal"
+        },
+        {
+          "term": "parimucyanti sarve",
+          "meaning": "all are completely released"
+        }
+      ],
+      "english_translation": "Those whose understanding is firmly established in the knowledge of Vedānta, the strivers of pure mind through the discipline of renunciation, are all completely released into supreme immortality at the final hour in the worlds of Brahman.",
+      "review_flags": [
+        "The relation of ‘at the final hour’ to the worlds of Brahman is syntactically compressed in the Sanskrit."
+      ]
+    },
+    {
+      "id": "kaivalya-5",
+      "kind": "mantra",
+      "locator": "5",
+      "original_sanskrit": "विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः । अत्याश्रमस्थः सकलेन्द्रियाणि निरुध्य भक्त्या स्वगुरुं प्रणम्य ॥ ५॥",
+      "roman_transliteration": "vivikta-deśe ca sukhāsana-sthaḥ śuciḥ samagrīva-śiraḥ-śarīraḥ | atyāśrama-sthaḥ sakalendriyāṇi nirudhya bhaktyā svaguruṃ praṇamya || 5 ||",
+      "synonyms": [
+        {
+          "term": "vivikta-deśe",
+          "meaning": "in a secluded place"
+        },
+        {
+          "term": "sukha-āsana-sthaḥ",
+          "meaning": "seated comfortably"
+        },
+        {
+          "term": "śuciḥ",
+          "meaning": "pure, clean"
+        },
+        {
+          "term": "samagrīva-śiraḥ-śarīraḥ",
+          "meaning": "with neck, head, and body held straight"
+        },
+        {
+          "term": "atyāśrama-sthaḥ",
+          "meaning": "established beyond the stages of life (reading of this edition)"
+        },
+        {
+          "term": "sakala-indriyāṇi nirudhya",
+          "meaning": "restraining all the senses"
+        },
+        {
+          "term": "bhaktyā",
+          "meaning": "with devotion"
+        },
+        {
+          "term": "svagurum praṇamya",
+          "meaning": "having bowed to one’s own teacher"
+        }
+      ],
+      "english_translation": "In a secluded place, seated comfortably, pure, with neck, head, and body held straight, established beyond the stages of life, restraining all the senses, one should bow with devotion to one’s teacher.",
+      "review_flags": [
+        "The edition's reading atyāśrama-sthaḥ is retained; the word is sometimes transmitted or understood differently."
+      ]
+    },
+    {
+      "id": "kaivalya-6",
+      "kind": "mantra",
+      "locator": "6",
+      "original_sanskrit": "हृत्पुण्डरीकं विरजं विशुद्धं विचिन्त्य मध्ये विशदं विशोकम् । अचिन्त्यमव्यक्तमनन्तरूपं दिव्यं प्रशान्तममृतं ब्रह्मयोनिम् ॥ ६॥",
+      "roman_transliteration": "hṛt-puṇḍarīkaṃ virajaṃ viśuddhaṃ vicintya madhye viśadaṃ viśokam | acintyam avyaktam ananta-rūpaṃ divyaṃ praśāntam amṛtaṃ brahma-yonim || 6 ||",
+      "synonyms": [
+        {
+          "term": "hṛt-puṇḍarīkam",
+          "meaning": "the lotus of the heart"
+        },
+        {
+          "term": "virajam",
+          "meaning": "stainless, free from passion"
+        },
+        {
+          "term": "viśuddham",
+          "meaning": "completely pure"
+        },
+        {
+          "term": "vicintya",
+          "meaning": "having contemplated"
+        },
+        {
+          "term": "madhye",
+          "meaning": "within, at the center"
+        },
+        {
+          "term": "viśadam",
+          "meaning": "clear, radiant"
+        },
+        {
+          "term": "viśokam",
+          "meaning": "free from sorrow"
+        },
+        {
+          "term": "acintyam avyaktam",
+          "meaning": "inconceivable, unmanifest"
+        },
+        {
+          "term": "ananta-rūpam",
+          "meaning": "of boundless form"
+        },
+        {
+          "term": "divyam",
+          "meaning": "divine, luminous"
+        },
+        {
+          "term": "praśāntam amṛtam",
+          "meaning": "utterly peaceful, immortal"
+        },
+        {
+          "term": "brahma-yonim",
+          "meaning": "the source or womb of Brahman"
+        }
+      ],
+      "english_translation": "Having contemplated the stainless, pure lotus of the heart, clear and free from sorrow at its center—inconceivable, unmanifest, of boundless form, divine, utterly peaceful and immortal, the source of Brahman—",
+      "review_flags": [
+        "The verse is syntactically continued into the next; the edition reads divyam, ‘divine,’ where some other recensions read śivam, ‘auspicious.’"
+      ]
+    },
+    {
+      "id": "kaivalya-7",
+      "kind": "mantra",
+      "locator": "7",
+      "original_sanskrit": "तमादिमध्यान्तविहीनमेकं विभुं चिदानन्दरूपमद्भुतम् । उमासहायं परमेश्वरं प्रभुं त्रिलोचनं नीलकण्ठं प्रशान्तम् । ध्यात्वा मुनीर्गच्छति भूतयोनिं समस्तसाक्षिं तमसः परस्तात् ॥ ७॥",
+      "roman_transliteration": "tam ādi-madhyānta-vihīnam ekaṃ vibhuṃ cid-ānanda-rūpam adbhutam | umā-sahāyaṃ parameśvaraṃ prabhuṃ trilocanaṃ nīlakaṇṭhaṃ praśāntam | dhyātvā munīr gacchati bhūta-yoniṃ samasta-sākṣiṃ tamasaḥ parastāt || 7 ||",
+      "synonyms": [
+        {
+          "term": "tam",
+          "meaning": "that (Brahman)"
+        },
+        {
+          "term": "ādi-madhya-anta-vihīnam",
+          "meaning": "without beginning, middle, or end"
+        },
+        {
+          "term": "ekam vibhum",
+          "meaning": "the One, all-pervading"
+        },
+        {
+          "term": "cid-ānanda-rūpam",
+          "meaning": "whose nature is consciousness and bliss"
+        },
+        {
+          "term": "adbhutam",
+          "meaning": "wondrous"
+        },
+        {
+          "term": "umāsahāyam",
+          "meaning": "with Umā as consort"
+        },
+        {
+          "term": "parameśvaram prabhum",
+          "meaning": "the Supreme Lord, the Master"
+        },
+        {
+          "term": "trilocanam nīlakaṇṭham",
+          "meaning": "three-eyed, blue-throated"
+        },
+        {
+          "term": "praśāntam",
+          "meaning": "profoundly peaceful"
+        },
+        {
+          "term": "dhyātvā",
+          "meaning": "having meditated upon"
+        },
+        {
+          "term": "muniḥ gacchati",
+          "meaning": "the sage goes to"
+        },
+        {
+          "term": "bhūta-yonim",
+          "meaning": "the source of beings"
+        },
+        {
+          "term": "samasta-sākṣim",
+          "meaning": "the witness of all"
+        },
+        {
+          "term": "tamasaḥ parastāt",
+          "meaning": "beyond darkness"
+        }
+      ],
+      "english_translation": "Meditating on Him—the One without beginning, middle, or end, all-pervading, wondrous, whose nature is consciousness and bliss; who is with Umā, the Supreme Lord, three-eyed, blue-throated, and profoundly peaceful—the sage reaches the source of beings, the witness of all, beyond darkness.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-8",
+      "kind": "mantra",
+      "locator": "8",
+      "original_sanskrit": "स ब्रह्मा स शिवः सेन्द्रः सोऽक्षरः परमः स्वराट् । स एव विष्णुः स प्राणः स कालोऽग्निः स चन्द्रमाः ॥ ८॥",
+      "roman_transliteration": "sa brahmā sa śivaḥ sendraḥ so'kṣaraḥ paramaḥ svarāṭ | sa eva viṣṇuḥ sa prāṇaḥ sa kālo'gniḥ sa candramāḥ || 8 ||",
+      "synonyms": [
+        {
+          "term": "saḥ brahmā",
+          "meaning": "He is Brahmā"
+        },
+        {
+          "term": "saḥ śivaḥ",
+          "meaning": "He is Śiva"
+        },
+        {
+          "term": "sa-indraḥ",
+          "meaning": "He is Indra"
+        },
+        {
+          "term": "akṣaraḥ",
+          "meaning": "the imperishable"
+        },
+        {
+          "term": "paramaḥ svarāṭ",
+          "meaning": "the highest self-ruler"
+        },
+        {
+          "term": "viṣṇuḥ",
+          "meaning": "Viṣṇu"
+        },
+        {
+          "term": "prāṇaḥ",
+          "meaning": "life-breath"
+        },
+        {
+          "term": "kālaḥ",
+          "meaning": "Time"
+        },
+        {
+          "term": "agniḥ",
+          "meaning": "Fire"
+        },
+        {
+          "term": "candramāḥ",
+          "meaning": "the Moon"
+        }
+      ],
+      "english_translation": "He is Brahmā; He is Śiva; He is Indra. He is the imperishable, the supreme self-ruler. He alone is Viṣṇu, the life-breath, Time, Fire, and the Moon.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-9",
+      "kind": "mantra",
+      "locator": "9",
+      "original_sanskrit": "स एव सर्वं यद्भूतं यच्च भव्यं सनातनम् । ज्ञात्वा तं मृत्युमेति नान्यः पन्था विमुक्तये ॥ ९॥",
+      "roman_transliteration": "sa eva sarvaṃ yad bhūtaṃ yac ca bhavyaṃ sanātanam | jñātvā taṃ mṛtyum eti nānyaḥ panthā vimuktaye || 9 ||",
+      "synonyms": [
+        {
+          "term": "sa eva",
+          "meaning": "He alone"
+        },
+        {
+          "term": "sarvam",
+          "meaning": "all"
+        },
+        {
+          "term": "yad bhūtam",
+          "meaning": "whatever has been, the past"
+        },
+        {
+          "term": "yat ca bhavyam",
+          "meaning": "and whatever is to be, the future"
+        },
+        {
+          "term": "sanātanam",
+          "meaning": "eternal"
+        },
+        {
+          "term": "jñātvā tam",
+          "meaning": "knowing Him"
+        },
+        {
+          "term": "mṛtyum eti",
+          "meaning": "one crosses death, reaches beyond death"
+        },
+        {
+          "term": "na anyaḥ panthā",
+          "meaning": "there is no other path"
+        },
+        {
+          "term": "vimuktaye",
+          "meaning": "for liberation"
+        }
+      ],
+      "english_translation": "He alone is all that has been and all that is to be, the Eternal. Knowing Him, one passes beyond death; there is no other path to liberation.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-10",
+      "kind": "mantra",
+      "locator": "10",
+      "original_sanskrit": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुना ॥ १०॥",
+      "roman_transliteration": "sarva-bhūta-stham ātmānaṃ sarva-bhūtāni cātmani | saṃpaśyan brahma paramaṃ yāti nānyena hetunā || 10 ||",
+      "synonyms": [
+        {
+          "term": "sarva-bhūta-stham ātmānam",
+          "meaning": "the Self abiding in all beings"
+        },
+        {
+          "term": "sarva-bhūtāni ātmani",
+          "meaning": "all beings in the Self"
+        },
+        {
+          "term": "saṃpaśyan",
+          "meaning": "clearly seeing, recognizing"
+        },
+        {
+          "term": "brahma paramam",
+          "meaning": "the supreme Brahman"
+        },
+        {
+          "term": "yāti",
+          "meaning": "attains, goes to"
+        },
+        {
+          "term": "na anyena hetunā",
+          "meaning": "by no other means"
+        }
+      ],
+      "english_translation": "Clearly seeing the Self abiding in all beings and all beings in the Self, one attains supreme Brahman; by no other means.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-11",
+      "kind": "mantra",
+      "locator": "11",
+      "original_sanskrit": "आत्मानमरणिं कृत्वा प्रणवं चोत्तरारणिम् । ज्ञाननिर्मथनाभ्यासात्पापं दहति पण्डितः ॥ ११॥",
+      "roman_transliteration": "ātmānam araṇiṃ kṛtvā praṇavaṃ cottarāraṇim | jñāna-nirmathanābhyāsāt pāpaṃ dahati paṇḍitaḥ || 11 ||",
+      "synonyms": [
+        {
+          "term": "ātmānam araṇim kṛtvā",
+          "meaning": "making the Self the lower fire-stick"
+        },
+        {
+          "term": "praṇavam",
+          "meaning": "the syllable Oṃ"
+        },
+        {
+          "term": "uttara-araṇim",
+          "meaning": "the upper fire-stick"
+        },
+        {
+          "term": "jñāna-nirmathana",
+          "meaning": "the churning that produces knowledge"
+        },
+        {
+          "term": "abhyāsāt",
+          "meaning": "through sustained practice"
+        },
+        {
+          "term": "pāpam dahati",
+          "meaning": "burns away evil"
+        },
+        {
+          "term": "paṇḍitaḥ",
+          "meaning": "the wise person"
+        }
+      ],
+      "english_translation": "Making the Self the lower fire-stick and Oṃ the upper one, the wise person burns away evil through the sustained practice of churning forth knowledge.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-12",
+      "kind": "mantra",
+      "locator": "12",
+      "original_sanskrit": "स एव मायापरिमोहितात्मा शरीरमास्थाय करोति सर्वम् । स्त्रियन्नपानादिविचित्रभोगैः स एव जाग्रत्परितृप्तिमेति ॥ १२॥",
+      "roman_transliteration": "sa eva māyā-parimohitātmā śarīram āsthāya karoti sarvam | striyannapānādi-vicitra-bhogaiḥ sa eva jāgrat-paritṛptim eti || 12 ||",
+      "synonyms": [
+        {
+          "term": "sa eva",
+          "meaning": "that very one, the Self"
+        },
+        {
+          "term": "māyā-parimohita-ātmā",
+          "meaning": "whose awareness is wholly deluded by māyā"
+        },
+        {
+          "term": "śarīram āsthāya",
+          "meaning": "having taken up a body"
+        },
+        {
+          "term": "karoti sarvam",
+          "meaning": "does all things"
+        },
+        {
+          "term": "strī-anna-pāna-ādi",
+          "meaning": "women, food, drink, and the like"
+        },
+        {
+          "term": "vicitra-bhogaiḥ",
+          "meaning": "through varied enjoyments"
+        },
+        {
+          "term": "jāgrat",
+          "meaning": "in the waking state"
+        },
+        {
+          "term": "paritṛptim eti",
+          "meaning": "comes to complete satisfaction"
+        }
+      ],
+      "english_translation": "That very Self, its awareness wholly deluded by māyā, takes up a body and does everything. Through varied enjoyments—women, food, drink, and the like—it finds satisfaction in the waking state.",
+      "review_flags": [
+        "The printed compound is read as strī-anna-pāna-ādi (‘women, food, drink, and the like’); the OCR is uncertain at this word."
+      ]
+    },
+    {
+      "id": "kaivalya-13",
+      "kind": "mantra",
+      "locator": "13",
+      "original_sanskrit": "स्वप्ने स जीवः सुखदुःखभोक्ता स्वमायया कल्पितजीवलोके । सुषुप्तिकाले सकले विलीने तमोऽभिभूतः सुखरूपमेति ॥ १३॥",
+      "roman_transliteration": "svapne sa jīvaḥ sukha-duḥkha-bhoktā sva-māyayā kalpita-jīva-loke | suṣupti-kāle sakale vilīne tamo'bhibhūtaḥ sukha-rūpam eti || 13 ||",
+      "synonyms": [
+        {
+          "term": "svapne",
+          "meaning": "in dream"
+        },
+        {
+          "term": "sa jīvaḥ",
+          "meaning": "that individual self"
+        },
+        {
+          "term": "sukha-duḥkha-bhoktā",
+          "meaning": "experiencer of pleasure and pain"
+        },
+        {
+          "term": "sva-māyayā",
+          "meaning": "by its own māyā, its own power of projection"
+        },
+        {
+          "term": "kalpita-jīva-loke",
+          "meaning": "in the world of living beings it has fashioned"
+        },
+        {
+          "term": "suṣupti-kāle",
+          "meaning": "at the time of deep sleep"
+        },
+        {
+          "term": "sakale vilīne",
+          "meaning": "when everything has dissolved"
+        },
+        {
+          "term": "tamaḥ-abhibhūtaḥ",
+          "meaning": "overcome by darkness, unknowing"
+        },
+        {
+          "term": "sukha-rūpam eti",
+          "meaning": "reaches the form of bliss"
+        }
+      ],
+      "english_translation": "In dream, that individual self experiences pleasure and pain in the world of living beings fashioned by its own māyā. In deep sleep, when all has dissolved, overcome by darkness, it reaches the form of bliss.",
+      "review_flags": [
+        "The verse calls deep sleep ‘bliss’ while also describing the sleeper as overcome by darkness; the distinction between bliss and ignorance is implicit."
+      ]
+    },
+    {
+      "id": "kaivalya-14",
+      "kind": "mantra",
+      "locator": "14",
+      "original_sanskrit": "पुनश्च जन्मान्तरकर्मयोगात्स एव जीवः स्वपिति प्रबुद्धः । पुरत्रये क्रीडति यश्च जीवस्ततस्तु जातं सकलं विचित्रम् । आधारमानन्दमखण्डबोधं यस्मिल्लयं याति पुरत्रयं च ॥ १४॥",
+      "roman_transliteration": "punaś ca janmāntara-karma-yogāt sa eva jīvaḥ svapiti prabuddhaḥ | pura-traye krīḍati yaś ca jīvas tatas tu jātaṃ sakalaṃ vicitram | ādhāram ānandam akhaṇḍa-bodhaṃ yasmillayaṃ yāti pura-trayaṃ ca || 14 ||",
+      "synonyms": [
+        {
+          "term": "punaḥ ca",
+          "meaning": "and again"
+        },
+        {
+          "term": "janmāntara-karma-yogāt",
+          "meaning": "through the connection with actions of another birth"
+        },
+        {
+          "term": "sa eva jīvaḥ",
+          "meaning": "that same individual self"
+        },
+        {
+          "term": "svapiti prabuddhaḥ",
+          "meaning": "sleeps and awakens"
+        },
+        {
+          "term": "pura-traye",
+          "meaning": "in the three cities/states (waking, dream, deep sleep)"
+        },
+        {
+          "term": "krīḍati",
+          "meaning": "plays, moves"
+        },
+        {
+          "term": "jīvaḥ",
+          "meaning": "the living self"
+        },
+        {
+          "term": "tataḥ tu jātam",
+          "meaning": "from it indeed arises"
+        },
+        {
+          "term": "sakalaṃ vicitram",
+          "meaning": "the whole manifold variety"
+        },
+        {
+          "term": "ādhāram",
+          "meaning": "the support"
+        },
+        {
+          "term": "ānandam akhaṇḍa-bodham",
+          "meaning": "bliss, undivided awareness"
+        },
+        {
+          "term": "yasmin layaṃ yāti",
+          "meaning": "in which dissolves"
+        },
+        {
+          "term": "pura-trayam",
+          "meaning": "the three states"
+        }
+      ],
+      "english_translation": "Again, through the force of actions from another birth, that same individual self sleeps and awakens. The living self moves through the three states, and from it the entire manifold world arises. It is the support, bliss, and undivided awareness in which the three states dissolve.",
+      "review_flags": [
+        "The syntax and referent of ‘from it arises’ are compressed; the translation follows the connection between the individual self, the three states, and their ground."
+      ]
+    },
+    {
+      "id": "kaivalya-15",
+      "kind": "mantra",
+      "locator": "15",
+      "original_sanskrit": "एतस्माज्जायते प्राणो मनः सर्वेन्द्रियाणि च । खं वायुर्ज्योतिरापश्च पृथ्वी विश्वस्य धारिणी ॥ १५॥",
+      "roman_transliteration": "etasmāj jāyate prāṇo manaḥ sarvendriyāṇi ca | khaṃ vāyur jyotir āpaś ca pṛthvī viśvasya dhāriṇī || 15 ||",
+      "synonyms": [
+        {
+          "term": "etasmāt",
+          "meaning": "from this (Brahman)"
+        },
+        {
+          "term": "jāyate",
+          "meaning": "arises"
+        },
+        {
+          "term": "prāṇaḥ",
+          "meaning": "the life-breath"
+        },
+        {
+          "term": "manaḥ",
+          "meaning": "mind"
+        },
+        {
+          "term": "sarva-indriyāṇi",
+          "meaning": "all the senses"
+        },
+        {
+          "term": "kham",
+          "meaning": "space, ether"
+        },
+        {
+          "term": "vāyuḥ",
+          "meaning": "air, wind"
+        },
+        {
+          "term": "jyotiḥ",
+          "meaning": "light, fire"
+        },
+        {
+          "term": "āpaḥ",
+          "meaning": "waters"
+        },
+        {
+          "term": "pṛthivī",
+          "meaning": "earth"
+        },
+        {
+          "term": "viśvasya dhāriṇī",
+          "meaning": "the bearer/support of the universe"
+        }
+      ],
+      "english_translation": "From this arise the life-breath, mind, and all the senses; space, air, light, water, and earth, the bearer of the universe.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-16",
+      "kind": "mantra",
+      "locator": "16",
+      "original_sanskrit": "यत्परं ब्रह्म सर्वात्मा विश्वस्यायतनं महत् । सूक्ष्मात्सूक्ष्मतरं नित्यं तत्त्वमेव त्वमेव तत् ॥ १६॥",
+      "roman_transliteration": "yat paraṃ brahma sarvātmā viśvasyāyatanaṃ mahat | sūkṣmāt sūkṣmataraṃ nityaṃ tat tvam eva tvam eva tat || 16 ||",
+      "synonyms": [
+        {
+          "term": "yat param brahma",
+          "meaning": "that supreme Brahman which"
+        },
+        {
+          "term": "sarva-ātmā",
+          "meaning": "is the Self of all"
+        },
+        {
+          "term": "viśvasya āyatanam mahat",
+          "meaning": "the great abode of the universe"
+        },
+        {
+          "term": "sūkṣmāt sūkṣmataram",
+          "meaning": "subtler than the subtle"
+        },
+        {
+          "term": "nityam",
+          "meaning": "eternal"
+        },
+        {
+          "term": "tat tvam eva",
+          "meaning": "That indeed are you"
+        },
+        {
+          "term": "tvam eva tat",
+          "meaning": "you indeed are That"
+        }
+      ],
+      "english_translation": "That supreme Brahman is the Self of all, the great abode of the universe, subtler than the subtle and eternal. That indeed are you; you indeed are That.",
+      "review_flags": [
+        "The manuscript's repeated tat tvam eva tvam eva tat is retained; it resembles but is not identical to the famous Chāndogya formulation."
+      ]
+    },
+    {
+      "id": "kaivalya-17",
+      "kind": "mantra",
+      "locator": "17",
+      "original_sanskrit": "जाग्रत्स्वप्नसुषुप्त्यादिप्रपञ्चं यत्प्रकाशते । तद्ब्रह्माहमिति ज्ञात्वा सर्वबन्धैः प्रमुच्यते ॥ १७॥",
+      "roman_transliteration": "jāgrat-svapna-suṣupty-ādi-prapañcaṃ yat prakāśate | tad brahmāham iti jñātvā sarva-bandhaiḥ pramucyate || 17 ||",
+      "synonyms": [
+        {
+          "term": "jāgrat-svapna-suṣupti-ādi-prapañcam",
+          "meaning": "the manifold of waking, dream, deep sleep, and the rest"
+        },
+        {
+          "term": "yat prakāśate",
+          "meaning": "that which illumines, makes manifest"
+        },
+        {
+          "term": "tat brahma aham",
+          "meaning": "‘That Brahman am I’"
+        },
+        {
+          "term": "iti jñātvā",
+          "meaning": "knowing thus"
+        },
+        {
+          "term": "sarva-bandhaiḥ",
+          "meaning": "from all bonds"
+        },
+        {
+          "term": "pramucyate",
+          "meaning": "one is completely released"
+        }
+      ],
+      "english_translation": "Knowing ‘I am that Brahman which illumines the manifold of waking, dream, deep sleep, and all the rest,’ one is released from every bond.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-18",
+      "kind": "mantra",
+      "locator": "18",
+      "original_sanskrit": "त्रिषु धामसु यद्भोग्यं भोक्ता भोगश्च यद्भवेत् । तेभ्यो विलक्षणः साक्षी चिन्मात्रोऽहं सदाशिवः ॥ १८॥",
+      "roman_transliteration": "triṣu dhāmasu yad bhogyaṃ bhoktā bhogaś ca yad bhavet | tebhyo vilakṣaṇaḥ sākṣī cinmātro'haṃ sadāśivaḥ || 18 ||",
+      "synonyms": [
+        {
+          "term": "triṣu dhāmasu",
+          "meaning": "in the three states"
+        },
+        {
+          "term": "yad bhogyam",
+          "meaning": "whatever is experienced"
+        },
+        {
+          "term": "bhoktā",
+          "meaning": "the experiencer"
+        },
+        {
+          "term": "bhogaḥ",
+          "meaning": "the experience"
+        },
+        {
+          "term": "yad bhavet",
+          "meaning": "whatever may be"
+        },
+        {
+          "term": "tebhyaḥ vilakṣaṇaḥ",
+          "meaning": "distinct from them"
+        },
+        {
+          "term": "sākṣī",
+          "meaning": "the witness"
+        },
+        {
+          "term": "cinmātraḥ",
+          "meaning": "pure consciousness alone"
+        },
+        {
+          "term": "aham sadāśivaḥ",
+          "meaning": "I am Sadāśiva, the ever-auspicious"
+        }
+      ],
+      "english_translation": "Whatever is experienced in the three states, whatever the experiencer and the experience may be—I am distinct from them, the witness, pure consciousness alone, Sadāśiva.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-19",
+      "kind": "mantra",
+      "locator": "19",
+      "original_sanskrit": "मय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम् । मयि सर्वं लयं याति तद्ब्रह्माद्वयमस्म्यहम् ॥ १९॥",
+      "roman_transliteration": "mayy eva sakalaṃ jātaṃ mayi sarvaṃ pratiṣṭhitam | mayi sarvaṃ layaṃ yāti tad brahmādvayam asmy aham || 19 ||",
+      "synonyms": [
+        {
+          "term": "mayi eva",
+          "meaning": "in me alone"
+        },
+        {
+          "term": "sakalam jātaṃ",
+          "meaning": "all that has arisen"
+        },
+        {
+          "term": "mayi sarvam pratiṣṭhitam",
+          "meaning": "all is established in me"
+        },
+        {
+          "term": "mayi sarvam layaṃ yāti",
+          "meaning": "all dissolves into me"
+        },
+        {
+          "term": "tat brahma advayam",
+          "meaning": "that nondual Brahman"
+        },
+        {
+          "term": "asmi aham",
+          "meaning": "I am"
+        }
+      ],
+      "english_translation": "All has arisen in me alone; all is established in me. All dissolves into me. I am that nondual Brahman.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-khanda-1",
+      "kind": "section_heading",
+      "locator": "End of first section",
+      "original_sanskrit": "प्रथमः खण्डः ॥ १॥",
+      "roman_transliteration": "prathamaḥ khaṇḍaḥ || 1 ||",
+      "synonyms": [
+        {
+          "term": "prathamaḥ",
+          "meaning": "first"
+        },
+        {
+          "term": "khaṇḍaḥ",
+          "meaning": "section, part"
+        }
+      ],
+      "english_translation": "First section.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-20",
+      "kind": "mantra",
+      "locator": "20",
+      "original_sanskrit": "अणोरणीयानहमेव तद्वन्महानहं विश्वमहं विचित्रम् । पुरातनोऽहं पुरुषोऽहमीशो हिरण्मयोऽहं शिवरूपमस्मि ॥ २०॥",
+      "roman_transliteration": "aṇor aṇīyān aham eva tadvan mahān ahaṃ viśvam ahaṃ vicitram | purātano'haṃ puruṣo'ham īśo hiraṇmayo'haṃ śiva-rūpam asmi || 20 ||",
+      "synonyms": [
+        {
+          "term": "aṇoḥ aṇīyān",
+          "meaning": "smaller than the atom"
+        },
+        {
+          "term": "aham eva",
+          "meaning": "I alone"
+        },
+        {
+          "term": "tadvat mahān",
+          "meaning": "likewise greater, vast"
+        },
+        {
+          "term": "viśvam",
+          "meaning": "the universe"
+        },
+        {
+          "term": "vicitram",
+          "meaning": "manifold, wondrous"
+        },
+        {
+          "term": "purātanaḥ",
+          "meaning": "ancient, primordial"
+        },
+        {
+          "term": "puruṣaḥ",
+          "meaning": "the Person, the indwelling Self"
+        },
+        {
+          "term": "īśaḥ",
+          "meaning": "the Lord"
+        },
+        {
+          "term": "hiraṇmayaḥ",
+          "meaning": "golden, radiant"
+        },
+        {
+          "term": "śiva-rūpam asmi",
+          "meaning": "I am of the nature of Śiva"
+        }
+      ],
+      "english_translation": "I alone am smaller than the atom and, likewise, vast. I am the universe, manifold and wondrous. I am ancient; I am the Person, the Lord, radiant and golden. I am of the nature of Śiva.",
+      "review_flags": [
+        "The compact phrase tadvan mahān is read as ‘likewise vast,’ following the contrast with smaller than the atom."
+      ]
+    },
+    {
+      "id": "kaivalya-21",
+      "kind": "mantra",
+      "locator": "21",
+      "original_sanskrit": "अपाणिपादोऽहमचिन्त्यशक्तिः पश्याम्यचक्षुः स शृणोम्यकर्णः । अहं विजानामि विविक्तिरूपो न चास्ति वेत्ता मम चित्सदाहम् ॥ २१॥",
+      "roman_transliteration": "apāṇi-pādo'ham acintya-śaktiḥ paśyāmy acakṣuḥ sa śṛṇomy akarṇaḥ | ahaṃ vijānāmi vivikti-rūpo na cāsti vettā mama cit sadāham || 21 ||",
+      "synonyms": [
+        {
+          "term": "apāṇi-pādaḥ aham",
+          "meaning": "I am without hands or feet"
+        },
+        {
+          "term": "acintya-śaktiḥ",
+          "meaning": "of inconceivable power"
+        },
+        {
+          "term": "paśyāmi acakṣuḥ",
+          "meaning": "I see without eyes"
+        },
+        {
+          "term": "saḥ śṛṇomi akarṇaḥ",
+          "meaning": "I hear without ears"
+        },
+        {
+          "term": "aham vijānāmi",
+          "meaning": "I know, I am conscious"
+        },
+        {
+          "term": "vivikti-rūpaḥ",
+          "meaning": "of a distinct, separate nature"
+        },
+        {
+          "term": "na ca asti vettā mama",
+          "meaning": "there is no knower of me"
+        },
+        {
+          "term": "cit sadā aham",
+          "meaning": "I am ever consciousness"
+        }
+      ],
+      "english_translation": "I am without hands or feet, of inconceivable power. I see without eyes and hear without ears. I know; my nature is distinct. There is no knower of me: I am ever consciousness.",
+      "review_flags": [
+        "The source's phrase vivikti-rūpaḥ and the final syntax are unusual; this translation follows the printed reading rather than silently normalizing it."
+      ]
+    },
+    {
+      "id": "kaivalya-22",
+      "kind": "mantra",
+      "locator": "22",
+      "original_sanskrit": "वेदैरनेकैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम् । न पुण्यपापे मम नास्ति नाशो न जन्म देहेन्द्रियबुद्धिरस्ति ॥ २२॥",
+      "roman_transliteration": "vedair anekair aham eva vedyo vedānta-kṛd veda-vid eva cāham | na puṇya-pāpe mama nāsti nāśo na janma dehendriya-buddhir asti || 22 ||",
+      "synonyms": [
+        {
+          "term": "vedaiḥ anekaiḥ",
+          "meaning": "by the many Vedas"
+        },
+        {
+          "term": "aham eva vedyaḥ",
+          "meaning": "I alone am to be known"
+        },
+        {
+          "term": "vedānta-kṛt",
+          "meaning": "author or revealer of Vedānta"
+        },
+        {
+          "term": "veda-vit",
+          "meaning": "knower of the Veda"
+        },
+        {
+          "term": "na puṇya-pāpe mama",
+          "meaning": "merit and demerit are not mine"
+        },
+        {
+          "term": "na asti nāśaḥ",
+          "meaning": "there is no destruction"
+        },
+        {
+          "term": "na janma",
+          "meaning": "no birth"
+        },
+        {
+          "term": "deha-indriya-buddhiḥ",
+          "meaning": "body, senses, or intellect"
+        },
+        {
+          "term": "asti",
+          "meaning": "exists as (my identity)"
+        }
+      ],
+      "english_translation": "I alone am to be known through the many Vedas; I am the maker of Vedānta and the knower of the Veda. Merit and demerit are not mine; I have no destruction or birth, nor am I body, senses, or intellect.",
+      "review_flags": [
+        "The final clause is elliptical in the source; ‘I am not’ is supplied from the negation and preceding first-person declarations."
+      ]
+    },
+    {
+      "id": "kaivalya-23",
+      "kind": "mantra",
+      "locator": "23",
+      "original_sanskrit": "न भूमिरापो न च वह्निरस्ति न चानिलो मेऽस्ति न चाम्बरं च । एवं विदित्वा परमात्मरूपं गुहाशयं निष्कलमद्वितीयम् ॥ २३॥",
+      "roman_transliteration": "na bhūmir āpo na ca vahnir asti na cānilo me'sti na cāmbaraṃ ca | evaṃ viditvā paramātma-rūpaṃ guhāśayaṃ niṣkalam advitīyam || 23 ||",
+      "synonyms": [
+        {
+          "term": "na bhūmiḥ",
+          "meaning": "there is no earth"
+        },
+        {
+          "term": "āpaḥ",
+          "meaning": "water"
+        },
+        {
+          "term": "na ca vahniḥ",
+          "meaning": "nor fire"
+        },
+        {
+          "term": "na anilaḥ me asti",
+          "meaning": "nor is air mine / in me"
+        },
+        {
+          "term": "na ca ambaram",
+          "meaning": "nor space"
+        },
+        {
+          "term": "evam viditvā",
+          "meaning": "knowing thus"
+        },
+        {
+          "term": "paramātma-rūpam",
+          "meaning": "the nature of the Supreme Self"
+        },
+        {
+          "term": "guhāśayam",
+          "meaning": "dwelling in the heart's cave"
+        },
+        {
+          "term": "niṣkalam",
+          "meaning": "without parts"
+        },
+        {
+          "term": "advitīyam",
+          "meaning": "without a second, nondual"
+        }
+      ],
+      "english_translation": "Knowing thus the Supreme Self—dwelling in the heart’s cave, without parts and nondual—in me there is no earth, water, fire, air, or space.",
+      "review_flags": [
+        "The verse is an incomplete sentence that continues into verse 24; the translation carries its opening participial clause forward."
+      ]
+    },
+    {
+      "id": "kaivalya-24",
+      "kind": "mantra",
+      "locator": "24",
+      "original_sanskrit": "समस्तसाक्षिं सदसद्विहीनं प्रयाति शुद्धं परमात्मरूपम् । यः शतरुद्रियमधीते सोऽग्निपूतो भवति स वायुपूतो भवति स आत्मपूतो भवति स सुरापानात्पूतो भवति स ब्रह्महत्यायाः पूतो भवति स सुवर्णस्तेयात्पूतो भवति स कृत्याकृत्यात्पूतो भवति तस्मादविमुक्तमाश्रितो भवत्याश्रमी सर्वदा सकृज्जपेत् । अनेन ज्ञानमाप्नोति संसारार्णवनाशनम् । तस्मादेवं विदित्वैनं कैवल्यं पदमश्नुते कैवल्यं पदमश्नुते इति ॥ २४॥",
+      "roman_transliteration": "samasta-sākṣiṃ sad-asad-vihīnaṃ prayāti śuddhaṃ paramātma-rūpam | yaḥ śata-rudriyam adhīte so'gni-pūto bhavati sa vāyu-pūto bhavati sa ātma-pūto bhavati sa surā-pānāt pūto bhavati sa brahma-hatyāyāḥ pūto bhavati sa suvarṇa-steyāt pūto bhavati sa kṛtyākṛtyāt pūto bhavati tasmād avimuktam āśrito bhavaty āśramī sarvadā sakṛj japet | anena jñānam āpnoti saṃsārārṇava-nāśanam | tasmād evaṃ viditvainaṃ kaivalyaṃ padam aśnute kaivalyaṃ padam aśnute iti || 24 ||",
+      "synonyms": [
+        {
+          "term": "samasta-sākṣim",
+          "meaning": "the witness of all"
+        },
+        {
+          "term": "sat-asat-vihīnam",
+          "meaning": "free from being and non-being, beyond the manifest and unmanifest"
+        },
+        {
+          "term": "prayāti",
+          "meaning": "one reaches, attains"
+        },
+        {
+          "term": "śuddham paramātma-rūpam",
+          "meaning": "the pure form of the Supreme Self"
+        },
+        {
+          "term": "yaḥ śata-rudriyam adhīte",
+          "meaning": "whoever recites/studies the Śatarudriya hymn"
+        },
+        {
+          "term": "agni-pūtaḥ",
+          "meaning": "purified by Fire"
+        },
+        {
+          "term": "vāyu-pūtaḥ",
+          "meaning": "purified by Wind"
+        },
+        {
+          "term": "ātma-pūtaḥ",
+          "meaning": "purified in the Self"
+        },
+        {
+          "term": "surā-pānāt",
+          "meaning": "from drinking intoxicating liquor"
+        },
+        {
+          "term": "brahma-hatyāyāḥ",
+          "meaning": "from the sin of killing a brāhmaṇa"
+        },
+        {
+          "term": "suvarṇa-steyāt",
+          "meaning": "from stealing gold"
+        },
+        {
+          "term": "kṛtyākṛtyāt",
+          "meaning": "from what ought and ought not be done, from ritual/actional faults"
+        },
+        {
+          "term": "avimuktam āśritaḥ",
+          "meaning": "one who has taken refuge in Avimukta (Vārāṇasī)"
+        },
+        {
+          "term": "āśramī",
+          "meaning": "a person in a life-stage / religious discipline"
+        },
+        {
+          "term": "sarvadā sakṛj japet",
+          "meaning": "should recite it once each day, always"
+        },
+        {
+          "term": "anena jñānam āpnoti",
+          "meaning": "by this one attains knowledge"
+        },
+        {
+          "term": "saṃsāra-arṇava-nāśanam",
+          "meaning": "the destruction of the ocean of saṃsāra"
+        },
+        {
+          "term": "kaivalyaṃ padam aśnute",
+          "meaning": "one attains the state of liberation"
+        }
+      ],
+      "english_translation": "One reaches the pure nature of the Supreme Self, the witness of all, beyond being and non-being. Whoever recites the Śatarudriya is purified by Fire, purified by Wind, purified in the Self; purified of drinking liquor, of the killing of a brāhmaṇa, of stealing gold, and of faults of action. Therefore, one who has taken refuge in Avimukta should recite it once daily, always. Through this one gains knowledge, which destroys the ocean of saṃsāra. Knowing this, one attains the state of liberation—one attains the state of liberation.",
+      "review_flags": [
+        "The long prose-like ending is printed as part of verse 24. Avimukta is traditionally associated with Vārāṇasī. Kṛtyākṛtya and the instruction ‘sakṛj japet’ admit more than one construal; a specialist review should confirm them."
+      ]
+    },
+    {
+      "id": "kaivalya-khanda-2",
+      "kind": "section_heading",
+      "locator": "End of second section",
+      "original_sanskrit": "द्वितीयः खण्डः ॥ २॥",
+      "roman_transliteration": "dvitīyaḥ khaṇḍaḥ || 2 ||",
+      "synonyms": [
+        {
+          "term": "dvitīyaḥ",
+          "meaning": "second"
+        },
+        {
+          "term": "khaṇḍaḥ",
+          "meaning": "section, part"
+        }
+      ],
+      "english_translation": "Second section.",
+      "review_flags": []
+    },
+    {
+      "id": "kaivalya-closing-shanti",
+      "kind": "invocation_incipt",
+      "locator": "Closing śānti formula as printed",
+      "original_sanskrit": "ॐ सह नाववतु इति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāv avatu iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may He protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; the formula beginning ‘May He protect us both’"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. ‘May He protect us both’—thus the peace invocation.",
+      "review_flags": [
+        "The edition gives only this incipit and does not print the full Saha Nāvavatu prayer here; no unprinted words have been supplied."
+      ]
+    },
+    {
+      "id": "kaivalya-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इत्यथर्ववेदीया कैवल्योपनिषत्समाप्ता ॥ १३॥",
+      "roman_transliteration": "ity atharva-vedīyā kaivalyopaniṣat samāptā || 13 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "atharva-vedīyā",
+          "meaning": "belonging to the Atharvaveda"
+        },
+        {
+          "term": "kaivalya-upaniṣat",
+          "meaning": "the Kaivalya Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is completed, has ended"
+        }
+      ],
+      "english_translation": "Thus the Atharvavedīya Kaivalya Upaniṣad is complete.",
+      "review_flags": [
+        "This edition's Atharvaveda attribution differs from the Muktikā list's Kṛṣṇa Yajurveda classification; both are preserved in the source notes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "bahvricha",
+  "order": 107,
+  "name_iast": "Bahvṛca",
+  "name_devanagari": "बह्वृच उपनिषद्",
+  "veda": "Ṛgveda",
+  "source": {
+    "source_id": "antigravity-bahvricha",
+    "edition": "Supplied Antigravity Sanskrit-only archive witness (edition unidentified)",
+    "scan_pages": [],
+    "verification": "The local witness contains the prefatory invocation, both occurrences of the Vāk–Manas peace formula, verses 1–9, and the completion colophon. The Marathi synopsis was excluded. Source edition and collation against the selected 1917 scan remain pending.",
+    "source_boundaries": "Prefatory invocation and peace formula; verses 1–9; repeated concluding peace formula and colophon.",
+    "witness_path": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/vedaH__misc__upaniShat__shAktA__bahvruch.txt",
+    "witness_sha256": "71722785de5dcf81cd8b99c9b88eb0e3954421d777a69114aebc3d6de032b852"
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "first_pass_pending_source_collation",
+  "records": [
+    {
+      "id": "bahvricha-opening-peace",
+      "kind": "invocation",
+      "locator": "Opening invocation and peace formula",
+      "original_sanskrit": "॥ बह्वृच उपनिषत् ॥\nबह्वृचाख्यब्रह्मविद्या महाखण्डार्थवैभवम् ।\nअखण्डानन्दसाम्राज्यं रामचन्द्रपदं भजे ॥\nॐ वाङ्‌मे मनसि प्रतिष्ठिता । मनो मे वाचि प्रतिष्ठितम् । आविरावीर्म एधि ।\nवेदस्य म आणीस्थः । श्रुतं मे मा प्रहासीः । अनेनाधीतेनाहोरात्रान्सन्दधामि ।\nऋतं वदिष्यामि । सत्यं वदिष्यामि । तन्मामवतु । तद्वक्तारमवतु । अवतु माम् ।\nअवतु वक्तारम् । अवतु वक्तारम् । ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "english_translation": "I worship the feet of Rāmacandra, the realm of undivided bliss, the great wealth of meaning in the Brahmavidyā called the Bahvṛca Upaniṣad.\n\n“May my speech be established in my mind; may my mind be established in my speech. Reveal yourself to me. O Veda, be firmly established in me. May what I have heard not forsake me. Through this study I join day and night. I will speak ṛta; I will speak truth. May That protect me; may That protect the speaker. Protect me; protect the speaker; protect the speaker. Om. Peace, peace, peace.”",
+      "synonyms": [
+        {
+          "term": "bahvṛca",
+          "meaning": "one rich in Ṛgvedic verses or recitation"
+        },
+        {
+          "term": "akhaṇḍānanda",
+          "meaning": "undivided bliss"
+        },
+        {
+          "term": "ṛta",
+          "meaning": "cosmic order and truth"
+        },
+        {
+          "term": "vāk",
+          "meaning": "speech"
+        },
+        {
+          "term": "śruti",
+          "meaning": "what is heard, revealed teaching"
+        }
+      ],
+      "review_flags": [
+        "The prefatory verse and opening/closing peace formulae are preserved from the supplied witness; source edition and scan collation remain pending."
+      ],
+      "roman_transliteration": "|| bahvṛca upaniṣat ||\nbahvṛcākhyabrahmavidyā mahākhaṇḍārthavaibhavam |\nakhaṇḍānandasāmrājyaṃ rāmacandrapadaṃ bhaje ||\noṃ vāṅ‌me manasi pratiṣṭhitā | mano me vāci pratiṣṭhitam | āvirāvīrma edhi |\nvedasya ma āṇīsthaḥ | śrutaṃ me mā prahāsīḥ | anenādhītenāhorātrānsandadhāmi |\nṛtaṃ vadiṣyāmi | satyaṃ vadiṣyāmi | tanmāmavatu | tadvaktāramavatu | avatu mām |\navatu vaktāram | avatu vaktāram | oṃ śāntiḥ śāntiḥ śāntiḥ ||"
+    },
+    {
+      "id": "bahvricha-verses-1-through-5",
+      "kind": "teaching",
+      "locator": "Verses 1–5: the Goddess creates the universe and is nondual awareness",
+      "original_sanskrit": "हरिः ॐ ॥ देवी ह्येकाग्र एवासीत् । सैव जगदण्डमसृजत् ।\nकामकलेति विज्ञायते । श्रृङ्गारकलेति विज्ञायते ॥ १ ॥\nतस्या एव ब्रह्मा अजीजनत् । विष्णुरजीजनत् । रुद्रोऽजीजनत् ।\nसर्वे मरुद्‌गणा अजीजनत् । गन्धर्वाप्सरसः किन्नरा वादित्रवादिनः\nसमन्ताद् अजीजनत् । भोग्यं अजीजनत् । सर्वं अजीजनत् ।\nसर्वं शाक्तं अजीजनत् । अण्डजं स्वेदजं उद्‌भिज्जं जरायुजं\nयत्किञ्चैतत् प्राणि स्थावरजङ्गमं मनुष्यं अजीजनत् ॥ २ ॥\nसा एषा परा शक्तिः । सा एषा शाम्भवीविद्या कादिविद्येति\nवा हादिविद्येति वा सादिविद्येति वा रहस्यम् । ओमों वाचि प्रतिष्ठा ॥ ३ ॥\nसा एव पुरत्रयं शरीरत्रयं व्याप्य बहिरन्तरवभासयन्ती\nदेशकालवस्त्वन्तरसङ्गान् महात्रिपुरसुन्दरी वै प्रत्यक्‌ चितिः ॥ ४ ॥\nसैवात्मा ततोऽन्यद् असत्यं अनात्मा । अत एषा ब्रह्मासंवित्तिः भावाभावकलाविनिर्मुक्ता\nचिद्विद्याऽद्वितीयब्रह्मसंवित्तिः सच्चिदानन्दलहरी महात्रिपुरसुन्दरी बहिरन्तरनुप्रविश्य\nस्वयमेकैव विभाति । यदस्ति सन्मात्रम् । यद्विभाति चिन्मात्रम् । यत्प्रियमानन्दं तदेतत्\nसर्वाकारा महात्रिपुरसुन्दरी । त्वं चाहं च सर्वं विश्वं सर्वदेवता । इतरत्सर्वं महात्रिपुरसुन्दरी ।\nसत्यमेकं ललिताख्यं वस्तु तद् अद्वितीयमखण्डार्थं परं ब्रह्म ॥ ५ ॥",
+      "english_translation": "The Goddess alone was there, one-pointed. She herself created the cosmic egg. She is known as Kāmakalā and as Śṛṅgārakalā. (1)\n\nFrom her were born Brahmā, Viṣṇu, and Rudra; all the hosts of Maruts; Gandharvas, Apsarases, Kinnaras, and musicians all around. She created what is to be enjoyed; she created everything; she created all that belongs to Śakti. She created the four kinds of birth—egg-born, moisture-born, sprouting from the earth, and womb-born—and every creature, whatever lives, stationary or moving, including human beings. (2)\n\nShe is that supreme Power. She is Śāmbhavī Vidyā, the secret known as the Kādi, Hādi, or Sādi Vidyā. Oṃ is established in speech. (3)\n\nPervading the three cities and the three bodies, illumining them within and without, unattached to distinctions of place, time, and object, she alone is the inward awareness, Mahātripurasundarī. (4)\n\nShe alone is the Self; all else is unreal and not-Self. She is the awareness of Brahman, free from every division of being and nonbeing: the knowledge of consciousness, the nondual awareness of Brahman, the wave of being, consciousness, and bliss. Entering within and without, Mahātripurasundarī alone shines by herself. Whatever exists is pure being; whatever shines is pure consciousness; whatever is dear is bliss. All forms are this Mahātripurasundarī. You and I, the whole universe, and all the deities are she; everything else is Mahātripurasundarī. The one true reality called Lalitā is the nondual, undivided meaning—the supreme Brahman. (5)",
+      "synonyms": [
+        {
+          "term": "jagad-aṇḍa",
+          "meaning": "the cosmic egg or universe"
+        },
+        {
+          "term": "kāmakalā",
+          "meaning": "the creative power of desire"
+        },
+        {
+          "term": "parā śakti",
+          "meaning": "supreme power"
+        },
+        {
+          "term": "Śāmbhavī vidyā",
+          "meaning": "the sacred knowledge associated with Śambhu"
+        },
+        {
+          "term": "pratyak-citiḥ",
+          "meaning": "inward consciousness"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being, consciousness, and bliss"
+        }
+      ],
+      "review_flags": [
+        "The Sanskrit witness contains unusual forms and mantric expressions such as ओमों; translation follows the transcription without silently emending it. Collate against a reliable edition."
+      ],
+      "roman_transliteration": "hariḥ oṃ || devī hyekāgra evāsīt | saiva jagadaṇḍamasṛjat |\nkāmakaleti vijñāyate | śrṛṅgārakaleti vijñāyate || 1 ||\ntasyā eva brahmā ajījanat | viṣṇurajījanat | rudro’jījanat |\nsarve marud‌gaṇā ajījanat | gandharvāpsarasaḥ kinnarā vāditravādinaḥ\nsamantād ajījanat | bhogyaṃ ajījanat | sarvaṃ ajījanat |\nsarvaṃ śāktaṃ ajījanat | aṇḍajaṃ svedajaṃ ud‌bhijjaṃ jarāyujaṃ\nyatkiñcaitat prāṇi sthāvarajaṅgamaṃ manuṣyaṃ ajījanat || 2 ||\nsā eṣā parā śaktiḥ | sā eṣā śāmbhavīvidyā kādividyeti\nvā hādividyeti vā sādividyeti vā rahasyam | omoṃ vāci pratiṣṭhā || 3 ||\nsā eva puratrayaṃ śarīratrayaṃ vyāpya bahirantaravabhāsayantī\ndeśakālavastvantarasaṅgān mahātripurasundarī vai pratyak‌ citiḥ || 4 ||\nsaivātmā tato’nyad asatyaṃ anātmā | ata eṣā brahmāsaṃvittiḥ bhāvābhāvakalāvinirmuktā\ncidvidyā’dvitīyabrahmasaṃvittiḥ saccidānandalaharī mahātripurasundarī bahirantaranupraviśya\nsvayamekaiva vibhāti | yadasti sanmātram | yadvibhāti cinmātram | yatpriyamānandaṃ tadetat\nsarvākārā mahātripurasundarī | tvaṃ cāhaṃ ca sarvaṃ viśvaṃ sarvadevatā | itaratsarvaṃ mahātripurasundarī |\nsatyamekaṃ lalitākhyaṃ vastu tad advitīyamakhaṇḍārthaṃ paraṃ brahma || 5 ||"
+    },
+    {
+      "id": "bahvricha-verses-6-through-9",
+      "kind": "teaching_and_conclusion",
+      "locator": "Verses 6–9: the great reality, mahāvākyas, and Śrīvidyā",
+      "original_sanskrit": "पञ्चरूपपरित्यागात् अस्वरूपप्रहाणतः ।\nअधिष्ठानं परं तत्त्वं एकं सच्छिष्यते महत् ॥ इति ॥ ६ ॥\nप्रज्ञानं ब्रह्मेति वा अहं ब्रह्मास्मीति वा भाष्यते ।\nतत्त्वमसीत्येव सम्भाष्यते ।\nअयमात्मा ब्रह्मेति वा ब्रह्मैवाहमस्मीति वा ॥ ७ ॥\nयोऽहमस्मीति वा सोऽहमस्मीति वा योऽसौ सोऽहमस्मीति वा या भाष्यते\nसैषा षोडशी श्रीविद्या पञ्चदशाक्षरी श्रीमहात्रिपुरसुन्दरी बालाम्बिकेति\nबगलेति वा मातङ्गीति स्वयंवरकल्याणीति भुवनेश्वरीति चामुण्डेति चण्डेति\nवाराहीति तिरस्करिणीति राजमातङ्गीति वा शुकश्यामलेति वा लघुश्यामलेति\nवा अश्वारूढेति वा प्रत्यङ्‌गिरा धूमावती सावित्री गायत्री सरस्वती ब्रह्मानन्दकलेति ॥ ८ ॥\nऋचो अक्षरे परमे व्योमन् । यस्मिन् देवा अधि विश्वे निषेदुः ।\nयस्तन्न वेद किं ऋचा करिष्यति ।\nय इत्तद्विदुस्त इमे समासते । इत्युपनिषत् ॥ ९ ॥\nॐ वाङ्‌मे मनसि प्रतिष्ठिता । मनो मे वाचि प्रतिष्ठितम् । आविरावीर्म एधि ।\nवेदस्य म आणीस्थः । श्रुतं मे मा प्रहासीः । अनेनाधीतेनाहोरात्रान् सन्दधामि ।\nऋतं वदिष्यामि । सत्यं वदिष्यामि । तन्मामवतु । तद्वक्तारमवतु । अवतु माम् ।\nअवतु वक्तारम् । अवतु वक्तारम् । ॐ शान्तिः शान्तिः शान्तिः ॥\n॥ इति बह्वृचोपनिषत् ॥",
+      "english_translation": "When the fivefold forms are relinquished and the false sense of form is abandoned, the one great supreme reality, the ground, alone remains as being. (6)\n\nIt is expressed as “Consciousness is Brahman,” or “I am Brahman.” It is spoken as “You are That”; as “This Self is Brahman”; or as “I indeed am Brahman.” (7)\n\nWhatever is declared as “I am,” “I am That,” or “I am that very one”—this is the sixteenfold Śrīvidyā, the fifteen-syllabled mantra, Śrī Mahātripurasundarī, also called Bālā, Ambikā, Bagalā, Mātaṅgī, Svayaṃvarakalyāṇī, Bhuvaneśvarī, Cāmuṇḍā, Caṇḍā, Vārāhī, Tiraskarīṇī, Rājamātaṅgī, Śukaśyāmalā, Laghūśyāmalā, Aśvārūḍhā, Pratyaṅgirā, Dhūmāvatī, Sāvitrī, Gāyatrī, Sarasvatī, and Brahmānandakalā. (8)\n\nThe Ṛg verses are set in the supreme imperishable expanse, where all the gods have taken their seats. What can the Ṛg verses do for one who does not know That? Those who know That dwell together here. (9)\n\n“May my speech be established in my mind; may my mind be established in my speech. Reveal yourself to me. O Veda, be firmly established in me. May what I have heard not forsake me. Through this study I join day and night. I will speak ṛta; I will speak truth. May That protect me; may That protect the speaker. Protect me; protect the speaker; protect the speaker. Om. Peace, peace, peace.”\n\nThus ends the Bahvṛca Upaniṣad.",
+      "synonyms": [
+        {
+          "term": "adhiṣṭhāna",
+          "meaning": "ground or underlying support"
+        },
+        {
+          "term": "mahāvākya",
+          "meaning": "great Upaniṣadic declaration"
+        },
+        {
+          "term": "Śrīvidyā",
+          "meaning": "the sacred knowledge of the Goddess"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "imperishable reality or syllable"
+        },
+        {
+          "term": "parama vyoman",
+          "meaning": "supreme expanse"
+        }
+      ],
+      "review_flags": [
+        "The identification of the sixteenfold and fifteen-syllabled Śrīvidyā is retained as the text states; mantric interpretation needs specialist review.",
+        "The final Ṛgvedic verse is rendered with its Upaniṣadic context in mind; compare its wording and punctuation with the selected recension."
+      ],
+      "roman_transliteration": "pañcarūpaparityāgāt asvarūpaprahāṇataḥ |\nadhiṣṭhānaṃ paraṃ tattvaṃ ekaṃ sacchiṣyate mahat || iti || 6 ||\nprajñānaṃ brahmeti vā ahaṃ brahmāsmīti vā bhāṣyate |\ntattvamasītyeva sambhāṣyate |\nayamātmā brahmeti vā brahmaivāhamasmīti vā || 7 ||\nyo’hamasmīti vā so’hamasmīti vā yo’sau so’hamasmīti vā yā bhāṣyate\nsaiṣā ṣoḍaśī śrīvidyā pañcadaśākṣarī śrīmahātripurasundarī bālāmbiketi\nbagaleti vā mātaṅgīti svayaṃvarakalyāṇīti bhuvaneśvarīti cāmuṇḍeti caṇḍeti\nvārāhīti tiraskariṇīti rājamātaṅgīti vā śukaśyāmaleti vā laghuśyāmaleti\nvā aśvārūḍheti vā pratyaṅ‌girā dhūmāvatī sāvitrī gāyatrī sarasvatī brahmānandakaleti || 8 ||\nṛco akṣare parame vyoman | yasmin devā adhi viśve niṣeduḥ |\nyastanna veda kiṃ ṛcā kariṣyati |\nya ittadvidusta ime samāsate | ityupaniṣat || 9 ||\noṃ vāṅ‌me manasi pratiṣṭhitā | mano me vāci pratiṣṭhitam | āvirāvīrma edhi |\nvedasya ma āṇīsthaḥ | śrutaṃ me mā prahāsīḥ | anenādhītenāhorātrān sandadhāmi |\nṛtaṃ vadiṣyāmi | satyaṃ vadiṣyāmi | tanmāmavatu | tadvaktāramavatu | avatu mām |\navatu vaktāram | avatu vaktāram | oṃ śāntiḥ śāntiḥ śāntiḥ ||\n|| iti bahvṛcopaniṣat ||"
+    }
+  ]
+}

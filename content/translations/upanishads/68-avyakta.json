@@ -1,0 +1,223 @@
+{
+  "id": "avyakta",
+  "order": 68,
+  "name_iast": "Avyakta",
+  "name_devanagari": "अव्यक्त उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      437,
+      440
+    ],
+    "printed_pages": [
+      423,
+      426
+    ],
+    "verification": "The title, opening benediction, six numbered sections, closing invocation, and colophon were checked against scan images 437–440. A supplied standalone Sanskrit witness assisted transcription; its normalized word division is not treated as a diplomatic transcription of the scan.",
+    "source_boundaries": "Avyakta begins on scan p. 437 (printed p. 423), after Hayagrīvopaniṣad, and ends on scan p. 440 (printed p. 426), immediately before Ekākṣaropaniṣad. The edition labels it 71; the Muktikā inventory assigns order 68."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "avyakta-opening",
+      "kind": "invocation",
+      "locator": "Title, benedictory verse, and opening peace invocation",
+      "original_sanskrit": "अव्यक्तोपनिषद् -\nस्वाज्ञानासुरराड्‌ग्रासस्वज्ञाननरकेसरी ।\nप्रतियोगिविनिर्मुक्तं ब्रह्ममात्रं करोतु माम् ॥\nॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ॥ सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोद् अनिराकरणं मे अस्तु अनिराकरणं मे अस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥ ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "synonyms": [
+        {
+          "term": "avyakta",
+          "meaning": "the Unmanifest, the unknowable source preceding manifest creation"
+        },
+        {
+          "term": "Prajāpati",
+          "meaning": "the Lord of creatures; creator in the cosmogonic narrative"
+        },
+        {
+          "term": "Māyā",
+          "meaning": "the power associated here with the green principle"
+        },
+        {
+          "term": "brahmacarya",
+          "meaning": "disciplined celibate practice"
+        }
+      ],
+      "english_translation": "Avyakta Upaniṣad. May the lion of self-knowledge, who devours the demon-king of ignorance, make me Brahman alone, free from opposition. Om. May all my limbs flourish: speech, breath, sight, hearing, strength, and all the senses. May I not reject Brahman; may Brahman not reject me. May there be no rejection for me. May the teachings of the Upaniṣads abide in me, devoted to the Self; may they abide in me. Om. Peace, peace, peace. Hariḥ Om.",
+      "review_flags": [
+        "The archive witness normalizes spacing and word division; exact spellings should be collated against the scan before final publication."
+      ],
+      "roman_transliteration": "avyaktopaniṣad -\nsvājñānāsurarāḍ‌grāsasvajñānanarakesarī |\npratiyogivinirmuktaṃ brahmamātraṃ karotu mām ||\noṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotramatho balamindriyāṇi ca sarvāṇi || sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarod anirākaraṇaṃ me astu anirākaraṇaṃ me astu tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu || || oṃ śāntiḥ śāntiḥ śāntiḥ ||"
+    },
+    {
+      "id": "avyakta-section-1",
+      "kind": "prose",
+      "locator": "Section 1",
+      "original_sanskrit": "हरिः ॐ । पुरा किल इदं न किञ्च नासीत् । न द्यौः न अन्तरिक्षं न पृथिवी । केवलं ज्योतीरूपम् । अनादि अनन्तं अन्अणु अस्थूलरूपं अरूपं रूपवद् अविज्ञेयं । ज्ञानरूपं आनन्दमयं आसीत् । तद् अनन्यत् तद् द्वेधा अभूद् । हरितं एकं रक्तं अपरम् । तत्र यद् रक्तं तत् पुंसो रूपं अभूत् । यद् हरितं तन् मायायाः । तौ समगच्छतः । तयोः वीर्यं एवं अनन्दत् । तद् अवर्धत । तद् अण्डं अभूत् ह इमम् । तत्परिणममानं अभूत् । ततः परमेष्ठी व्यजायत । सो अभिजिज्ञासत किं मे कुलं किं मे कृत्यं इति । तं ह वाक् अदृश्यमानाभि उवाच । भोभो प्रजापते त्वं अव्यक्तात् उत्पन्नोऽसि व्यक्तं ते कृत्यमिति । किं अव्यक्तं यस्माद् अहं आसिषम् । किं तद् व्यक्त यन्मे कृत्यमिति । स अब्रवीद् अविज्ञेयं हि तत् सौम्य तेजः । यद् अविज्ञेयं तदव्यक्तम् । तत् चेत् जिज्ञाससि मां अवगच्छेति । स होवाच कैषा त्वं ब्रह्मवाक् यद् असि शंस आत्मानं इति । सा तु अब्रवीत् तपसा मां विजिज्ञासस्व इति । स ह सहस्रं समा ब्रह्मचर्यं अध्युवासाध्युवास ॥ १ ॥",
+      "synonyms": [
+        {
+          "term": "dhyāna-yajña",
+          "meaning": "sacrifice performed through meditation"
+        },
+        {
+          "term": "Prajāpati",
+          "meaning": "the creator and lord of creatures"
+        },
+        {
+          "term": "chandas",
+          "meaning": "Vedic meter"
+        }
+      ],
+      "english_translation": "In the beginning, they say, nothing at all existed: neither heaven, nor midspace, nor earth. There was only light, beginningless and endless, minute yet not minute, without gross form, formless yet possessing form, unknowable, made of knowledge and bliss. It was one without another, then became two: one green, the other red. The red became the form of the male; the green became Māyā. They came together; their seed swelled and grew into this egg. As it developed, the Highest Lord was born. He wondered, “What is my lineage? What is my task?” Invisible Speech addressed him: “O Prajāpati, you were born from the Unmanifest; manifestation is your task.” He asked, “What is the Unmanifest from which I came to be? What is the manifest task I must perform?” She replied, “That subtle radiance is unknowable; what is unknowable is the Unmanifest. If you wish to know me, realize me.” He asked, “Who are you, O Brahman-Speech? Tell me your nature.” She said, “Know me through austerity.” He practiced celibacy for a thousand years.",
+      "review_flags": [
+        "This section contains compressed cosmogony, ritual exegesis, and technical Vedic language; first-pass translation requires later specialist review."
+      ],
+      "roman_transliteration": "hariḥ oṃ | purā kila idaṃ na kiñca nāsīt | na dyauḥ na antarikṣaṃ na pṛthivī | kevalaṃ jyotīrūpam | anādi anantaṃ anaṇu asthūlarūpaṃ arūpaṃ rūpavad avijñeyaṃ | jñānarūpaṃ ānandamayaṃ āsīt | tad ananyat tad dvedhā abhūd | haritaṃ ekaṃ raktaṃ aparam | tatra yad raktaṃ tat puṃso rūpaṃ abhūt | yad haritaṃ tan māyāyāḥ | tau samagacchataḥ | tayoḥ vīryaṃ evaṃ anandat | tad avardhata | tad aṇḍaṃ abhūt ha imam | tatpariṇamamānaṃ abhūt | tataḥ parameṣṭhī vyajāyata | so abhijijñāsata kiṃ me kulaṃ kiṃ me kṛtyaṃ iti | taṃ ha vāk adṛśyamānābhi uvāca | bhobho prajāpate tvaṃ avyaktāt utpanno’si vyaktaṃ te kṛtyamiti | kiṃ avyaktaṃ yasmād ahaṃ āsiṣam | kiṃ tad vyakta yanme kṛtyamiti | sa abravīd avijñeyaṃ hi tat saumya tejaḥ | yad avijñeyaṃ tadavyaktam | tat cet jijñāsasi māṃ avagaccheti | sa hovāca kaiṣā tvaṃ brahmavāk yad asi śaṃsa ātmānaṃ iti | sā tu abravīt tapasā māṃ vijijñāsasva iti | sa ha sahasraṃ samā brahmacaryaṃ adhyuvāsādhyuvāsa || 1 ||"
+    },
+    {
+      "id": "avyakta-section-2",
+      "kind": "prose",
+      "locator": "Section 2",
+      "original_sanskrit": "अथ अपश्यद् ऋचं आनुष्टुभीं परमां विद्यां यस्य अङ्गान्यन्ये मन्त्राः । यत्र ब्रह्म प्रतिष्ठितम् । विश्वेदेवाः प्रतिष्ठिताः । यः तां न वेद किं अन्यैर्वेदैः करिष्यति । तां विदित्वा स च रक्तं जिज्ञासयामास । तां एवं अनूचानां गायन् आसिष्ट । सहस्रं समा आदि अन्त निहितो ओङ्कारेण पदानि अगायत् । सहस्त्रं समाः तथैव अक्षरशः । ततो अपश्यत् ज्योतिर्मयं श्रियालिङ्गितं सुपर्णरथं शेषफणा आच्छादित मौलिं मृगमुखं नरवपुषं शशिसूर्यहव्यवाहनात्मक नयनत्रयम् । ततः प्रजापतिः प्रणिपपात नमोनम इति । तथैव अर्चाथ तमस्तात् । उग्रं इत्याह उग्रः खलु वा एष मृगरूपत्वात् । वीरं इत्याह वीरो वा एष वीर्यवत्त्वात् । महाविष्णुं इत्याह महतां वा अयं महान् रोदसी व्याप्य स्थितः । ज्वलन्तं इत्याह ज्वलन् इव खलु असौ अवस्थितः । सर्वतोमुखं इत्याह सर्वतः खलु अयं मुखवान् विश्वरूपत्वात् । नृसिंहं इत्याह यथा यजुरेवैतत् । भीषणं इत्याह भीषा वा अस्माद् आदित्य उदेति । भीतश्चन्द्रमा । भीतो वायुर्वाति । भीतो अग्निर्दहति । भीतः पर्जन्यो वर्षति । भद्रं इत्याह भद्रः खलु अयं श्रिया जुष्टः । मृत्योर्मृत्युं इत्याह मृत्योर्वा अयं मृत्युः अमृतत्वं प्रजानामन्नादानाम् । नमामि इत्याह यथा यजुरेवैतत् । अहं इत्याह यथा यजुरेवैतत् ॥ २ ॥",
+      "synonyms": [
+        {
+          "term": "Anuṣṭubh",
+          "meaning": "the 32-syllable Vedic meter central to the text"
+        },
+        {
+          "term": "Nṛsiṃha",
+          "meaning": "the man-lion form of Viṣṇu"
+        },
+        {
+          "term": "Mahāviṣṇu",
+          "meaning": "Viṣṇu as the great, all-pervading Lord"
+        }
+      ],
+      "english_translation": "Then he saw the supreme Anuṣṭubh verse, whose limbs are the other mantras, in which Brahman and all the gods are established. What use are other Vedas to one who does not know it? Having known it, he sought to understand the red [principle] and sang the verse as it was taught, with its words enclosed at beginning and end by Om, for a thousand years, syllable by syllable. Then he saw a radiant, auspicious being, riding Garuḍa, his crown sheltered by the hoods of Śeṣa, with a lion’s face, human body, and three eyes formed of the Moon, Sun, and sacrificial Fire. Prajāpati bowed: “Homage, homage!” He worshiped him with the verse. “Ugra, fierce”: he is fierce because of his lion form. “Vīra, heroic”: he is heroic through his power. “Mahāviṣṇu”: great among the great, he stands pervading heaven and earth. “Jvalantam, blazing”: he stands like a flame. “Sarvatomukham, facing everywhere”: because he has faces on every side through his universal form. “Nṛsiṃham”: so the Yajus declares. “Bhīṣaṇam, fearsome”: through fear of him the Sun rises, the Moon is afraid, the wind blows, Fire burns, and the rain-cloud pours. “Bhadram, auspicious”: he is blessed and joined with Śrī. “Mṛtyor mṛtyum, death of death”: he is death to death and immortality for beings who partake of food. “Namāmi, I bow”; “aham, I”: as the Yajus declares.",
+      "review_flags": [
+        "This section contains compressed cosmogony, ritual exegesis, and technical Vedic language; first-pass translation requires later specialist review."
+      ],
+      "roman_transliteration": "atha apaśyad ṛcaṃ ānuṣṭubhīṃ paramāṃ vidyāṃ yasya aṅgānyanye mantrāḥ | yatra brahma pratiṣṭhitam | viśvedevāḥ pratiṣṭhitāḥ | yaḥ tāṃ na veda kiṃ anyairvedaiḥ kariṣyati | tāṃ viditvā sa ca raktaṃ jijñāsayāmāsa | tāṃ evaṃ anūcānāṃ gāyan āsiṣṭa | sahasraṃ samā ādi anta nihito oṅkāreṇa padāni agāyat | sahastraṃ samāḥ tathaiva akṣaraśaḥ | tato apaśyat jyotirmayaṃ śriyāliṅgitaṃ suparṇarathaṃ śeṣaphaṇā ācchādita mauliṃ mṛgamukhaṃ naravapuṣaṃ śaśisūryahavyavāhanātmaka nayanatrayam | tataḥ prajāpatiḥ praṇipapāta namonama iti | tathaiva arcātha tamastāt | ugraṃ ityāha ugraḥ khalu vā eṣa mṛgarūpatvāt | vīraṃ ityāha vīro vā eṣa vīryavattvāt | mahāviṣṇuṃ ityāha mahatāṃ vā ayaṃ mahān rodasī vyāpya sthitaḥ | jvalantaṃ ityāha jvalan iva khalu asau avasthitaḥ | sarvatomukhaṃ ityāha sarvataḥ khalu ayaṃ mukhavān viśvarūpatvāt | nṛsiṃhaṃ ityāha yathā yajurevaitat | bhīṣaṇaṃ ityāha bhīṣā vā asmād āditya udeti | bhītaścandramā | bhīto vāyurvāti | bhīto agnirdahati | bhītaḥ parjanyo varṣati | bhadraṃ ityāha bhadraḥ khalu ayaṃ śriyā juṣṭaḥ | mṛtyormṛtyuṃ ityāha mṛtyorvā ayaṃ mṛtyuḥ amṛtatvaṃ prajānāmannādānām | namāmi ityāha yathā yajurevaitat | ahaṃ ityāha yathā yajurevaitat || 2 ||"
+    },
+    {
+      "id": "avyakta-section-3",
+      "kind": "prose",
+      "locator": "Section 3",
+      "original_sanskrit": "अथ भगवान् तं अब्रवीत् प्रजापते प्रीतोऽहं किं तवेप्सितं, तद् आशंसेति । स होवाच भगवन् अव्यक्ताद् उत्पन्नोऽस्मि व्यक्तं मम कृत्यमिति पुराश्रावि । तत्र अव्यक्तं भवान् इति अज्ञायि व्यक्तं मे कथयेति । व्यक्तं वै विश्वं चराचरात्मकम् । यद् व्यज्यते तद् व्यक्तस्य व्यक्तत्वं इति । स होवाच न शक्नोमि जगत् स्रष्टुं उपायं मे कथयेति । तं उवाच पुरुषः । प्रजापते शृणु सृष्टेः उपायं परमं, यं विदित्वा सर्वं ज्ञास्यसि । सर्वत्र शक्ष्यसि, सर्वं करिष्यसि । मयि अग्नौ स्वात्मानं हविर्ध्यायेत् तयैव अनुष्टुभर्चा । ध्यानयज्ञो अयं एव । एतद् वै महोपनिषद् देवानां गुह्यम् । न ह वा एतस्य साम्ना न अर्चा न यजुषा अर्थो नु विद्यते । य इमा वेद स सर्वान् कामान् अवाप्य सर्वान् लोकान् जित्वा मां एवाभि उपैति न स पुनरावर्तते । य एवं वेद् इति ॥ ३ ॥",
+      "synonyms": [
+        {
+          "term": "Anuṣṭubh",
+          "meaning": "the 32-syllable Vedic meter central to the text"
+        },
+        {
+          "term": "Nṛsiṃha",
+          "meaning": "the man-lion form of Viṣṇu"
+        },
+        {
+          "term": "Mahāviṣṇu",
+          "meaning": "Viṣṇu as the great, all-pervading Lord"
+        }
+      ],
+      "english_translation": "Then the Lord said to him, “Prajāpati, I am pleased with you. Ask what you desire.” He replied: “Revered Lord, it was heard of old that you arose from the Unmanifest and that my task is the manifest world. I have understood that you are the Unmanifest; explain the manifest to me.” The manifest is the universe, consisting of what moves and does not move; whatever is made manifest is the manifestation of the manifest. He said, “I cannot create the world. Tell me the means.” The Person replied, “Prajāpati, listen to the supreme means of creation. Knowing it, you will know all, be capable everywhere, and accomplish all. In the fire that is I, meditate on your own Self as the oblation, using that very Anuṣṭubh verse. This is the sacrifice of meditation, the secret of the gods in this great Upaniṣad. No purpose is served by its Sāman, Ṛc, or Yajus. Whoever knows it obtains all desires, conquers all worlds, and reaches me alone; such a one does not return. Thus one should know.”",
+      "review_flags": [
+        "This section contains compressed cosmogony, ritual exegesis, and technical Vedic language; first-pass translation requires later specialist review."
+      ],
+      "roman_transliteration": "atha bhagavān taṃ abravīt prajāpate prīto’haṃ kiṃ tavepsitaṃ, tad āśaṃseti | sa hovāca bhagavan avyaktād utpanno’smi vyaktaṃ mama kṛtyamiti purāśrāvi | tatra avyaktaṃ bhavān iti ajñāyi vyaktaṃ me kathayeti | vyaktaṃ vai viśvaṃ carācarātmakam | yad vyajyate tad vyaktasya vyaktatvaṃ iti | sa hovāca na śaknomi jagat sraṣṭuṃ upāyaṃ me kathayeti | taṃ uvāca puruṣaḥ | prajāpate śṛṇu sṛṣṭeḥ upāyaṃ paramaṃ, yaṃ viditvā sarvaṃ jñāsyasi | sarvatra śakṣyasi, sarvaṃ kariṣyasi | mayi agnau svātmānaṃ havirdhyāyet tayaiva anuṣṭubharcā | dhyānayajño ayaṃ eva | etad vai mahopaniṣad devānāṃ guhyam | na ha vā etasya sāmnā na arcā na yajuṣā artho nu vidyate | ya imā veda sa sarvān kāmān avāpya sarvān lokān jitvā māṃ evābhi upaiti na sa punarāvartate | ya evaṃ ved iti || 3 ||"
+    },
+    {
+      "id": "avyakta-section-4",
+      "kind": "prose",
+      "locator": "Section 4",
+      "original_sanskrit": "प्रजापतिः तं यज्ञाय वसीयांसं आत्मानं मन्यमानो मनोयज्ञेन एजे । सप्रणवया तयि एव अर्चा हविर्ध्यात्वा आत्मानं आत्मनि अग्नौ जुहुयात् । सर्वं अजानात् सर्वत्र अशकत् सर्वं अकरोत् । य एवं विद्वान् इमं ध्यानयज्ञं अनुतिष्ठेत् स सर्वज्ञो अनन्तशक्तिः सर्वकर्ता भवति । स सर्वान् लोकान् जित्वा ब्रह्म परं प्राप्नोति ॥ ४ ॥",
+      "synonyms": [
+        {
+          "term": "dhyāna-yajña",
+          "meaning": "sacrifice performed through meditation"
+        },
+        {
+          "term": "Prajāpati",
+          "meaning": "the creator and lord of creatures"
+        },
+        {
+          "term": "chandas",
+          "meaning": "Vedic meter"
+        }
+      ],
+      "english_translation": "Prajāpati, considering himself superior in the sacrifice, worshiped with the sacrifice of the mind. With that same Anuṣṭubh verse joined to Om, he meditated on himself as the oblation and offered himself into the fire within the Self. He knew all, became capable everywhere, and accomplished all. Whoever, knowing this, performs this sacrifice of meditation becomes all-knowing, of limitless power, and the doer of all. Having conquered all worlds, that person reaches supreme Brahman.",
+      "review_flags": [
+        "This section contains compressed cosmogony, ritual exegesis, and technical Vedic language; first-pass translation requires later specialist review."
+      ],
+      "roman_transliteration": "prajāpatiḥ taṃ yajñāya vasīyāṃsaṃ ātmānaṃ manyamāno manoyajñena eje | sapraṇavayā tayi eva arcā havirdhyātvā ātmānaṃ ātmani agnau juhuyāt | sarvaṃ ajānāt sarvatra aśakat sarvaṃ akarot | ya evaṃ vidvān imaṃ dhyānayajñaṃ anutiṣṭhet sa sarvajño anantaśaktiḥ sarvakartā bhavati | sa sarvān lokān jitvā brahma paraṃ prāpnoti || 4 ||"
+    },
+    {
+      "id": "avyakta-section-5",
+      "kind": "prose",
+      "locator": "Section 5",
+      "original_sanskrit": "अथ प्रजापतिः लोकान् सिसृक्षमाणः तस्या एव विद्याया यानि त्रिंशद् अक्षराणि तेभ्यः त्रीन् च लोकान् । अथ द्वे द्वे अक्षरे ताभ्यां उभयतो दधार । तस्या एव अर्चो द्वात्रिंशद्भिः अक्षरैः तान् देवान् निर्ममे । सर्वैः एव स इन्द्रो अभवत् । तस्माद् इन्द्रो देवानां अधिको अभवत् । य एवं वेद समानानां अधिको भवेत् । तस्या एकादशभिः पादैः एकादश रुद्रान् निर्ममे । तस्या एकादशभिः एकादश आदित्या निर्ममे । सर्वैः एव स विष्णुः अभवत् । तस्माद् विष्णुः आदित्यानां अधिको अभवत् । य एवं वेद समानानां अधिको भवेत् । स चतुर्भिश्चतुर्भिः अक्षरैः अष्टौ वसून् अजनयत् । स तस्या आद्यैः द्वादशभिः अक्षरैः ब्राह्मणं अजनयत् । दशभिः दशभिः विट्क्षत्रे । तस्माद् ब्राह्मणो मुख्यो भवति । एवं तन् मुख्यो भवति य एवं वेद । तूष्णीं शूद्रं अजनयत् तस्मात् शूद्रो निर्विद्योऽभवत् । न वेदं दिवा न नक्तं आसीद् अव्यावृतम् । स प्रजापतिः आनुष्टुभाभ्यां अर्धर्चाभ्यां अहोरात्रौ अकल्पयत् । ततो व्यैच्छत् व्येवास्मा उच्छति । अथो तम एव अपहते । ऋग्वेदं अस्या आद्यात् पादाद् अकल्पयत् । यजुः द्वितीयात् । साम तृतीयात् । अथर्व अङ्गिरसः चतुर्थात् । यद् अष्टाक्षरपदा तेन गायत्री । यद् एकादशपदा तेन त्रिष्टुप् । यत् चतुष्पदा तेन जगती, यद् द्वात्रिंशद् अक्षरा तेन् अनुष्टुप् । सा वा एषा सर्वाणि छन्दांसि । य इमां सर्वाणि छन्दांसि वेद । सर्वं जगद् आनुष्टुभ एव उत्पन्नं अनुष्टुप् प्रतिष्ठितं प्रतितिष्ठति यश्च एवं वेद ॥ ५ ॥",
+      "synonyms": [
+        {
+          "term": "dhyāna-yajña",
+          "meaning": "sacrifice performed through meditation"
+        },
+        {
+          "term": "Prajāpati",
+          "meaning": "the creator and lord of creatures"
+        },
+        {
+          "term": "chandas",
+          "meaning": "Vedic meter"
+        }
+      ],
+      "english_translation": "Then, desiring to create the worlds, Prajāpati formed three worlds from the thirty syllables of that very knowledge, and held them together on both sides with pairs of its syllables. From the thirty-two syllables of the verse he created the gods. By them he became Indra and therefore surpassed the gods; whoever knows this becomes foremost among equals. With its eleven feet he created the eleven Rudras and the eleven Ādityas; by all of them he became Viṣṇu, and therefore surpassed the Ādityas. Whoever knows this becomes foremost among equals. Four groups of four syllables generated the eight Vasus. From its first twelve syllables he generated the Brāhmaṇa; with ten and ten, the Vaiśya and Kṣatriya. Therefore the Brāhmaṇa is chief; so is one who knows this. He generated the Śūdra silently; therefore the Śūdra was without Vedic learning. When day and night were not yet distinguished, Prajāpati fashioned them from the two half-verses of the Anuṣṭubh; then dawn broke for him and drove away the darkness. He arranged the Ṛgveda from its first quarter, the Yajurveda from the second, Sāma from the third, and Atharvāṅgiras from the fourth. Because it has eight syllables per foot it is Gāyatrī; with eleven, Triṣṭubh; with four feet, Jagatī; with thirty-two syllables, Anuṣṭubh. It is all the meters. The whole world arose from Anuṣṭubh and is established in Anuṣṭubh. Whoever knows this becomes established.",
+      "review_flags": [
+        "This section contains compressed cosmogony, ritual exegesis, and technical Vedic language; first-pass translation requires later specialist review."
+      ],
+      "roman_transliteration": "atha prajāpatiḥ lokān sisṛkṣamāṇaḥ tasyā eva vidyāyā yāni triṃśad akṣarāṇi tebhyaḥ trīn ca lokān | atha dve dve akṣare tābhyāṃ ubhayato dadhāra | tasyā eva arco dvātriṃśadbhiḥ akṣaraiḥ tān devān nirmame | sarvaiḥ eva sa indro abhavat | tasmād indro devānāṃ adhiko abhavat | ya evaṃ veda samānānāṃ adhiko bhavet | tasyā ekādaśabhiḥ pādaiḥ ekādaśa rudrān nirmame | tasyā ekādaśabhiḥ ekādaśa ādityā nirmame | sarvaiḥ eva sa viṣṇuḥ abhavat | tasmād viṣṇuḥ ādityānāṃ adhiko abhavat | ya evaṃ veda samānānāṃ adhiko bhavet | sa caturbhiścaturbhiḥ akṣaraiḥ aṣṭau vasūn ajanayat | sa tasyā ādyaiḥ dvādaśabhiḥ akṣaraiḥ brāhmaṇaṃ ajanayat | daśabhiḥ daśabhiḥ viṭkṣatre | tasmād brāhmaṇo mukhyo bhavati | evaṃ tan mukhyo bhavati ya evaṃ veda | tūṣṇīṃ śūdraṃ ajanayat tasmāt śūdro nirvidyo’bhavat | na vedaṃ divā na naktaṃ āsīd avyāvṛtam | sa prajāpatiḥ ānuṣṭubhābhyāṃ ardharcābhyāṃ ahorātrau akalpayat | tato vyaicchat vyevāsmā ucchati | atho tama eva apahate | ṛgvedaṃ asyā ādyāt pādād akalpayat | yajuḥ dvitīyāt | sāma tṛtīyāt | atharva aṅgirasaḥ caturthāt | yad aṣṭākṣarapadā tena gāyatrī | yad ekādaśapadā tena triṣṭup | yat catuṣpadā tena jagatī, yad dvātriṃśad akṣarā ten anuṣṭup | sā vā eṣā sarvāṇi chandāṃsi | ya imāṃ sarvāṇi chandāṃsi veda | sarvaṃ jagad ānuṣṭubha eva utpannaṃ anuṣṭup pratiṣṭhitaṃ pratitiṣṭhati yaśca evaṃ veda || 5 ||"
+    },
+    {
+      "id": "avyakta-section-6",
+      "kind": "prose",
+      "locator": "Section 6",
+      "original_sanskrit": "अथ यदा प्रजाः सृष्टा न जायन्ते प्रजापतिः कथं अनु इमाः प्रजाः सृजेयं इति चिन्तयन् उग्रं मिति इमां ऋचं गातुं उपाक्रामत् । ततः प्रथमपादाद् उग्ररूपो देवः प्रादुरभूत् एकः श्यामः पुरतो रक्तः पिनाकी स्त्रीपुंसरूपः तं विभज्य स्त्रीषु तस्य स्त्रीरूपं पुंसि च पुंरूपं व्यधात् । उभाभ्यां अंशाभ्यां सर्वमादिष्टः । ततः प्रजाः प्रजायन्ते । य एवं वेद प्रजापतेः सोऽपि त्र्यम्बक इमां ऋचं उद्गायन् उद्ग्रथित जटाकलापः प्रत्यग्ज्योतिष्यात्मन्येव रन्तारं इति । इन्द्रो वै किल देवानां अनुजावर आसीत् । तं प्रजापतिः अब्रवीद् गच्छ देवानां अधिपतिः भव इति । सोऽगच्छत् । तं देवा ऊचुः अनुजावरोऽसि त्वं अस्माकं कुतः तवाधिपत्यं इति । स प्रजापतिं अभ्येति उवाच एवं देवा ऊचुः अनुजावरस्य कुतः तवाधिपत्यं इति । तं प्रजापतिरिन्द्रं त्रिकलशैः अमृतपूर्णैः आनुष्टुभाभिं अर्चितैः अभिषिच्य तं सुदर्शनेन दक्षिणतो ररक्ष, पाञ्चजन्येन वामतो, द्वयेनैव सुरक्षितोऽभवत् । रौक्मे फलके सूर्यवर्चसि मन्त्रं आनुष्टुभं विन्यस्य तदस्य कण्ठे प्रत्यमुञ्चत् । ततः सुदुर्निरीक्षोऽभवत् । तस्मै विद्यां आनुष्टुभीं प्रादात् । ततो देवाः तं आधिपत्याय अनुमेनिरे । स स्वराडभूत् । य एवं वेद स्वराड् भवेत् । सोऽमन्यत पृथिवीमपि कथं अपां जयेयं इति । स प्रजापतिं उपाधावत् । तस्मात् प्रजापतिः कमठाकारं इन्द्र नाग भुजगेन्द्राधारं भद्रासनं प्रादात् । स पृथिवीं अभ्यजयत् । ततः स उभयोः लोकयोः अधिपतिः अभूत् । य एवं वेद उभयोः लोकयोः अधिपतिः भवति । स पृथिवीं जयति । यो वा अप्रतिष्ठितं शिथिलं भ्रातृवेभ्यो परमात्मानं मन्यते । स एतं आसीनं अधितिष्ठेत् । प्रतिष्ठितो अशिथिलो भ्रातृव्येभो वसीयान् भवति यश्चैवं वेद यश्चैवं वेद ॥ ६ ॥\nय इमां विद्यां अधीते स सर्वान् वेदान् अधीते । स सर्वैः क्रतुभिर्यजते । स सर्वतीर्थेषु स्नाति । स महापातकोपपातकैः प्रमुच्यते । स ब्रह्मवर्चसं महदाप्नुयात् । आब्रह्मणः पूर्वान् आकल्पांश्च उत्तरांश्च वंशान् पुनीते । न एनं अपस्मारादयो रोगा आदिधेयुः । सयक्षाः सप्रेतपिशाचा अपि एनं स्पृष्ट्वा दृष्ट्वा श्रुत्वा वा पापिनः पुण्यान् लोकान् अवाप्नुयुः । चिन्तितमात्रादस्य सर्वेऽर्थाः सिद्ध्येयुः । पितरं इव एनं सर्वे मन्यन्ते । राजानश्च अस्य आदेशकारिणो भवन्ति । न च आचार्यव्यतिरिक्तं श्रेयांसं दृष्ट्वा नमस्कुर्यात् । न च अस्माद् उपावरोहेत् । जीवन्मुक्तश्च भवति । देहान्ते तमसः परं धाम प्राप्नुयात् । यत्र विराण् नृसिंहो अवभासते तत्र खलु उपासते । तत् स्वरूपध्यानपरा मुनय आकल्पान्ते तस्मिन् एव आत्मनि लीयन्ते । न च पुनरावर्तन्ते । न च इमां विद्यां अश्रद्दधानाय ब्रूयान् न असूयावते न आनूचानाय न विष्णुभक्ताय न अनृतिने न अतापसे न अदान्ताय न अशान्ताय न अदीक्षिताय ना अधर्मशीलाय न हिंसकाय न अब्रह्मचारिण इति एषोपनिषत् ॥",
+      "synonyms": [
+        {
+          "term": "Anuṣṭubh",
+          "meaning": "the 32-syllable Vedic meter central to the text"
+        },
+        {
+          "term": "Nṛsiṃha",
+          "meaning": "the man-lion form of Viṣṇu"
+        },
+        {
+          "term": "Mahāviṣṇu",
+          "meaning": "Viṣṇu as the great, all-pervading Lord"
+        }
+      ],
+      "english_translation": "When creatures had been created but did not multiply, Prajāpati wondered how he could generate them. He began to sing the verse beginning “Ugram.” From its first quarter the fierce god appeared: dark, red in front, bearing Pināka, in a form both female and male. Dividing him, he placed the female form in females and the male form in males; from both portions all creatures were directed and born. Whoever knows this is likewise [empowered as] Prajāpati. Singing this verse, the three-eyed Lord, with his matted locks raised, delights in the inward light within himself. Indra was the youngest among the gods. Prajāpati told him, “Go; become lord of the gods.” He went, but the gods objected: “You are the youngest among us; how can you be our lord?” Indra returned and reported their words to Prajāpati. Prajāpati consecrated him with three vessels filled with nectar and the Anuṣṭubh verse, protected his right side with the Sudarśana and his left with the Pāñcajanya, and thus guarded him on both sides. He placed the Anuṣṭubh mantra on a golden plate radiant like the Sun and tied it around Indra’s neck. Indra became difficult to look upon. Prajāpati gave him the knowledge of the Anuṣṭubh, and the gods accepted his sovereignty. He became self-ruling; whoever knows this becomes self-ruling. Indra then wondered how he might conquer the earth too and approached Prajāpati. Prajāpati gave him an auspicious seat shaped like a tortoise, supported by the lord of serpents. Indra conquered the earth and became lord of both worlds; whoever knows this becomes lord of both worlds and conquers the earth. Whoever regards the supreme Self as ungrounded, unstable, and vulnerable to adversaries should sit upon this [firm] seat. One who is established and unshaken becomes superior to adversaries. Thus one should know.",
+      "review_flags": [
+        "This section contains compressed cosmogony, ritual exegesis, and technical Vedic language; first-pass translation requires later specialist review."
+      ],
+      "roman_transliteration": "atha yadā prajāḥ sṛṣṭā na jāyante prajāpatiḥ kathaṃ anu imāḥ prajāḥ sṛjeyaṃ iti cintayan ugraṃ miti imāṃ ṛcaṃ gātuṃ upākrāmat | tataḥ prathamapādād ugrarūpo devaḥ prādurabhūt ekaḥ śyāmaḥ purato raktaḥ pinākī strīpuṃsarūpaḥ taṃ vibhajya strīṣu tasya strīrūpaṃ puṃsi ca puṃrūpaṃ vyadhāt | ubhābhyāṃ aṃśābhyāṃ sarvamādiṣṭaḥ | tataḥ prajāḥ prajāyante | ya evaṃ veda prajāpateḥ so’pi tryambaka imāṃ ṛcaṃ udgāyan udgrathita jaṭākalāpaḥ pratyagjyotiṣyātmanyeva rantāraṃ iti | indro vai kila devānāṃ anujāvara āsīt | taṃ prajāpatiḥ abravīd gaccha devānāṃ adhipatiḥ bhava iti | so’gacchat | taṃ devā ūcuḥ anujāvaro’si tvaṃ asmākaṃ kutaḥ tavādhipatyaṃ iti | sa prajāpatiṃ abhyeti uvāca evaṃ devā ūcuḥ anujāvarasya kutaḥ tavādhipatyaṃ iti | taṃ prajāpatirindraṃ trikalaśaiḥ amṛtapūrṇaiḥ ānuṣṭubhābhiṃ arcitaiḥ abhiṣicya taṃ sudarśanena dakṣiṇato rarakṣa, pāñcajanyena vāmato, dvayenaiva surakṣito’bhavat | raukme phalake sūryavarcasi mantraṃ ānuṣṭubhaṃ vinyasya tadasya kaṇṭhe pratyamuñcat | tataḥ sudurnirīkṣo’bhavat | tasmai vidyāṃ ānuṣṭubhīṃ prādāt | tato devāḥ taṃ ādhipatyāya anumenire | sa svarāḍabhūt | ya evaṃ veda svarāḍ bhavet | so’manyata pṛthivīmapi kathaṃ apāṃ jayeyaṃ iti | sa prajāpatiṃ upādhāvat | tasmāt prajāpatiḥ kamaṭhākāraṃ indra nāga bhujagendrādhāraṃ bhadrāsanaṃ prādāt | sa pṛthivīṃ abhyajayat | tataḥ sa ubhayoḥ lokayoḥ adhipatiḥ abhūt | ya evaṃ veda ubhayoḥ lokayoḥ adhipatiḥ bhavati | sa pṛthivīṃ jayati | yo vā apratiṣṭhitaṃ śithilaṃ bhrātṛvebhyo paramātmānaṃ manyate | sa etaṃ āsīnaṃ adhitiṣṭhet | pratiṣṭhito aśithilo bhrātṛvyebho vasīyān bhavati yaścaivaṃ veda yaścaivaṃ veda || 6 ||\nya imāṃ vidyāṃ adhīte sa sarvān vedān adhīte | sa sarvaiḥ kratubhiryajate | sa sarvatīrtheṣu snāti | sa mahāpātakopapātakaiḥ pramucyate | sa brahmavarcasaṃ mahadāpnuyāt | ābrahmaṇaḥ pūrvān ākalpāṃśca uttarāṃśca vaṃśān punīte | na enaṃ apasmārādayo rogā ādidheyuḥ | sayakṣāḥ sapretapiśācā api enaṃ spṛṣṭvā dṛṣṭvā śrutvā vā pāpinaḥ puṇyān lokān avāpnuyuḥ | cintitamātrādasya sarve’rthāḥ siddhyeyuḥ | pitaraṃ iva enaṃ sarve manyante | rājānaśca asya ādeśakāriṇo bhavanti | na ca ācāryavyatiriktaṃ śreyāṃsaṃ dṛṣṭvā namaskuryāt | na ca asmād upāvarohet | jīvanmuktaśca bhavati | dehānte tamasaḥ paraṃ dhāma prāpnuyāt | yatra virāṇ nṛsiṃho avabhāsate tatra khalu upāsate | tat svarūpadhyānaparā munaya ākalpānte tasmin eva ātmani līyante | na ca punarāvartante | na ca imāṃ vidyāṃ aśraddadhānāya brūyān na asūyāvate na ānūcānāya na viṣṇubhaktāya na anṛtine na atāpase na adāntāya na aśāntāya na adīkṣitāya nā adharmaśīlāya na hiṃsakāya na abrahmacāriṇa iti eṣopaniṣat ||"
+    },
+    {
+      "id": "avyakta-closing",
+      "kind": "invocation",
+      "locator": "Closing peace invocation and colophon",
+      "original_sanskrit": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ॥ सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोद् अनिराकरणं मे अस्तु अनिराकरणं मे अस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥ ॥ हरिः ॐ तत्सत् ॥ इत्यव्यक्तोपनिषत्समाप्ता ॥",
+      "synonyms": [
+        {
+          "term": "anirākaraṇa",
+          "meaning": "non-rejection; reciprocal acceptance of Brahman and the student"
+        },
+        {
+          "term": "śānti",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. May all my limbs flourish: speech, breath, sight, hearing, strength, and all the senses. May I not reject Brahman; may Brahman not reject me. May there be no rejection for me. May the teachings of the Upaniṣads abide in me, devoted to the Self; may they abide in me. Om. Peace, peace, peace. Hariḥ Om. That is Truth. Here ends the Avyakta Upaniṣad.",
+      "review_flags": [],
+      "roman_transliteration": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotramatho balamindriyāṇi ca sarvāṇi || sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarod anirākaraṇaṃ me astu anirākaraṇaṃ me astu tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu || oṃ śāntiḥ śāntiḥ śāntiḥ || || hariḥ oṃ tatsat || ityavyaktopaniṣatsamāptā ||"
+    }
+  ]
+}

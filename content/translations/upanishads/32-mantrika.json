@@ -1,0 +1,164 @@
+{
+  "id": "mantrika",
+  "order": 32,
+  "name_iast": "Māṇtrika",
+  "name_devanagari": "मान्त्रिक उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      228
+    ],
+    "printed_pages": [
+      214
+    ],
+    "verification": "Title, opening and closing invocations, all nineteen numbered verses, and colophon were checked against scan page 228. OCR assisted the transcription; uncertain and damaged readings are flagged.",
+    "source_boundaries": "The text occupies scan page 228 (printed p. 214), beginning with its title and benedictory verse and ending with verse 19, a Pūrṇamadaḥ peace formula, and the Yajurveda colophon."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "mantrika-title-invocation",
+      "kind": "invocation",
+      "locator": "Printed p. 214, title, benedictory verse, and opening peace formula",
+      "original_sanskrit": "अथ मान्त्रिकोपनिषत् ॥ ३४ ॥\nस्वविद्याहृततत्कायोपाधिज्ञानभासुरम् ॥\nमान्त्रिकोपनिषद्वेद्यं रामचन्द्रमहं भजे ॥\nॐ पूर्णमद इति शान्तिः ॥",
+      "roman_transliteration": "atha māntrikopaniṣat || 34 ||\nsvavidyāhṛtatatkāyopādhijñānabhāsuram ||\nmāntrikopaniṣadvedyaṃ rāmacandramahaṃ bhaje ||\noṃ pūrṇamada iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "Māṇtrika",
+          "meaning": "pertaining to sacred utterance or mantra"
+        },
+        {
+          "term": "upādhi",
+          "meaning": "limiting adjunct"
+        },
+        {
+          "term": "Rāmacandra",
+          "meaning": "the divine Rāma"
+        }
+      ],
+      "english_translation": "Now, the Māṇtrika Upaniṣad, number 34. I worship Rāmacandra, luminous through knowledge that removes the adjuncts obscuring one’s own knowledge, and knowable through the Māṇtrika Upaniṣad. Om. Peace, with the formula “That is whole.”",
+      "review_flags": [
+        "The benedictory verse is a compact, difficult compound; the translation is provisional."
+      ]
+    },
+    {
+      "id": "mantrika-verses-1-5",
+      "kind": "mantra",
+      "locator": "Printed p. 214, verses 1–5",
+      "original_sanskrit": "ॐ अष्टपादं शुचिं हंसं त्रिसूत्रमणुमव्ययम् ॥ त्रिवर्त्मानं तेजसोऽहं सर्वतः पश्यन्न पश्यति ॥ १ ॥ ऋतसंमोहने काले भिन्ने तमसि वेखरे ॥ अन्तः पश्यन्ति सर्वस्था निर्गुणं गुणगह्वरे ॥ २ ॥ अशक्यः सोऽन्यथा द्रष्टुं ध्यायमानः कुमारकैः ॥ विकारजननीमन्तामष्टिरूपामजां ध्रुवाम् ॥ ३ ॥ ध्यायतेऽध्यासिता तेन तन्यते प्रार्थ्यते पुनः ॥ सूयते पुरुषार्थं च तेनैवाधिष्ठितं जगत् ॥ ४ ॥ सौरनाद्यन्तवती सा जनित्री भूतभाविनी ॥ सिता सिता च रक्ता च सर्वकामदुघा विभोः ॥ ५ ॥",
+      "roman_transliteration": "oṃ aṣṭapādaṃ śuciṃ haṃsaṃ trisūtramaṇumavyayam || trivartmānaṃ tejaso’haṃ sarvataḥ paśyanna paśyati || 1 || ṛtasaṃmohane kāle bhinne tamasi vekhare || antaḥ paśyanti sarvasthā nirguṇaṃ guṇagahvare || 2 || aśakyaḥ so’nyathā draṣṭuṃ dhyāyamānaḥ kumārakaiḥ || vikārajananīmantāmaṣṭirūpāmajāṃ dhruvām || 3 || dhyāyate’dhyāsitā tena tanyate prārthyate punaḥ || sūyate puruṣārthaṃ ca tenaivādhiṣṭhitaṃ jagat || 4 || sauranādyantavatī sā janitrī bhūtabhāvinī || sitā sitā ca raktā ca sarvakāmadughā vibhoḥ || 5 ||",
+      "synonyms": [
+        {
+          "term": "haṃsa",
+          "meaning": "the swan; the inner self"
+        },
+        {
+          "term": "nirguṇa",
+          "meaning": "beyond qualities"
+        },
+        {
+          "term": "ajā",
+          "meaning": "unborn; primordial nature"
+        },
+        {
+          "term": "vikāra",
+          "meaning": "transformation"
+        }
+      ],
+      "english_translation": "Om: the eight-footed, pure Swan, three-threaded, subtle, imperishable, moving along three paths—the radiant one whom I see everywhere, yet do not see. When the delusion of cosmic order is broken and darkness is dispersed, those who are steady see inwardly the qualityless one hidden in the cavern of qualities. It cannot be seen otherwise by the immature, who meditate upon the unborn, enduring source of transformation, mother of forms. By being contemplated and superimposed upon, it is extended and desired; it brings forth the aims of life, and the world is founded upon it. That generative mother, beginning with the sun and extending to the end, brings beings into existence; she is white, dark, and red, the wish-yielding power of the All-pervading.",
+      "review_flags": [
+        "Verse 1’s ‘eight-footed’ and ‘three-threaded’ imagery and several words in verses 2–5 are obscure; readings follow the scan, with OCR-assisted normalization."
+      ]
+    },
+    {
+      "id": "mantrika-verses-6-10",
+      "kind": "mantra",
+      "locator": "Printed p. 214, verses 6–10",
+      "original_sanskrit": "पिबन्त्येनामविषयामविचिन्त्यां कुमारकाः ॥ एकस्तु पिबते देवः स्वच्छन्दोऽत्र वशानुगः ॥ ६ ॥ ध्यानक्रियाभ्यां भगवान्मुङ्क्तेऽसौ प्रसह्यधृक् ॥ सर्वसाधारणीं दोग्ध्रीं पीयमानां तु यज्वभिः ॥ ७ ॥ पश्यन्त्यस्यां महात्मानः सुवर्णं पिप्पलान् ॥ उदासीनं ध्रुवं हंसं जातका अध्वर्यवो जगुः ॥ ८ ॥ शंसन्तमनुशंसन्ति बह्वृचाः शाखकोविदाः ॥ रथन्तरं बृहत्साम सर्ववेदैस्तु गीयते ॥ ९ ॥ मन्त्रौपनिषदं ब्रह्म पदक्रमसमन्वितम् ॥ पठन्ति ब्राह्मणा ह्येते ह्यथर्वाणो भृगूत्तमाः ॥ १० ॥",
+      "roman_transliteration": "pibantyenāmaviṣayāmavicintyāṃ kumārakāḥ || ekastu pibate devaḥ svacchando’tra vaśānugaḥ || 6 || dhyānakriyābhyāṃ bhagavānmuṅkte’sau prasahyadhṛk || sarvasādhāraṇīṃ dogdhrīṃ pīyamānāṃ tu yajvabhiḥ || 7 || paśyantyasyāṃ mahātmānaḥ suvarṇaṃ pippalān || udāsīnaṃ dhruvaṃ haṃsaṃ jātakā adhvaryavo jaguḥ || 8 || śaṃsantamanuśaṃsanti bahvṛcāḥ śākhakovidāḥ || rathantaraṃ bṛhatsāma sarvavedaistu gīyate || 9 || mantraupaniṣadaṃ brahma padakramasamanvitam || paṭhanti brāhmaṇā hyete hyatharvāṇo bhṛgūttamāḥ || 10 ||",
+      "synonyms": [
+        {
+          "term": "adhvaryu",
+          "meaning": "priest of the Yajurveda"
+        },
+        {
+          "term": "bahvṛca",
+          "meaning": "reciter of many Ṛgvedic verses"
+        },
+        {
+          "term": "rathantara",
+          "meaning": "a Sāman chant"
+        },
+        {
+          "term": "padakrama",
+          "meaning": "word-by-word recitation order"
+        }
+      ],
+      "english_translation": "The immature partake of her, though she is beyond the objects of thought and beyond conceptualization. Yet the divine one alone partakes of her, freely, while remaining subject to her here. Through contemplation and practice, the Lord releases her, though she forcibly sustains all; she is the common milch-cow, consumed by sacrificers. Great souls behold in her the golden one and the fig tree; the Adhvaryus speak of the Swan, aloof and steadfast, known from birth. The Bahvṛcas, learned in their branches, praise and recite her; the Rathantara and Bṛhat Sāman are sung by all the Vedas. These foremost Bhṛgus, Atharvans, and Brahmins recite Brahman in the Mantra Upaniṣad, with its word-by-word and connected recitation.",
+      "review_flags": [
+        "Several words in verses 6–8 are difficult or corrupt in the print; the translation is tentative. Verse 10’s school names follow the visible scan."
+      ]
+    },
+    {
+      "id": "mantrika-verses-11-15",
+      "kind": "mantra",
+      "locator": "Printed p. 214, verses 11–15",
+      "original_sanskrit": "सब्रह्मचारिचित्तश्च समासक्तः फलैस्तथा ॥ अनुद्विग्नो द्विजातीनां परेण तपसा युतः ॥ ११ ॥ प्रजापतिर्विराट् चैव पुरुषः सकलैर्मुखः ॥ स्तूयते मन्त्रसंस्तुत्यर्थर्ववेदविदैर्विभुः ॥ १२ ॥ तं षड्विंशक इत्येते सप्तविंशं तथापरे ॥ पुरुषं निर्गुणं सांख्यमथर्वशिरसो विदुः ॥ १३ ॥ चतुर्विंशतिसंख्यातं व्यक्तमव्यक्तमेव च ॥ अद्वैतं द्वैतमित्याहुस्त्रिधा तु पञ्चधा तथा ॥ १४ ॥ ब्रह्माद्यं स्थावरान्तं च पश्यन्ति ज्ञानचक्षुषः ॥ तमेकमेव पश्यन्ति परिशुद्धं विभुं द्विजाः ॥ १५ ॥",
+      "roman_transliteration": "sabrahmacāricittaśca samāsaktaḥ phalaistathā || anudvigno dvijātīnāṃ pareṇa tapasā yutaḥ || 11 || prajāpatirvirāṭ caiva puruṣaḥ sakalairmukhaḥ || stūyate mantrasaṃstutyartharvavedavidairvibhuḥ || 12 || taṃ ṣaḍviṃśaka ityete saptaviṃśaṃ tathāpare || puruṣaṃ nirguṇaṃ sāṃkhyamatharvaśiraso viduḥ || 13 || caturviṃśatisaṃkhyātaṃ vyaktamavyaktameva ca || advaitaṃ dvaitamityāhustridhā tu pañcadhā tathā || 14 || brahmādyaṃ sthāvarāntaṃ ca paśyanti jñānacakṣuṣaḥ || tamekameva paśyanti pariśuddhaṃ vibhuṃ dvijāḥ || 15 ||",
+      "synonyms": [
+        {
+          "term": "Prajāpati",
+          "meaning": "lord of creatures"
+        },
+        {
+          "term": "Virāṭ",
+          "meaning": "the cosmic person"
+        },
+        {
+          "term": "Sāṃkhya",
+          "meaning": "enumeration; a philosophical analysis"
+        },
+        {
+          "term": "jñānacakṣus",
+          "meaning": "the eye of knowledge"
+        }
+      ],
+      "english_translation": "With mind intent on the sacred study and its fruits, untroubled, and joined to the supreme austerity of the twice-born, one [approaches the teaching]. The all-pervading Prajāpati, Virāṭ, the Person with all faces, is praised in hymns by those learned in the Atharvaveda. Some know that Person as the twenty-sixth, others as the twenty-seventh; the Atharvaśiras know the qualityless Person through Sāṃkhya. They speak of the twenty-four principles, the manifest and unmanifest, nonduality and duality, in three and also five ways. Those whose eyes are knowledge behold the whole range from Brahmā to the immovable; the twice-born behold that one alone, pure and all-pervading.",
+      "review_flags": [
+        "Verses 11–14 contain unstable number and syntax readings in the scan; translation preserves the listed counts without harmonization."
+      ]
+    },
+    {
+      "id": "mantrika-verses-16-19-colophon",
+      "kind": "mantra",
+      "locator": "Printed p. 214, verses 16–19, closing peace formula and colophon",
+      "original_sanskrit": "यस्मिन्सर्वमिदं प्रोतं ब्रह्म स्थावरजङ्गमम् ॥ तस्मिन्नेव लयं यान्ति खवन्त्यः सागरे यथा ॥ १६ ॥ यस्मिन्भावाः प्रलीयन्ते लीनाश्चाव्यक्ततां ययुः ॥ पश्यन्ति व्यक्ततां भूयो जायन्ते बुद्बुदा इव ॥ १७ ॥ क्षेत्रज्ञाधिष्ठितं चैव कारणैर्विद्यते पुनः ॥ एवं स भगवान्देव पश्यन्त्यन्ये पुनः पुनः ॥ १८ ॥ ब्रह्म ब्रह्मेत्यथायान्ति ये विदुर्ब्राह्मणास्तथा ॥ अत्रैव ते लयं यान्ति लीनाश्चाव्यक्तलक्षणाः ॥ १९ ॥ ॐ पूर्णमद इति शान्तिः ॥ इति यजुर्वेदान्तर्गता मान्त्रिकोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "yasminsarvamidaṃ protaṃ brahma sthāvarajaṅgamam || tasminneva layaṃ yānti khavantyaḥ sāgare yathā || 16 || yasminbhāvāḥ pralīyante līnāścāvyaktatāṃ yayuḥ || paśyanti vyaktatāṃ bhūyo jāyante budbudā iva || 17 || kṣetrajñādhiṣṭhitaṃ caiva kāraṇairvidyate punaḥ || evaṃ sa bhagavāndeva paśyantyanye punaḥ punaḥ || 18 || brahma brahmetyathāyānti ye vidurbrāhmaṇāstathā || atraiva te layaṃ yānti līnāścāvyaktalakṣaṇāḥ || 19 || oṃ pūrṇamada iti śāntiḥ || iti yajurvedāntargatā māntrikopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "sthāvara-jaṅgama",
+          "meaning": "the immovable and the moving"
+        },
+        {
+          "term": "kṣetrajña",
+          "meaning": "knower of the field"
+        },
+        {
+          "term": "avyakta",
+          "meaning": "unmanifest"
+        },
+        {
+          "term": "laya",
+          "meaning": "dissolution; absorption"
+        }
+      ],
+      "english_translation": "In that Brahman, in which all this—the moving and the unmoving—is woven, all things dissolve, as rivers flow into the sea. In it, beings are dissolved and, having merged, return to the unmanifest; again they appear in manifest form and are born like bubbles. The field-knower is established through causes, and again [the cycle proceeds]; thus some behold the blessed Lord again and again. Those Brahmins who know “Brahman, Brahman” attain Brahman; here they dissolve, merged in the unmanifest. Om. Peace, with the formula “That is whole.” Here ends the Māṇtrika Upaniṣad belonging to the Yajurveda.",
+      "review_flags": [
+        "Verse 18 is textually difficult and the scan’s reading is uncertain; the English is provisional."
+      ]
+    }
+  ]
+}

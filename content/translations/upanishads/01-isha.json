@@ -1,0 +1,356 @@
+{
+  "id": "isha",
+  "order": 1,
+  "name_iast": "Īśā Upaniṣad",
+  "name_devanagari": "ईशोपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnayasagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [15, 16],
+    "printed_pages": [1, 2],
+    "verification": "Transcribed against the page images; OCR used only to locate pages.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "isha-opening-shanti",
+      "kind": "invocation",
+      "locator": "Opening śānti mantra",
+      "original_sanskrit": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते । पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate | pūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {"term":"pūrṇam","meaning":"whole, complete, full"}, {"term":"adaḥ","meaning":"that (the transcendent Reality)"},
+        {"term":"idam","meaning":"this (the manifest world)"}, {"term":"pūrṇāt","meaning":"from the Whole"},
+        {"term":"udacyate","meaning":"arises, comes forth"}, {"term":"pūrṇasya","meaning":"of the Whole"},
+        {"term":"ādāya","meaning":"having taken away, having been drawn from"}, {"term":"eva","meaning":"indeed, alone"},
+        {"term":"avaśiṣyate","meaning":"remains"}, {"term":"śāntiḥ","meaning":"peace"}
+      ],
+      "english_translation": "That is whole; this is whole. From the Whole, the whole arises. When the whole is taken from the Whole, the Whole alone remains. Om. Peace, peace, peace.",
+      "review_flags": ["The opening formula is interpreted metaphysically; the demonstratives ‘that’ and ‘this’ are not explicitly identified in the mantra."]
+    },
+    {
+      "id": "isha-1",
+      "kind": "mantra",
+      "locator": "1",
+      "original_sanskrit": "ॐ ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्य स्विद्धनम् ॥ १॥",
+      "roman_transliteration": "oṃ īśāvāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat | tena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam || 1 ||",
+      "synonyms": [
+        {"term":"īśā","meaning":"by the Lord, by the Ruler"}, {"term":"vāsyam","meaning":"to be covered, inhabited, or pervaded"},
+        {"term":"idam","meaning":"this"}, {"term":"sarvam","meaning":"all"}, {"term":"yat kiñca","meaning":"whatever"},
+        {"term":"jagatyām","meaning":"in the changing, moving world"}, {"term":"jagat","meaning":"what moves; the world"},
+        {"term":"tena tyaktena","meaning":"by that which has been relinquished; through renunciation"},
+        {"term":"bhuñjīthāḥ","meaning":"you should enjoy, use, or protect"}, {"term":"mā gṛdhaḥ","meaning":"do not covet"},
+        {"term":"kasya svit dhanam","meaning":"whose wealth, indeed?"}
+      ],
+      "english_translation": "All this—whatever moves in this changing world—is to be pervaded by the Lord. Through renunciation, sustain yourself; do not covet anyone’s wealth.",
+      "review_flags": ["Bhuñjīthāḥ can mean ‘enjoy’ or ‘protect’; the imperative is rendered as ‘sustain yourself.’ The sense of īśāvāsyam is also debated."]
+    },
+    {
+      "id": "isha-2",
+      "kind": "mantra",
+      "locator": "2",
+      "original_sanskrit": "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः । एवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥ २॥",
+      "roman_transliteration": "kurvann eveha karmāṇi jijīviṣec chataṃ samāḥ | evaṃ tvayi nānyatheto'sti na karma lipyate nare || 2 ||",
+      "synonyms": [
+        {"term":"kurvan","meaning":"doing"}, {"term":"eva iha","meaning":"indeed here, in this life"},
+        {"term":"karmāṇi","meaning":"actions, works"}, {"term":"jijīviṣet","meaning":"one should wish to live"},
+        {"term":"śatam samāḥ","meaning":"a hundred years"}, {"term":"evam","meaning":"thus"},
+        {"term":"tvayi","meaning":"for you, in your case"}, {"term":"na anyathā itaḥ asti","meaning":"there is no other way than this"},
+        {"term":"karma","meaning":"action"}, {"term":"lipyate","meaning":"clings, taints"}, {"term":"nare","meaning":"to a person"}
+      ],
+      "english_translation": "Doing works here, one should wish to live a hundred years. In this way, and no other, action does not cling to a person.",
+      "review_flags": []
+    },
+    {
+      "id": "isha-3",
+      "kind": "mantra",
+      "locator": "3",
+      "original_sanskrit": "असुर्या नाम ते लोका अन्धेन तमसावृताः । ताँस्ते प्रेत्याभिगच्छन्ति ये के चात्महनो जनाः ॥ ३॥",
+      "roman_transliteration": "asuryā nāma te lokā andhena tamasāvṛtāḥ | tām̐s te pretyābhigacchanti ye ke cātma-hano janāḥ || 3 ||",
+      "synonyms": [
+        {"term":"asuryāḥ nāma","meaning":"called sunless, belonging to the asuras"}, {"term":"te lokāḥ","meaning":"those worlds"},
+        {"term":"andhena tamasā","meaning":"by blinding darkness"}, {"term":"āvṛtāḥ","meaning":"covered, enveloped"},
+        {"term":"tān","meaning":"those (worlds)"}, {"term":"pretya","meaning":"departing from this life"},
+        {"term":"abhigacchanti","meaning":"they enter, go to"}, {"term":"ye ke ca","meaning":"whoever"},
+        {"term":"ātma-hanaḥ","meaning":"slayers of the Self"}, {"term":"janāḥ","meaning":"people"}
+      ],
+      "english_translation": "Those worlds are called sunless, enveloped in blinding darkness. Those who slay the Self—all such people—go to them after death.",
+      "review_flags": ["‘Slayers of the Self’ is traditionally understood as those who neglect or fail to realize the Self; the verse does not spell out the sense."]
+    },
+    {
+      "id": "isha-4",
+      "kind": "mantra",
+      "locator": "4",
+      "original_sanskrit": "अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् । तद्धावतोऽन्यानत्येति तिष्ठत्तस्मिन्नपो मातरिश्वा दधाति ॥ ४॥",
+      "roman_transliteration": "anejad ekaṃ manaso javīyo nainad devā āpnuvan pūrvam arṣat | tad dhāvato'nyān atyeti tiṣṭhat tasminn apo mātariśvā dadhāti || 4 ||",
+      "synonyms": [
+        {"term":"anejat","meaning":"unmoving"}, {"term":"ekam","meaning":"the One"},
+        {"term":"manasaḥ","meaning":"than the mind"}, {"term":"javīyaḥ","meaning":"faster"},
+        {"term":"na enam devāḥ āpnuvan","meaning":"the powers do not reach It"}, {"term":"pūrvam arṣat","meaning":"It went ahead, already moving before them"},
+        {"term":"dhāvataḥ anyān","meaning":"the others who run"}, {"term":"atyeti","meaning":"It surpasses"},
+        {"term":"tiṣṭhat","meaning":"remaining still"}, {"term":"tasmin","meaning":"in It"},
+        {"term":"apaḥ","meaning":"waters, life-giving forces"}, {"term":"mātariśvā","meaning":"the cosmic breath, Vāyu"},
+        {"term":"dadhāti","meaning":"establishes, sustains"}
+      ],
+      "english_translation": "The One is unmoving, swifter than the mind. The powers do not reach It, for It has already gone ahead. Remaining still, It outstrips the others as they run. In It, Mātariśvan sustains the waters.",
+      "review_flags": ["The referent of ‘the gods/powers’ and the precise force of ‘waters’ are interpretive."]
+    },
+    {
+      "id": "isha-5",
+      "kind": "mantra",
+      "locator": "5",
+      "original_sanskrit": "तदेजति तन्नैजति तद्दूरे तद्वन्तिके । तदन्तरस्य सर्वस्य तदु सर्वस्यास्य बाह्यतः ॥ ५॥",
+      "roman_transliteration": "tad ejati tan naijati tad dūre tad v antike | tad antar asya sarvasya tad u sarvasyāsya bāhyataḥ || 5 ||",
+      "synonyms": [
+        {"term":"tat","meaning":"That, the Self"}, {"term":"ejati","meaning":"moves"}, {"term":"na ejati","meaning":"does not move"},
+        {"term":"dūre","meaning":"far away"}, {"term":"antike","meaning":"near, close"},
+        {"term":"antar","meaning":"within"}, {"term":"asya sarvasya","meaning":"all this"},
+        {"term":"bāhyataḥ","meaning":"outside, beyond"}
+      ],
+      "english_translation": "That moves, and That does not move. That is far away, and That is near. That is within all this, and That is also outside it all.",
+      "review_flags": []
+    },
+    {
+      "id": "isha-6",
+      "kind": "mantra",
+      "locator": "6",
+      "original_sanskrit": "यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति । सर्वभूतेषु चात्मानं ततो न विजुगुप्सते ॥ ६॥",
+      "roman_transliteration": "yas tu sarvāṇi bhūtāny ātmany evānupaśyati | sarva-bhūteṣu cātmānaṃ tato na vijugupsate || 6 ||",
+      "synonyms": [
+        {"term":"yaḥ tu","meaning":"but whoever"}, {"term":"sarvāṇi bhūtāni","meaning":"all beings"},
+        {"term":"ātmani","meaning":"in the Self"}, {"term":"eva","meaning":"indeed"},
+        {"term":"anupaśyati","meaning":"sees, recognizes"}, {"term":"sarva-bhūteṣu","meaning":"in all beings"},
+        {"term":"ātmānam","meaning":"the Self"}, {"term":"tataḥ","meaning":"then, from that vision"},
+        {"term":"na vijugupsate","meaning":"does not shrink away, reject, or hate"}
+      ],
+      "english_translation": "Whoever sees all beings in the Self alone, and the Self in all beings, recoils from nothing thereafter.",
+      "review_flags": ["Vijugupsate may suggest aversion, avoidance, or revulsion; ‘recoils’ preserves the range."]
+    },
+    {
+      "id": "isha-7",
+      "kind": "mantra",
+      "locator": "7",
+      "original_sanskrit": "यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः । तत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥ ७॥",
+      "roman_transliteration": "yasmin sarvāṇi bhūtāny ātmaivābhūd vijānataḥ | tatra ko mohaḥ kaḥ śoka ekatvam anupaśyataḥ || 7 ||",
+      "synonyms": [
+        {"term":"yasmin","meaning":"when, in whom"}, {"term":"sarvāṇi bhūtāni","meaning":"all beings"},
+        {"term":"ātmā eva abhūt","meaning":"have become the very Self"}, {"term":"vijānataḥ","meaning":"for one who knows"},
+        {"term":"tatra","meaning":"then, there"}, {"term":"kaḥ mohaḥ","meaning":"what delusion?"},
+        {"term":"kaḥ śokaḥ","meaning":"what grief?"}, {"term":"ekatvam","meaning":"oneness"},
+        {"term":"anupaśyataḥ","meaning":"for one who sees"}
+      ],
+      "english_translation": "For one who knows, when all beings have become the very Self, what delusion and what grief can there be for one who sees oneness?",
+      "review_flags": []
+    },
+    {
+      "id": "isha-8",
+      "kind": "mantra",
+      "locator": "8",
+      "original_sanskrit": "स पर्यगाच्छुक्रमकायमव्रणमस्नाविरं शुद्धमपापविद्धम् । कविर्मनीषी परिभूः स्वयंभूर्याथातथ्यतोऽर्थान्व्यदधाच्छाश्वतीभ्यः समाभ्यः ॥ ८॥",
+      "roman_transliteration": "sa paryagāc chukram akāyam avraṇam asnāviraṃ śuddham apāpa-viddham | kavir manīṣī paribhūḥ svayaṃbhūr yāthātathyato'rthān vyadadhāc chāśvatībhyaḥ samābhyaḥ || 8 ||",
+      "synonyms": [
+        {"term":"saḥ","meaning":"He, That"}, {"term":"paryagāt","meaning":"has pervaded, gone around"},
+        {"term":"śukram","meaning":"luminous, pure"}, {"term":"akāyam","meaning":"bodiless"},
+        {"term":"avraṇam","meaning":"woundless"}, {"term":"asnāviraṃ","meaning":"without sinews"},
+        {"term":"śuddham","meaning":"pure"}, {"term":"apāpa-viddham","meaning":"unpierced by evil"},
+        {"term":"kaviḥ","meaning":"seer"}, {"term":"manīṣī","meaning":"sage, thinker"},
+        {"term":"paribhūḥ","meaning":"all-surpassing"}, {"term":"svayambhūḥ","meaning":"self-existent"},
+        {"term":"yāthātathyataḥ","meaning":"in due accordance with truth"}, {"term":"arthān","meaning":"purposes, realities"},
+        {"term":"vyadadhāt","meaning":"has arranged, apportioned"}, {"term":"śāśvatībhyaḥ samābhyaḥ","meaning":"for everlasting years"}
+      ],
+      "english_translation": "He has pervaded all: luminous, bodiless, woundless, without sinews, pure, untouched by evil; the seer, the sage, all-surpassing and self-existent. In accordance with truth He has ordered all things for the everlasting years.",
+      "review_flags": ["The final phrase may mean ‘for all eternity’ or ‘for the eternal years’; ‘all things’ supplies an implied object."]
+    },
+    {
+      "id": "isha-9",
+      "kind": "mantra",
+      "locator": "9",
+      "original_sanskrit": "अन्धं तमः प्रविशन्ति येऽविद्यामुपासते । ततो भूय इव ते तमो य उ विद्यायां रताः ॥ ९॥",
+      "roman_transliteration": "andhaṃ tamaḥ praviśanti ye'vidyām upāsate | tato bhūya iva te tamo ya u vidyāyāṃ ratāḥ || 9 ||",
+      "synonyms": [
+        {"term":"andham tamaḥ","meaning":"blinding darkness"}, {"term":"praviśanti","meaning":"enter"},
+        {"term":"ye","meaning":"those who"}, {"term":"avidyām","meaning":"non-knowledge, ritual or empirical knowledge (context-dependent)"},
+        {"term":"upāsate","meaning":"worship, devote themselves to"}, {"term":"tataḥ bhūyaḥ iva","meaning":"as though into still greater"},
+        {"term":"te tamaḥ","meaning":"that darkness"}, {"term":"vidyāyām ratāḥ","meaning":"those devoted to knowledge"}
+      ],
+      "english_translation": "They enter blinding darkness who devote themselves to non-knowledge; into darkness seemingly greater still go those who delight in knowledge.",
+      "review_flags": ["The paired terms vidyā and avidyā receive contrasting interpretations in the tradition; they are kept broad here."]
+    },
+    {
+      "id": "isha-10",
+      "kind": "mantra",
+      "locator": "10",
+      "original_sanskrit": "अन्यदेवाहुर्विद्ययान्यदाहुरविद्यया । इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १०॥",
+      "roman_transliteration": "anyad evāhur vidyayānyad āhur avidyayā | iti śuśruma dhīrāṇāṃ ye nas tad vicacakṣire || 10 ||",
+      "synonyms": [
+        {"term":"anyat eva","meaning":"one thing indeed, a different result"}, {"term":"āhuḥ","meaning":"they say"},
+        {"term":"vidyayā","meaning":"through knowledge"}, {"term":"avidyayā","meaning":"through non-knowledge"},
+        {"term":"iti","meaning":"thus"}, {"term":"śuśruma","meaning":"we have heard"},
+        {"term":"dhīrāṇām","meaning":"from the wise"}, {"term":"ye","meaning":"who"},
+        {"term":"naḥ","meaning":"to us"}, {"term":"vicacakṣire","meaning":"explained, taught"}
+      ],
+      "english_translation": "They say that one result comes through knowledge and another through non-knowledge. Thus have we heard from the wise who explained it to us.",
+      "review_flags": ["The objects of ‘one’ and ‘another’ are unstated and are supplied from the next mantra’s contrast."]
+    },
+    {
+      "id": "isha-11",
+      "kind": "mantra",
+      "locator": "11",
+      "original_sanskrit": "विद्यां चाविद्यां च यस्तद्वेदोभयं सह । अविद्यया मृत्युं तीर्त्वा विद्ययामृतमश्नुते ॥ ११॥",
+      "roman_transliteration": "vidyāṃ cāvidyāṃ ca yas tad vedobhayaṃ saha | avidyayā mṛtyuṃ tīrtvā vidyayāmṛtam aśnute || 11 ||",
+      "synonyms": [
+        {"term":"vidyām ca avidyām ca","meaning":"both knowledge and non-knowledge"}, {"term":"yaḥ","meaning":"whoever"},
+        {"term":"tat vetti","meaning":"knows that"}, {"term":"ubhayam saha","meaning":"both together"},
+        {"term":"avidyayā","meaning":"through non-knowledge, practical or ritual knowledge"}, {"term":"mṛtyum","meaning":"death"},
+        {"term":"tīrtvā","meaning":"having crossed"}, {"term":"vidyayā","meaning":"through knowledge"},
+        {"term":"amṛtam","meaning":"immortality"}, {"term":"aśnute","meaning":"attains, partakes of"}
+      ],
+      "english_translation": "Whoever knows both knowledge and non-knowledge together crosses death through non-knowledge and attains immortality through knowledge.",
+      "review_flags": ["Avidyā is rendered broadly because its referent is disputed; the crossing/attainment contrast is explicit."]
+    },
+    {
+      "id": "isha-12",
+      "kind": "mantra",
+      "locator": "12",
+      "original_sanskrit": "अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते । ततो भूय इव ते तमो य उ सम्भूत्यां रताः ॥ १२॥",
+      "roman_transliteration": "andhaṃ tamaḥ praviśanti ye'sambhūtim upāsate | tato bhūya iva te tamo ya u sambhūtyāṃ ratāḥ || 12 ||",
+      "synonyms": [
+        {"term":"andham tamaḥ","meaning":"blinding darkness"}, {"term":"praviśanti","meaning":"enter"},
+        {"term":"ye","meaning":"those who"}, {"term":"asambhūtim","meaning":"the unmanifest, non-becoming"},
+        {"term":"upāsate","meaning":"worship, devote themselves to"}, {"term":"tataḥ bhūyaḥ iva","meaning":"as though into still greater"},
+        {"term":"te tamaḥ","meaning":"that darkness"}, {"term":"sambhūtyām ratāḥ","meaning":"those delighting in becoming or manifestation"}
+      ],
+      "english_translation": "They enter blinding darkness who devote themselves to the unmanifest; into darkness seemingly greater still go those who delight in manifestation.",
+      "review_flags": ["Sambhūti and asambhūti have several traditional readings, including production/destruction and manifestation/unmanifest reality."]
+    },
+    {
+      "id": "isha-13",
+      "kind": "mantra",
+      "locator": "13",
+      "original_sanskrit": "अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् । इति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १३॥",
+      "roman_transliteration": "anyad evāhuḥ sambhavād anyad āhur asambhavāt | iti śuśruma dhīrāṇāṃ ye nas tad vicacakṣire || 13 ||",
+      "synonyms": [
+        {"term":"anyat eva","meaning":"one result indeed, a different result"}, {"term":"āhuḥ","meaning":"they say"},
+        {"term":"sambhavāt","meaning":"from becoming, manifestation"}, {"term":"asambhavāt","meaning":"from non-becoming, the unmanifest"},
+        {"term":"iti","meaning":"thus"}, {"term":"śuśruma","meaning":"we have heard"},
+        {"term":"dhīrāṇām","meaning":"from the wise"}, {"term":"ye naḥ vicacakṣire","meaning":"who explained it to us"}
+      ],
+      "english_translation": "They say that one result comes from manifestation and another from the unmanifest. Thus have we heard from the wise who explained it to us.",
+      "review_flags": ["The verse’s key terms are deliberately left broad pending later review of the interpretive tradition."]
+    },
+    {
+      "id": "isha-14",
+      "kind": "mantra",
+      "locator": "14",
+      "original_sanskrit": "सम्भूतिं च विनाशं च यस्तद्वेदोभयं सह । विनाशेन मृत्युं तीर्त्वा सम्भूत्यामृतमश्नुते ॥ १४॥",
+      "roman_transliteration": "sambhūtiṃ ca vināśaṃ ca yas tad vedobhayaṃ saha | vināśena mṛtyuṃ tīrtvā sambhūtyāmṛtam aśnute || 14 ||",
+      "synonyms": [
+        {"term":"sambhūtim","meaning":"becoming, manifestation"}, {"term":"vināśam","meaning":"dissolution, destruction"},
+        {"term":"yaḥ tat vetti","meaning":"whoever knows that"}, {"term":"ubhayam saha","meaning":"both together"},
+        {"term":"vināśena","meaning":"through dissolution"}, {"term":"mṛtyum tīrtvā","meaning":"having crossed death"},
+        {"term":"sambhūtyā","meaning":"through becoming, manifestation"}, {"term":"amṛtam aśnute","meaning":"attains immortality"}
+      ],
+      "english_translation": "Whoever knows both becoming and dissolution together crosses death through dissolution and attains immortality through becoming.",
+      "review_flags": ["Sambhūti may be interpreted as the imperishable cause in some commentarial readings; translation follows the direct contrast with vināśa."]
+    },
+    {
+      "id": "isha-15",
+      "kind": "mantra",
+      "locator": "15",
+      "original_sanskrit": "हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् । तत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५॥",
+      "roman_transliteration": "hiraṇmayena pātreṇa satyasyāpihitaṃ mukham | tat tvaṃ pūṣann apāvṛṇu satya-dharmāya dṛṣṭaye || 15 ||",
+      "synonyms": [
+        {"term":"hiraṇmayena","meaning":"by a golden, brilliant"}, {"term":"pātreṇa","meaning":"vessel, covering"},
+        {"term":"satyasya","meaning":"of Truth, the Real"}, {"term":"apihitam","meaning":"is covered"},
+        {"term":"mukham","meaning":"face, entrance"}, {"term":"tat tvam","meaning":"that, you"},
+        {"term":"pūṣan","meaning":"O Pūṣan, nourisher and solar deity"}, {"term":"apāvṛṇu","meaning":"uncover, open"},
+        {"term":"satya-dharmāya","meaning":"for one devoted to truth, for the truth-aligned one"}, {"term":"dṛṣṭaye","meaning":"for seeing"}
+      ],
+      "english_translation": "The face of Truth is covered by a golden vessel. O Pūṣan, uncover it so that I, devoted to truth, may see.",
+      "review_flags": ["Satya-dharmāya may be read as ‘for the one whose nature is truth’; rendered broadly."]
+    },
+    {
+      "id": "isha-16",
+      "kind": "mantra",
+      "locator": "16",
+      "original_sanskrit": "पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह रश्मीन् समूह । तेजो यत्ते रूपं कल्याणतमं तत्ते पश्यामि योऽसावसौ पुरुषः सोऽहमस्मि ॥ १६॥",
+      "roman_transliteration": "pūṣann ekarṣe yama sūrya prājāpatya vyūha raśmīn samūha | tejo yat te rūpaṃ kalyāṇatamaṃ tat te paśyāmi yo'sāv asau puruṣaḥ so'ham asmi || 16 ||",
+      "synonyms": [
+        {"term":"pūṣan","meaning":"O nourisher"}, {"term":"ekarṣe","meaning":"O solitary seer"}, {"term":"yama","meaning":"O controller"},
+        {"term":"sūrya","meaning":"O Sun"}, {"term":"prājāpatya","meaning":"offspring of Prajāpati"},
+        {"term":"vyūha","meaning":"draw back, disperse"}, {"term":"raśmīn","meaning":"rays"}, {"term":"samūha","meaning":"gather together"},
+        {"term":"tejaḥ","meaning":"radiance"}, {"term":"yat te rūpam","meaning":"that form of yours which"},
+        {"term":"kalyāṇatamam","meaning":"most auspicious"}, {"term":"paśyāmi","meaning":"I see"},
+        {"term":"yaḥ asau puruṣaḥ","meaning":"that person yonder"}, {"term":"saḥ aham asmi","meaning":"that one am I"}
+      ],
+      "english_translation": "O Nourisher, solitary seer, Controller, Sun, child of Prajāpati: draw back your rays and gather your radiance, so that I may see your most auspicious form. That Person who is there—that am I.",
+      "review_flags": ["The divine names in the opening vocatives have overlapping Vedic associations."]
+    },
+    {
+      "id": "isha-17",
+      "kind": "mantra",
+      "locator": "17",
+      "original_sanskrit": "वायुरनिलममृतमथेदं भस्मान्तं शरीरम् । ॐ क्रतो स्मर कृतं स्मर क्रतो स्मर कृतं स्मर ॥ १७॥",
+      "roman_transliteration": "vāyur anilam amṛtam athedaṃ bhasmāntaṃ śarīram | oṃ krato smara kṛtaṃ smara krato smara kṛtaṃ smara || 17 ||",
+      "synonyms": [
+        {"term":"vāyuḥ","meaning":"breath, wind"}, {"term":"anilam","meaning":"the immortal air, the cosmic breath"},
+        {"term":"amṛtam","meaning":"immortal"}, {"term":"atha idam","meaning":"and now this"},
+        {"term":"bhasmāntam","meaning":"ending in ashes, destined to become ashes"}, {"term":"śarīram","meaning":"body"},
+        {"term":"krato","meaning":"O mind, resolve, or act of will"}, {"term":"smara","meaning":"remember"},
+        {"term":"kṛtam","meaning":"what has been done, the deed"}
+      ],
+      "english_translation": "Let the breath merge into the immortal air; now let this body end in ashes. Om. O mind, remember what has been done; remember, O mind, what has been done.",
+      "review_flags": ["Kratu may address the mind, the will, or the ritual resolve; ‘mind’ is a contextual choice."]
+    },
+    {
+      "id": "isha-18",
+      "kind": "mantra",
+      "locator": "18",
+      "original_sanskrit": "अग्ने नय सुपथा राये अस्मान्विश्वानि देव वयुनानि विद्वान् । युयोध्यस्मज्जुहुराणमेनो भूयिष्ठां ते नमउक्तिं विधेम ॥ १८॥",
+      "roman_transliteration": "agne naya supathā rāye asmān viśvāni deva vayunāni vidvān | yuyodhy asmaj juhurāṇam eno bhūyiṣṭhāṃ te nama-uktiṃ vidhema || 18 ||",
+      "synonyms": [
+        {"term":"agne","meaning":"O Agni"}, {"term":"naya","meaning":"lead"}, {"term":"su-pathā","meaning":"by the good path"},
+        {"term":"rāye","meaning":"to wealth, well-being, the desired good"}, {"term":"asmān","meaning":"us"},
+        {"term":"viśvāni","meaning":"all"}, {"term":"deva","meaning":"O shining one"},
+        {"term":"vayunāni","meaning":"ways, deeds, insights"}, {"term":"vidvān","meaning":"knowing"},
+        {"term":"yuyodhi","meaning":"remove, keep away"}, {"term":"asmat","meaning":"from us"},
+        {"term":"juhurāṇam enaḥ","meaning":"crooked, harmful sin"}, {"term":"bhūyiṣṭhām","meaning":"abundant, highest"},
+        {"term":"te nama-uktim","meaning":"to you, words of homage"}, {"term":"vidhema","meaning":"we offer, perform"}
+      ],
+      "english_translation": "O Agni, knowing all our ways, lead us by the good path to well-being, O divine one. Keep from us the crooked sin. To you we offer our most abundant words of homage.",
+      "review_flags": ["Rāye can mean material wealth or the good sought; enaḥ is rendered as harmful sin, with its Vedic sense retained."]
+    },
+    {
+      "id": "isha-closing-shanti",
+      "kind": "invocation",
+      "locator": "Closing śānti mantra",
+      "original_sanskrit": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते । पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate | pūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {"term":"pūrṇam","meaning":"whole, complete, full"}, {"term":"adaḥ","meaning":"that (the transcendent Reality)"},
+        {"term":"idam","meaning":"this (the manifest world)"}, {"term":"pūrṇāt","meaning":"from the Whole"},
+        {"term":"udacyate","meaning":"arises, comes forth"}, {"term":"pūrṇasya","meaning":"of the Whole"},
+        {"term":"ādāya","meaning":"having taken away, having been drawn from"}, {"term":"eva","meaning":"indeed, alone"},
+        {"term":"avaśiṣyate","meaning":"remains"}, {"term":"śāntiḥ","meaning":"peace"}
+      ],
+      "english_translation": "That is whole; this is whole. From the Whole, the whole arises. When the whole is taken from the Whole, the Whole alone remains. Om. Peace, peace, peace.",
+      "review_flags": ["Closing invocation repeats the opening formula in the selected edition."]
+    },
+    {
+      "id": "isha-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति वाजसनेयसंहितोपनिषत्संपूर्णा ॥ १॥",
+      "roman_transliteration": "iti vājasaneyasaṃhitopaniṣat saṃpūrṇā || 1 ||",
+      "synonyms": [
+        {"term":"iti","meaning":"thus"}, {"term":"vājasaṃneya-saṃhitā","meaning":"the Vājasaneya Saṃhitā"},
+        {"term":"upaniṣat","meaning":"Upaniṣad"}, {"term":"sampūrṇā","meaning":"is complete"}
+      ],
+      "english_translation": "Thus the Upaniṣad of the Vājasaneya Saṃhitā is complete.",
+      "review_flags": []
+    }
+  ]
+}

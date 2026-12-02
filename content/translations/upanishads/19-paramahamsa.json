@@ -1,0 +1,137 @@
+{
+  "id": "paramahamsa",
+  "order": 19,
+  "name_iast": "Paramahaṃsa",
+  "name_devanagari": "परमहंस उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      164,
+      165
+    ],
+    "printed_pages": [
+      150,
+      151
+    ],
+    "verification": "The complete dialogue and colophon were checked against scan images 164–165. The text concludes near the top of scan page 165, before the Brahma Upaniṣad title. OCR assisted transcription; damaged readings are flagged.",
+    "source_boundaries": "Paramahaṃsa begins on scan page 164 (printed p. 150) with a benedictory verse, Pūrṇamadaḥ formula, and Nārada’s question. Its prose teaching concludes near the top of scan page 165 (printed p. 151) with a second Pūrṇamadaḥ formula and colophon. The Brahma Upaniṣad follows on that same page."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "paramahamsa-opening",
+      "kind": "invocation",
+      "locator": "Printed p. 150, title and benedictory verse",
+      "original_sanskrit": "परमहंसोपनिषत् ॥ २० ॥\nपरमहंसोपनिषद्वेद्यापारसुखाकृतिम् ॥\nत्रिपादश्रीरामतत्त्वं स्वमात्रमिति चिन्तये ॥\nॐ पूर्णमद इति शान्तिः ॥",
+      "roman_transliteration": "paramahaṃsopaniṣat || 20 ||\nparamahaṃsopaniṣadvedyāpārasukhākṛtim ||\ntripādaśrīrāmatattvaṃ svamātramiti cintaye ||\noṃ pūrṇamada iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "supreme swan; liberated renunciant"
+        },
+        {
+          "term": "Rāma",
+          "meaning": "the divine Rāma"
+        },
+        {
+          "term": "pāramārthika",
+          "meaning": "ultimate; beyond worldly dealings"
+        }
+      ],
+      "english_translation": "Paramahaṃsa Upaniṣad, number 20. I contemplate the reality of Śrī Rāma, the threefold supreme, as the self alone, whose nature is bliss beyond worldly dealings, knowable through the Paramahaṃsa Upaniṣad. Om. Peace, with the formula “That is whole.”",
+      "review_flags": [
+        "The benedictory verse has a damaged compound; its translation is provisional."
+      ]
+    },
+    {
+      "id": "paramahamsa-question-and-renunciation",
+      "kind": "prose",
+      "locator": "Printed p. 150, Nārada’s question and the path of the supreme renunciant",
+      "original_sanskrit": "हरिः ॐ ॥ अथ योगिनां परमहंसानां कोऽयं मार्गस्तेषां का स्थितिरिति नारदो भगवन्तमुपसमेत्योवाच ॥ तं भगवानाह ॥ योऽयं परमहंसमार्गो लोके दुर्लभतरो न तु बहुलो यदेको भवति स एव निकटस्थः स एव चेद्पुरुष इति विदुषो मन्यन्ते ॥ महापुरुषो यच्चित्तं तत्सदा मय्येवावतिष्ठते तस्मादहं च तस्मिन्नेवावस्थीयते ॥ असौ स्वपुत्रमित्रकलत्रबन्ध्वादीन् शिखां यज्ञोपवीतं यागं सूत्रं स्वाध्यायं च सर्वकर्माणि संन्यस्य ब्रह्माण्डं च हित्वा कौपीनं दण्डमाच्छादनं च स्वशरीरोपभोगार्थाय लोकसेवोपकारार्थाय च परिग्रहेत् ॥ तच्च न मुख्योऽस्ति कोऽयं मुख्य इति च यदयं मुख्यः ॥ न दण्डं न कमण्डलं न शिखां न यज्ञोपवीतं न चाच्छादनं चरति परमहंसः ॥",
+      "roman_transliteration": "hariḥ oṃ || atha yogināṃ paramahaṃsānāṃ ko’yaṃ mārgasteṣāṃ kā sthitiriti nārado bhagavantamupasametyovāca || taṃ bhagavānāha || yo’yaṃ paramahaṃsamārgo loke durlabhataro na tu bahulo yadeko bhavati sa eva nikaṭasthaḥ sa eva cedpuruṣa iti viduṣo manyante || mahāpuruṣo yaccittaṃ tatsadā mayyevāvatiṣṭhate tasmādahaṃ ca tasminnevāvasthīyate || asau svaputramitrakalatrabandhvādīn śikhāṃ yajñopavītaṃ yāgaṃ sūtraṃ svādhyāyaṃ ca sarvakarmāṇi saṃnyasya brahmāṇḍaṃ ca hitvā kaupīnaṃ daṇḍamācchādanaṃ ca svaśarīropabhogārthāya lokasevopakārārthāya ca parigrahet || tacca na mukhyo’sti ko’yaṃ mukhya iti ca yadayaṃ mukhyaḥ || na daṇḍaṃ na kamaṇḍalaṃ na śikhāṃ na yajñopavītaṃ na cācchādanaṃ carati paramahaṃsaḥ ||",
+      "synonyms": [
+        {
+          "term": "Nārada",
+          "meaning": "sage and divine seer"
+        },
+        {
+          "term": "saṃnyāsa",
+          "meaning": "renunciation"
+        },
+        {
+          "term": "kaupīna",
+          "meaning": "loincloth"
+        },
+        {
+          "term": "daṇḍa",
+          "meaning": "staff carried by an ascetic"
+        }
+      ],
+      "english_translation": "Hariḥ Om. Nārada approached the Lord and asked: “What is the path of the yogins who are supreme swans, and what is their state?” The Lord replied: “This path of the Paramahaṃsa is exceedingly rare in the world and not widely followed. The one who is alone is indeed near; the wise call that person the true human. The mind of the great person always abides in me, and I too abide in that person. Having renounced sons, friends, spouse, and other relations; the tuft and sacred thread; rites, recitation, and all action; and having relinquished the cosmic sphere, the renunciant may keep a loincloth, staff, and covering only for the body’s use and for service and aid to the world. Yet these are not essential. What is essential? The Paramahaṃsa wanders without staff, water pot, tuft, sacred thread, or covering.”",
+      "review_flags": [
+        "The opening prose contains compressed syntax and a damaged phrase around ‘alone’; translation follows the apparent sense."
+      ]
+    },
+    {
+      "id": "paramahamsa-equanimity-and-inner-signs",
+      "kind": "prose",
+      "locator": "Printed p. 150, equanimity and the inner sacred thread",
+      "original_sanskrit": "न शीतं न चोष्णं न सुखं न दुःखं न मानावमान इति षडूर्मिवर्जितो न शब्दं न स्पर्शं न रूपं न रसं न गन्धं न च मनोऽप्येवं निन्दागर्वमत्सरदम्भदर्पेच्छाद्वेषसुखदुःखकामक्रोधलोभमोहमदासूयाहंकारादींश्च हित्वा स्ववपुः कुणपमिव पश्यते ॥ यतस्तद्रूपध्वस्तसंदेहविपरीतमिथ्याज्ञानानां यो हेतुस्तेन नियन्त्रितस्ततो नियतबोधस्तत्त्वयमेवावस्थितिस्तं शान्तमचलमद्वयानन्दविज्ञानघन एव अस्मि तदेव मम परमं धाम तदेव शिखा तदेवोपवीतं च ॥ परमात्मात्मैकभावेन तिष्ठति सैव संध्या ॥ सर्वान्कामान्परित्यज्य अद्वयदण्डो धृतो येन एकदण्डी स उच्यते ॥",
+      "roman_transliteration": "na śītaṃ na coṣṇaṃ na sukhaṃ na duḥkhaṃ na mānāvamāna iti ṣaḍūrmivarjito na śabdaṃ na sparśaṃ na rūpaṃ na rasaṃ na gandhaṃ na ca mano’pyevaṃ nindāgarvamatsaradambhadarpecchādveṣasukhaduḥkhakāmakrodhalobhamohamadāsūyāhaṃkārādīṃśca hitvā svavapuḥ kuṇapamiva paśyate || yatastadrūpadhvastasaṃdehaviparītamithyājñānānāṃ yo hetustena niyantritastato niyatabodhastattvayamevāvasthitistaṃ śāntamacalamadvayānandavijñānaghana eva asmi tadeva mama paramaṃ dhāma tadeva śikhā tadevopavītaṃ ca || paramātmātmaikabhāvena tiṣṭhati saiva saṃdhyā || sarvānkāmānparityajya advayadaṇḍo dhṛto yena ekadaṇḍī sa ucyate ||",
+      "synonyms": [
+        {
+          "term": "ṣaḍūrmi",
+          "meaning": "six afflictions or waves of embodied life"
+        },
+        {
+          "term": "advayānanda",
+          "meaning": "bliss of nonduality"
+        },
+        {
+          "term": "upavīta",
+          "meaning": "sacred thread"
+        },
+        {
+          "term": "ekadaṇḍin",
+          "meaning": "holder of the single staff; nondual renunciant"
+        }
+      ],
+      "english_translation": "The Paramahaṃsa is beyond cold and heat, pleasure and pain, honor and dishonor, and thus free of the six waves. Giving up sound, touch, form, taste, smell, and even mind, as well as blame, pride, envy, hypocrisy, arrogance, desire, aversion, pleasure, pain, lust, anger, greed, delusion, intoxication, jealousy, and ego, the renunciant regards the body as a corpse. By that reality the causes of doubt and inverted, false knowledge are destroyed; restrained, one becomes established in certain knowledge and abides in truth: “I am the peaceful, unmoving mass of nondual bliss and awareness. That alone is my highest abode; that alone is my tuft and sacred thread.” Abiding in the unity of supreme self and individual self is the true twilight prayer. Having relinquished all desires, whoever bears the staff of nonduality is called a single-staff renunciant.",
+      "review_flags": [
+        "The damaged source at several points obscures the relation between knowledge, restraint, and the inner signs; rendered conservatively."
+      ]
+    },
+    {
+      "id": "paramahamsa-conduct-and-colophon",
+      "kind": "prose",
+      "locator": "Printed pp. 150–151, mendicant conduct, gold renunciation, realization and colophon",
+      "original_sanskrit": "तितिक्षाज्ञानवैराग्यदमादिगुणवर्जितः ॥ संन्यासकान् यतिचरन्ति इह स याति न ॥ परमहंस आकाशाम्बरो न नमस्कारान् न मन्त्रान् न ध्यानं नोपासनं च न लक्ष्यं नालक्ष्यं न पृथग्नापृथगहं न सत्त्वं नासत्त्वं चानिकेतः स्थिरमतिरेवं स भिक्षुः ॥ सौवर्णादीनां नैव परिग्रहेत् लोकं नावलोकनं च बाधको न चाबाधकः ॥ क इति चेदबाधकोऽस्त्येव यस्माद्भिक्षुर्हिरण्यं रसेन दृष्टं चेत्स ब्रह्महा भवेत् यस्माद्भिक्षुर्हिरण्यं रसेन स्पृष्टं चेत्स पौल्कसो भवेत् यस्माद्भिक्षुर्हिरण्यं रसेनाद्यं चेत्स आत्महा भवेत् तस्माद्भिक्षुर्हिरण्यं रसेन न दृष्टं च न स्पृष्टं च नाद्यं च ॥ सर्वे कामा मनोगता व्यावर्तन्ते दुःखे च नोद्विग्नः सुखे निःस्पृहस्त्यागो रागे सर्वत्र उभाभ्यां च अनभिस्नेहो न मोदते च सर्वेषामिन्द्रियाणां गतिरुपरमते य आत्मन्येवावस्थीयते ॥ यत्पूर्णानन्दैकबोधस्तद्ब्रह्मैवाहमस्मीति कृतकृत्यो भवति कृतकृत्यो भवति ॥ पूर्णमद इति शान्तिः ॥ इति परमहंसोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "titikṣājñānavairāgyadamādiguṇavarjitaḥ || saṃnyāsakān yaticaranti iha sa yāti na || paramahaṃsa ākāśāmbaro na namaskārān na mantrān na dhyānaṃ nopāsanaṃ ca na lakṣyaṃ nālakṣyaṃ na pṛthagnāpṛthagahaṃ na sattvaṃ nāsattvaṃ cāniketaḥ sthiramatirevaṃ sa bhikṣuḥ || sauvarṇādīnāṃ naiva parigrahet lokaṃ nāvalokanaṃ ca bādhako na cābādhakaḥ || ka iti cedabādhako’styeva yasmādbhikṣurhiraṇyaṃ rasena dṛṣṭaṃ cetsa brahmahā bhavet yasmādbhikṣurhiraṇyaṃ rasena spṛṣṭaṃ cetsa paulkaso bhavet yasmādbhikṣurhiraṇyaṃ rasenādyaṃ cetsa ātmahā bhavet tasmādbhikṣurhiraṇyaṃ rasena na dṛṣṭaṃ ca na spṛṣṭaṃ ca nādyaṃ ca || sarve kāmā manogatā vyāvartante duḥkhe ca nodvignaḥ sukhe niḥspṛhastyāgo rāge sarvatra ubhābhyāṃ ca anabhisneho na modate ca sarveṣāmindriyāṇāṃ gatiruparamate ya ātmanyevāvasthīyate || yatpūrṇānandaikabodhastadbrahmaivāhamasmīti kṛtakṛtyo bhavati kṛtakṛtyo bhavati || pūrṇamada iti śāntiḥ || iti paramahaṃsopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "bhikṣu",
+          "meaning": "mendicant; renunciant"
+        },
+        {
+          "term": "ākāśāmbara",
+          "meaning": "clothed in space; without possessions"
+        },
+        {
+          "term": "vairāgya",
+          "meaning": "dispassion"
+        },
+        {
+          "term": "pūrṇānanda",
+          "meaning": "complete bliss"
+        }
+      ],
+      "english_translation": "The renunciant is free of dependence on austerity, knowledge, dispassion, self-control, and the other qualities as possessions. The Paramahaṃsa, clothed in space, offers no formal salutations, mantras, meditation, or worship; holds to neither an object nor its absence, neither separation nor nonseparation, neither being nor nonbeing; is homeless and steady-minded. The mendicant should acquire no gold or similar wealth. Seeing or touching gold with desire would be spiritually ruinous; therefore the renunciant neither looks upon, touches, nor consumes it. All desires lodged in the mind recede. Untroubled by sorrow and without craving for happiness, free from attachment and aversion alike, the renunciant does not exult and the movement of the senses comes to rest; one abides in the self alone. Knowing the fullness that is bliss and pure awareness—“I myself am Brahman”—one has accomplished all and is accomplished. “That is whole.” Here ends the Paramahaṃsa Upaniṣad.",
+      "review_flags": [
+        "The source’s strict language concerning gold and some ascetic practices is translated as printed; the argument at the end of the gold passage is textually damaged."
+      ]
+    }
+  ]
+}

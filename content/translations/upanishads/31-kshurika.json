@@ -1,0 +1,191 @@
+{
+  "id": "kshurika",
+  "order": 31,
+  "name_iast": "Kṣurikā",
+  "name_devanagari": "क्षुरिका उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      226,
+      227
+    ],
+    "printed_pages": [
+      212,
+      213
+    ],
+    "verification": "Title, opening, all twenty-five numbered verses, final invocation, and colophon were compared with scan images 226–227. OCR was used to assist transcription; uncertain readings are flagged for collation.",
+    "source_boundaries": "The Kṣurikā Upaniṣad begins near the foot of scan p. 226 (printed p. 212) after the preceding Suvarcala Upaniṣad. It comprises twenty-five numbered verses and ends on scan p. 227 (printed p. 213) with a Śānti formula and Atharvaveda colophon."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "kshurika-title-invocation",
+      "kind": "invocation",
+      "locator": "Printed p. 212, title, benedictory verse and opening peace formula",
+      "original_sanskrit": "क्षुरिकोपनिषत् ॥ ३३ ॥\nकैवल्यनाडिकान्तस्थपराभूमिनिवासिनम् ॥\nक्षुरिकोपनिषद्योगभासुरं राममाश्रये ॥\nॐ सह नाववत्विति शान्तिः ॥",
+      "roman_transliteration": "kṣurikopaniṣat || 33 ||\nkaivalyanāḍikāntasthaparābhūminivāsinam ||\nkṣurikopaniṣadyogabhāsuraṃ rāmamāśraye ||\noṃ saha nāvavatviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "kṣurikā",
+          "meaning": "razor; the razor-like discipline of yoga"
+        },
+        {
+          "term": "kaivalya",
+          "meaning": "liberation"
+        },
+        {
+          "term": "Rāma",
+          "meaning": "the divine Rāma"
+        }
+      ],
+      "english_translation": "Kṣurikā Upaniṣad, number 33. I take refuge in Rāma, luminous through the Kṣurikā teaching of yoga, who dwells in the supreme ground within the channel leading to liberation. Om. Peace, with the formula “May he protect us both.”",
+      "review_flags": [
+        "The benedictory verse is a difficult compound; its translation is provisional."
+      ]
+    },
+    {
+      "id": "kshurika-verses-1-5",
+      "kind": "mantra",
+      "locator": "Printed p. 212, verses 1–5",
+      "original_sanskrit": "ॐ क्षुरिकां संप्रवक्ष्यामि धारणां योगसिद्धये ॥ यां प्राप्य न पुनर्जन्म योगयुक्तस्य जायते ॥ १ ॥ वेदतत्त्वार्थविहितं यथोक्तं हि स्वयंभुवा ॥ निःशब्दं देशमास्थाय तत्रासनमवस्थितः ॥ २ ॥ कूर्मोऽङ्गानीव संहृत्य मनो हृदि निधाय च ॥ मात्राद्वादशकयोगेन प्रणवेन शनैः शनैः ॥ ३ ॥ पूरयेत्सर्वमात्मानं सर्वद्वारं निरुध्य च ॥ उरोमुखकरग्रीवं किंचिद्धृदयमुन्नतम् ॥ ४ ॥ प्राणान्संधारयेत्तस्मिन्नाभ्यन्तरचारिणः ॥ भूत्वा तत्रगतः प्राणः शनैरथ समुत्सृजेत् ॥ ५ ॥",
+      "roman_transliteration": "oṃ kṣurikāṃ saṃpravakṣyāmi dhāraṇāṃ yogasiddhaye || yāṃ prāpya na punarjanma yogayuktasya jāyate || 1 || vedatattvārthavihitaṃ yathoktaṃ hi svayaṃbhuvā || niḥśabdaṃ deśamāsthāya tatrāsanamavasthitaḥ || 2 || kūrmo’ṅgānīva saṃhṛtya mano hṛdi nidhāya ca || mātrādvādaśakayogena praṇavena śanaiḥ śanaiḥ || 3 || pūrayetsarvamātmānaṃ sarvadvāraṃ nirudhya ca || uromukhakaragrīvaṃ kiṃciddhṛdayamunnatam || 4 || prāṇānsaṃdhārayettasminnābhyantaracāriṇaḥ || bhūtvā tatragataḥ prāṇaḥ śanairatha samutsṛjet || 5 ||",
+      "synonyms": [
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration; yogic fixation"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the syllable Om"
+        },
+        {
+          "term": "dvādaśamātraka",
+          "meaning": "twelve measures or beats"
+        }
+      ],
+      "english_translation": "I shall now teach the Kṣurikā concentration for the accomplishment of yoga. Having attained it, one joined to yoga is not born again. Having established oneself in the silent place and seated there, as prescribed by the true meaning of the Veda and taught by the Self-born, one withdraws the limbs like a tortoise and places the mind in the heart. Gradually, with Om measured in twelve beats, one should fill the whole self, restraining every aperture. Hold the chest, face, and neck steady, with the heart slightly raised. Contain the inward-moving breaths there; when the breath has settled there, release it gradually.",
+      "review_flags": [
+        "Verses are grouped by contiguous numbering; some compounds in the 1917 print are difficult and require collation."
+      ]
+    },
+    {
+      "id": "kshurika-verses-6-10",
+      "kind": "mantra",
+      "locator": "Printed pp. 212–213, verses 6–10",
+      "original_sanskrit": "स्थिरमात्रारूढं कृत्वा अङ्गेन समाहितः ॥ द्वे गुल्फे तु गुर्वीत जङ्घे चैव त्रयस्त्रयः ॥ ६ ॥ द्वे जानुनी तथोरुभ्यां गुदे शिश्ने त्रयस्त्रयः ॥ वायोरायतनं चात्र नाभिदेशे समाश्रयेत् ॥ ७ ॥ तत्र नाडी सुषुम्ना तु नाडीभिर्बहुभिर्वृता ॥ अणु रक्ताश्च पीताश्च कृष्णास्ताम्राः विकोहिताः ॥ ८ ॥ अतिसूक्ष्मां च तन्वीं च शुद्धां नाडीं समाश्रयेत् ॥ तत्र संचारयेत्प्राणानूर्णनाभिरिव तन्तुना ॥ ९ ॥ ततो रक्तोत्पलाभासं पुरुषायतनं महत् ॥ दहरं पुण्डरीकं तदे दान्तेषु निगद्यते ॥ १० ॥",
+      "roman_transliteration": "sthiramātrārūḍhaṃ kṛtvā aṅgena samāhitaḥ || dve gulphe tu gurvīta jaṅghe caiva trayastrayaḥ || 6 || dve jānunī tathorubhyāṃ gude śiśne trayastrayaḥ || vāyorāyatanaṃ cātra nābhideśe samāśrayet || 7 || tatra nāḍī suṣumnā tu nāḍībhirbahubhirvṛtā || aṇu raktāśca pītāśca kṛṣṇāstāmrāḥ vikohitāḥ || 8 || atisūkṣmāṃ ca tanvīṃ ca śuddhāṃ nāḍīṃ samāśrayet || tatra saṃcārayetprāṇānūrṇanābhiriva tantunā || 9 || tato raktotpalābhāsaṃ puruṣāyatanaṃ mahat || daharaṃ puṇḍarīkaṃ tade dānteṣu nigadyate || 10 ||",
+      "synonyms": [
+        {
+          "term": "suṣumṇā",
+          "meaning": "central subtle channel"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "subtle channel"
+        },
+        {
+          "term": "ūrṇanābhi",
+          "meaning": "spider"
+        },
+        {
+          "term": "puṇḍarīka",
+          "meaning": "lotus; heart-lotus"
+        }
+      ],
+      "english_translation": "Having become steady and concentrated, one should attend to the body’s measured points: the two ankles, the calves, the two knees and thighs, and the anus and generative organ. One should settle the breath’s seat at the navel. There is the Suṣumṇā channel, surrounded by many channels, fine and variously colored—red, yellow, dark, and coppery. One should take refuge in the exceedingly subtle, slender, pure channel, and guide the breaths through it like a spider moving along its thread. Then is encountered the great dwelling of the person, shining like a red lotus: the small lotus within, as it is described among the subtle centers.",
+      "review_flags": [
+        "Verse 6 has an uncertain verb in the scan; verse 8 color terms are partly unclear. Verse 10 contains a damaged phrase after ‘heart-lotus’; translation is provisional."
+      ]
+    },
+    {
+      "id": "kshurika-verses-11-15",
+      "kind": "mantra",
+      "locator": "Printed p. 213, verses 11–15",
+      "original_sanskrit": "तद्धित्वा कण्ठमायाति तां नाडीं पूरयन्नतः ॥ मनसस्तु रथं गृह्य सूतीक्ष्णं बुद्धिनिर्मलम् ॥ ११ ॥ पादस्योपरि यन्मध्ये तद्रूपं नाम चिन्तयेत् ॥ मनोद्वारेण तीक्ष्णेन योगमाश्रित्य नित्यशः ॥ १२ ॥ इन्द्रवज्र इति यथोक्तं मर्मजङ्घाकीर्तनम् ॥ तद्ध्यानबलयोगेन धारणाभिर्निबन्धयेत् ॥ १३ ॥ अधोर्मध्ये तु संस्थाप्य मर्मप्राणविमोचनम् ॥ चतुरभ्यासयोगेन छिन्देदनभिशङ्कितः ॥ १४ ॥ ततः कण्ठान्तरे योगी समूह्य नाडीसंचयम् ॥ एकोत्तरं नाडिशतं तासां मध्ये वराः स्मृताः ॥ १५ ॥",
+      "roman_transliteration": "taddhitvā kaṇṭhamāyāti tāṃ nāḍīṃ pūrayannataḥ || manasastu rathaṃ gṛhya sūtīkṣṇaṃ buddhinirmalam || 11 || pādasyopari yanmadhye tadrūpaṃ nāma cintayet || manodvāreṇa tīkṣṇena yogamāśritya nityaśaḥ || 12 || indravajra iti yathoktaṃ marmajaṅghākīrtanam || taddhyānabalayogena dhāraṇābhirnibandhayet || 13 || adhormadhye tu saṃsthāpya marmaprāṇavimocanam || caturabhyāsayogena chindedanabhiśaṅkitaḥ || 14 || tataḥ kaṇṭhāntare yogī samūhya nāḍīsaṃcayam || ekottaraṃ nāḍiśataṃ tāsāṃ madhye varāḥ smṛtāḥ || 15 ||",
+      "synonyms": [
+        {
+          "term": "buddhi",
+          "meaning": "intellect; discernment"
+        },
+        {
+          "term": "marman",
+          "meaning": "vital point"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "subtle channel"
+        }
+      ],
+      "english_translation": "Having passed through it, one comes to the throat, filling that channel. Taking up the chariot of the mind, exceedingly sharp and purified by discernment, one should continually contemplate the form at the midpoint above the foot, resorting to yoga through the sharp gateway of mind. The text names the vital points of the thighs as Indravajra; through the strength of meditation and yoga one should bind them with concentrations. Establishing [the practice] in the lower and middle regions, the yogin fearlessly cuts through the vital breath’s release by repeated practice. Then, within the throat, the yogin gathers the network of channels: there are one hundred and one channels, of which the foremost are remembered.",
+      "review_flags": [
+        "Verses 11–14 have corrupt or obscure readings in the printed scan; rendering follows the visible wording and is provisional."
+      ]
+    },
+    {
+      "id": "kshurika-verses-16-20",
+      "kind": "mantra",
+      "locator": "Printed p. 213, verses 16–20",
+      "original_sanskrit": "सुषुम्ना तु परे लीना विरजा ब्रह्मरूपिणी ॥ इडा तिष्ठति वामेन पिङ्गला दक्षिणेन च ॥ १६ ॥ तयोर्मध्ये वरं स्थानं यस्तं वेद स वेदवित् ॥ द्वासप्ततिसहस्राणि प्रतिनाडीषु तेषु च ॥ १७ ॥ छिद्यते ध्यानयोगेन सुषुम्नैका न छिद्यते ॥ योगनिर्मलधारेण क्षुरेणानर्वचसा ॥ १८ ॥ छिन्देन्नाडीशतं वीरः प्रभावादिह जन्मनि ॥ जातीपुष्पसमायोगो यथा वास्ति तिलेषु च ॥ १९ ॥ एवं शुभाशुभैर्भावैः सा नाडीति विभावयेत् ॥ तद्भाविताः प्रपद्यन्ते पुनर्जन्मविवर्जिताः ॥ २० ॥",
+      "roman_transliteration": "suṣumnā tu pare līnā virajā brahmarūpiṇī || iḍā tiṣṭhati vāmena piṅgalā dakṣiṇena ca || 16 || tayormadhye varaṃ sthānaṃ yastaṃ veda sa vedavit || dvāsaptatisahasrāṇi pratināḍīṣu teṣu ca || 17 || chidyate dhyānayogena suṣumnaikā na chidyate || yoganirmaladhāreṇa kṣureṇānarvacasā || 18 || chindennāḍīśataṃ vīraḥ prabhāvādiha janmani || jātīpuṣpasamāyogo yathā vāsti tileṣu ca || 19 || evaṃ śubhāśubhairbhāvaiḥ sā nāḍīti vibhāvayet || tadbhāvitāḥ prapadyante punarjanmavivarjitāḥ || 20 ||",
+      "synonyms": [
+        {
+          "term": "iḍā",
+          "meaning": "left subtle channel"
+        },
+        {
+          "term": "piṅgalā",
+          "meaning": "right subtle channel"
+        },
+        {
+          "term": "virajā",
+          "meaning": "stainless; beyond passion"
+        },
+        {
+          "term": "kṣura",
+          "meaning": "razor"
+        }
+      ],
+      "english_translation": "Suṣumṇā merges into the highest; stainless, it has the nature of Brahman. Iḍā stands on the left and Piṅgalā on the right. Whoever knows the excellent place between them knows the Veda. Within these channels are seventy-two thousand [subsidiary channels]. Through meditation and yoga the channels are cut, but the single Suṣumṇā is not cut: by the pure stream of yoga, the unspeakable razor. The hero cuts through the hundred channels by the power gained in this birth, as fragrance is joined with the flower and sesame oil is present in sesame. Thus one should discern that channel through auspicious and inauspicious states; those who are absorbed in it attain the state free from rebirth.",
+      "review_flags": [
+        "Verse 17’s channel count and verse 19’s comparison are difficult in this edition; textual readings should be collated."
+      ]
+    },
+    {
+      "id": "kshurika-verses-21-25-and-colophon",
+      "kind": "mantra",
+      "locator": "Printed p. 213, verses 21–25, closing peace formula and colophon",
+      "original_sanskrit": "तपोविजितचित्तस्य निःशब्दं देशमास्थितः ॥ निःसङ्गतत्त्वयोगेन निरपेक्षः शनेः शनेः ॥ २१ ॥ पाशं छित्त्वा यथा हंसो निर्विशङ्कं समुच्चरेत् ॥ छिन्नपाशो जीवः संसारं तरते ॥ २२ ॥ यथा निर्वाणकाले तु दीपो दग्ध्वा क्षयं व्रजेत् ॥ तथा सञ्चितकर्माणि योगी दग्ध्वा क्षयं व्रजेत् ॥ २३ ॥ प्राणायामसुतीक्ष्णेन मात्राधारेण योगवित् ॥ वैराग्योपलघृष्टेन छित्वा तं तु न बध्यते ॥ २४ ॥ अष्टतत्त्वं समास्नोति यदा कामात्स मुच्यते ॥ सर्वैर्धर्मैर्विनिर्मुक्तश्छित्वा तं तु न बध्यते इत्युपनिषत् ॥ ॐ सह नाववत्विति शान्तिः ॥ इत्यथर्ववेदीये क्षुरिकोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "tapovijitacittasya niḥśabdaṃ deśamāsthitaḥ || niḥsaṅgatattvayogena nirapekṣaḥ śaneḥ śaneḥ || 21 || pāśaṃ chittvā yathā haṃso nirviśaṅkaṃ samuccaret || chinnapāśo jīvaḥ saṃsāraṃ tarate || 22 || yathā nirvāṇakāle tu dīpo dagdhvā kṣayaṃ vrajet || tathā sañcitakarmāṇi yogī dagdhvā kṣayaṃ vrajet || 23 || prāṇāyāmasutīkṣṇena mātrādhāreṇa yogavit || vairāgyopalaghṛṣṭena chitvā taṃ tu na badhyate || 24 || aṣṭatattvaṃ samāsnoti yadā kāmātsa mucyate || sarvairdharmairvinirmuktaśchitvā taṃ tu na badhyate ityupaniṣat || oṃ saha nāvavatviti śāntiḥ || ityatharvavedīye kṣurikopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "pāśa",
+          "meaning": "bond; fetter"
+        },
+        {
+          "term": "sañcita-karma",
+          "meaning": "accumulated action"
+        },
+        {
+          "term": "vairāgya",
+          "meaning": "dispassion"
+        },
+        {
+          "term": "aṣṭatattva",
+          "meaning": "eight principles"
+        }
+      ],
+      "english_translation": "Having conquered the mind through austerity, dwelling in a silent place, and joined to the truth of nonattachment, the practitioner gradually becomes free of expectation. As a swan rises fearlessly after cutting its bonds, the living self, its bonds cut, crosses saṃsāra. As a lamp is extinguished and comes to its end at the time of nirvāṇa, so the yogin burns up accumulated actions and brings them to an end. Knowing yoga, with keen breath-control and measured support, one cuts through that [bond] by the whetstone of dispassion and is no longer bound. When one attains the eight principles, one is freed from desire; released from all duties, having cut through it, one is not bound. Thus the Upaniṣad. Om. Peace, with the formula “May he protect us both.” Here ends the Kṣurikā Upaniṣad of the Atharvaveda.",
+      "review_flags": [
+        "The last verse’s first and second halves are syntactically compressed; readings and the phrase ‘eight principles’ need collation against another witness."
+      ]
+    }
+  ]
+}

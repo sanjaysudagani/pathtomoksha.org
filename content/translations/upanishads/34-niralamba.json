@@ -1,0 +1,274 @@
+{
+  "id": "niralamba",
+  "order": 34,
+  "name_iast": "Nirālamba",
+  "name_devanagari": "निरालम्ब उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      231,
+      232
+    ],
+    "printed_pages": [
+      217,
+      218
+    ],
+    "verification": "The complete text was transcribed against scan images 231–232. It includes the heading, opening verse and invocation, the full question-and-answer exposition, the concluding promise and peace invocation, and colophon.",
+    "source_boundaries": "Nirālamba begins on scan p. 231 (printed p. 217) and ends on scan p. 232 (printed p. 218). The prose has no numbered internal sections in this edition. The opening benedictory verse and the concluding Pūrṇamadaḥ invocation are retained. The dialogue is divided into records at thematic question-and-answer boundaries for readability; no prose material is omitted."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "niralamba-title-opening",
+      "kind": "invocation",
+      "locator": "Printed p. 217, title, opening verse and peace invocation",
+      "original_sanskrit": "निरालम्बोपनिषत् ॥ ३६ ॥\nयत्रालम्बालम्बिभावो विद्यते न कदाचन ॥\nसर्वचिन्तासमुत्सारं निरालम्बं हरिं भजे ॥\nॐ पूर्णमद इति शान्तिः ॥",
+      "roman_transliteration": "nirālambopaniṣat || 36 ||\nyatrālambālambibhāvo vidyate na kadācana ||\nsarvacintāsamutsāraṃ nirālambaṃ hariṃ bhaje ||\noṃ pūrṇamada iti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "nirālamba",
+          "meaning": "without support; independent"
+        },
+        {
+          "term": "ālamba",
+          "meaning": "support; dependence"
+        },
+        {
+          "term": "Hari",
+          "meaning": "Vishnu; the divine"
+        }
+      ],
+      "english_translation": "Nirālamba Upaniṣad, number 36. I worship Hari, the unsupported, who dispels every thought, where the relation of support and what is supported never exists. Om. Peace, with the formula “That is whole.”",
+      "review_flags": [
+        "The opening verse’s second half is an unusual compound in the print; translated by its apparent sense."
+      ]
+    },
+    {
+      "id": "niralamba-dedication-and-questions",
+      "kind": "prose",
+      "locator": "Printed p. 217, dedication and introductory questions",
+      "original_sanskrit": "ॐ नमः शिवाय गुरवे सच्चिदानन्दमूर्तये ॥ निष्प्रपञ्चाय शान्ताय निरालम्बाय तेजसे ॥ निरालम्बं समाश्रित्य साम्बं विजहाति यः ॥ स संन्यासी च योगी च कैवल्यं पदमश्नुते ॥ एषामज्ञानजन्तूनां समस्तारिष्टशान्तये ॥ यद्यद् द्रव्यमखिलं तदाज्ञाप्य ब्रवीम्यहम् ॥ कं ब्रह्म ॥ क ईश्वरः ॥ को जीवः ॥ का प्रकृतिः ॥ कः परमात्मा ॥ को ब्रह्मा ॥ को विष्णुः ॥ को रुद्रः ॥ क इन्द्रः ॥ कः शमनः ॥ कः सूर्यः ॥ कश्चन्द्रः ॥ के सुराः ॥ के असुराः ॥ के पिशाचाः ॥ के मनुष्याः ॥ काः स्त्रियः ॥ के पश्वादयः ॥ किं स्थावरम् ॥ के ब्राह्मणादयः ॥ का जातिः ॥ किं कर्म ॥ किमकर्म ॥ किं ज्ञानम् ॥ किमज्ञानम् ॥ किं सुखम् ॥ किं दुःखम् ॥ कः स्वर्गः ॥ को नरकः ॥ को बन्धः ॥ को मोक्षः ॥ क उपास्यः ॥ कः शिष्यः ॥ को विद्वान् ॥ को मूढः ॥ किमासुरम् ॥ किं तपः ॥ कः परमः पदः ॥ कं ग्राह्यम् ॥ किमग्राह्यम् ॥ कः संन्यासीति ॥",
+      "roman_transliteration": "oṃ namaḥ śivāya gurave saccidānandamūrtaye || niṣprapañcāya śāntāya nirālambāya tejase || nirālambaṃ samāśritya sāmbaṃ vijahāti yaḥ || sa saṃnyāsī ca yogī ca kaivalyaṃ padamaśnute || eṣāmajñānajantūnāṃ samastāriṣṭaśāntaye || yadyad dravyamakhilaṃ tadājñāpya bravīmyaham || kaṃ brahma || ka īśvaraḥ || ko jīvaḥ || kā prakṛtiḥ || kaḥ paramātmā || ko brahmā || ko viṣṇuḥ || ko rudraḥ || ka indraḥ || kaḥ śamanaḥ || kaḥ sūryaḥ || kaścandraḥ || ke surāḥ || ke asurāḥ || ke piśācāḥ || ke manuṣyāḥ || kāḥ striyaḥ || ke paśvādayaḥ || kiṃ sthāvaram || ke brāhmaṇādayaḥ || kā jātiḥ || kiṃ karma || kimakarma || kiṃ jñānam || kimajñānam || kiṃ sukham || kiṃ duḥkham || kaḥ svargaḥ || ko narakaḥ || ko bandhaḥ || ko mokṣaḥ || ka upāsyaḥ || kaḥ śiṣyaḥ || ko vidvān || ko mūḍhaḥ || kimāsuram || kiṃ tapaḥ || kaḥ paramaḥ padaḥ || kaṃ grāhyam || kimagrāhyam || kaḥ saṃnyāsīti ||",
+      "synonyms": [
+        {
+          "term": "Śiva",
+          "meaning": "the auspicious Lord"
+        },
+        {
+          "term": "saccidānanda",
+          "meaning": "being, consciousness, and bliss"
+        },
+        {
+          "term": "kaivalya",
+          "meaning": "liberation; absolute independence"
+        },
+        {
+          "term": "saṃnyāsin",
+          "meaning": "renunciant"
+        }
+      ],
+      "english_translation": "Om. Homage to Śiva, the teacher, whose form is being, consciousness, and bliss; who is beyond the manifold, peaceful, unsupported, and radiant. Whoever takes refuge in the unsupported and relinquishes Śāmbu becomes a renunciant and a yogin and attains liberation. For the pacification of every affliction of these ignorant beings, I shall explain all that is to be known. What is Brahman? Who is Īśvara? Who is the individual self? What is primordial nature? Who is the supreme self? Who are Brahmā, Viṣṇu, Rudra, Indra, Death, the sun, and the moon? Who are the gods, antigods, spirits, human beings, women, and animals? What is the immovable? Who are the Brahmins and others? What is social class? What is action and non-action, knowledge and ignorance, happiness and sorrow, heaven and hell, bondage and liberation? What is to be worshiped? Who is the disciple, the wise one, and the deluded one? What is demonic? What is austerity? What is the highest state? What is to be accepted and rejected? Who is the renunciant?",
+      "review_flags": [
+        "The dedication says the renunciant relinquishes Sāṃba (Śiva); the opening verse says one relinquishes Sāṃba while taking refuge in the unsupported. The apparent tension is retained."
+      ]
+    },
+    {
+      "id": "niralamba-brahman-ishvara-jiva",
+      "kind": "prose",
+      "locator": "Printed p. 217, answers: Brahman, Īśvara, and jīva",
+      "original_sanskrit": "अशङ्कयाह ब्रह्मेति ॥ स होवाच महदहंकारपृथिव्यप्तेजोवाय्वाकाशत्वेन बृहद्रूपेणाण्डकोशेन कर्मज्ञानार्थरूपतया भासमानमद्वितीयमखिलोपाधिविनिर्मुक्तं तत्सकलशक्त्युपबृंहितमनाद्यनन्तं शिवं शान्तं निर्गुणमित्यादिवाच्यमनिर्वच्यं चैतन्यं ब्रह्म ॥ ईश्वर इति च ॥ ब्रह्मैव स्वशक्तिं प्रकृत्यभिधेयामाश्रित्य लोकान् सृष्ट्वा प्रविश्यान्तर्यामित्वेन ब्रह्मादीनां बुद्धीन्द्रिय नियन्तृत्वादीश्वरः ॥ जीव इति च ब्रह्मविष्ण्वीशानेन्द्रादीनां नामरूपद्वारा स्थूलोऽहमिति मिथ्याध्यासवशाज्जीवः ॥",
+      "roman_transliteration": "aśaṅkayāha brahmeti || sa hovāca mahadahaṃkārapṛthivyaptejovāyvākāśatvena bṛhadrūpeṇāṇḍakośena karmajñānārtharūpatayā bhāsamānamadvitīyamakhilopādhivinirmuktaṃ tatsakalaśaktyupabṛṃhitamanādyanantaṃ śivaṃ śāntaṃ nirguṇamityādivācyamanirvacyaṃ caitanyaṃ brahma || īśvara iti ca || brahmaiva svaśaktiṃ prakṛtyabhidheyāmāśritya lokān sṛṣṭvā praviśyāntaryāmitvena brahmādīnāṃ buddhīndriya niyantṛtvādīśvaraḥ || jīva iti ca brahmaviṣṇvīśānendrādīnāṃ nāmarūpadvārā sthūlo’hamiti mithyādhyāsavaśājjīvaḥ ||",
+      "synonyms": [
+        {
+          "term": "brahman",
+          "meaning": "the absolute, nondual consciousness"
+        },
+        {
+          "term": "upādhi",
+          "meaning": "limiting adjunct"
+        },
+        {
+          "term": "Īśvara",
+          "meaning": "the Lord as cosmic ruler"
+        },
+        {
+          "term": "jīva",
+          "meaning": "individual living self"
+        }
+      ],
+      "english_translation": "He answers without hesitation: Brahman is the incomparable consciousness appearing in vast form as the great principle, ego, earth, water, fire, air, and space, and as the cosmic egg, in the forms of action, knowledge, and their objects. It is free of every limiting adjunct, endowed with all powers, beginningless and endless, auspicious, peaceful, beyond qualities, and ultimately indescribable. Īśvara is Brahman itself, relying on its own power called primordial nature, creating the worlds and entering them as the inner ruler, directing the intellects and senses of Brahmā and the others. The jīva is Brahman, Viṣṇu, Īśāna, Indra, and the rest, misconceived through names and forms as a gross “I.”",
+      "review_flags": [
+        "The scan’s compound around कर्मज्ञानार्थरूपतया is cramped; the rendering follows its evident reference to action, knowledge, and objects."
+      ]
+    },
+    {
+      "id": "niralamba-prakriti-supreme-self-and-gods",
+      "kind": "prose",
+      "locator": "Printed p. 217, answers: primordial nature, supreme self, and divine names",
+      "original_sanskrit": "प्रकृतिरिति च ब्रह्मणः सकाशाज्ज्ञानशक्तिर्ज्ञानशून्या जडप्रकृतिरिति ॥ परमात्मेति च देहादेः परतरं ब्रह्मैव परमात्मा स ब्रह्मा स विष्णुः स रुद्रः स इन्द्रः स शमनः स सूर्यः स चन्द्रः सुरास्तेऽसुरास्ते पिशाचास्ते मनुष्यास्ते पश्वादयः स्थावरं ते ब्राह्मणादयः ॥ सर्वं खल्विदं ब्रह्म नेह नानास्ति किञ्चन ॥ जातिरिति च न वर्णो न चाश्रमो न जातिर्व्यवहारकल्पिता ॥ कर्मेति च क्रियमाणेन्द्रियैः कर्माणि ॥ अकर्तृत्वादिहकर्म ॥ अकर्मेति च कर्तृत्वभोक्तृत्वाहंकाररहितया बन्धकारणनिवृत्त्या क्रियमाणं निष्कामकर्म ॥",
+      "roman_transliteration": "prakṛtiriti ca brahmaṇaḥ sakāśājjñānaśaktirjñānaśūnyā jaḍaprakṛtiriti || paramātmeti ca dehādeḥ parataraṃ brahmaiva paramātmā sa brahmā sa viṣṇuḥ sa rudraḥ sa indraḥ sa śamanaḥ sa sūryaḥ sa candraḥ surāste’surāste piśācāste manuṣyāste paśvādayaḥ sthāvaraṃ te brāhmaṇādayaḥ || sarvaṃ khalvidaṃ brahma neha nānāsti kiñcana || jātiriti ca na varṇo na cāśramo na jātirvyavahārakalpitā || karmeti ca kriyamāṇendriyaiḥ karmāṇi || akartṛtvādihakarma || akarmeti ca kartṛtvabhoktṛtvāhaṃkārarahitayā bandhakāraṇanivṛttyā kriyamāṇaṃ niṣkāmakarma ||",
+      "synonyms": [
+        {
+          "term": "prakṛti",
+          "meaning": "primordial nature"
+        },
+        {
+          "term": "jaḍa",
+          "meaning": "insentient"
+        },
+        {
+          "term": "paramātman",
+          "meaning": "supreme self"
+        },
+        {
+          "term": "niṣkāmakarma",
+          "meaning": "action without desire for its fruits"
+        }
+      ],
+      "english_translation": "Primordial nature is the insentient power of knowledge arising from Brahman, itself devoid of consciousness. The supreme self is Brahman, beyond the body and all else. That is Brahmā, Viṣṇu, Rudra, Indra, Death, the sun, the moon, gods, antigods, spirits, people, animals, the immovable, and the Brahmins and others. All this indeed is Brahman; here there is no plurality whatsoever. Social class is neither birth nor a class of conduct; the distinctions are constructed for worldly convention. Actions are those performed by the active senses. “Non-action” here is the absence of doership. Action without desire, performed without the ego of doer or enjoyer and by ending the cause of bondage, is called non-action.",
+      "review_flags": [
+        "The printed explanation of social class is syntactically compressed; the translation preserves its rejection of inherent birth-based identity and notes convention."
+      ]
+    },
+    {
+      "id": "niralamba-knowledge-happiness-bondage",
+      "kind": "prose",
+      "locator": "Printed p. 217, answers: knowledge, ignorance, experience, and bondage",
+      "original_sanskrit": "ज्ञानमिति च देहेन्द्रियादिषु अहंममाभिमानरहितं सर्वान्तरस्थं चैतन्यं ज्ञानम् ॥ अज्ञानमिति च रज्जौ सर्पादिभ्रान्तिरिव द्वितीये सर्वानुस्यूते सर्वमये ब्रह्मणि देवतिर्यङ्नरस्थावररूपेण भेदवर्णाश्रमोपाधिनानात्मभेदकल्पितं ज्ञानमज्ञानम् ॥ सुखमिति च सच्चिदानन्दस्वरूपं ब्रह्म ॥ दुःखमिति च अनात्मस्वरूपविषयसंकल्प एव दुःखम् ॥ स्वर्ग इति च सत्संगः स्वर्गः ॥ नरक इति च असत्संसारविषयजनसंसर्ग एव नरकः ॥ बन्ध इति च अनाद्यविद्यावासनया जातोऽहमित्यादिसंकल्पो बन्धः ॥ पितृमातृसहोदरदारापत्यगृहक्षेत्रममतासंसारावरणसंकल्पो बन्धः ॥ कर्तृत्वाहंकारसंकल्पो बन्धः ॥ अणिमाद्यैश्वर्यसिद्धिसंकल्पो बन्धः ॥ देवमनुष्याद्युपासनाकामसंकल्पो बन्धः ॥ यमाद्यष्टाङ्गयोगसंकल्पो बन्धः ॥ वर्णाश्रमधर्मकर्मसंकल्पो बन्धः ॥ आज्ञाभयसंशयात्मगुणसंकल्पो बन्धः ॥ यागव्रततपोदानविधिविधिज्ञानसंभवो बन्धः ॥ केवलमोक्षापेक्षासंकल्पो बन्धः ॥ संकल्पमात्रसंभवो बन्धः ॥",
+      "roman_transliteration": "jñānamiti ca dehendriyādiṣu ahaṃmamābhimānarahitaṃ sarvāntarasthaṃ caitanyaṃ jñānam || ajñānamiti ca rajjau sarpādibhrāntiriva dvitīye sarvānusyūte sarvamaye brahmaṇi devatiryaṅnarasthāvararūpeṇa bhedavarṇāśramopādhinānātmabhedakalpitaṃ jñānamajñānam || sukhamiti ca saccidānandasvarūpaṃ brahma || duḥkhamiti ca anātmasvarūpaviṣayasaṃkalpa eva duḥkham || svarga iti ca satsaṃgaḥ svargaḥ || naraka iti ca asatsaṃsāraviṣayajanasaṃsarga eva narakaḥ || bandha iti ca anādyavidyāvāsanayā jāto’hamityādisaṃkalpo bandhaḥ || pitṛmātṛsahodaradārāpatyagṛhakṣetramamatāsaṃsārāvaraṇasaṃkalpo bandhaḥ || kartṛtvāhaṃkārasaṃkalpo bandhaḥ || aṇimādyaiśvaryasiddhisaṃkalpo bandhaḥ || devamanuṣyādyupāsanākāmasaṃkalpo bandhaḥ || yamādyaṣṭāṅgayogasaṃkalpo bandhaḥ || varṇāśramadharmakarmasaṃkalpo bandhaḥ || ājñābhayasaṃśayātmaguṇasaṃkalpo bandhaḥ || yāgavratatapodānavidhividhijñānasaṃbhavo bandhaḥ || kevalamokṣāpekṣāsaṃkalpo bandhaḥ || saṃkalpamātrasaṃbhavo bandhaḥ ||",
+      "synonyms": [
+        {
+          "term": "avidyā",
+          "meaning": "ignorance"
+        },
+        {
+          "term": "vāsanā",
+          "meaning": "latent disposition"
+        },
+        {
+          "term": "saṅga",
+          "meaning": "association"
+        },
+        {
+          "term": "saṃkalpa",
+          "meaning": "constructive thought; intention"
+        }
+      ],
+      "english_translation": "Knowledge is the consciousness within all, free from identification with body, senses, and the notions “I” and “mine.” Ignorance is imagined knowledge of distinctions—gods, animals, people, the immovable, social classes, and life stages—in Brahman, which pervades everything, just as a snake is imagined in a rope. Happiness is Brahman, whose nature is being, consciousness, and bliss; sorrow is the very conception of objects as one’s nonself. Heaven is the company of the good; hell is association with people attached to false and worldly objects. Bondage is the thought “I am born” arising from beginningless ignorance; the possessive identification with parents, siblings, spouse, children, home, and land; the ego of doership; the pursuit of supernormal powers; desire-driven worship of gods or humans; attachment even to the disciplines of eight-limbed yoga; fixation on class and life-stage duties; and the notions of command, fear, doubt, or personal qualities. Bondage also arises from attachment to sacrificial rites, vows, austerity, gifts, prescribed observances and their knowledge, and even from the mere expectation of liberation. Bondage arises from thought alone.",
+      "review_flags": [
+        "One phrase in the manuscript list of mental factors is damaged; it is rendered as command, fear, doubt, or qualities of the self, following the visible reading."
+      ]
+    },
+    {
+      "id": "niralamba-liberation-worship-disciple",
+      "kind": "prose",
+      "locator": "Printed pp. 217–218, answers: liberation, worship, disciple, and wisdom",
+      "original_sanskrit": "मोक्ष इति च नित्यानित्यवस्तुविचारादनित्यसंसारसुखदुःखविषयसमस्तक्षेत्रममताबन्धक्षयो मोक्षः ॥ उपास्य इति च सर्वशरीरस्थचैतन्यब्रह्मप्रकाशको गुरुरुपास्यः ॥ शिष्य इति च विद्याध्वस्तप्रपञ्चावगाहितत्त्वानावरिष्टं ब्रह्मैव शिष्यः ॥ विद्वानिति च सर्वान्तरस्थस्वसंवित्स्वरूपविद्विद्वान् ॥ मूढ इति च कर्तृत्वाहंकारभावारूढो मूढः ॥",
+      "roman_transliteration": "mokṣa iti ca nityānityavastuvicārādanityasaṃsārasukhaduḥkhaviṣayasamastakṣetramamatābandhakṣayo mokṣaḥ || upāsya iti ca sarvaśarīrasthacaitanyabrahmaprakāśako gururupāsyaḥ || śiṣya iti ca vidyādhvastaprapañcāvagāhitattvānāvariṣṭaṃ brahmaiva śiṣyaḥ || vidvāniti ca sarvāntarasthasvasaṃvitsvarūpavidvidvān || mūḍha iti ca kartṛtvāhaṃkārabhāvārūḍho mūḍhaḥ ||",
+      "synonyms": [
+        {
+          "term": "mokṣa",
+          "meaning": "liberation"
+        },
+        {
+          "term": "nitya-anitya-vastu-vicāra",
+          "meaning": "discernment between the eternal and transient"
+        },
+        {
+          "term": "upāsya",
+          "meaning": "one to be worshiped"
+        },
+        {
+          "term": "śiṣya",
+          "meaning": "disciple"
+        }
+      ],
+      "english_translation": "Liberation is the ending, through discernment between the eternal and transient, of attachment to the whole field of transient worldly pleasure and pain. The teacher who reveals the Brahman-consciousness present in every body is to be worshiped. The disciple is Brahman itself, free of the manifold through knowledge and established in truth. The wise one knows the inward self-awareness present in all. The deluded one is overcome by the egoic notion of being the doer.",
+      "review_flags": [
+        "The manuscript wording defining the disciple is compressed; translation follows the visible compound and its Advaitic sense."
+      ]
+    },
+    {
+      "id": "niralamba-demonic-austerity-supreme-state",
+      "kind": "prose",
+      "locator": "Printed p. 218, answers: demonic practice, austerity, and the highest state",
+      "original_sanskrit": "आसुरमिति च ब्रह्मविष्ण्वीशानेन्द्रादीनामैश्वर्याकामनया निरशनजपाग्निहोत्रादिष्वन्तरात्मानं संतापयति चात्युग्ररागद्वेषहिंसादम्भायपेक्षितं तप आसुरम् ॥ तप इति च ब्रह्म सत्यं जगन्मिथ्येत्यपरोक्षज्ञानाग्निना ब्रह्माद्यैश्वर्यसिद्धिसंकल्पबीजसंतापं तपः ॥ परमपदमिति च प्राणेन्द्रियान्तःकरणगुणादेः परतरं सच्चिदानन्दमयं नित्यमुक्तब्रह्मस्थानं परमं पदम् ॥",
+      "roman_transliteration": "āsuramiti ca brahmaviṣṇvīśānendrādīnāmaiśvaryākāmanayā niraśanajapāgnihotrādiṣvantarātmānaṃ saṃtāpayati cātyugrarāgadveṣahiṃsādambhāyapekṣitaṃ tapa āsuram || tapa iti ca brahma satyaṃ jaganmithyetyaparokṣajñānāgninā brahmādyaiśvaryasiddhisaṃkalpabījasaṃtāpaṃ tapaḥ || paramapadamiti ca prāṇendriyāntaḥkaraṇaguṇādeḥ parataraṃ saccidānandamayaṃ nityamuktabrahmasthānaṃ paramaṃ padam ||",
+      "synonyms": [
+        {
+          "term": "āsura",
+          "meaning": "demonic; opposed to spiritual insight"
+        },
+        {
+          "term": "tapas",
+          "meaning": "austerity; inward discipline"
+        },
+        {
+          "term": "aparokṣajñāna",
+          "meaning": "direct knowledge"
+        },
+        {
+          "term": "parama-pada",
+          "meaning": "highest state"
+        }
+      ],
+      "english_translation": "Austerity is demonic when someone, seeking powers like those of Brahmā, Viṣṇu, Śiva, and Indra, torments the inner self with fasting, recitation, fire rites, and the like, impelled by extreme passion, aversion, violence, and pretension. True austerity burns the seeds of desires for powers and accomplishments through the fire of direct knowledge: Brahman is real; the world is illusory. The highest state is the eternally liberated abode of Brahman, consisting of being, consciousness, and bliss, beyond breath, senses, the inner organ, qualities, and all else.",
+      "review_flags": []
+    },
+    {
+      "id": "niralamba-accepted-rejected-renunciation",
+      "kind": "prose",
+      "locator": "Printed p. 218, answers: what is to be accepted or rejected, and who is a renunciant",
+      "original_sanskrit": "ग्राह्यमिति च देशकालवस्तुपरिच्छेदादिव्यवच्छिन्नचिन्मात्रस्वरूपं ब्रह्म ॥ अग्राह्यमिति च स्वस्वरूपव्यतिरिक्तमायामयबुद्धीन्द्रियगोचरजगत्सत्यत्वचिन्तनमग्राह्यम् ॥ संन्यासीति च सर्वधर्मान्परित्यज्य निर्ममो निरहंकारो भूत्वा ब्रह्मिष्ठं शरणमुपगम्य तत्त्वमसि अहं ब्रह्मास्मि सर्वं खल्विदं ब्रह्म नेह नानास्ति किञ्चनेत्यादिमहावाक्यार्थानुभवज्ञानाद्ब्रह्मवाहमस्मीति निश्चित्य निर्विकल्पसमाधिना स्वतन्त्रः सन् यतिश्चरति स संन्यासी स युक्तः स पूज्यः स योगी स परमहंसः सोऽवधूतः स ब्राह्मण इति ॥",
+      "roman_transliteration": "grāhyamiti ca deśakālavastuparicchedādivyavacchinnacinmātrasvarūpaṃ brahma || agrāhyamiti ca svasvarūpavyatiriktamāyāmayabuddhīndriyagocarajagatsatyatvacintanamagrāhyam || saṃnyāsīti ca sarvadharmānparityajya nirmamo nirahaṃkāro bhūtvā brahmiṣṭhaṃ śaraṇamupagamya tattvamasi ahaṃ brahmāsmi sarvaṃ khalvidaṃ brahma neha nānāsti kiñcanetyādimahāvākyārthānubhavajñānādbrahmavāhamasmīti niścitya nirvikalpasamādhinā svatantraḥ san yatiścarati sa saṃnyāsī sa yuktaḥ sa pūjyaḥ sa yogī sa paramahaṃsaḥ so’vadhūtaḥ sa brāhmaṇa iti ||",
+      "synonyms": [
+        {
+          "term": "cinmātra",
+          "meaning": "pure consciousness alone"
+        },
+        {
+          "term": "mahāvākya",
+          "meaning": "great Upaniṣadic declaration"
+        },
+        {
+          "term": "nirvikalpa-samādhi",
+          "meaning": "absorption beyond conceptual distinctions"
+        },
+        {
+          "term": "paramahaṃsa",
+          "meaning": "supreme renunciant"
+        }
+      ],
+      "english_translation": "What is to be accepted is Brahman, pure consciousness alone, beyond limitation by place, time, or object. What is to be rejected is the belief that the world, fashioned by illusion and perceived by intellect and senses, is real apart from one’s own nature. A renunciant gives up all duties, becomes free of possessiveness and ego, takes refuge in one established in Brahman, and realizes through the great declarations—“That thou art,” “I am Brahman,” “All this is Brahman; here there is no plurality whatsoever”—the knowledge “I am Brahman.” Living freely as an ascetic through nonconceptual absorption, that person is a renunciant, integrated, worthy of reverence, a yogin, a supreme swan, an avadhūta, and a Brahmin.",
+      "review_flags": [
+        "The scan reads ब्रह्मिष्ठं; translated as one established in Brahman. Punctuation and sandhi have been normalized in IAST."
+      ]
+    },
+    {
+      "id": "niralamba-benefit-and-colophon",
+      "kind": "closing",
+      "locator": "Printed p. 218, concluding benefit, peace invocation and colophon",
+      "original_sanskrit": "इदं निरालम्बोपनिषदं योऽधीते गुरुरनुग्रहात् ॥ सोऽग्निपूतो भवति स वायुपूतो भवति न स पुनरावर्तते न स पुनरावर्तते पुनर्नाभिजायते पुनर्नाभिजायत इत्युपनिषत् ॥ ॐ पूर्णमद इति शान्तिः ॥ इति निरालम्बोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "idaṃ nirālambopaniṣadaṃ yo’dhīte gururanugrahāt || so’gnipūto bhavati sa vāyupūto bhavati na sa punarāvartate na sa punarāvartate punarnābhijāyate punarnābhijāyata ityupaniṣat || oṃ pūrṇamada iti śāntiḥ || iti nirālambopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "anugraha",
+          "meaning": "grace; favor"
+        },
+        {
+          "term": "punarāvṛtti",
+          "meaning": "return; rebirth"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "ended; concluded"
+        }
+      ],
+      "english_translation": "Whoever studies this Nirālamba Upaniṣad through the teacher’s grace is purified by fire and by wind. That person does not return, does not return; is not born again, is not born again. Thus the Upaniṣad. Om. Peace, with the formula “That is whole.” Here ends the Nirālamba Upaniṣad.",
+      "review_flags": []
+    }
+  ]
+}

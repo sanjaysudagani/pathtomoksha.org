@@ -1,0 +1,137 @@
+{
+  "id": "panchabrahma",
+  "order": 93,
+  "name_iast": "Pañcabrahma",
+  "name_devanagari": "पञ्चब्रह्मोपनिषत्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      524,
+      525
+    ],
+    "printed_pages": [
+      510,
+      511
+    ],
+    "verification": "Title, verses, final heart teaching, closing Śānti invocation, and colophon checked against scan images 524–525. Supplied standalone Sanskrit witness used to assist transcription.",
+    "source_boundaries": "Begins on scan page 524 (printed p. 510) and ends on scan page 525 (printed p. 511), before the next Upaniṣad. Edition number 96; canonical Muktikā order 93."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "panchabrahma-opening",
+      "kind": "invocation",
+      "locator": "Title, Śānti invocation, dialogue, and verses 1–12",
+      "original_sanskrit": "पञ्चब्रह्मोपनिषत् ।\nब्रह्मादिपञ्चब्रह्माणो यत्र विश्रान्तिमाप्नुयुः ।\nतदखण्डसुखाकारं रामचन्द्रपदं भजे ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ ॥\nअथ पैप्पलादो भगवान्भो किमादौ किं जातमिति । सद्यो जातमिति ।\nकिं भगव इति । अघोर इति । किं भगव इति । वामदेव इति ।\nकिं वा पुनरिमे भगव इति । तत्पुरुष इति । किं वा पुनरिमे भगव इति ।\nसर्वेषां दिव्यानां प्रेरयिता ईशान इति । ईशानो भूतभव्यस्य\nसर्वेषां देवयोगिनाम् । कति वर्णाः । कति भेदाः । कति शक्तयः ।\nयत्सर्वं तद्गुह्यम् । तस्मै नमो महादेवाय महारुद्राय प्रोवाच\nतस्मै भगवान्महेशः ।\nगोप्याद्गोप्यतरं लोके यद्यस्ति श्रुणु शाकल ।\nसद्यो जातं मही पूषा रमा ब्रह्मः त्रिवृत्स्वरः ॥ १॥\nऋग्वेदो गार्हपत्यं च मन्त्राः सप्तस्वरास्तथा ।\nवर्णं पीतं क्रिया शक्तिः सर्वाभीष्टफलप्रदम् ॥ २॥\nअघोरं सलिलं चन्द्रं गौरी वेद द्वितीयकम् ।\nनीर्दाभं स्वरं सान्द्रं दक्षिणाग्निरुदाहृतम् ॥ ३॥\nपञ्चाशद्वर्णसंयुक्तं स्थितिरिच्च्हक्रियान्वितम् ।\nशक्तिरक्षणसंयुक्तं सर्वाघौघविनाशनम् ॥ ४॥\nसर्वदुष्टप्रशमनं सर्वैश्वर्यफलप्रदम् ।\nवामदेव महाबोधदायकं पावनात्मकम् ॥ ५॥\nविद्यालोकसमायुक्तं भानुकोटिसमप्रभम् ।\nप्रसन्नं सामवेदाख्यं नानाष्टकसमन्वितम् ॥ ६॥\nधीरस्वरमधीनं चावहनीयमनुत्तमम् ।\nज्ञानसंहारसंयुक्तं शक्तिद्वयसमन्वितम् ॥ ७॥\nवर्णं शुक्लं तमोमिश्रं पूर्णबोधकरं स्वयम् ।\nधामत्रयनियन्तारं धामत्रयसमन्वितम् ॥ ८॥\nसर्वसौभाग्यदं नॄणां सर्वकर्मफलप्रदम् ।\nअष्टाक्षरसमायुक्तमष्टपत्रान्तरस्थितम् ॥ ९॥\nयत्तत्पुरुषं प्रोक्तं वायुमण्डलसंवृतम् ।\nपञ्चाग्निना समायुक्तं मन्त्रशक्तिनियामकम् ॥ १०॥\nपञ्चाशत्स्वरवर्णाख्यमथर्ववेदस्वरूपकम् ।\nकोटिकोटिगणाध्यक्षं ब्रह्माण्डाखण्डविग्रहम् ॥ ११॥\nवर्णं रक्तं कामदं च सर्वाधिव्याधिभेषजम् ।\nसृष्टिस्थितिलयादीनां कारणं सर्वशक्तिधृक् ॥ १२॥",
+      "roman_transliteration": "pañcabrahmopaniṣat |\nbrahmādipañcabrahmāṇo yatra viśrāntimāpnuyuḥ |\ntadakhaṇḍasukhākāraṃ rāmacandrapadaṃ bhaje ||\noṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ ||\natha paippalādo bhagavānbho kimādau kiṃ jātamiti | sadyo jātamiti |\nkiṃ bhagava iti | aghora iti | kiṃ bhagava iti | vāmadeva iti |\nkiṃ vā punarime bhagava iti | tatpuruṣa iti | kiṃ vā punarime bhagava iti |\nsarveṣāṃ divyānāṃ prerayitā īśāna iti | īśāno bhūtabhavyasya\nsarveṣāṃ devayoginām | kati varṇāḥ | kati bhedāḥ | kati śaktayaḥ |\nyatsarvaṃ tadguhyam | tasmai namo mahādevāya mahārudrāya provāca\ntasmai bhagavānmaheśaḥ |\ngopyādgopyataraṃ loke yadyasti śruṇu śākala |\nsadyo jātaṃ mahī pūṣā ramā brahmaḥ trivṛtsvaraḥ || 1||\nṛgvedo gārhapatyaṃ ca mantrāḥ saptasvarāstathā |\nvarṇaṃ pītaṃ kriyā śaktiḥ sarvābhīṣṭaphalapradam || 2||\naghoraṃ salilaṃ candraṃ gaurī veda dvitīyakam |\nnīrdābhaṃ svaraṃ sāndraṃ dakṣiṇāgnirudāhṛtam || 3||\npañcāśadvarṇasaṃyuktaṃ sthitiricchakriyānvitam |\nśaktirakṣaṇasaṃyuktaṃ sarvāghaughavināśanam || 4||\nsarvaduṣṭapraśamanaṃ sarvaiśvaryaphalapradam |\nvāmadeva mahābodhadāyakaṃ pāvanātmakam || 5||\nvidyālokasamāyuktaṃ bhānukoṭisamaprabham |\nprasannaṃ sāmavedākhyaṃ nānāṣṭakasamanvitam || 6||\ndhīrasvaramadhīnaṃ cāvahanīyamanuttamam |\njñānasaṃhārasaṃyuktaṃ śaktidvayasamanvitam || 7||\nvarṇaṃ śuklaṃ tamomiśraṃ pūrṇabodhakaraṃ svayam |\ndhāmatrayaniyantāraṃ dhāmatrayasamanvitam || 8||\nsarvasaubhāgyadaṃ nṝṇāṃ sarvakarmaphalapradam |\naṣṭākṣarasamāyuktamaṣṭapatrāntarasthitam || 9||\nyattatpuruṣaṃ proktaṃ vāyumaṇḍalasaṃvṛtam |\npañcāgninā samāyuktaṃ mantraśaktiniyāmakam || 10||\npañcāśatsvaravarṇākhyamatharvavedasvarūpakam |\nkoṭikoṭigaṇādhyakṣaṃ brahmāṇḍākhaṇḍavigraham || 11||\nvarṇaṃ raktaṃ kāmadaṃ ca sarvādhivyādhibheṣajam |\nsṛṣṭisthitilayādīnāṃ kāraṇaṃ sarvaśaktidhṛk || 12||",
+      "synonyms": [
+        {
+          "term": "Pañcabrahman",
+          "meaning": "Śiva’s fivefold form: Sadyojāta, Aghora, Vāmadeva, Tatpuruṣa, and Īśāna"
+        },
+        {
+          "term": "Sadyojāta",
+          "meaning": "Śiva’s westward face, associated here with earth and creation"
+        },
+        {
+          "term": "Aghora",
+          "meaning": "Śiva’s southern face, associated here with water and dissolution"
+        },
+        {
+          "term": "Vāmadeva",
+          "meaning": "Śiva’s northern face, associated here with preservation and healing"
+        },
+        {
+          "term": "Tatpuruṣa",
+          "meaning": "Śiva’s eastern face, associated here with air and mantra-power"
+        }
+      ],
+      "english_translation": "Pañcabrahma Upaniṣad. I adore the state of Rāmacandra, whose nature is indivisible bliss, where the five Brahmans beginning with Brahmā come to rest. Om. May he protect us both; may he nourish us both; may we work together with vigor; may our study be luminous; may we not hate one another. Om. Peace, peace, peace. Hariḥ Om. The blessed Pippalāda asked: “What was born at the beginning?” “Sadyojāta,” came the answer. “Which, revered one?” “Aghora.” “Which, revered one?” “Vāmadeva.” “And which again?” “Tatpuruṣa.” “And which again?” “Īśāna, the inspirer of all the divine powers.” Īśāna is lord of what was and what will be, and of all gods and yogins. How many syllables, distinctions, and powers are there? All this is secret. To him, Mahādeva, the great Rudra, homage. Then the Lord Maheśa spoke to him: “Hear, Śākala, what is most secret in the world. Sadyojāta is earth, Pūṣan, Ramā, Brahmā, and the threefold sound. It is the Ṛgveda, the household fire, and the seven notes; its color is yellow, its power is action, and it bestows every desired result. Aghora is water, the moon, Gaurī, and the second Veda. It is dark like a rain cloud, deep in tone, and is said to be the southern fire. It is joined with fifty syllables, continuance, and the power of action; together with the power of protection, it destroys every mass of sin. It calms all that is harmful and bestows every sovereignty. Vāmadeva gives great awakening and has a purifying nature. Joined with the world of knowledge, it shines like millions of suns. It is gracious, known as the Sāmaveda, and endowed with diverse groups of eight. It is governed by a steady tone, is the unsurpassed Āhavanīya fire, joined with knowledge and dissolution, and endowed with two powers. Its color is white mixed with darkness; it itself brings complete awakening. It governs the three abodes and is joined with the three abodes. It grants every good fortune to people and the fruit of every action; it is joined with eight syllables and is situated within an eight-petaled lotus. Tatpuruṣa is enclosed by the sphere of wind, joined with five fires, and governs the power of mantra. It is said to consist of fifty sounds and letters, to have the nature of the Atharvaveda, to preside over hosts by the tens of millions, and to have the whole universe as its body, without division. Its color is red; it grants desires and is the remedy for every illness. It is the cause of creation, continuance, dissolution, and the rest, and bears all powers.",
+      "review_flags": [
+        "First-pass translation; compact doctrinal formulations and several technically dense Sanskrit verses require specialist review.",
+        "The archive witness has a likely typographical or OCR form in verse 4 (“इच्च्ह”); retained as supplied pending collation against scan."
+      ]
+    },
+    {
+      "id": "panchabrahma-ishana",
+      "kind": "verse",
+      "locator": "Verses 13–20: Īśāna, the supreme Brahman",
+      "original_sanskrit": "अवस्थात्रितयातीतं तुरीयं ब्रह्मसञ्ज्ञितम् ।\nब्रह्मविष्ण्वादिभिः सेव्यं सर्वेषां जनकं परम् ॥ १३॥\nईशानं परमं विद्यात्प्रेरकं बुद्धिसाक्षिणम् ।\nआकाशात्मकमव्यक्तमोङ्कारस्वरभूषितम् ॥ १४॥\nसर्वदेवमयं शान्तं शान्त्यतीतं स्वराद्बहिः ।\nअकारादिस्वराध्यक्षमाकाशमयविग्रहम् ॥ १५॥\nपञ्चकृत्यनियन्तारं पञ्चब्रह्मात्मकं बृहत् ।\nपञ्चब्रह्मोपसंहारं कृत्वा स्वात्मनि संस्थितः ॥ १६॥\nस्वमायावैभवान्सर्वान्संहृत्य स्वात्मनि स्थितः ।\nपञ्चब्रह्मात्मकातीतो भासते स्वस्वतेजसा ॥ १७॥\nआदावन्ते च मध्ये च भाससे नान्यहेतुना ।\nमायया मोहिताः शम्भोर्महादेवं जगद्गुरुम् ॥ १८॥\nन जानन्ति सुराः सर्वे सर्वकारणकारणम् ।\nन सन्दृशे तिष्ठति रूपमस्य परात्परं पुरुषं विश्वधाम ॥ १९॥\nयेन प्रकाशते विश्वं यत्रैव प्रविलीयते ।\nतद्ब्रह्म परमं शान्तं तद्ब्रह्मास्मि परमं पदम् ॥ २०॥",
+      "roman_transliteration": "avasthātritayātītaṃ turīyaṃ brahmasañjñitam |\nbrahmaviṣṇvādibhiḥ sevyaṃ sarveṣāṃ janakaṃ param || 13||\nīśānaṃ paramaṃ vidyātprerakaṃ buddhisākṣiṇam |\nākāśātmakamavyaktamoṅkārasvarabhūṣitam || 14||\nsarvadevamayaṃ śāntaṃ śāntyatītaṃ svarādbahiḥ |\nakārādisvarādhyakṣamākāśamayavigraham || 15||\npañcakṛtyaniyantāraṃ pañcabrahmātmakaṃ bṛhat |\npañcabrahmopasaṃhāraṃ kṛtvā svātmani saṃsthitaḥ || 16||\nsvamāyāvaibhavānsarvānsaṃhṛtya svātmani sthitaḥ |\npañcabrahmātmakātīto bhāsate svasvatejasā || 17||\nādāvante ca madhye ca bhāsase nānyahetunā |\nmāyayā mohitāḥ śambhormahādevaṃ jagadgurum || 18||\nna jānanti surāḥ sarve sarvakāraṇakāraṇam |\nna sandṛśe tiṣṭhati rūpamasya parātparaṃ puruṣaṃ viśvadhāma || 19||\nyena prakāśate viśvaṃ yatraiva pravilīyate |\ntadbrahma paramaṃ śāntaṃ tadbrahmāsmi paramaṃ padam || 20||",
+      "synonyms": [
+        {
+          "term": "Īśāna",
+          "meaning": "the supreme fifth face and inspirer of intelligence"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state beyond waking, dream, and deep sleep"
+        },
+        {
+          "term": "Oṃkāra",
+          "meaning": "the syllable Om"
+        }
+      ],
+      "english_translation": "Īśāna is beyond the three states and is called the Fourth. It is Brahman, served by Brahmā, Viṣṇu, and the others, the supreme source of all. Know Īśāna as supreme, the inspirer and witness of intellect, unmanifest and of the nature of space, adorned with the sound of Om. Composed of all the gods, peaceful and beyond peace, it lies beyond sound. It presides over the sounds beginning with A and has a form made of space. Great, it governs the five cosmic acts and has the nature of the five Brahmans. Having withdrawn the five Brahmans, it remains established in its own Self. Having withdrawn all the powers of its own māyā, it abides in itself. Beyond the fivefold nature of the Brahmans, it shines by its own light. At the beginning, middle, and end it shines by no other cause. Deluded by māyā, all the gods do not know Śambhu, the great God, teacher of the world, cause of all causes. His supreme form is not seen: he is the Person beyond the highest, the universal abode. By him the universe is illumined, and into him alone it dissolves. That is the supreme, peaceful Brahman; I am that Brahman, the supreme state.",
+      "review_flags": [
+        "First-pass translation; compact doctrinal formulations and several technically dense Sanskrit verses require specialist review.",
+        "The archive witness has a likely typographical or OCR form in verse 4 (“इच्च्ह”); retained as supplied pending collation against scan."
+      ]
+    },
+    {
+      "id": "panchabrahma-identity",
+      "kind": "verse",
+      "locator": "Verses 21–27: the fivefold Brahman and realization",
+      "original_sanskrit": "पञ्चब्रह्म परं विद्यात्सद्योजातादिपूर्वकम् ।\nदृश्यते श्रूयते यच्च पञ्चब्रह्मात्मकं स्वयम् ॥ २१॥\nपञ्चधा वर्तमानं तं ब्रह्मकार्यमिति स्मृतम् ।\nब्रह्मकार्यमिति ज्ञात्वा ईशानं प्रतिपद्यते ॥ २२॥\nपञ्चब्रह्मात्मकं सर्वं स्वात्मनि प्रविलाप्य च ।\nसोऽहमस्मीति जानीयाद्विद्वान्ब्रह्माऽमृतो भवेत् ॥ २३॥\nइत्येतद्ब्रह्म जानीयाद्यः स मुक्तो न संशयः ।\nपञ्चाक्षरमयं शम्भुं परब्रह्मस्वरूपिणम् ॥ २४॥\nनकारादियकारान्तं ज्ञात्वा पञ्चाक्षरं जपेत् ।\nसर्वं पञ्चात्मकं विद्यात्पञ्चब्रह्मात्मतत्त्वतः ॥ २५॥\nपञ्चब्रह्मात्मिकीं विद्यां योऽधीते भक्तिभावितः ।\nस पञ्चात्मकतामेत्य भासते पञ्चधा स्वयम् ॥ २६॥\nएवमुक्त्वा महादेवो गालवस्य महात्मनः ।\nकृपां चकार तत्रैव स्वान्तर्धिमगमत्स्वयम् ॥ २७॥",
+      "roman_transliteration": "pañcabrahma paraṃ vidyātsadyojātādipūrvakam |\ndṛśyate śrūyate yacca pañcabrahmātmakaṃ svayam || 21||\npañcadhā vartamānaṃ taṃ brahmakāryamiti smṛtam |\nbrahmakāryamiti jñātvā īśānaṃ pratipadyate || 22||\npañcabrahmātmakaṃ sarvaṃ svātmani pravilāpya ca |\nso’hamasmīti jānīyādvidvānbrahmā’mṛto bhavet || 23||\nityetadbrahma jānīyādyaḥ sa mukto na saṃśayaḥ |\npañcākṣaramayaṃ śambhuṃ parabrahmasvarūpiṇam || 24||\nnakārādiyakārāntaṃ jñātvā pañcākṣaraṃ japet |\nsarvaṃ pañcātmakaṃ vidyātpañcabrahmātmatattvataḥ || 25||\npañcabrahmātmikīṃ vidyāṃ yo’dhīte bhaktibhāvitaḥ |\nsa pañcātmakatāmetya bhāsate pañcadhā svayam || 26||\nevamuktvā mahādevo gālavasya mahātmanaḥ |\nkṛpāṃ cakāra tatraiva svāntardhimagamatsvayam || 27||",
+      "synonyms": [
+        {
+          "term": "pañcakṛtya",
+          "meaning": "the five divine acts: creation, maintenance, dissolution, concealment, and grace"
+        },
+        {
+          "term": "pañcākṣara",
+          "meaning": "the five-syllable Śaiva mantra, Namaḥ Śivāya"
+        },
+        {
+          "term": "Śambhu",
+          "meaning": "Śiva, the auspicious source of the fivefold manifestation"
+        }
+      ],
+      "english_translation": "Know the supreme fivefold Brahman, beginning with Sadyojāta. Whatever is seen or heard is itself of the nature of the five Brahmans. That which exists in fivefold form is remembered as the work of Brahman; knowing it as the work of Brahman, one attains Īśāna. Having dissolved everything of the fivefold Brahman into one’s own Self, the wise person should know, “I am that”; then one becomes immortal Brahman. Whoever knows this Brahman is liberated, without doubt. Śambhu, formed of the five syllables, has the nature of supreme Brahman. Knowing the five-syllable mantra from Na to Ya, one should recite it. Know everything as fivefold through the truth of the fivefold Brahman. Whoever, with devotion, studies this knowledge whose nature is the fivefold Brahman attains the fivefold state and shines forth in five forms. Having spoken thus to the great Gālava, Mahādeva showed his grace there and then vanished within himself.",
+      "review_flags": [
+        "First-pass translation; compact doctrinal formulations and several technically dense Sanskrit verses require specialist review.",
+        "The archive witness has a likely typographical or OCR form in verse 4 (“इच्च्ह”); retained as supplied pending collation against scan."
+      ]
+    },
+    {
+      "id": "panchabrahma-heart",
+      "kind": "verse",
+      "locator": "Verses 28–36, conclusion, and closing Śānti invocation",
+      "original_sanskrit": "यस्य श्रवणमात्रेणाश्रुतमेव श्रुतं भवेत् ।\nअमतं च मतं ज्ञातमविज्ञातं च शाकल ॥ २८॥\nएकेनैव तु पिण्डेन मृत्तिकायाश्च गौतम ।\nविज्ञातं मृण्मयं सर्वं मृदभिन्नं हि कायकम् ॥ २९॥\nएकेन लोहमणिना सर्वं लोहमयं यथा ।\nविज्ञातं स्यादथैकेन नखानां कृन्तनेन च ॥ ३०॥\nसर्वं कार्ष्णायसं ज्ञातं तदभिन्नं स्वभावतः ।\nकारणाभिन्नरूपेण कार्यं कारणमेव हि ॥ ३१॥\nतद्रूपेण सदा सत्यं भेदेनोक्तिर्मृषा खलु ।\nतच्च कारणमेकं हि न भिन्नं नोभयात्मकम् ॥ ३२॥\nभेदः सर्वत्र मिथ्यैव धर्मादेरनिरूपणात् ।\nअतश्च कारणं नित्यमेकमेवाद्वयं खलु ॥ ३३॥\nअत्र कारणमद्वैतं शुद्धचैतन्यमेव हि ।\nअस्मिन्ब्रह्मपुरे वेश्म दहरं यदिदं मुने ॥ ३४॥\nपुण्डरीकं तु तन्मध्ये आकाशो दहरोऽस्ति तत् ।\nस शिवः सच्चिदानन्दः सोऽन्वेष्टव्यो मुमुक्षिभिः ॥ ३५॥\nअयं हृदि स्थितः साक्षी सर्वेषामविशेषतः ।\nतेनायं हृदयं प्रोक्तः शिवः संसारमोचकः ॥ ३६॥\nइत्युपनिषत् ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nइति पञ्चब्रह्मोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "yasya śravaṇamātreṇāśrutameva śrutaṃ bhavet |\namataṃ ca mataṃ jñātamavijñātaṃ ca śākala || 28||\nekenaiva tu piṇḍena mṛttikāyāśca gautama |\nvijñātaṃ mṛṇmayaṃ sarvaṃ mṛdabhinnaṃ hi kāyakam || 29||\nekena lohamaṇinā sarvaṃ lohamayaṃ yathā |\nvijñātaṃ syādathaikena nakhānāṃ kṛntanena ca || 30||\nsarvaṃ kārṣṇāyasaṃ jñātaṃ tadabhinnaṃ svabhāvataḥ |\nkāraṇābhinnarūpeṇa kāryaṃ kāraṇameva hi || 31||\ntadrūpeṇa sadā satyaṃ bhedenoktirmṛṣā khalu |\ntacca kāraṇamekaṃ hi na bhinnaṃ nobhayātmakam || 32||\nbhedaḥ sarvatra mithyaiva dharmāderanirūpaṇāt |\nataśca kāraṇaṃ nityamekamevādvayaṃ khalu || 33||\natra kāraṇamadvaitaṃ śuddhacaitanyameva hi |\nasminbrahmapure veśma daharaṃ yadidaṃ mune || 34||\npuṇḍarīkaṃ tu tanmadhye ākāśo daharo’sti tat |\nsa śivaḥ saccidānandaḥ so’nveṣṭavyo mumukṣibhiḥ || 35||\nayaṃ hṛdi sthitaḥ sākṣī sarveṣāmaviśeṣataḥ |\ntenāyaṃ hṛdayaṃ proktaḥ śivaḥ saṃsāramocakaḥ || 36||\nityupaniṣat ||\noṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\niti pañcabrahmopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "dahara",
+          "meaning": "the subtle inner space in the heart-lotus"
+        },
+        {
+          "term": "kāraṇa",
+          "meaning": "the cause; the underlying reality of effects"
+        },
+        {
+          "term": "Saccidānanda",
+          "meaning": "being, consciousness, and bliss"
+        }
+      ],
+      "english_translation": "By merely hearing this, what was unheard becomes heard; what was unthought becomes thought, and what was unknown becomes known, O Śākala. By one clod of clay, O Gautama, everything made of clay is known, for the form is not different from clay. Just as by one piece of iron all that is made of iron is known, and by one nail-cutter all iron is known, so too the whole ironwork is known, since it is not different in its nature. The effect is indeed the cause, not different from it in form. It is always true through that nature; the assertion of difference is truly false. The cause is one, neither different nor constituted of both. Difference everywhere is false, since attributes and the rest cannot be separately established. Therefore the cause is eternal, one alone, nondual. Here the nondual cause is pure consciousness alone. In this city of Brahman, O sage, there is this subtle dwelling. In its midst is a lotus, and within it is the subtle space. That is Śiva, being-consciousness-bliss, to be sought by those desiring liberation. He abides in the heart as the witness of all without distinction; therefore it is called the heart. Śiva is the liberator from worldly existence. Thus ends the Upaniṣad. Om. May he protect us both; may he nourish us both; may we work together with vigor; may our study be luminous; may we not hate one another. Om. Peace, peace, peace. Here ends the Pañcabrahma Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; compact doctrinal formulations and several technically dense Sanskrit verses require specialist review.",
+        "The archive witness has a likely typographical or OCR form in verse 4 (“इच्च्ह”); retained as supplied pending collation against scan."
+      ]
+    }
+  ]
+}

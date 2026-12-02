@@ -1,0 +1,479 @@
+{
+  "id": "kalisantarana",
+  "order": 103,
+  "name_iast": "Kalisantaraṇa Upaniṣad",
+  "name_devanagari": "कलिसन्तरणोपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "category": "vaiṣṇava",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      560
+    ],
+    "printed_pages": [
+      546
+    ],
+    "verification": "All text was transcribed against scan page 560. OCR was used only to locate the page.",
+    "source_boundaries": "The page prints an opening verse before the śānti marker, then the dialogue, the sixteen-name mantra, its explanation, a closing śānti marker, and colophon. The opening verse is included as printed paratext; it is not asserted to be part of the dialogue's root text.",
+    "veda_attribution": "The Muktikā list assigns this text to the Kṛṣṇa Yajurveda; this edition's colophon gives no Veda attribution.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "kalisantarana-prefatory-verse",
+      "kind": "prefatory_verse",
+      "locator": "Printed opening verse",
+      "original_sanskrit": "यद्वियन्नाम स्मरतां संसारो गोष्पदायते । सानन्यभक्तिर्भवति तद्रामपदमाश्रये ॥ १॥",
+      "roman_transliteration": "yadviyannāma smaratāṃ saṃsāro goṣpadāyate | sānanyabhaktirbhavati tadrāmapadamāśraye || 1||",
+      "synonyms": [
+        {
+          "term": "yad ... nāma",
+          "meaning": "whose ... name; the printed compound is unclear"
+        },
+        {
+          "term": "divya",
+          "meaning": "divine (probable reading within the unclear compound)"
+        },
+        {
+          "term": "smaratām",
+          "meaning": "for those remembering"
+        },
+        {
+          "term": "saṃsāraḥ",
+          "meaning": "the cycle of worldly existence"
+        },
+        {
+          "term": "goṣpadāyate",
+          "meaning": "becomes like a cow's hoofprint"
+        },
+        {
+          "term": "sā-ananya-bhaktiḥ",
+          "meaning": "undivided, exclusive devotion"
+        },
+        {
+          "term": "bhavati",
+          "meaning": "arises, comes to be"
+        },
+        {
+          "term": "tat-rāma-padam",
+          "meaning": "those feet of Rāma"
+        },
+        {
+          "term": "āśraye",
+          "meaning": "I take refuge in"
+        }
+      ],
+      "english_translation": "For those who remember the divine name, worldly existence becomes like a cow's hoofprint. Undivided devotion arises; I take refuge in Rāma's feet.",
+      "review_flags": [
+        "The first compound and the opening of the second line are difficult to read in this print; the visible Devanāgarī is preserved without silent correction. The verse is printed before the śānti marker and is treated as prefatory."
+      ]
+    },
+    {
+      "id": "kalisantarana-opening-shanti",
+      "kind": "shanti_marker",
+      "locator": "Opening peace-invocation marker",
+      "original_sanskrit": "ॐ सह नाववत्विति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāvavatviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may [the Lord] protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; the cited formula"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May He protect us together”—the peace invocation.",
+      "review_flags": [
+        "The edition prints the invocation as an incipit marker, not the full formula."
+      ]
+    },
+    {
+      "id": "kalisantarana-dialogue-opening",
+      "kind": "dialogue",
+      "locator": "Nārada's question and Brahmā's answer",
+      "original_sanskrit": "हरिः ॐ द्वापरान्ते नारदो ब्रह्माणं जगाम कथं भगवन् गां पर्यटन् कलिं संतरेयमिति । स होवाच ब्रह्मा साधु पृष्टोऽस्मि सर्वश्रुतिरहस्यं गोप्यं तच्छृणु येन कलिसंसारं तरिष्यसि । भगवत आदिपुरुषस्य नारायणस्य नामोच्चारणमात्रेण निर्धूतकलिर्भवति । नारदः पुनः पप्रच्छ तन्नाम किमिति । स होवाच हिरण्यगर्भः ॥",
+      "roman_transliteration": "hariḥ oṃ dvāparānte nārado brahmāṇaṃ jagāma kathaṃ bhagavan gāṃ paryaṭan kaliṃ saṃtareyamiti | sa hovāca brahmā sādhu pṛṣṭo’smi sarvaśrutirahasyaṃ gopyaṃ tacchṛṇu yena kalisaṃsāraṃ tariṣyasi | bhagavata ādipuruṣasya nārāyaṇasya nāmoccāraṇamātreṇa nirdhūtakalirbhavati | nāradaḥ punaḥ papraccha tannāma kimiti | sa hovāca hiraṇyagarbhaḥ ||",
+      "synonyms": [
+        {
+          "term": "hariḥ oṃ",
+          "meaning": "Hari; Om (opening formula)"
+        },
+        {
+          "term": "dvāparānte",
+          "meaning": "at the end of the Dvāpara age"
+        },
+        {
+          "term": "nāradaḥ",
+          "meaning": "Nārada"
+        },
+        {
+          "term": "brahmāṇam jagāma",
+          "meaning": "went to Brahmā"
+        },
+        {
+          "term": "katham ... saṃtareyam",
+          "meaning": "how may I cross?"
+        },
+        {
+          "term": "bhagavan",
+          "meaning": "O Lord"
+        },
+        {
+          "term": "gām paryaṭan",
+          "meaning": "wandering over the earth"
+        },
+        {
+          "term": "kalim",
+          "meaning": "Kali; the present age and its condition"
+        },
+        {
+          "term": "sādhu pṛṣṭo'smi",
+          "meaning": "you have asked well"
+        },
+        {
+          "term": "sarva-śruti-rahasyam",
+          "meaning": "the secret of all the revealed texts"
+        },
+        {
+          "term": "gopyam",
+          "meaning": "to be kept secret"
+        },
+        {
+          "term": "tat śṛṇu",
+          "meaning": "hear that"
+        },
+        {
+          "term": "yena ... tariṣyasi",
+          "meaning": "by which you will cross"
+        },
+        {
+          "term": "kali-saṃsāram",
+          "meaning": "the troubled round of existence in Kali"
+        },
+        {
+          "term": "bhagavata ādipuruṣasya",
+          "meaning": "of the blessed First Person"
+        },
+        {
+          "term": "nārāyaṇasya",
+          "meaning": "of Nārāyaṇa"
+        },
+        {
+          "term": "nāma-ucchāraṇa-mātreṇa",
+          "meaning": "by the mere utterance of the name"
+        },
+        {
+          "term": "nirdhūta-kaliḥ bhavati",
+          "meaning": "one becomes rid of Kali's influence"
+        },
+        {
+          "term": "tan nāma kim",
+          "meaning": "what is that name?"
+        },
+        {
+          "term": "hiraṇyagarbhaḥ",
+          "meaning": "Hiraṇyagarbha (Brahmā)"
+        }
+      ],
+      "english_translation": "Hari. Om. At the end of the Dvāpara age, Nārada went to Brahmā and asked, “Lord, how can I cross Kali while wandering over the earth?” Brahmā replied, “You have asked well. Hear this secret teaching of all the revealed texts, which must be kept concealed, and by which you will cross the troubled existence of Kali. By merely uttering the name of Nārāyaṇa, the First Person, one is freed from Kali's influence.” Nārada then asked, “What is that name?” Hiraṇyagarbha replied:",
+      "review_flags": [
+        "The reading nirdhūta-kali is taken from the page image; the OCR is less clear at this compound."
+      ]
+    },
+    {
+      "id": "kalisantarana-hare-rama-mantra",
+      "kind": "mantra",
+      "locator": "The sixteen-name mantra (1)",
+      "original_sanskrit": "हरे राम हरे राम राम राम हरे हरे । हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥ १॥",
+      "roman_transliteration": "hare rāma hare rāma rāma rāma hare hare | hare kṛṣṇa hare kṛṣṇa kṛṣṇa kṛṣṇa hare hare || 1||",
+      "synonyms": [
+        {
+          "term": "hare",
+          "meaning": "O Hari; O remover of distress"
+        },
+        {
+          "term": "rāma",
+          "meaning": "Rāma, the one who delights"
+        },
+        {
+          "term": "kṛṣṇa",
+          "meaning": "Kṛṣṇa, the all-attractive one"
+        }
+      ],
+      "english_translation": "O Hari, O Rāma; O Hari, O Rāma; Rāma, Rāma; O Hari, O Hari. O Hari, O Kṛṣṇa; O Hari, O Kṛṣṇa; Kṛṣṇa, Kṛṣṇa; O Hari, O Hari.",
+      "review_flags": []
+    },
+    {
+      "id": "kalisantarana-sixteen-names",
+      "kind": "verse_and_explanation",
+      "locator": "The mantra's efficacy (2–3)",
+      "original_sanskrit": "इति षोडशकं नाम कलिकल्मषनाशनम् । नातः परतरोपायः सर्ववेदेषु दृश्यते ॥ २॥",
+      "roman_transliteration": "iti ṣoḍaśakaṃ nāma kalikalmaṣanāśanam | nātaḥ parataropāyaḥ sarvavedeṣu dṛśyate || 2||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "ṣoḍaśakam nāma",
+          "meaning": "the sixteen names"
+        },
+        {
+          "term": "kali-kalmaṣa-nāśanam",
+          "meaning": "destroying the impurities of Kali"
+        },
+        {
+          "term": "na ataḥ",
+          "meaning": "than this, no"
+        },
+        {
+          "term": "paratara-upāyaḥ",
+          "meaning": "higher means"
+        },
+        {
+          "term": "sarva-vedeṣu",
+          "meaning": "in all the Vedas"
+        },
+        {
+          "term": "dṛśyate",
+          "meaning": "is found, is seen"
+        }
+      ],
+      "english_translation": "Thus, this sixteen-name formula destroys the impurities of Kali. No higher means is found in all the Vedas.",
+      "review_flags": [
+        "The print attaches the number 2 after the second sentence; the two statements are kept together as one unit."
+      ]
+    },
+    {
+      "id": "kalisantarana-brahman-exposition",
+      "kind": "prose",
+      "locator": "The mantra removes the covering",
+      "original_sanskrit": "इति षोडशकलावृतस्य जीवावरणविनाशनम् । ततः प्रकाशते परं ब्रह्म मेघापाये रविरश्मिमण्डलीव ॥",
+      "roman_transliteration": "iti ṣoḍaśakalāvṛtasya jīvāvaraṇavināśanam | tataḥ prakāśate paraṃ brahma meghāpāye raviraśmimaṇḍalīva ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "ṣoḍaśa-kalā-vṛtasya",
+          "meaning": "of that which is enveloped by the sixteen parts"
+        },
+        {
+          "term": "jīva-āvaraṇa",
+          "meaning": "the covering of the individual self"
+        },
+        {
+          "term": "vināśanam",
+          "meaning": "destruction, removal"
+        },
+        {
+          "term": "tataḥ",
+          "meaning": "then"
+        },
+        {
+          "term": "prakāśate",
+          "meaning": "shines forth, becomes manifest"
+        },
+        {
+          "term": "param brahma",
+          "meaning": "the supreme Brahman"
+        },
+        {
+          "term": "megha-apāye",
+          "meaning": "when the clouds have passed away"
+        },
+        {
+          "term": "ravi-raśmi-maṇḍalī iva",
+          "meaning": "like the orb of the sun's rays"
+        }
+      ],
+      "english_translation": "Thus the covering of the individual self, which is enclosed by the sixteen parts, is destroyed. Then supreme Brahman shines forth, like the sun's orb when the clouds have passed away.",
+      "review_flags": [
+        "The syntax of ṣoḍaśa-kalā-vṛtasya is compressed; the rendering follows the printed compound."
+      ]
+    },
+    {
+      "id": "kalisantarana-practice-and-fruit",
+      "kind": "dialogue_and_prose",
+      "locator": "Practice and promised result",
+      "original_sanskrit": "पुनर्नारदः पप्रच्छ भगवन् कोऽस्य विधिरिति । त होवाच नास्य विधिरिति । सर्वदा शुचिरशुचिर्वा पठन् ब्राह्मणः सलोकतां समीपतां सरूपतां सायुज्यतामेति । यदास्य षोडशीकस्य सार्धत्रिकोटीजपति तदा ब्रह्महत्यां तरति । तरति वीरहत्याम् । स्वर्णस्तेयात्पूतो भवति । पितृदेवमनुष्याणामपकारात्पूतो भवति । सर्वधर्मपरित्यागपापात्सद्यः शुचितामाप्नुयात् । सद्यो मुच्यते सद्यो मुच्यते इत्युपनिषत् ॥",
+      "roman_transliteration": "punarnāradaḥ papraccha bhagavan ko’sya vidhiriti | ta hovāca nāsya vidhiriti | sarvadā śuciraśucirvā paṭhan brāhmaṇaḥ salokatāṃ samīpatāṃ sarūpatāṃ sāyujyatāmeti | yadāsya ṣoḍaśīkasya sārdhatrikoṭījapati tadā brahmahatyāṃ tarati | tarati vīrahatyām | svarṇasteyātpūto bhavati | pitṛdevamanuṣyāṇāmapakārātpūto bhavati | sarvadharmaparityāgapāpātsadyaḥ śucitāmāpnuyāt | sadyo mucyate sadyo mucyate ityupaniṣat ||",
+      "synonyms": [
+        {
+          "term": "punaḥ nāradaḥ papraccha",
+          "meaning": "Nārada asked again"
+        },
+        {
+          "term": "bhagavan",
+          "meaning": "O Lord"
+        },
+        {
+          "term": "kasya vidhiḥ",
+          "meaning": "what is its prescribed procedure?"
+        },
+        {
+          "term": "na asya vidhiḥ",
+          "meaning": "there is no prescribed procedure for it"
+        },
+        {
+          "term": "sarvadā",
+          "meaning": "at all times"
+        },
+        {
+          "term": "śuciḥ aśuciḥ vā",
+          "meaning": "whether pure or impure"
+        },
+        {
+          "term": "paṭhan brāhmaṇaḥ",
+          "meaning": "a brahmin who recites"
+        },
+        {
+          "term": "sa-lokatām",
+          "meaning": "the same realm"
+        },
+        {
+          "term": "samīpatām",
+          "meaning": "nearness"
+        },
+        {
+          "term": "sa-rūpatām",
+          "meaning": "likeness of form"
+        },
+        {
+          "term": "sāyujyatām eti",
+          "meaning": "attains union"
+        },
+        {
+          "term": "ṣoḍaśikasya",
+          "meaning": "of the sixteen-syllable formula"
+        },
+        {
+          "term": "sārdha-trikoṭī japati",
+          "meaning": "repeats it three and a half crores of times"
+        },
+        {
+          "term": "brahma-hatyām tarati",
+          "meaning": "crosses beyond the grave sin of killing a brahmin"
+        },
+        {
+          "term": "vīra-hatyām",
+          "meaning": "the killing of a hero or warrior"
+        },
+        {
+          "term": "svarṇa-steyāt",
+          "meaning": "from theft of gold"
+        },
+        {
+          "term": "pūtaḥ bhavati",
+          "meaning": "becomes purified"
+        },
+        {
+          "term": "pitṛ-deva-manuṣyāṇām apakārāt",
+          "meaning": "from harm done to ancestors, gods, or human beings"
+        },
+        {
+          "term": "sarva-dharma-parityāga-pāpāt",
+          "meaning": "from the sin of abandoning all duties"
+        },
+        {
+          "term": "sadyaḥ śucitām āpnuyāt",
+          "meaning": "immediately attains purity"
+        },
+        {
+          "term": "sadyaḥ mucyate",
+          "meaning": "is liberated at once"
+        },
+        {
+          "term": "iti upaniṣat",
+          "meaning": "thus ends the Upaniṣad's teaching"
+        }
+      ],
+      "english_translation": "Nārada asked again, “Lord, what is the procedure for this?” He replied, “There is no prescribed procedure. A brahmin who recites it at all times, whether pure or impure, attains the same realm, nearness, likeness, and union with the divine. When one has repeated this sixteen-syllable formula three and a half crores of times, one crosses beyond the grave sin of killing a brahmin and the killing of a hero; one is purified of gold theft and of harm done to ancestors, gods, and human beings. One immediately attains purity from the sin of abandoning all duties. One is liberated at once, liberated at once.” Thus ends the Upaniṣad's teaching.",
+      "review_flags": [
+        "The count phrase sārdha-trikoṭī is retained as ‘three and a half crores’; its exact ritual scope needs review. The promised results are translated as the text states, without endorsing or expanding them."
+      ]
+    },
+    {
+      "id": "kalisantarana-closing-shanti",
+      "kind": "shanti_marker",
+      "locator": "Closing peace marker and closing formula",
+      "original_sanskrit": "ॐ सह नाववत्विति शान्तिः ॥ हरिः ॐ तत्सत् ॥",
+      "roman_transliteration": "oṃ saha nāvavatviti śāntiḥ || hariḥ oṃ tatsat ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha nāv avatu",
+          "meaning": "may He protect us together"
+        },
+        {
+          "term": "iti śāntiḥ",
+          "meaning": "thus the peace invocation"
+        },
+        {
+          "term": "hariḥ",
+          "meaning": "Hari"
+        },
+        {
+          "term": "tat sat",
+          "meaning": "That is the Real; the traditional closing formula"
+        }
+      ],
+      "english_translation": "Om. “May He protect us together”—the peace invocation. Hari. Om. That is the Real.",
+      "review_flags": [
+        "The peace formula is printed as an incipit marker rather than in full."
+      ]
+    },
+    {
+      "id": "kalisantarana-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति श्रीकलिसंतरणोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "iti śrīkalisaṃtaraṇopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "śrī",
+          "meaning": "revered, blessed"
+        },
+        {
+          "term": "kali-saṃtaraṇa-upaniṣat",
+          "meaning": "the Kalisantaraṇa Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is concluded"
+        }
+      ],
+      "english_translation": "Thus the revered Kalisantaraṇa Upaniṣad is concluded.",
+      "review_flags": []
+    }
+  ]
+}

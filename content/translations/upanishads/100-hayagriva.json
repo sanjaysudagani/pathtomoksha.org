@@ -1,0 +1,87 @@
+{
+  "id": "hayagriva",
+  "order": 100,
+  "name_iast": "Hayagrīva",
+  "name_devanagari": "हयग्रीवोपनिषत्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      553,
+      555
+    ],
+    "printed_pages": [
+      539,
+      541
+    ],
+    "verification": "Title, first section and mantra sequence, second one-syllable Vidyā, concluding ṛks, peace formulas and colophon checked against scan images 553–555. Archive Sanskrit witness used to assist transcription; folio markers excluded.",
+    "source_boundaries": "Begins on scan page 553 (printed p. 539), continues through page 554, and ends on page 555 (printed p. 541), before Dattātreya Upaniṣad. Edition number 104; canonical Muktikā order 100. The text divides itself into two sections."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "hayagriva-first",
+      "kind": "prose",
+      "locator": "First section: Hayagrīva Vidyā, mantras, nyāsa, and meditation",
+      "original_sanskrit": "हयग्रीवोपनिषत् ॥ १०४ ॥स्वज्ञोऽपि\nयत्प्रसादेन ज्ञानं तत्फलमाप्नुयात् ।सोऽयं हयास्यो भगवान्हृदि मे\nभातु सर्वदा ॥ १ ॥ॐ भद्रं कर्णेभिरिति शान्तिः ॥हरिः ॐ ॥ नारदो\nब्रह्माणमुपसमेत्योवाचाधीहि भगवन् ब्रह्मविद्यां वरिष्ठांयया\nचिरात्सर्वपापं व्यपोह्य ब्रह्मविद्यां लब्ध्वैश्वर्यवान्भवति ।\nब्रह्मोवाच हयग्रीवदैवत्यान्मन्त्रान्यो वेद स\nश्रुतिस्मृतीतिहासपुराणानि वेद । स\nसर्वैश्वर्य-वान्भवति । त एते\nमन्त्राः--विश्वोत्तीर्णस्वरूपाय\nचिन्मयानन्दरूपिणे । तुभ्यन्नमो हयग्रीव विद्याराजाय स्वाहा\nस्वाहा नमः ॥ १ ॥ ऋग्यजुःसामरूपाय\nवेदाहरणकर्मणे । प्रणवोद्गीथवपुषे\nमहाश्वशिरसे नमः स्वाहा स्वाहा नमः ॥ २ ॥उद्गीथ प्रणवोद्गीथ\nसर्ववागीश्वरेश्वर । सर्ववेदमयाचिन्त्य सर्वं\nबोधय बोधयस्वाहा स्वाहा नमः ॥ ३ ॥ ब्रह्मात्रिरविसवितृभार्गवा ऋषयः ।\nगायत्रीत्रिष्टुबनुष्टुप्-छन्दांसि । श्रीमान्हयग्रीवः परमात्मा देवतेति ।\nल्हौ मिति बीजम् ।सोऽहमिति शक्तिः । ल्हू मिति कीलकम् ।\nभोगमोक्षयोर्विनियोगः\n।अकारोकारमकारैरङ्गन्यासः । ध्यानम् ।\nशङ्खचक्रमहामुद्रापुस्तकाढ्यं चतुर्भुजम् । सम्पूर्णचन्द्रसङ्काशं\nहयग्रीवमुपास्महे ॥ ॐ श्रीमिति द्वे अक्षरे ।\nल्हौ-मित्येकाक्षरम् । ॐ नमो भगवत इति सप्ताक्षराणि ।\nहयग्रीवायेतिपञ्चाक्षराणि । विष्णव इति त्रयक्षराणि । मह्यं\nमेधां प्रज्ञामिति षडक्षराणि ।प्रयच्छ स्वाहेति पञ्चाक्षराणि ।\nहयग्रीवस्य तुरीयो भवति ॥ ४ ॥ ॐ श्रीमितिद्वे अक्षरे । ल्हौ\nमित्येकाक्षरम् । ऐमैमैमिति त्रीण्यक्षराणि ।\nक्लीङ्क्लीमिति द्वे अक्षरे । सौः सौरिति द्वे अक्षरे ।\nह्रीमित्येकाक्षरम् । ॐ नमोभगवत इति सप्ताक्षराणि । मह्यं\nमेधां प्रज्ञामिति षडक्षराणि । प्रयच्छस्वाहेति पञ्चाक्षराणि ।\nपञ्चमो मनुर्भवति ॥ ५ ॥इति हयग्रीवोपनिषत्सु प्रथमोपनिषत् ॥ १ ॥",
+      "roman_transliteration": "hayagrīvopaniṣat || 104 ||svajño’pi\nyatprasādena jñānaṃ tatphalamāpnuyāt |so’yaṃ hayāsyo bhagavānhṛdi me\nbhātu sarvadā || 1 ||oṃ bhadraṃ karṇebhiriti śāntiḥ ||hariḥ oṃ || nārado\nbrahmāṇamupasametyovācādhīhi bhagavan brahmavidyāṃ variṣṭhāṃyayā\ncirātsarvapāpaṃ vyapohya brahmavidyāṃ labdhvaiśvaryavānbhavati |\nbrahmovāca hayagrīvadaivatyānmantrānyo veda sa\nśrutismṛtītihāsapurāṇāni veda | sa\nsarvaiśvarya-vānbhavati | ta ete\nmantrāḥ--viśvottīrṇasvarūpāya\ncinmayānandarūpiṇe | tubhyannamo hayagrīva vidyārājāya svāhā\nsvāhā namaḥ || 1 || ṛgyajuḥsāmarūpāya\nvedāharaṇakarmaṇe | praṇavodgīthavapuṣe\nmahāśvaśirase namaḥ svāhā svāhā namaḥ || 2 ||udgītha praṇavodgītha\nsarvavāgīśvareśvara | sarvavedamayācintya sarvaṃ\nbodhaya bodhayasvāhā svāhā namaḥ || 3 || brahmātriravisavitṛbhārgavā ṛṣayaḥ |\ngāyatrītriṣṭubanuṣṭup-chandāṃsi | śrīmānhayagrīvaḥ paramātmā devateti |\nlhau miti bījam |so’hamiti śaktiḥ | lhū miti kīlakam |\nbhogamokṣayorviniyogaḥ\n|akārokāramakārairaṅganyāsaḥ | dhyānam |\nśaṅkhacakramahāmudrāpustakāḍhyaṃ caturbhujam | sampūrṇacandrasaṅkāśaṃ\nhayagrīvamupāsmahe || oṃ śrīmiti dve akṣare |\nlhau-mityekākṣaram | oṃ namo bhagavata iti saptākṣarāṇi |\nhayagrīvāyetipañcākṣarāṇi | viṣṇava iti trayakṣarāṇi | mahyaṃ\nmedhāṃ prajñāmiti ṣaḍakṣarāṇi |prayaccha svāheti pañcākṣarāṇi |\nhayagrīvasya turīyo bhavati || 4 || oṃ śrīmitidve akṣare | lhau\nmityekākṣaram | aimaimaimiti trīṇyakṣarāṇi |\nklīṅklīmiti dve akṣare | sauḥ sauriti dve akṣare |\nhrīmityekākṣaram | oṃ namobhagavata iti saptākṣarāṇi | mahyaṃ\nmedhāṃ prajñāmiti ṣaḍakṣarāṇi | prayacchasvāheti pañcākṣarāṇi |\npañcamo manurbhavati || 5 ||iti hayagrīvopaniṣatsu prathamopaniṣat || 1 ||",
+      "synonyms": [
+        {
+          "term": "Hayagrīva",
+          "meaning": "the horse-headed form of Viṣṇu, invoked as lord of knowledge"
+        },
+        {
+          "term": "Vidyarāja",
+          "meaning": "king of knowledge"
+        },
+        {
+          "term": "bīja",
+          "meaning": "seed syllable of a mantra"
+        },
+        {
+          "term": "nyāsa",
+          "meaning": "ritual placement of mantra syllables on the body"
+        },
+        {
+          "term": "Udgītha",
+          "meaning": "the elevated chant, especially the syllable Om"
+        }
+      ],
+      "english_translation": "Hayagrīva Upaniṣad. May that Lord Hayagrīva, whose face is a horse, ever shine in my heart—the one by whose grace even a self-knower attains the fruit of knowledge. Om. This is the peace invocation. Hariḥ Om. Nārada approached Brahmā and said: “Revered Lord, teach me the highest knowledge of Brahman, by which one quickly removes all sin, attains the knowledge of Brahman, and becomes endowed with sovereignty.” Brahmā replied: “Whoever knows the mantras belonging to Hayagrīva knows the Śruti, Smṛti, Itihāsa, and Purāṇa, and becomes endowed with every sovereignty. These are the mantras: ‘Homage to you, Hayagrīva, whose form transcends the universe, whose nature is consciousness and bliss, O king of knowledge; svāhā, svāhā, homage.’ (1) ‘Homage to the great horse-headed one, in the form of the Ṛg, Yajur, and Sāma Vedas, whose work is to carry away the Vedas and whose body is the praṇava and Udgītha; svāhā, svāhā, homage.’ (2) ‘O Udgītha, praṇava, Lord of all speech, Lord of lords of speech, inconceivable one made of all the Vedas, awaken all; svāhā, svāhā, homage.’ (3) The seers are Brahmā, Atri, Ravi, Savitṛ, and Bhārgava; the meters are Gāyatrī, Triṣṭubh, and Anuṣṭubh; the deity is glorious Hayagrīva, the Supreme Self. “Lhauṃ” is the seed; “so’ham” is the power; “lhūṃ” is the pin. It is applied for enjoyment and liberation. One performs the limb-placement with the sounds A, U, and M. Now the meditation: We worship Hayagrīva, four-armed, rich in conch, discus, the great gesture, and a book, shining like the full moon. Om Śrī consists of two syllables; Lhauṃ is one syllable; Om Namo Bhagavate is seven syllables; Hayagrīvāya is five; Viṣṇave is three; Mahyaṃ medhāṃ prajñāṃ is six; Prayaccha svāhā is five. This is the fourth mantra of Hayagrīva. (4) Om Śrī is two syllables; Lhauṃ one; Aim Aim Aim three; Klīṃ Klīṃ two; Sauḥ Saur two; Hrīṃ one; Om Namo Bhagavate seven; Mahyaṃ medhāṃ prajñāṃ six; Prayaccha svāhā five. This becomes the fifth mantra. (5) Thus ends the first section of the Hayagrīva Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; specialized mantra construction, bīja syllables, and ritual usage need specialist review."
+      ]
+    },
+    {
+      "id": "hayagriva-second",
+      "kind": "prose",
+      "locator": "Second section: one-syllable Vidyā, benefits, Vedic verses, and conclusion",
+      "original_sanskrit": "हयग्रीवैकाक्षरेण ब्रह्मविद्यां प्रवक्ष्यामि । ब्रह्मा\nमहेश्वराय महेश्वरःसङ्कर्षणाय सङ्कर्षणो नारदाय नारदो व्यासाय व्यासो\nलोकेभ्यः प्रायच्छ-दिति हकारॐसकारोमकारॐ त्रयमेकस्वरूपं\nभवति । ल्हौ बीजाक्षरम्भवति । बीजाक्षरेण ल्हौं रूपेण तज्जापकानां\nसम्पत्सारस्वतौ भवतः । तत्स्वरूपज्ञानां वैदेही मुक्तिश्च भवति ।\nदिक्पालानां राज्ञान्नागानां किन्नराणामधिपतिर्भवति ।\nहयग्रीवैकाक्षरजपशीलाज्ञया सूर्यादयःस्वतः\nस्वस्वकर्मणि प्रवर्तन्ते । सर्वेषां बीजानां\nहयग्रीवैकाक्षरबीजमनुत्तमम्मन्त्रराजात्मकं\nभवति । ल्हौं हयग्रीवस्वरूपो भवति । अमृतङ्कुरु कुरु स्वाहा । तज्जापकानां\nवाक्सिद्धिः श्रीसिद्धिरष्टाङ्गयोगसिद्धिश्चभवति । ल्हौं\nसकलसाम्राज्येन सिद्धिं कुरु कुरु स्वाहा\n।तानेतान्मन्त्रान्यो वेद अपवित्रः पवित्रो भवति । अब्रह्मचारी\nसुब्रह्मचारीभवति । अगम्यागमनात्पूतो भवति । पतितसम्भाषणात्पूतो भवति ।\nब्रह्महत्यादिपातकैर्मुक्तो भवति । गृहं गृहपतिरिव देही देहान्ते\nपरमात्मानं प्रविशति । प्रज्ञानमानन्दं ब्रह्म तत्त्वमसि\nअयमात्मा ब्रह्म अहं ब्रह्मास्मीति महावाक्यैः प्रतिपादितमर्थं त\nएते मन्त्राः प्रतिपादयन्ति । स्वरव्यञ्जनभेदेन\nद्विधाएते । अथानुमन्त्राञ्जपति ।\nयद्वाग्वदन्त्यविचेतनानि राष्ट्री देवानां निषसादमन्द्रा । चतस्र ऊर्जं\nदुदुहे पयांसि क्व स्विदस्याः परमं जगाम ॥ १ ॥ गौरी-र्मिमाय\nसलिलानि तक्षत्येकपदी द्विपदी सा चतुष्पदी । अष्टापदी\nनवपदीबभूवुषी सहस्राक्षरा परमे व्योमन् ॥ २ ॥ ओष्ठापिधाना\nनकुली दन्तैःपरिवृता पविः । सर्वस्यै वाच ईशाना चारु मामिह वादयेति च\nवाग्रसः॥ ३ ॥ ससर्परीरमतिं बाधमाना बृहन्मिमाय जमदग्निदत्ता ।\nआसूर्यस्यदुरिता तनान श्रवो देवेष्वमृतमजुर्यम्\n॥ ४ ॥ य इमां ब्रह्मविद्यामेकादश्याम्पठेद्धयग्रीवप्रभावेन महापुरुषो भवति\n। स जीवन्मुक्तो भवति । ॐ नमोब्रह्मणे धारणं मे अस्त्वनिराकरणं धारयिता\nभूयासं कर्णयोः श्रुतं माच्योढ्वम्ममामुष्य ओमित्युपनिषत् ॥ हरिः ॐ\nतत्सत् ॥ॐ भद्रं कर्णेभिरिति शान्तिः ॥इति हयग्रीवोपनिषत्सु\nद्वितीयोपनिषत् ॥ २ ॥इति हयग्रीवोपनिषत्समाप्ता\n॥ १०४ ॥",
+      "roman_transliteration": "hayagrīvaikākṣareṇa brahmavidyāṃ pravakṣyāmi | brahmā\nmaheśvarāya maheśvaraḥsaṅkarṣaṇāya saṅkarṣaṇo nāradāya nārado vyāsāya vyāso\nlokebhyaḥ prāyaccha-diti hakāraoṃsakāromakāraoṃ trayamekasvarūpaṃ\nbhavati | lhau bījākṣarambhavati | bījākṣareṇa lhauṃ rūpeṇa tajjāpakānāṃ\nsampatsārasvatau bhavataḥ | tatsvarūpajñānāṃ vaidehī muktiśca bhavati |\ndikpālānāṃ rājñānnāgānāṃ kinnarāṇāmadhipatirbhavati |\nhayagrīvaikākṣarajapaśīlājñayā sūryādayaḥsvataḥ\nsvasvakarmaṇi pravartante | sarveṣāṃ bījānāṃ\nhayagrīvaikākṣarabījamanuttamammantrarājātmakaṃ\nbhavati | lhauṃ hayagrīvasvarūpo bhavati | amṛtaṅkuru kuru svāhā | tajjāpakānāṃ\nvāksiddhiḥ śrīsiddhiraṣṭāṅgayogasiddhiścabhavati | lhauṃ\nsakalasāmrājyena siddhiṃ kuru kuru svāhā\n|tānetānmantrānyo veda apavitraḥ pavitro bhavati | abrahmacārī\nsubrahmacārībhavati | agamyāgamanātpūto bhavati | patitasambhāṣaṇātpūto bhavati |\nbrahmahatyādipātakairmukto bhavati | gṛhaṃ gṛhapatiriva dehī dehānte\nparamātmānaṃ praviśati | prajñānamānandaṃ brahma tattvamasi\nayamātmā brahma ahaṃ brahmāsmīti mahāvākyaiḥ pratipāditamarthaṃ ta\nete mantrāḥ pratipādayanti | svaravyañjanabhedena\ndvidhāete | athānumantrāñjapati |\nyadvāgvadantyavicetanāni rāṣṭrī devānāṃ niṣasādamandrā | catasra ūrjaṃ\nduduhe payāṃsi kva svidasyāḥ paramaṃ jagāma || 1 || gaurī-rmimāya\nsalilāni takṣatyekapadī dvipadī sā catuṣpadī | aṣṭāpadī\nnavapadībabhūvuṣī sahasrākṣarā parame vyoman || 2 || oṣṭhāpidhānā\nnakulī dantaiḥparivṛtā paviḥ | sarvasyai vāca īśānā cāru māmiha vādayeti ca\nvāgrasaḥ|| 3 || sasarparīramatiṃ bādhamānā bṛhanmimāya jamadagnidattā |\nāsūryasyaduritā tanāna śravo deveṣvamṛtamajuryam\n|| 4 || ya imāṃ brahmavidyāmekādaśyāmpaṭheddhayagrīvaprabhāvena mahāpuruṣo bhavati\n| sa jīvanmukto bhavati | oṃ namobrahmaṇe dhāraṇaṃ me astvanirākaraṇaṃ dhārayitā\nbhūyāsaṃ karṇayoḥ śrutaṃ mācyoḍhvammamāmuṣya omityupaniṣat || hariḥ oṃ\ntatsat ||oṃ bhadraṃ karṇebhiriti śāntiḥ ||iti hayagrīvopaniṣatsu\ndvitīyopaniṣat || 2 ||iti hayagrīvopaniṣatsamāptā\n|| 104 ||",
+      "synonyms": [
+        {
+          "term": "Haṃsa",
+          "meaning": "the sacred sound and identity formula associated here with the mantra"
+        },
+        {
+          "term": "Vāk",
+          "meaning": "speech, invoked as divine power"
+        },
+        {
+          "term": "Ekādaśī",
+          "meaning": "the eleventh lunar day"
+        },
+        {
+          "term": "mahāvākya",
+          "meaning": "a great Upaniṣadic declaration such as “I am Brahman”"
+        }
+      ],
+      "english_translation": "I shall now teach the Brahma-knowledge of the single syllable of Hayagrīva. Brahmā gave it to Maheśvara, Maheśvara to Saṅkarṣaṇa, Saṅkarṣaṇa to Nārada, Nārada to Vyāsa, and Vyāsa gave it to the worlds. The syllables ha, Om, sa, and ma together form one sound; “lhauṃ” is its seed syllable. By repeating that seed in the form lhauṃ, its reciters obtain prosperity and eloquence; those who know its true nature attain liberation while living. They become lords among the guardians of the directions, kings, nāgas, and kinnaras. By the command of the one-syllable Hayagrīva mantra, the sun and other powers proceed in their own functions. The one-syllable seed of Hayagrīva is supreme among all seeds and is the nature of the king of mantras. Lhauṃ is the form of Hayagrīva. “Make [me] immortal; accomplish it; svāhā.” The reciters of this obtain the powers of speech, prosperity, and the eight limbs of yoga. “With the sovereignty of all, accomplish success; svāhā.” Whoever knows these mantras becomes pure whether impure or pure; one who is not a celibate becomes a true celibate; one is purified from illicit intercourse and from speaking with the fallen, and freed from sins beginning with the killing of a Brahmin. Like a householder entering his home, at the end of the body one enters the Supreme Self. These mantras teach the meaning expressed by the great declarations: “Consciousness is Brahman,” “That thou art,” “This Self is Brahman,” and “I am Brahman.” They are of two kinds, according to differences in accent and consonant. Then one recites the accompanying mantras: “Speech, which speaks through the insentient, queen of the gods, has sat down, deep-voiced. She has milked four nourishing streams; where has her highest realm gone?” (1) “Gaurī, fashioning the waters, is one-footed, two-footed, and four-footed; she became eight-footed and nine-footed, thousand-syllabled in the highest heaven.” (2) “The mongoose, whose lips are covered and whose teeth enclose the sharp edge, rules all speech; may she, rich in the essence of speech, cause me to speak beautifully here.” (3) “Repelling the creeping thought, the great one fashioned by Jamadagni measured widely; may she extend misfortune away from the sun and establish undying fame among the gods.” (4) Whoever recites this Brahma-knowledge on the eleventh lunar day becomes a great person through Hayagrīva’s power and becomes liberated while living. “Om. May my retention be established in Brahman; may I become one who retains without rejection. May what I have heard in my ears not depart from me. Om.” Thus ends the Upaniṣad. Hariḥ Om. That is Truth. Om. This is the peace invocation. Here ends the second section and the Hayagrīva Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; specialized mantra construction, bīja syllables, and ritual usage need specialist review."
+      ]
+    }
+  ]
+}

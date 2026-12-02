@@ -1,0 +1,412 @@
+{
+  "id": "vajrasuchi",
+  "order": 36,
+  "name_iast": "Vajrasūcī Upaniṣad",
+  "name_devanagari": "वज्रसूच्युपनिषद्",
+  "veda": "Sāmaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      236,
+      237
+    ],
+    "printed_pages": [
+      222,
+      223
+    ],
+    "verification": "Transcribed against scan page images 236–237; OCR/XML was used only for navigation, not as the transcription authority.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_notes": [
+      "The Upaniṣad begins on printed page 222 (scan page 236) and ends near the top of printed page 223 (scan page 237); Tejobindu begins immediately after its colophon on page 223.",
+      "The short opening and closing āpyāyantv iti śānti formulae are printed in abbreviated form; no longer invocation has been supplied.",
+      "A prefatory verse appears below the title and before the invocations; it is included separately as editorial/prefatory matter, not numbered as the Upaniṣad body.",
+      "The text has one numbered opening verse followed by unnumbered prose; the final contemplative injunction and colophon are both included."
+    ]
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "vajra-prefatory-verse",
+      "kind": "editorial_preface",
+      "locator": "Prefatory verse below the title",
+      "original_sanskrit": "यज्ज्ञानाद्यान्ति मुनयो ब्राह्मण्यं परमाद्भुतम् । तत्रैव ब्रह्मतत्त्वमहमीति चिन्तये ॥",
+      "roman_transliteration": "yajjñānādyānti munayo brāhmaṇyaṃ paramādbhutam | tatraiva brahmatattvamahamīti cintaye ||",
+      "synonyms": [
+        {
+          "term": "yaj-jñānāt",
+          "meaning": "from whose knowledge"
+        },
+        {
+          "term": "yānti",
+          "meaning": "they go, attain"
+        },
+        {
+          "term": "munayaḥ",
+          "meaning": "sages"
+        },
+        {
+          "term": "brāhmaṇyam",
+          "meaning": "Brahminhood, the state of a Brahmin"
+        },
+        {
+          "term": "brahma-tattvam",
+          "meaning": "the reality or principle of Brahman"
+        },
+        {
+          "term": "aham asmi iti",
+          "meaning": "“I am,” thus"
+        }
+      ],
+      "english_translation": "By whose knowledge the sages attain the wondrous state of Brahminhood; there, indeed, I contemplate, “I am the reality of Brahman.”",
+      "review_flags": [
+        "The second line is difficult to read in the scan; the printed letter sequence is transcribed conservatively and the translation is tentative. The verse is set as prefatory material under the title, not numbered as part of the exposition."
+      ]
+    },
+    {
+      "id": "vajra-opening-shanti",
+      "kind": "invocation",
+      "locator": "Opening abbreviated śānti formula",
+      "original_sanskrit": "ॐ आप्यायन्त्विति शान्तिः ॥",
+      "roman_transliteration": "oṃ āpyāyantviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "āpyāyantu",
+          "meaning": "may they be nourished, strengthened"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Om. “May they be strengthened”—thus, peace.",
+      "review_flags": [
+        "The edition prints only “āpyāyantv iti” as an abbreviated invocation; the familiar longer prayer is not present here."
+      ]
+    },
+    {
+      "id": "vajra-prayer",
+      "kind": "invocation",
+      "locator": "Prayer verse before the numbered opening",
+      "original_sanskrit": "चित्सदानन्दरूपाय सर्वधीवृत्तिसाक्षिणे । नमो वेदान्तवेद्याय ब्रह्मणेऽनन्तरूपिणे ॥",
+      "roman_transliteration": "citsadānandarūpāya sarvadhīvṛttisākṣiṇe | namo vedāntavedyāya brahmaṇe’nantarūpiṇe ||",
+      "synonyms": [
+        {
+          "term": "cit-sad-ānanda-rūpāya",
+          "meaning": "to the one whose nature is consciousness, being, and bliss"
+        },
+        {
+          "term": "sarva-dhī-vṛtti-sākṣiṇe",
+          "meaning": "to the witness of all movements of the intellect"
+        },
+        {
+          "term": "vedānta-vedyāya",
+          "meaning": "to the one knowable through Vedānta"
+        },
+        {
+          "term": "ananta-rūpiṇe",
+          "meaning": "to the one of infinite form"
+        }
+      ],
+      "english_translation": "Homage to Brahman, whose nature is consciousness and bliss, witness of every movement of the intellect, knowable through Vedānta, and infinite in form.",
+      "review_flags": []
+    },
+    {
+      "id": "vajra-1",
+      "kind": "mantra",
+      "locator": "1",
+      "original_sanskrit": "ॐ वज्रसूचीं प्रवक्ष्यामि शास्त्रमज्ञानभेदनम् । दूषणं ज्ञानहीनानां भूषणं ज्ञानचक्षुषाम् ॥ १ ॥",
+      "roman_transliteration": "oṃ vajrasūcīṃ pravakṣyāmi śāstramajñānabhedanam | dūṣaṇaṃ jñānahīnānāṃ bhūṣaṇaṃ jñānacakṣuṣām || 1 ||",
+      "synonyms": [
+        {
+          "term": "vajra-sūcīm",
+          "meaning": "the adamantine needle"
+        },
+        {
+          "term": "pravakṣyāmi",
+          "meaning": "I shall declare"
+        },
+        {
+          "term": "ajñāna-bhedanam",
+          "meaning": "that which splits or pierces ignorance"
+        },
+        {
+          "term": "dūṣaṇam",
+          "meaning": "refutation, exposure of a defect"
+        },
+        {
+          "term": "jñāna-cakṣuṣām",
+          "meaning": "for those whose eye is knowledge"
+        }
+      ],
+      "english_translation": "Om. I shall set forth the Vajrasūcī, the treatise that pierces ignorance: a refutation for those without knowledge and an adornment for those whose eye is knowledge.",
+      "review_flags": []
+    },
+    {
+      "id": "vajra-question",
+      "kind": "prose",
+      "locator": "Opening inquiry following mantra 1",
+      "original_sanskrit": "ब्रह्मक्षत्रियवैश्यशूद्रा इति चत्वारो वर्णास्तेषां वर्णानां ब्राह्मण एव प्रधान इति वेदवचनानुरूपं स्मृतिभिर्युक्तम् । तत्र चोद्यं अस्ति को वा ब्राह्मणो नाम किं जीवः किं देहः किं जातिः किं ज्ञानं किं कर्म किं धार्मिक इति ॥",
+      "roman_transliteration": "brahmakṣatriyavaiśyaśūdrā iti catvāro varṇāsteṣāṃ varṇānāṃ brāhmaṇa eva pradhāna iti vedavacanānurūpaṃ smṛtibhiryuktam | tatra codyaṃ asti ko vā brāhmaṇo nāma kiṃ jīvaḥ kiṃ dehaḥ kiṃ jātiḥ kiṃ jñānaṃ kiṃ karma kiṃ dhārmika iti ||",
+      "synonyms": [
+        {
+          "term": "varṇāḥ",
+          "meaning": "social classes"
+        },
+        {
+          "term": "brāhmaṇa eva pradhānaḥ",
+          "meaning": "the Brahmin alone is foremost"
+        },
+        {
+          "term": "codhyam",
+          "meaning": "a question, objection"
+        },
+        {
+          "term": "jīvaḥ",
+          "meaning": "the individual living self"
+        },
+        {
+          "term": "dehaḥ",
+          "meaning": "the body"
+        },
+        {
+          "term": "jātiḥ",
+          "meaning": "birth, lineage"
+        },
+        {
+          "term": "jñānam",
+          "meaning": "knowledge"
+        },
+        {
+          "term": "karma",
+          "meaning": "action"
+        },
+        {
+          "term": "dhārmikaḥ",
+          "meaning": "one characterized by religious merit or piety"
+        }
+      ],
+      "english_translation": "There are four social classes—Brahmin, Kṣatriya, Vaiśya, and Śūdra. That the Brahmin is foremost among these classes accords with the Vedic statement and is supported by the traditional texts. Here, however, a question arises: who or what is called a Brahmin? Is it the individual self, the body, birth, knowledge, action, or religious merit?",
+      "review_flags": [
+        "The opening statement reports the hierarchy asserted in Vedic and traditional sources; the subsequent inquiry tests what “Brahmin” truly denotes."
+      ]
+    },
+    {
+      "id": "vajra-jiva-body",
+      "kind": "prose",
+      "locator": "Rejection of the individual self and body as the defining criterion",
+      "original_sanskrit": "तत्र प्रथमो जीवो ब्राह्मण इति चेत्तन्न । अतीतानागतानेकदेहानां जीवस्यैकरूपत्वात् एकस्यापि कर्मवशादनेकदेहसंभवात् सर्वशरीराणां जीवस्यैकरूपत्वाच्च । तस्मान्न जीवो ब्राह्मण इति । तर्हि देहो ब्राह्मण इति चेत्तन्न । आचाण्डालादिपर्यन्तानां मनुष्याणां पाञ्चभौतिकत्वेन देहस्येकरूपत्वात् जरामरणधर्माधर्मादिसाम्यदर्शनात् ब्राह्मणः श्वेतवर्णः क्षत्रियो रक्तवर्णो वैश्यः पीतवर्णः शूद्रः कृष्णवर्ण इति नियमाभावात् । पित्रादिशरीरदहने पुत्रादीनां ब्रह्महत्यादिदोषसंभवाच्च । तस्मान्न देहो ब्राह्मण इति ॥",
+      "roman_transliteration": "tatra prathamo jīvo brāhmaṇa iti cettanna | atītānāgatānekadehānāṃ jīvasyaikarūpatvāt ekasyāpi karmavaśādanekadehasaṃbhavāt sarvaśarīrāṇāṃ jīvasyaikarūpatvācca | tasmānna jīvo brāhmaṇa iti | tarhi deho brāhmaṇa iti cettanna | ācāṇḍālādiparyantānāṃ manuṣyāṇāṃ pāñcabhautikatvena dehasyekarūpatvāt jarāmaraṇadharmādharmādisāmyadarśanāt brāhmaṇaḥ śvetavarṇaḥ kṣatriyo raktavarṇo vaiśyaḥ pītavarṇaḥ śūdraḥ kṛṣṇavarṇa iti niyamābhāvāt | pitrādiśarīradahane putrādīnāṃ brahmahatyādidoṣasaṃbhavācca | tasmānna deho brāhmaṇa iti ||",
+      "synonyms": [
+        {
+          "term": "jīvaḥ",
+          "meaning": "individual self, living soul"
+        },
+        {
+          "term": "karma-vaśāt",
+          "meaning": "under the force of action or karma"
+        },
+        {
+          "term": "pañca-bhautika",
+          "meaning": "composed of the five elements"
+        },
+        {
+          "term": "ācāṇḍāla-paryantānām",
+          "meaning": "from Brahmins down to Caṇḍālas, or extending to Caṇḍālas"
+        },
+        {
+          "term": "dharmādharmau",
+          "meaning": "virtue and vice"
+        },
+        {
+          "term": "brahma-hatyā",
+          "meaning": "the killing of a Brahmin"
+        }
+      ],
+      "english_translation": "First, if one says that the individual self is a Brahmin, that is not so: the self has the same nature through its many past and future bodies; by the force of action even one self may come to have many bodies; and the self is alike in all bodies. Therefore the individual self is not a Brahmin. Then, if one says that the body is a Brahmin, that too is not so. From outcastes onward, human bodies share the same five-element composition, and old age, death, and the experience of virtue and vice are seen alike. There is no fixed rule that Brahmins are white, Kṣatriyas red, Vaiśyas yellow, and Śūdras black. Moreover, if the body of a father or other elder is cremated, the son and others would incur the sin of killing a Brahmin. Therefore the body is not a Brahmin.",
+      "review_flags": [
+        "The wording “ācāṇḍālādiparyantānām” is read from the scan; its scope is understood as all human social groups."
+      ]
+    },
+    {
+      "id": "vajra-birth",
+      "kind": "prose",
+      "locator": "Rejection of birth or caste as the defining criterion",
+      "original_sanskrit": "तर्हि जातिर्ब्राह्मण इति चेत्तन्न । तत्र जात्यन्तरजन्तूननेकजातिसंभवा महर्षयो बहवः सन्ति । ऋष्यशृङ्गो मृग्यः, कौशिकः कुशात्, जाम्बूको जम्बूकात्, वाल्मीको वल्मीकात्, व्यासः कैवर्तकन्यकायाम्, शशपृष्ठात् गौतमः, वसिष्ठ उर्वश्याम्, अगस्त्यः कलशे जात इति श्रुतत्वात् । एतेषां जात्या विनाप्यग्रे ज्ञानप्रतिपादिता ऋषयो बहवः सन्ति । तस्मान्न जातिर्ब्राह्मण इति ॥",
+      "roman_transliteration": "tarhi jātirbrāhmaṇa iti cettanna | tatra jātyantarajantūnanekajātisaṃbhavā maharṣayo bahavaḥ santi | ṛṣyaśṛṅgo mṛgyaḥ, kauśikaḥ kuśāt, jāmbūko jambūkāt, vālmīko valmīkāt, vyāsaḥ kaivartakanyakāyām, śaśapṛṣṭhāt gautamaḥ, vasiṣṭha urvaśyām, agastyaḥ kalaśe jāta iti śrutatvāt | eteṣāṃ jātyā vināpyagre jñānapratipāditā ṛṣayo bahavaḥ santi | tasmānna jātirbrāhmaṇa iti ||",
+      "synonyms": [
+        {
+          "term": "jātiḥ",
+          "meaning": "birth, lineage, caste"
+        },
+        {
+          "term": "ṛṣyaśṛṅgaḥ",
+          "meaning": "Ṛṣyaśṛṅga"
+        },
+        {
+          "term": "kauśikaḥ",
+          "meaning": "Kauśika"
+        },
+        {
+          "term": "jāmbūkaḥ",
+          "meaning": "Jāmbūka"
+        },
+        {
+          "term": "valmīka",
+          "meaning": "anthill"
+        },
+        {
+          "term": "kaivarta-kanyakā",
+          "meaning": "a fisherwoman"
+        },
+        {
+          "term": "śaśa-pṛṣṭhāt",
+          "meaning": "from a hare’s back"
+        },
+        {
+          "term": "kalase",
+          "meaning": "in a pot"
+        }
+      ],
+      "english_translation": "Then, if one says that birth makes a Brahmin, that is not so. Many great seers are said to have been born among beings of different kinds and in diverse ways: Ṛṣyaśṛṅga from a doe, Kauśika from kuśa grass, Jāmbūka from a jackal, Vālmīki from an anthill, Vyāsa from a fisherwoman, Gautama from a hare’s back, Vasiṣṭha from Urvaśī, and Agastya in a pot. Many seers among these became renowned for knowledge without birth in a Brahmin lineage. Therefore birth does not make a Brahmin.",
+      "review_flags": [
+        "The scan’s proper names and birth accounts are retained as printed. In particular, “जाम्बूको जम्बूकात्” and “शशपृष्ठात्” are unusual readings and warrant collation."
+      ]
+    },
+    {
+      "id": "vajra-knowledge-action-merit",
+      "kind": "prose",
+      "locator": "Rejection of knowledge, action, and piety as defining criteria",
+      "original_sanskrit": "तर्हि ज्ञानं ब्राह्मण इति चेत्तन्न । क्षत्रियादयोऽपि परमार्थदर्शिनोऽभिज्ञा बहवः सन्ति । तस्मान्न ज्ञानं ब्राह्मण इति ॥ तर्हि कर्म ब्राह्मण इति चेत्तन्न । सर्वेषां प्राणिनां प्रारब्धसंचितागामिकर्मसाधर्म्यदर्शनात् कर्मानुसारिणो जनाः क्रियाः कुर्वन्तीति । तस्मान्न कर्म ब्राह्मण इति ॥ तर्हि धार्मिकः ब्राह्मण इति चेत्तन्न । क्षत्रियादयो हिरण्यदातारो बहवः सन्ति । तस्मान्न धार्मिकः ब्राह्मण इति ॥",
+      "roman_transliteration": "tarhi jñānaṃ brāhmaṇa iti cettanna | kṣatriyādayo’pi paramārthadarśino’bhijñā bahavaḥ santi | tasmānna jñānaṃ brāhmaṇa iti || tarhi karma brāhmaṇa iti cettanna | sarveṣāṃ prāṇināṃ prārabdhasaṃcitāgāmikarmasādharmyadarśanāt karmānusāriṇo janāḥ kriyāḥ kurvantīti | tasmānna karma brāhmaṇa iti || tarhi dhārmikaḥ brāhmaṇa iti cettanna | kṣatriyādayo hiraṇyadātāro bahavaḥ santi | tasmānna dhārmikaḥ brāhmaṇa iti ||",
+      "synonyms": [
+        {
+          "term": "paramārtha-darśinaḥ",
+          "meaning": "those who see ultimate reality"
+        },
+        {
+          "term": "prārabdha",
+          "meaning": "karma already begun to bear fruit"
+        },
+        {
+          "term": "sañcita",
+          "meaning": "accumulated karma"
+        },
+        {
+          "term": "āgāmi",
+          "meaning": "future karma"
+        },
+        {
+          "term": "hiraṇya-dātāraḥ",
+          "meaning": "givers of gold"
+        }
+      ],
+      "english_translation": "Then, if one says that knowledge makes a Brahmin, that is not so: many Kṣatriyas and others are also discerning knowers of the highest truth. Therefore knowledge does not make a Brahmin. If one says that action makes a Brahmin, that too is not so. All living beings are seen to share the conditions of karma already begun, accumulated, and yet to come; people perform actions in accordance with their karma. Therefore action does not make a Brahmin. If one says that religious merit makes a Brahmin, that too is not so: many Kṣatriyas and others give gold in charity. Therefore religious merit does not make a Brahmin.",
+      "review_flags": [
+        "The line about karma is compact in the scan; “sādharmya” is taken to mean shared condition or commonality, and the translation is interpretive."
+      ]
+    },
+    {
+      "id": "vajra-true-brahmin",
+      "kind": "prose",
+      "locator": "Definition of the Brahmin; concludes with contemplative injunction",
+      "original_sanskrit": "कश्चिद्ब्राह्मणो नाम । यः कश्चिदात्मानमद्वितीयं जातिगुणक्रियाहीनं षडूर्मिषड्भावादिसर्वदोषरहितं सत्यज्ञानानन्दानन्तस्वरूपं स्वयं निर्विकल्पमशेषकल्पाधारमशेषभूतान्तर्यामित्वेन वर्तमानमन्तर्बहिश्चाकाशवदनुस्यूतमखण्डानन्दस्वभावमप्रमेयमनुभवैकवेद्यमपरोक्षतया भासमानं करतलामलकवत्साक्षात्परोक्षीकृत्य कृतार्थतया कामरागादिदोषरहितः शमदमादिसंपन्नो भावमत्सर्यतृष्णाक्षामोहादिरहितो दम्भाहंकारादिभिरसंस्पृष्टचेताः वर्तते एवमुक्तलक्षणो यः स एव ब्राह्मण इति श्रुतिस्मृतिपुराणेतिहासानामभिप्रायः । अन्यथा हि ब्राह्मणत्वसिद्धिर्नास्त्येव । सच्चिदानन्दमात्मानमद्वितीयं ब्रह्म भावयेदात्मानं सच्चिदानन्दं ब्रह्म भावयेदित्युपनिषत् ॥",
+      "roman_transliteration": "kaścidbrāhmaṇo nāma | yaḥ kaścidātmānamadvitīyaṃ jātiguṇakriyāhīnaṃ ṣaḍūrmiṣaḍbhāvādisarvadoṣarahitaṃ satyajñānānandānantasvarūpaṃ svayaṃ nirvikalpamaśeṣakalpādhāramaśeṣabhūtāntaryāmitvena vartamānamantarbahiścākāśavadanusyūtamakhaṇḍānandasvabhāvamaprameyamanubhavaikavedyamaparokṣatayā bhāsamānaṃ karatalāmalakavatsākṣātparokṣīkṛtya kṛtārthatayā kāmarāgādidoṣarahitaḥ śamadamādisaṃpanno bhāvamatsaryatṛṣṇākṣāmohādirahito dambhāhaṃkārādibhirasaṃspṛṣṭacetāḥ vartate evamuktalakṣaṇo yaḥ sa eva brāhmaṇa iti śrutismṛtipurāṇetihāsānāmabhiprāyaḥ | anyathā hi brāhmaṇatvasiddhirnāstyeva | saccidānandamātmānamadvitīyaṃ brahma bhāvayedātmānaṃ saccidānandaṃ brahma bhāvayedityupaniṣat ||",
+      "synonyms": [
+        {
+          "term": "advitīya",
+          "meaning": "nondual, without a second"
+        },
+        {
+          "term": "jāti-guṇa-kriyā-hīna",
+          "meaning": "free from birth, qualities, and action"
+        },
+        {
+          "term": "ṣaḍ-ūrmi",
+          "meaning": "the six “waves” or afflictions of embodied existence"
+        },
+        {
+          "term": "ṣaḍ-bhāva",
+          "meaning": "the six states or modifications"
+        },
+        {
+          "term": "antar-yāmin",
+          "meaning": "inner controller"
+        },
+        {
+          "term": "anubhavaika-vedya",
+          "meaning": "knowable only through direct experience"
+        },
+        {
+          "term": "karatalāmalaka-vat",
+          "meaning": "like an āmalaka fruit in the palm of the hand"
+        },
+        {
+          "term": "śama-dama",
+          "meaning": "tranquility and self-restraint"
+        },
+        {
+          "term": "sac-cid-ānanda",
+          "meaning": "being, consciousness, and bliss"
+        }
+      ],
+      "english_translation": "Who, then, is a Brahmin? Whoever directly realizes the nondual Self—free from birth, qualities, and action; free from all defects such as the six waves and six states; whose nature is truth, knowledge, bliss, and infinity; self-existent and beyond conceptual thought; the support of every conception; present as the inner controller of all beings; pervading within and without like space; of undivided bliss; immeasurable and knowable only through direct experience; shining immediately, directly realized like a fruit in the palm—being fulfilled, free from defects such as desire and attachment, endowed with tranquility and self-restraint, free from envy, thirst, delusion, and the rest, and untouched by hypocrisy, egoism, and the rest: whoever has these stated characteristics alone is a Brahmin. Such is the purport of the Śruti, Smṛti, Purāṇas, and traditional histories. Otherwise, Brahminhood is not established at all. One should contemplate the Self, being-consciousness-bliss, as nondual Brahman; one should contemplate the Self as being-consciousness-bliss Brahman. Thus [ends] the Upaniṣad.",
+      "review_flags": [
+        "The compound “भावमत्सर्यतृष्णा…” is hard to parse and its first element is uncertain in the scan; translated as freedom from envy and craving. The scan reads “असंस्पृष्टचेताः” and “वर्तते”; punctuation is supplied for readability. “अपरोक्षतया” is understood as immediate/directly evident, an interpretive reading. The paired contemplative clauses are preserved as printed, though their wording is repetitive."
+      ]
+    },
+    {
+      "id": "vajra-closing-shanti",
+      "kind": "invocation",
+      "locator": "Closing abbreviated śānti formula",
+      "original_sanskrit": "ॐ आप्यायन्त्विति शान्तिः ॥",
+      "roman_transliteration": "oṃ āpyāyantviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "āpyāyantu",
+          "meaning": "may they be nourished, strengthened"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Om. “May they be strengthened”—thus, peace.",
+      "review_flags": [
+        "The edition prints this abbreviated formula at the conclusion."
+      ]
+    },
+    {
+      "id": "vajra-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति वज्रसूच्युपनिषत्समाप्ता ॥",
+      "roman_transliteration": "iti vajrasūcyupaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "vajrasūcī-upaniṣat",
+          "meaning": "Vajrasūcī Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is complete"
+        }
+      ],
+      "english_translation": "Thus the Vajrasūcī Upaniṣad is complete.",
+      "review_flags": []
+    }
+  ]
+}

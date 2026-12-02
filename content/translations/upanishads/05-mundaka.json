@@ -1,0 +1,346 @@
+{
+  "id": "mundaka",
+  "order": 5,
+  "name_iast": "Muṇḍaka Upaniṣad",
+  "name_devanagari": "मुण्डकोपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      28,
+      32
+    ],
+    "printed_pages": [
+      14,
+      18
+    ],
+    "verification": "Page boundaries and sequence checked against scan images 28–32 (printed pages 14–18): title/opening śānti on page 14; closing śānti and colophon on page 18 before Māṇḍūkya. All three muṇḍakas and six section spans are present. OCR was used to navigate the page text; the long transcription remains a first-pass reading and still needs full letter-by-letter collation against the scan.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_note": "The edition numbers Muṇḍaka as 5 in the collection and presents three muṇḍakas with two sections each. The source colophon gives no separate Veda attribution; Atharvaveda follows the Muktikā classification. No source section or invocation is omitted; uncertain Devanāgarī readings are flagged for review."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "mundaka-opening",
+      "kind": "invocation",
+      "locator": "Opening śānti mantra",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ॥ स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ || svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ svasti no bṛhaspatirdadhātu || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "bhadram",
+          "meaning": "auspiciously"
+        },
+        {
+          "term": "karṇebhiḥ",
+          "meaning": "with the ears"
+        },
+        {
+          "term": "paśyema",
+          "meaning": "may we see"
+        },
+        {
+          "term": "devahitāyuḥ",
+          "meaning": "lifespan allotted by the gods"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "May we hear what is auspicious, O gods, and see what is auspicious, O worshipful ones. With firm limbs and bodies praising you, may we live out the lifespan granted by the gods. May Indra of great renown, Pūṣan who knows all, Tārkṣya of unbroken course, and Bṛhaspati grant us well-being. Om, peace, peace, peace.",
+      "review_flags": []
+    },
+    {
+      "id": "mundaka-1-1",
+      "kind": "section",
+      "locator": "muṇḍaka 1, section 1",
+      "original_sanskrit": "ॐ ब्रह्मा देवानां प्रथमः संवभूव चिश्वस्य कर्ता सुवनस्य गोक्षा ॥ स दयविां सवविच्याप्रतिष्ठामथवौय ज्येष्ठपुत्राय प्राह ॥ ¶ ॥ अथर्वणे यां भ्रव देत ब्रह्माथवा तां पुरोवाचाङ्गिरे ब्रह्मविधाम्‌ ॥ स॒ भारद्वाजाय सलयवाहाय भाह भारट्वाजोऽङ्गिरसे परावराम्‌ ॥२॥ शौनको ह वे महाशालोऽङ्गिरसं विधि चडपसन्नः पप्रच्छ ॥ कस्सिन्ु भगवो चिक्ताते सर्वमिदं विक्तातं भवतीति ॥३॥ तस्म स होवाच ॥ दव विये वेदितव्ये इति ह स्म यद्र्यविदो वदन्ति परा चै चापरा च ॥ ७ ॥ तत्रापरा ऋग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा क स्पा व्याकरणं निरुक्त छन्दो ज्योतिषमिति ॥ अथ परा यया तदक्चरमधिग म्यते ॥ ५ ॥ यत्तददेरयमग्राद्यमगोत्रमवर्णमचश्चुःश्रोचरं तदपाणिपादं नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं तद्धूतयोनिं परिपरयन्ति धीराः ॥ ६ ॥ यथो 00 2५५8118 @0॥००01. [21411260 0\\ 68110011 नाभिः सृजते गृह्णते च यथा एथिव्यामोषधयः संभवन्ति ॥ यथा सतः पु ` रुषात्केशरोमानि तथाक्षरात्सं भवतीह विश्वम्‌ ॥ ७ ॥ तपसा चीयते ब्य त ततोऽन्नमभिजायते ॥ अन्नात्प्राणो मनः सत्यं लोकाः कर्मसु चाश्तस्‌ ॥ ८ ॥ यः सर्यत्तः सर्वविद्यस्य ज्ञानमयं तपः ॥ तस्मादेतद्रद्य नाम रूपमन्नं च जा यते ॥ ९॥ इति प्रथममुण्डके प्रथमः खण्डः ॥ १ ॥",
+      "roman_transliteration": "oṃ brahmā devānāṃ prathamaḥ saṃvabhūva ciśvasya kartā suvanasya gokṣā || sa dayaviāṃ savavicyāpratiṣṭhāmathavauya jyeṣṭhaputrāya prāha || ¶ || atharvaṇe yāṃ bhrava deta brahmāthavā tāṃ purovācāṅgire brahmavidhām‌ || sa॒ bhāradvājāya salayavāhāya bhāha bhāraṭvājo’ṅgirase parāvarām‌ ||2|| śaunako ha ve mahāśālo’ṅgirasaṃ vidhi caḍapasannaḥ papraccha || kassinu bhagavo ciktāte sarvamidaṃ viktātaṃ bhavatīti ||3|| tasma sa hovāca || dava viye veditavye iti ha sma yadryavido vadanti parā cai cāparā ca || 7 || tatrāparā ṛgvedo yajurvedaḥ sāmavedo’tharvavedaḥ śikṣā ka spā vyākaraṇaṃ nirukta chando jyotiṣamiti || atha parā yayā tadakcaramadhiga myate || 5 || yattadaderayamagrādyamagotramavarṇamacaścuḥśrocaraṃ tadapāṇipādaṃ nityaṃ vibhuṃ sarvagataṃ susūkṣmaṃ tadavyayaṃ taddhūtayoniṃ pariparayanti dhīrāḥ || 6 || yatho 00 2558118 @0||0001. [21411260 0\\ 68110011 nābhiḥ sṛjate gṛhṇate ca yathā ethivyāmoṣadhayaḥ saṃbhavanti || yathā sataḥ pu ` ruṣātkeśaromāni tathākṣarātsaṃ bhavatīha viśvam‌ || 7 || tapasā cīyate bya ta tato’nnamabhijāyate || annātprāṇo manaḥ satyaṃ lokāḥ karmasu cāśtas‌ || 8 || yaḥ saryattaḥ sarvavidyasya jñānamayaṃ tapaḥ || tasmādetadradya nāma rūpamannaṃ ca jā yate || 9|| iti prathamamuṇḍake prathamaḥ khaṇḍaḥ || 1 ||",
+      "synonyms": [
+        {
+          "term": "Brahmā",
+          "meaning": "the creator deity"
+        },
+        {
+          "term": "Atharvan",
+          "meaning": "the first recipient of the teaching"
+        },
+        {
+          "term": "parā vidyā",
+          "meaning": "higher knowledge"
+        },
+        {
+          "term": "aparā vidyā",
+          "meaning": "lower knowledge"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable"
+        },
+        {
+          "term": "brahmayoni",
+          "meaning": "source of Brahman, source of beings"
+        }
+      ],
+      "english_translation": "Brahmā, first among the gods, creator of the universe and its guardian, revealed the knowledge of Brahman to his eldest son Atharvan. Atharvan taught that knowledge to Aṅgiras; Aṅgiras passed it to Bhāradvāja Satyavāha, and Satyavāha to Aṅgiras. Śaunaka, a wealthy householder, approached Aṅgiras and asked: “What is that, knowing which, all this becomes known?” The sage explained that the knowers of Brahman speak of two kinds of knowledge: lower and higher. The lower includes the four Vedas and the ancillary disciplines; the higher is that by which the imperishable is realized. The wise see that reality which cannot be seen or grasped, has no lineage or color, no eyes or ears, no hands or feet, is eternal, all-pervading, exceedingly subtle and imperishable, and is the source of all beings. As a spider sends out and draws in its thread, as plants grow from earth and hair from a living person, so the universe arises from the imperishable. By austerity Brahman expands; from it food arises, and from food breath, mind, truth, worlds and the actions performed in them. From the one who knows all and whose austerity is knowledge-filled arise Brahman, name, form and food.",
+      "review_flags": [
+        "The complete section span is included. Individual Devanāgarī readings still need direct scan collation; review OCR-prone compounds, verse numbers and akṣaras against the page image."
+      ]
+    },
+    {
+      "id": "mundaka-1-2",
+      "kind": "section",
+      "locator": "muṇḍaka 1, section 2",
+      "original_sanskrit": "तदेतत्सलय मन्रेषु कर्माणि कवयो यान्यपदयंस्तानि चतायां बहुधा संत तानि ॥ तान्याचरथ नियतं सलयकामा एष वः पन्थाः सुकृतस्य रोके ॥ १॥ यदा ठेकायते द्यर्चिः समिद्धे हव्यवाहने ॥ तदाज्यभागावन्तरेणाइतीः प्रति पादयेच्छरद्धया इतम्‌ ॥ २ ॥ यस्या्चिहोत्रमदशेमपोणेमासमचातुर्मास्यमनाय् यणमतिथिवर्जितं च ॥ अहतमवेश्वदेवमविधिना इतमास्चमांस्तस्य लोका न्हिनस्ि ॥३॥ काली कराली च मनोजवा च सुखोहिता या च सुधूस्रवणा ॥ स्फुलिङ्गिनी विश्वरुची च देवी ठेखायमाना इति सक्तजिह्वाः ॥ ४ ॥ एतेषु यश्चरते आजमानेषु यथाकारं चाटुतयो ह्याददायन्‌ ॥ तन्नयन्त्येताः सूर्यस्य रदमयो यच्र देवानां पतिरेकोऽधिवासः ॥ ५ ॥ पएद्येदीति तमाहुतयः सुव चसः सूर्यस रदिमभियैजमानं वहन्ति ॥ प्रियां वाचमभिवदन्तयोऽचेयन्त्य एष वः पुण्यः सुङ्कतो ब्रह्मखोकः ॥ £ ॥ छवा द्येते अदृढा यत्तरूपा अष्टादशोक्त मवरं येषु कस ॥ एतच्छेयो येऽभिनन्दन्ति मूढा जराखल्युं ते पुनरेवापि यन्ति ॥ ७ ॥ अविद्यायामन्तरे वर्तमानाः स्वयं धीराः पण्डितंमन्यमानाः ॥ जद्धन्यमानाः परियन्ति नरूढा अन्धेनेव नीयमाना यथान्धाः ॥८॥ अविद्यायां बहुधा वतेमाना वयं कृतार्था इलयभिमन्यन्ति बाखाः ॥ यत्कर्मिणो न प्रवेद्‌ यन्ति रागात्तनात॒राः श्षीणलोकाश्चयवन्ते ॥ ९॥ इष्टापूतं मन्यमाना वरिष्ठं नान्यच्छ्रेयो वेदयन्ते प्रमूढाः ॥ नाकस्य प्रष्ठ ते सुङृतेऽजु भूत्वेमं रोकं दीन तरं वाचिक्ञन्ति ॥ १०॥ तपःश्रद्धे ये द्यपवसन्लयरण्ये शान्ता विद्वांसो भेश्च चय चरन्तः ॥ सूर्यद्वारेण ते विरजाः प्रयान्ति यत्राख्तः स पुरुषो द्यव्य यात्मा ॥ ११ ॥ परीक्ष्य लोकान्कमैचितान्त्राह्यणो निर्वेदमायान्नास्यक्ृतः कृतेन ॥ तद्धिक्तानार्थं स गुरुमेवाभिगच्छेवसमित्पाणि : श्रोत्रियं बह्यनिष्टम्‌ ॥ १२ ॥ तसे स विद्वानुपसन्नाय सम्यक्‌ प्रशान्तचित्ताय शमान्विताय ॥ येनाश्चरं पुरुषं वेद सयं प्रोवाच तां तत्वतो ब्रह्मविद्याम्‌ ॥ १३॥ इति प्रथममुण्डके द्वितीयः खण्डः ॥२॥ दरति प्रथममुण्डकं समाप्तम्‌ ।",
+      "roman_transliteration": "tadetatsalaya manreṣu karmāṇi kavayo yānyapadayaṃstāni catāyāṃ bahudhā saṃta tāni || tānyācaratha niyataṃ salayakāmā eṣa vaḥ panthāḥ sukṛtasya roke || 1|| yadā ṭhekāyate dyarciḥ samiddhe havyavāhane || tadājyabhāgāvantareṇāitīḥ prati pādayeccharaddhayā itam‌ || 2 || yasyācihotramadaśemapoṇemāsamacāturmāsyamanāy yaṇamatithivarjitaṃ ca || ahatamaveśvadevamavidhinā itamāscamāṃstasya lokā nhinasi ||3|| kālī karālī ca manojavā ca sukhohitā yā ca sudhūsravaṇā || sphuliṅginī viśvarucī ca devī ṭhekhāyamānā iti saktajihvāḥ || 4 || eteṣu yaścarate ājamāneṣu yathākāraṃ cāṭutayo hyādadāyan‌ || tannayantyetāḥ sūryasya radamayo yacra devānāṃ patireko’dhivāsaḥ || 5 || paedyedīti tamāhutayaḥ suva casaḥ sūryasa radimabhiyaijamānaṃ vahanti || priyāṃ vācamabhivadantayo’ceyantya eṣa vaḥ puṇyaḥ suṅkato brahmakhokaḥ || £ || chavā dyete adṛḍhā yattarūpā aṣṭādaśokta mavaraṃ yeṣu kasa || etaccheyo ye’bhinandanti mūḍhā jarākhalyuṃ te punarevāpi yanti || 7 || avidyāyāmantare vartamānāḥ svayaṃ dhīrāḥ paṇḍitaṃmanyamānāḥ || jaddhanyamānāḥ pariyanti narūḍhā andheneva nīyamānā yathāndhāḥ ||8|| avidyāyāṃ bahudhā vatemānā vayaṃ kṛtārthā ilayabhimanyanti bākhāḥ || yatkarmiṇo na praved‌ yanti rāgāttanāta॒rāḥ śṣīṇalokāścayavante || 9|| iṣṭāpūtaṃ manyamānā variṣṭhaṃ nānyacchreyo vedayante pramūḍhāḥ || nākasya praṣṭha te suṅṛte’ju bhūtvemaṃ rokaṃ dīna taraṃ vācikñanti || 10|| tapaḥśraddhe ye dyapavasanlayaraṇye śāntā vidvāṃso bheśca caya carantaḥ || sūryadvāreṇa te virajāḥ prayānti yatrākhtaḥ sa puruṣo dyavya yātmā || 11 || parīkṣya lokānkamaicitāntrāhyaṇo nirvedamāyānnāsyakṛtaḥ kṛtena || taddhiktānārthaṃ sa gurumevābhigacchevasamitpāṇi : śrotriyaṃ bahyaniṣṭam‌ || 12 || tase sa vidvānupasannāya samyak‌ praśāntacittāya śamānvitāya || yenāścaraṃ puruṣaṃ veda sayaṃ provāca tāṃ tatvato brahmavidyām‌ || 13|| iti prathamamuṇḍake dvitīyaḥ khaṇḍaḥ ||2|| darati prathamamuṇḍakaṃ samāptam‌ |",
+      "synonyms": [
+        {
+          "term": "yajña",
+          "meaning": "sacrificial rite"
+        },
+        {
+          "term": "agnihotra",
+          "meaning": "daily fire offering"
+        },
+        {
+          "term": "saptajihvā",
+          "meaning": "seven tongues of the sacrificial fire"
+        },
+        {
+          "term": "avidyā",
+          "meaning": "ignorance"
+        },
+        {
+          "term": "sukṛta-loka",
+          "meaning": "world won by good deeds"
+        },
+        {
+          "term": "śrotriya",
+          "meaning": "one learned in sacred revelation"
+        },
+        {
+          "term": "brahmaniṣṭha",
+          "meaning": "established in Brahman"
+        }
+      ],
+      "english_translation": "The sages saw in the mantras the rites that have been transmitted in many forms; perform them faithfully, for this is the path to the world of merit. When the fire is kindled and the offerings are prepared, one should make the offerings with faith. But an agnihotra lacking its proper days, seasons, offerings, guests or rites destroys the hopes of its performer. The seven tongues of fire—Kālī, Karālī, Manojavā, Sulohitā, Sudhūmravarṇā, Sphuliṅginī and Viśvarucī—carry the offerings to the radiant world of the gods. The ritualist who welcomes these rays and praises the offerings is led to the world of Brahmā. Yet the rites are fragile rafts; fools who delight in them as the highest good are subject again to old age and death. Those who remain in ignorance, thinking themselves wise, wander like blind people led by the blind. They imagine they have attained their goal, but their actions are driven by desire and their worlds are exhausted. Deluded by ritual merit, they know no higher good and return to this world. Those who dwell in the forest with austerity and faith, peaceful and wise, traveling by celibacy, go through the sun’s gate to the immortal Person. Having examined the worlds won by action, a Brahmin becomes dispassionate, knowing that the uncreated cannot be attained by what is created. To learn that, one must approach a teacher, carrying fuel, who is learned in scripture and established in Brahman. To a properly prepared student, peaceful in mind and self-controlled, the teacher reveals the knowledge of Brahman by which the imperishable Person is known. The first muṇḍaka closes here.",
+      "review_flags": [
+        "The complete section span is included. Individual Devanāgarī readings still need direct scan collation; review OCR-prone compounds, verse numbers and akṣaras against the page image."
+      ]
+    },
+    {
+      "id": "mundaka-2-1",
+      "kind": "section",
+      "locator": "muṇḍaka 2, section 1",
+      "original_sanskrit": "तदेतत्सत्यं यथा सुदीप्तपावकाद्विस्फुलिङ्गाः सहस्रशः प्रभवन्ते सरूपाः । तथाक्षराद्विविधाः सोम्य भावाः प्रजायन्ते तत्र चेवापियन्ति ॥ १॥ दिव्यो द्यमूतेः पुरुषः सबाह्याभ्यन्तरो जः ॥ अप्राणो दमनाः शुभ्रो ह्यक्षरात्परतः परः ॥ २ ॥ एतस्माज्ायते प्राणो मनः सर्वेन्द्रियाणि च ॥ खं वायुज्योति रापः परथिवी विश्वस्य धारिणी ॥ ३ ॥ अभिमूधा चकष्चुषी चन्द्रसूर्यो दिशः श्रोत्रे वाग्विच्रताश्च वेदाः ॥ वायुः भ्राणो हृद्यं विश्वमस्य पल्यां एथिवी द्येष सर्व भरूतान्तरात्मा ॥ ४ ॥ तस्माद्भिः समिधो यस्य सूथः सोमात्पजेन्य ओ षधयः प्रथिव्याम्‌ ॥ पुमान्‌ रेतः सिञ्चति योषितायां बह्वीः प्रजाः पुरुषात्सं प्रसूताः ॥ ५॥ तस्माटचः साम यजू<षि दीक्षा यज्ञाश्च सवे करतवो दक्षि णाश्च ॥ संवस्सरश्च यजमानश्च रोकाः सोमो यत्र पवते यत्न सूयः ॥ ६ ॥ तस्माच देवा बहुधा संप्रसूताः साध्या मनुष्याः पशवो वयारसि ॥ भराणा पानो बीहियवो तपश्च श्रद्धा सदयं ब्रह्मचर्य विधिश्च ॥७॥ सक्च राणाः भवन्ति तस्मात्सप्ता्चिषः समिधः सक्च होमाः ॥ सक्च इमे रोका येषु चरन्ति भ्रणा गुहाद्ाया निहिताः सक्च सक्ष ॥८॥ अतः सुद्धा गिरयश्च सर्वेऽस्मास्सयन्दन्ते सिन्धवः सर्वरूपाः ॥ अतश्च सवौ ओषधयो रसाश्च येनैष भूतेस्तिष्ठते द्यन्त रात्मा ॥ ९॥ पुरूष एवेदं विश्वं कर्म तपो बद्य पराण्छतम्‌ ॥ एतयो वेद्‌ नि दितं गुहायां सोऽबिद्याग्रन्थि विकिरतीह सोम्य ॥ १० ॥ इति द्वितीयमुण्डके ग्रथमः खण्डः ॥ १॥",
+      "roman_transliteration": "tadetatsatyaṃ yathā sudīptapāvakādvisphuliṅgāḥ sahasraśaḥ prabhavante sarūpāḥ | tathākṣarādvividhāḥ somya bhāvāḥ prajāyante tatra cevāpiyanti || 1|| divyo dyamūteḥ puruṣaḥ sabāhyābhyantaro jaḥ || aprāṇo damanāḥ śubhro hyakṣarātparataḥ paraḥ || 2 || etasmājāyate prāṇo manaḥ sarvendriyāṇi ca || khaṃ vāyujyoti rāpaḥ parathivī viśvasya dhāriṇī || 3 || abhimūdhā cakaṣcuṣī candrasūryo diśaḥ śrotre vāgvicratāśca vedāḥ || vāyuḥ bhrāṇo hṛdyaṃ viśvamasya palyāṃ ethivī dyeṣa sarva bharūtāntarātmā || 4 || tasmādbhiḥ samidho yasya sūthaḥ somātpajenya o ṣadhayaḥ prathivyām‌ || pumān‌ retaḥ siñcati yoṣitāyāṃ bahvīḥ prajāḥ puruṣātsaṃ prasūtāḥ || 5|| tasmāṭacaḥ sāma yajū<ṣi dīkṣā yajñāśca save karatavo dakṣi ṇāśca || saṃvassaraśca yajamānaśca rokāḥ somo yatra pavate yatna sūyaḥ || 6 || tasmāca devā bahudhā saṃprasūtāḥ sādhyā manuṣyāḥ paśavo vayārasi || bharāṇā pāno bīhiyavo tapaśca śraddhā sadayaṃ brahmacarya vidhiśca ||7|| sakca rāṇāḥ bhavanti tasmātsaptāciṣaḥ samidhaḥ sakca homāḥ || sakca ime rokā yeṣu caranti bhraṇā guhādāyā nihitāḥ sakca sakṣa ||8|| ataḥ suddhā girayaśca sarve’smāssayandante sindhavaḥ sarvarūpāḥ || ataśca savau oṣadhayo rasāśca yenaiṣa bhūtestiṣṭhate dyanta rātmā || 9|| purūṣa evedaṃ viśvaṃ karma tapo badya parāṇchatam‌ || etayo ved‌ ni ditaṃ guhāyāṃ so’bidyāgranthi vikiratīha somya || 10 || iti dvitīyamuṇḍake grathamaḥ khaṇḍaḥ || 1||",
+      "synonyms": [
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "life breath"
+        },
+        {
+          "term": "hiraṇyagarbha",
+          "meaning": "the cosmic source"
+        },
+        {
+          "term": "sapta-jihvā",
+          "meaning": "seven tongues"
+        },
+        {
+          "term": "ṛta",
+          "meaning": "cosmic order"
+        },
+        {
+          "term": "ātman",
+          "meaning": "Self"
+        }
+      ],
+      "english_translation": "As sparks, alike in nature, fly by the thousands from a well-kindled fire, so beings of many kinds arise from the imperishable and return to it. The divine Person, formless, within and without, unborn, without breath or mind, pure and higher than the imperishable, is the source. From him arise breath, mind and all the senses, space, wind, light, water and earth, which supports all. Fire is his head, sun and moon his eyes, the quarters his ears, the Vedas his speech, wind his breath, the universe his heart, and earth his feet; he is the inner Self of all beings. From him come fire, whose fuel is the sun, rain, plants and food; from food comes seed, and from seed many creatures. From him also come the Vedas, rites, vows and gifts, the year and sacrificer, and the worlds where the moon and sun shine. From him arise gods, humans, animals, birds, breath, rice and barley, austerity, faith, truth, celibacy and cosmic order. The seven vital flames, their fuel and offerings, and the worlds through which the breaths move are born from him. Rivers, mountains and plants also arise from him, the inner Self who dwells in all beings. The Person alone is this universe: action, austerity, Brahman and the highest immortal. Whoever knows him hidden in the heart cuts the knot of ignorance.",
+      "review_flags": [
+        "The complete section span is included. Individual Devanāgarī readings still need direct scan collation; review OCR-prone compounds, verse numbers and akṣaras against the page image.",
+        "The opening verse begins at the foot of scan p. 29 (printed p. 15) and continues at the top of scan p. 30 (printed p. 16); the page-header OCR contamination was removed."
+      ]
+    },
+    {
+      "id": "mundaka-2-2",
+      "kind": "section",
+      "locator": "muṇḍaka 2, section 2",
+      "original_sanskrit": "आविः संनिहितं गुहाचरन्नाम महत्पदमत्रेतत्समर्पितम्‌ ॥ एजस्प्राणननिमि षच यदेतज्नानथ सदसद्वरेण्यं परं विक्तानादयद्ररिष्ट प्रजानाम्‌ ॥१॥ यद्चिमय दणुभ्योऽणु च यस्मंह्धोका निहिता खोकिनश्च ॥ तदेतदक्षरं बह्म स ्राणस्तदं वाञ्नः ॥ तदेतत्सल्यं तदश्धतं तद्वेद्धव्यं सोम्य विद्धिः ॥ २ ॥ धनु गदीत्वौप निषदं सहाख चारं द्युपासानिशितं संधयीत ॥ आयम्य तद्धावगतेन चेतसा लक्ष्यं तदेवाक्षरं सोम्य विद्धि ॥ ३ ॥ प्रणवो धनुः शरो `द्यात्मा बह्य तल् कष्ययुच्यते ॥ अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत्‌ ॥ ४ ॥ यस्मिन्ोः घथिवी चान्तरिश्चमोतं मनः सह भणेश्च सवः ॥ तमेवैकं जानथ आस्मानमन्या वाचो बिञुज्चथाश्रतसेष सेतुः ॥ ५ ॥ अरा इव रथनाभौ संहता यत्र नाड्यः स एषोऽन्तश्चरते बह्ुधाजायमानः ॥ ओमिव्येवं ध्यायथ आत्मानं ससि वः पाराय तमसः परस्तात्‌ ॥ & ॥ यः सर्वत्त;ः सर्वविच्यस्येष महिमा भुवि ॥ दिव्ये ब्रह्मपुरे येष व्योडयात्मा प्रतिष्ठितः ॥ मनोमयः प्राणशरीरनेता ्रतिष्टि तोऽन्ने हृद्य संनिधाय ॥ तद्धिं्ञनेन परिपदयन्ति धीरा आनन्दरूपमश्तं यद्धिभाति ॥ ७ ॥ भिच्यते हृद्यमन्थिरिख्यन्ते सर्वसंश्याः ॥ क्षीयन्ते चास्य कृमीणि तस्मिन्दृष्टे परावरे ॥८॥ हिरण्मये परे कोड विरजं बह्म निष्कलम्‌ ॥ # ` । तच्छुभ्रं उयोतिषां उयो तिस्तद्यद्‌ास्मविदो विदुः ॥ ९ ॥ न तन्न सूर्यो भाति न चन्दर तारकं नेमा विद्युतो भान्ति कतोऽयमभिः ॥ तमेव मान्तमजु भाति सर्य तस्य भासा सर्वमिदं बिभाति ॥ १० ॥ ब्रद्येवेदमश्धतं पुरस्ताद्रद्च पश्चा द्रहय दक्षिणतश्चोत्तरेण ॥ अधश्चोर्ध्वं च अतं ब्रह्मैवेदं विश्वमिदं वरिष्ठम्‌ ॥ ११ ॥ इति द्वितीयमुण्डके द्वितीयः खण्डः ॥ २ ॥ ॥ इति द्वितीयमुण्डकं समक्षम्‌ ॥",
+      "roman_transliteration": "āviḥ saṃnihitaṃ guhācarannāma mahatpadamatretatsamarpitam‌ || ejasprāṇananimi ṣaca yadetajnānatha sadasadvareṇyaṃ paraṃ viktānādayadrariṣṭa prajānām‌ ||1|| yadcimaya daṇubhyo’ṇu ca yasmaṃhdhokā nihitā khokinaśca || tadetadakṣaraṃ bahma sa rāṇastadaṃ vāñnaḥ || tadetatsalyaṃ tadaśdhataṃ tadveddhavyaṃ somya viddhiḥ || 2 || dhanu gadītvaupa niṣadaṃ sahākha cāraṃ dyupāsāniśitaṃ saṃdhayīta || āyamya taddhāvagatena cetasā lakṣyaṃ tadevākṣaraṃ somya viddhi || 3 || praṇavo dhanuḥ śaro `dyātmā bahya tal kaṣyayucyate || apramattena veddhavyaṃ śaravattanmayo bhavet‌ || 4 || yasminoḥ ghathivī cāntariścamotaṃ manaḥ saha bhaṇeśca savaḥ || tamevaikaṃ jānatha āsmānamanyā vāco biñujcathāśrataseṣa setuḥ || 5 || arā iva rathanābhau saṃhatā yatra nāḍyaḥ sa eṣo’ntaścarate bahudhājāyamānaḥ || omivyevaṃ dhyāyatha ātmānaṃ sasi vaḥ pārāya tamasaḥ parastāt‌ || & || yaḥ sarvatta;ḥ sarvavicyasyeṣa mahimā bhuvi || divye brahmapure yeṣa vyoḍayātmā pratiṣṭhitaḥ || manomayaḥ prāṇaśarīranetā ratiṣṭi to’nne hṛdya saṃnidhāya || taddhiṃñanena paripadayanti dhīrā ānandarūpamaśtaṃ yaddhibhāti || 7 || bhicyate hṛdyamanthirikhyante sarvasaṃśyāḥ || kṣīyante cāsya kṛmīṇi tasmindṛṣṭe parāvare ||8|| hiraṇmaye pare koḍa virajaṃ bahma niṣkalam‌ || # ` | tacchubhraṃ uyotiṣāṃ uyo tistadyad‌āsmavido viduḥ || 9 || na tanna sūryo bhāti na candara tārakaṃ nemā vidyuto bhānti kato’yamabhiḥ || tameva māntamaju bhāti sarya tasya bhāsā sarvamidaṃ bibhāti || 10 || bradyevedamaśdhataṃ purastādradca paścā drahaya dakṣiṇataścottareṇa || adhaścordhvaṃ ca ataṃ brahmaivedaṃ viśvamidaṃ variṣṭham‌ || 11 || iti dvitīyamuṇḍake dvitīyaḥ khaṇḍaḥ || 2 || || iti dvitīyamuṇḍakaṃ samakṣam‌ ||",
+      "synonyms": [
+        {
+          "term": "guhā",
+          "meaning": "the heart-cave"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the syllable Om"
+        },
+        {
+          "term": "dhanus",
+          "meaning": "bow"
+        },
+        {
+          "term": "śara",
+          "meaning": "arrow"
+        },
+        {
+          "term": "lakṣya",
+          "meaning": "target"
+        },
+        {
+          "term": "hṛdaya-granthi",
+          "meaning": "knot of the heart"
+        },
+        {
+          "term": "brahmapura",
+          "meaning": "city of Brahman"
+        }
+      ],
+      "english_translation": "The radiant one, moving in the heart-cave, is the great support in which all is established. He is that which moves, breathes and blinks; he is being and non-being, the highest and beyond knowledge. He is subtler than the subtle and contains all worlds and their inhabitants. Know that imperishable Brahman: it is life, speech, and truth, and it should be realized. Take the Upaniṣadic teaching as a bow, set upon it the arrow sharpened by meditation, draw it with a mind absorbed in Brahman, and strike the target—the imperishable. Om is the bow, the Self the arrow, and Brahman the target; one should strike it with a steady mind and become one with it. Know the one Self in whom earth, heaven, space, mind and all breaths are woven; abandon other words, for he is the bridge to immortality. The channels converge in the heart as spokes at the hub of a wheel. Meditate on the Self with Om and cross beyond darkness. He is all-knowing, whose glory fills the world; luminous in the divine city of Brahman, established in the heart, he is the mind’s guide and the leader of the breath-bearing body. The wise see him through knowledge as blissful and immortal. When he is seen, the knot of the heart is cut, doubts dissolve and actions are exhausted. In the highest golden sheath shines the stainless, indivisible Brahman, the light of lights, known by those who know the Self. The sun, moon, stars, lightning and fire do not illumine him; by his light all this shines. Brahman alone is in front, behind, to the south and north, above and below: this whole universe is the supreme Brahman. The second muṇḍaka is complete.",
+      "review_flags": [
+        "The complete section span is included. Individual Devanāgarī readings still need direct scan collation; review OCR-prone compounds, verse numbers and akṣaras against the page image."
+      ]
+    },
+    {
+      "id": "mundaka-3-1",
+      "kind": "section",
+      "locator": "muṇḍaka 3, section 1",
+      "original_sanskrit": "हा सुपर्णा. सयुजा सखाया समानं बक्षं परिषस्वजाते ॥ तयोरन्यः पिप्प सखादच्यनश्चचन्यो अभिचाकल्लीति॥ १॥समाने बरक्षे पुरषो निमभ्मोऽनीश्या दो चति सुद्यमानः ॥ जष्टं यदा पर्यलयन्यमीशमस्य महिमानमिति वीतद्योकः॥२॥ यदा परयः पदयते स्क्मवणं कतर मी पुरुषं ब्रह्मयोनिम्‌ ॥ तदा विद्धान्यु ण्यपापे विधूय निरञ्जनः परमं साम्यसुपेति ॥ ३ ॥ प्राणो येष यः सर्वभूते विभाति विजानन्विद्धान्भवते नातिवादी ॥ आत्मक्रीड आत्मरतिः क्रियावानेष ब्रद्यवि दां वरिष्ठः ॥४॥ सव्येन रुभ्यस्तपसा द्येष आत्मा सम्यग््तानेन बह्मचयेण निलयम्‌ ॥ अन्तःशरीरे ज्योतिर्मयो हि अञ्चो यं परयन्ति यतयः क्षीणदोषाः ॥ < ॥ सलयमेव जयते नानतं सव्येन पन्था विततो देवयानः ॥ येनाक्रम न्त्युषयो द्या्चतकामा' यत्न तत्सल्यस्य परमं निधानम्‌ ॥ & ॥ ब्रह तदिव्यम चिन्यरूपं सूक्ष्माच्च तत्सूक्ष्मतरं विभाति ॥ दूरात्सुदूरे तदिहान्तिके च पर्य स्स्विहेव निहितं गुहायाम्‌ ॥ ७ ॥ न चक्षुषा गृह्यते नापि वाचा नान्येर्दैवेस पसा कर्मणा वा ॥ ज्ञानप्रसादेन विञ्द्धसच्वस्ततस्तु तं पदयते निष्करु ध्या यमानः ॥ < ॥ एषोऽणुरात्मा चेतसा वेदितव्यो यस्िन्प्राणः पञ्चधा संबि वेद्य ॥ भ्रणेश्चित्तं सर्वमोतं भ्रजानां यस्मिन्विख्द्धे विभवयेष आत्मा ॥ ९ ॥ यं यं खेकं मनसा संविभाति बिश्युद्धसत्वः कामयते यांश्च कामान्‌ ॥ तंव लोकं जयते तांश्च कामां सस्मादात्मन्ञं द्यचयेद्धतिकामः ॥ ५० ॥ इति तृतीयमुण्डके प्रथमः खण्डः ॥ ५ ॥",
+      "roman_transliteration": "hā suparṇā. sayujā sakhāyā samānaṃ bakṣaṃ pariṣasvajāte || tayoranyaḥ pippa sakhādacyanaścacanyo abhicākallīti|| 1||samāne barakṣe puraṣo nimabhmo’nīśyā do cati sudyamānaḥ || jaṣṭaṃ yadā paryalayanyamīśamasya mahimānamiti vītadyokaḥ||2|| yadā parayaḥ padayate skmavaṇaṃ katara mī puruṣaṃ brahmayonim‌ || tadā viddhānyu ṇyapāpe vidhūya nirañjanaḥ paramaṃ sāmyasupeti || 3 || prāṇo yeṣa yaḥ sarvabhūte vibhāti vijānanviddhānbhavate nātivādī || ātmakrīḍa ātmaratiḥ kriyāvāneṣa bradyavi dāṃ variṣṭhaḥ ||4|| savyena rubhyastapasā dyeṣa ātmā samyagtānena bahmacayeṇa nilayam‌ || antaḥśarīre jyotirmayo hi añco yaṃ parayanti yatayaḥ kṣīṇadoṣāḥ || < || salayameva jayate nānataṃ savyena panthā vitato devayānaḥ || yenākrama ntyuṣayo dyācatakāmā' yatna tatsalyasya paramaṃ nidhānam‌ || & || braha tadivyama cinyarūpaṃ sūkṣmācca tatsūkṣmataraṃ vibhāti || dūrātsudūre tadihāntike ca parya ssviheva nihitaṃ guhāyām‌ || 7 || na cakṣuṣā gṛhyate nāpi vācā nānyerdaivesa pasā karmaṇā vā || jñānaprasādena viñddhasacvastatastu taṃ padayate niṣkaru dhyā yamānaḥ || < || eṣo’ṇurātmā cetasā veditavyo yasinprāṇaḥ pañcadhā saṃbi vedya || bhraṇeścittaṃ sarvamotaṃ bhrajānāṃ yasminvikhddhe vibhavayeṣa ātmā || 9 || yaṃ yaṃ khekaṃ manasā saṃvibhāti biśyuddhasatvaḥ kāmayate yāṃśca kāmān‌ || taṃva lokaṃ jayate tāṃśca kāmāṃ sasmādātmanñaṃ dyacayeddhatikāmaḥ || 50 || iti tṛtīyamuṇḍake prathamaḥ khaṇḍaḥ || 5 ||",
+      "synonyms": [
+        {
+          "term": "suparṇa",
+          "meaning": "bird"
+        },
+        {
+          "term": "sakhāya",
+          "meaning": "companions"
+        },
+        {
+          "term": "pippala",
+          "meaning": "fig tree"
+        },
+        {
+          "term": "īśa",
+          "meaning": "the Lord"
+        },
+        {
+          "term": "satyam",
+          "meaning": "truth"
+        },
+        {
+          "term": "ātmakrīḍa",
+          "meaning": "one who delights in the Self"
+        },
+        {
+          "term": "brahmavid",
+          "meaning": "knower of Brahman"
+        }
+      ],
+      "english_translation": "Two birds, joined companions, cling to the same tree. One eats the sweet fruit; the other, without eating, watches. The individual self, sunk in the tree and grieving through helplessness, is freed from sorrow when it sees the other, the Lord, and recognizes his greatness. When the seer beholds the golden, creator, supreme Person, then, having cast off merit and evil, stainless, the knower reaches the highest equality. This is the radiant Self who shines in all beings; the wise one who knows him does not indulge in boastful speech, but delights in the Self and is active in the sacred life, the foremost among knowers of Brahman. This Self is attained by truth, austerity, right knowledge and constant celibacy. Within the body, luminous and pure, the sages with their faults destroyed behold him. Truth alone triumphs, not falsehood. By truth the path of the gods is laid out, the path by which the seers, free of desire, ascend to the highest treasure of truth. Brahman shines as divine, beyond thought and subtle beyond the subtle; it is far and near, here and within the heart. It is not grasped by the eye, speech, other senses, austerity or ritual action. One whose mind is purified by knowledge sees the indivisible Self through meditation. The subtle Self is known by the purified mind in which the five breaths are established and all the powers of beings are woven. The pure-minded person attains whatever world and desires are contemplated; therefore one who longs for prosperity should honor the knower of the Self.",
+      "review_flags": [
+        "The complete section span is included. Individual Devanāgarī readings still need direct scan collation; review OCR-prone compounds, verse numbers and akṣaras against the page image."
+      ]
+    },
+    {
+      "id": "mundaka-3-2",
+      "kind": "section",
+      "locator": "muṇḍaka 3, section 2",
+      "original_sanskrit": "स वेदेतस्परमं ब्रह्म धाम यत्न विश्व निहितं भाति शुभ्रम्‌ ॥ उपासते सुरुपं ये द्यकामास्ते कमेतदतिवर्तन्ति धीराः ॥ ३ ॥ कामान्यः कामयते मन्यमानः स॒ कामभिजायते तत्र तत्र ॥ पयाक्चकामस्य कृतात्मनस्तु इहेव सर्वे भ्रविङीयन्ति कामाः ॥ २॥ नायमात्मा प्रवचनेन भ्यो न मेधया बहुना तेन ॥ यमेवैष ब्ृणुते तेन रभ्यस्तस्येष आत्मा चिच्रणुते तनुं स्वाम्‌ ॥ ३ ॥ नायमात्मा बलहीनेन रुभ्यो न च प्रमादात्तपसो वाप्यछिङ्गात्‌ ॥ एतैरुपाये यतते यस्तु विद्धास्तस्थैष आमा विशते ब्रह्मधाम ॥ ४॥ संप्राप्येनसरषयो ज्ञानदृष्ताः कतास्मानो वीतरागाः प्रशान्ताः ॥ ते सर्वग सर्वतः प्राष्य धीरा युक्ताह्मानः सर्वेमेवाविरदान्ति ॥ ५ ॥ वेदान्तविन्ञानसुनिश्चितार्थः संन्यास अ. उ. २. १८ ` ईदाद्युपनिषत्सु ; योगाद्यतयः ृद्धसच्वाः ॥ ते बद्यरोकेषु परान्तकाडे पराद्धताः परिसुच्यन्ति सवे ॥ & ॥ गता; कराः पञ्चदश प्रतिष्ठा देवाश्च सर्वे प्रतिदेवतासु ॥ क माणि विक्तानमयश्च आत्मा परेऽव्यये सर्वं एकीमवन्ति ॥ ७ ॥ यथा नयः स्यन्दमानाः ससुदवेऽस्तं गच्छन्ति नामरूपे विहाय ॥ तथा विद्धान्नामरूपाद्धि मुक्तः परात्परं पुरुषसुपेति. दिव्यम्‌ ॥ ८ ॥ सयो द वै तत्परमं वह्यवेद ब दयेव भवति नास्याब्रद्यवि्ुरे भवति तरति खोक तरति पाप्मानं गुायन्थि भ्यो. विसुक्तोऽ्टतो भवति ॥ ९ 1 . तदेतदचाभ्युक्तं । क्रियावन्तः श्रोत्रिया ब्रह्यनिष्टाः स्वय जहत एकापि श्रद्धयन्तः । तेषासेवेतां ब्रह्मविद्यां वदेत हि रो्रतं विधिवयेस्त॒ चीणैम्‌ ॥ १० ॥ तदेतत्सलयद्रषिरङ्किराः पुरोवाच नेतद्‌ चीणे्रतोऽधीते नमः परमकषिभ्यो नमः परम षिभ्यः ॥ ११॥ इति तृतीयमुण्डके द्वितीयः खण्डः ॥ २॥",
+      "roman_transliteration": "sa vedetasparamaṃ brahma dhāma yatna viśva nihitaṃ bhāti śubhram‌ || upāsate surupaṃ ye dyakāmāste kametadativartanti dhīrāḥ || 3 || kāmānyaḥ kāmayate manyamānaḥ sa॒ kāmabhijāyate tatra tatra || payākcakāmasya kṛtātmanastu iheva sarve bhraviṅīyanti kāmāḥ || 2|| nāyamātmā pravacanena bhyo na medhayā bahunā tena || yamevaiṣa bṛṇute tena rabhyastasyeṣa ātmā cicraṇute tanuṃ svām‌ || 3 || nāyamātmā balahīnena rubhyo na ca pramādāttapaso vāpyachiṅgāt‌ || etairupāye yatate yastu viddhāstasthaiṣa āmā viśate brahmadhāma || 4|| saṃprāpyenasaraṣayo jñānadṛṣtāḥ katāsmāno vītarāgāḥ praśāntāḥ || te sarvaga sarvataḥ prāṣya dhīrā yuktāhmānaḥ sarvemevāviradānti || 5 || vedāntavinñānasuniścitārthaḥ saṃnyāsa a. u. 2. 18 ` īdādyupaniṣatsu ; yogādyatayaḥ ṛddhasacvāḥ || te badyarokeṣu parāntakāḍe parāddhatāḥ parisucyanti save || & || gatā; karāḥ pañcadaśa pratiṣṭhā devāśca sarve pratidevatāsu || ka māṇi viktānamayaśca ātmā pare’vyaye sarvaṃ ekīmavanti || 7 || yathā nayaḥ syandamānāḥ sasudave’staṃ gacchanti nāmarūpe vihāya || tathā viddhānnāmarūpāddhi muktaḥ parātparaṃ puruṣasupeti. divyam‌ || 8 || sayo da vai tatparamaṃ vahyaveda ba dayeva bhavati nāsyābradyaviure bhavati tarati khoka tarati pāpmānaṃ guāyanthi bhyo. visukto’ṭato bhavati || 9 1 . tadetadacābhyuktaṃ | kriyāvantaḥ śrotriyā brahyaniṣṭāḥ svaya jahata ekāpi śraddhayantaḥ | teṣāsevetāṃ brahmavidyāṃ vadeta hi rorataṃ vidhivayesta॒ cīṇaim‌ || 10 || tadetatsalayadraṣiraṅkirāḥ purovāca netad‌ cīṇerato’dhīte namaḥ paramakaṣibhyo namaḥ parama ṣibhyaḥ || 11|| iti tṛtīyamuṇḍake dvitīyaḥ khaṇḍaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "brahmadhāman",
+          "meaning": "abode of Brahman"
+        },
+        {
+          "term": "kāma",
+          "meaning": "desire"
+        },
+        {
+          "term": "ātman",
+          "meaning": "Self"
+        },
+        {
+          "term": "saṃnyāsa-yoga",
+          "meaning": "discipline of renunciation"
+        },
+        {
+          "term": "pañcadaśa kalāḥ",
+          "meaning": "fifteen parts"
+        },
+        {
+          "term": "nāma-rūpa",
+          "meaning": "name and form"
+        },
+        {
+          "term": "amṛta",
+          "meaning": "immortal"
+        }
+      ],
+      "english_translation": "The wise, free from desire, worship the supreme Brahman, the luminous abode in which the universe is established; they pass beyond the seed of rebirth. One who cherishes desires is born again and again according to them. But when all desires lodged in the heart fall away, the mortal becomes immortal and attains Brahman here. The Self is not attained by discourse, intellect or much hearing; it is attained by the one whom the Self chooses, and to that one it reveals its own form. It is not attained by one without strength, nor through heedlessness or austerity wrongly directed; the knower who strives by these means enters Brahman’s abode. Seers who have realized the Self, fulfilled, free of passion and peaceful, attain the all-pervading one and become united with all. Those whose understanding is settled through Vedānta, whose minds are purified by the discipline of renunciation, are liberated in Brahman at the end of time. The fifteen parts return to their sources, and the powers return to their corresponding deities; actions and the knowing self become one in the highest imperishable. As rivers flowing to the ocean lose name and form, so the knower, freed from name and form, reaches the divine Person beyond the highest. Whoever knows that supreme Brahman becomes Brahman; in that person there is no family line that remains bound to ignorance. Such a knower crosses sorrow and evil, freed from the knots of the heart, and becomes immortal. The hymn says that those active in sacred life, learned in revelation and established in Brahman, should teach this knowledge to those who have performed the prescribed rites with faith. This is the truth spoken by the seer Aṅgiras. Homage to the great seers. Thus the third muṇḍaka’s second section concludes.",
+      "review_flags": [
+        "The complete section span is included. Individual Devanāgarī readings still need direct scan collation; review OCR-prone compounds, verse numbers and akṣaras against the page image."
+      ]
+    },
+    {
+      "id": "mundaka-closing",
+      "kind": "invocation",
+      "locator": "Closing śānti mantra",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ॥ स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ || svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ svasti no bṛhaspatirdadhātu || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "bhadram",
+          "meaning": "auspiciously"
+        },
+        {
+          "term": "karṇebhiḥ",
+          "meaning": "with the ears"
+        },
+        {
+          "term": "svasti",
+          "meaning": "well-being"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "May we hear what is auspicious, O gods, and see what is auspicious, O worshipful ones. With firm limbs and bodies praising you, may we live out the lifespan granted by the gods. May Indra, Pūṣan, Tārkṣya and Bṛhaspati grant us well-being. Om, peace, peace, peace.",
+      "review_flags": []
+    },
+    {
+      "id": "mundaka-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति मुण्डकोपनिषत्समाप्ता ॥ ५ ॥",
+      "roman_transliteration": "iti muṇḍakopaniṣatsamāptā || 5 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "Muṇḍaka-upaniṣat",
+          "meaning": "Muṇḍaka Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is completed"
+        }
+      ],
+      "english_translation": "Thus the Muṇḍaka Upaniṣad is completed.",
+      "review_flags": []
+    }
+  ]
+}

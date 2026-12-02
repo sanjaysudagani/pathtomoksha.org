@@ -1,0 +1,152 @@
+{
+  "id": "advayataraka",
+  "order": 53,
+  "name_iast": "Advayatāraka",
+  "name_devanagari": "अद्वयतारक उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      344,
+      346
+    ],
+    "printed_pages": [
+      330,
+      332
+    ],
+    "verification": "Title, opening benediction, eighteen numbered units, closing peace formula, and colophon were checked against scan images 344–346. The supplied Sanskrit witness was used to assist transcription; its Marathi summary and editorial section labels were excluded.",
+    "source_boundaries": "Advayatāraka begins on scan p. 344 (printed p. 330), after Tripād-vibhūti Mahānārāyaṇa, and ends on scan p. 346 (printed p. 332), before Rāmarahasya. The selected edition numbers it 55; the Muktikā inventory assigns order 53."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "advayataraka-text-1",
+      "kind": "prose",
+      "locator": "Verses 1–4 and opening peace invocation",
+      "original_sanskrit": "॥ अद्वयतारकोपनिषत् ॥\nॐ पूर्णमदः पूणमिदं पूर्णात् पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nअथातोऽद्वयतारकोपनिषदं व्याख्यास्यामो यतये\nजितेन्द्रियाय शमदमादिषड्‌गुणपूर्णाय ॥ १ ॥\nचित्स्वरूपोऽहमिति सदा भावयन् सम्यक् निमीलिताक्षः\nकिञ्चिद् उन्मीलिताक्षो वाऽन्तर्दृष्ट्या भ्रूदहरादुपरि\nसचिदानन्दतेजःकूटरूपं परं ब्रह्मावलोकयन् तद्‌रूपो भवति ॥ २ ॥\nगर्भजन्मजरामरणसंसारमहद्‌भयात् सन्तारयति तस्मात्तारकमिति ।\nजीवेश्वरौ मायिकाविति विज्ञाय सर्वविशेषं नेति\nनेतीति विहाय यदवशिष्यते तदद्वयं ब्रह्म ॥ ३ ॥\nतत्सिद्ध्यैः लक्ष्यत्रयानुसन्धानं कर्तव्यः ॥ ४ ॥",
+      "roman_transliteration": "|| advayatārakopaniṣat ||\noṃ pūrṇamadaḥ pūṇamidaṃ pūrṇāt pūrṇamudacyate |\npūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nathāto’dvayatārakopaniṣadaṃ vyākhyāsyāmo yataye\njitendriyāya śamadamādiṣaḍ‌guṇapūrṇāya || 1 ||\ncitsvarūpo’hamiti sadā bhāvayan samyak nimīlitākṣaḥ\nkiñcid unmīlitākṣo vā’ntardṛṣṭyā bhrūdaharādupari\nsacidānandatejaḥkūṭarūpaṃ paraṃ brahmāvalokayan tad‌rūpo bhavati || 2 ||\ngarbhajanmajarāmaraṇasaṃsāramahad‌bhayāt santārayati tasmāttārakamiti |\njīveśvarau māyikāviti vijñāya sarvaviśeṣaṃ neti\nnetīti vihāya yadavaśiṣyate tadadvayaṃ brahma || 3 ||\ntatsiddhyaiḥ lakṣyatrayānusandhānaṃ kartavyaḥ || 4 ||",
+      "synonyms": [
+        {
+          "term": "Advayatāraka",
+          "meaning": "the nondual “deliverer” that carries the yogin beyond saṃsāra"
+        },
+        {
+          "term": "śama",
+          "meaning": "calm or mastery of the mind"
+        },
+        {
+          "term": "dama",
+          "meaning": "restraint of the senses"
+        },
+        {
+          "term": "lakṣyatraya",
+          "meaning": "the three meditative targets"
+        }
+      ],
+      "english_translation": "Om. That is whole; this is whole. From the whole, the whole proceeds. Taking the whole from the whole, the whole alone remains. Om. Peace, peace, peace. Now we shall explain the Advayatāraka Upaniṣad for an ascetic who has mastered the senses and is endowed with the six qualities beginning with calm and self-restraint. Always contemplating correctly, “I am of the nature of consciousness,” with the eyes fully or slightly open, and with inward vision looking above the space between the brows upon supreme Brahman, a mass of the light of being, consciousness, and bliss, one becomes of that very form. Because it carries one across the great fear of the cycle of womb, birth, old age, and death, it is called the Tāraka, the Deliverer. Knowing that the individual self and the Lord are conditioned by māyā, and setting aside every particular with “not this, not this,” that which remains is nondual Brahman. For its realization one must attend to the three targets.",
+      "review_flags": []
+    },
+    {
+      "id": "advayataraka-text-2",
+      "kind": "prose",
+      "locator": "Verses 5–8: inner, outer, and middle targets",
+      "original_sanskrit": "देहामध्ये ब्रह्मनाडी सुषुम्ना सूर्यरूपिणी पूर्णचन्द्राभा वर्तते । सा तु मूलाधारादारभ्य ब्रह्मरन्ध्रगामिनी भवति । तन्मध्ये तडित्कोटिसमानकान्त्या मृणालसूत्रवत् सूक्ष्माङ्‌गी कुण्डलिनीति प्रसिद्धाऽस्ति । तां दृष्ट्वा मनसैव नरः सर्वपापविनाशद्वारा मुक्तो भवति । फालोर्ध्वगललाटविशेषमण्डले निरन्तरं तेजस्तारकयोगविस्फारणेन पश्यति चेत् सिद्धो भवति । तर्जन्यग्रोन्मीलितकर्णरन्धद्वये तत्र फूत्कारशब्दो जायते । तत्र स्थिते मनसि चक्षुर्मध्यगतनीलज्योतिस्स्थलं विलोक्य अन्तर्दृष्ट्या निरतिशयसुखं प्राप्नोति । एवं हृदये पश्यति । एवं अन्तर्लक्ष्यलक्षणं मुमुक्षुभिरुपास्यम् ॥ ५ ॥\n\nअथ बहिर्लक्ष्यलक्षणम् । नासिकाग्रे चतुर्भिः षड्‌भिरष्टभिः दशभिः द्वादशभिः क्रमाद् अङ्‌गुलान्ते नीलद्युतिश्यामत्वसदृग्रक्तभङ्‌गीस्फुरत् पीतशुक्लवर्णद्वयोपेतं व्योम यदि पश्यति स तु योगी भवति । चलदृष्ट्या व्योमभागवीक्षितुः पुरुषस्य दृष्ट्यग्रे ज्योतिर्मयूखा वर्तन्ते । तद्दर्शनेन योगी भवति । तप्तकाञ्चनसङ्काशज्योतिर्मयूखा अपाङ्‌गन्ते भूमौ वा पश्यति तद्दृष्टिः स्थिरा भवति । शीर्षोपरि द्वादशाङ्गुलसमीक्षितुः अमृतत्वं भवति । यत्र कुत्र स्थितस्य शिरसि व्योमज्योतिर्दृष्टं चेत् स तु योगी भवति ॥ ६ ॥\n\nअथ मध्यलक्ष्यलक्षणं प्रातश्चित्रादिर्णाखण्डसूर्यचक्रवत् वह्निज्वालावलीवत् तद्विहीनान्तरिक्षवत् पश्यति । तदाकाराकारितया अवतिष्ठति । तद्‌भूयोदर्शनेन गुणरहिताकाशं भवति । विस्फुरत् तारकाकारदीप्यमानागाढतमोपमं परमाकाशं भवति । कालानलसमद्योतमानं महाकाशं भवति । सर्वोत्कृष्टपरमद्युतिप्रद्योतमानं तत्त्वाकाशं भवति । कोटिसूर्यप्रकाशवैभवसङ्काशं सूर्याकाशं भवति । एवं बाह्याभ्यन्तरस्थ-व्योमपञ्चकं तारकलक्ष्यम् । तद्दर्शी विमुक्तफलः तादृग् व्योमसमानो भवति । तस्मात् तारक एव लक्ष्यं अनमस्कफलप्रदं भवति ॥ ७ ॥\n\nतत्तारकं द्विविधं पूर्वार्धं तारकं उत्तरार्धं अमनस्कं चेति । तदेष श्लोको भवति । तद्योगं च द्विधा विद्धि पूर्वोत्तरविधानतः । पूर्वं तु तारकं विद्यात् अमनस्कं तदुत्तरमिति ॥ ८ ॥",
+      "roman_transliteration": "dehāmadhye brahmanāḍī suṣumnā sūryarūpiṇī pūrṇacandrābhā vartate | sā tu mūlādhārādārabhya brahmarandhragāminī bhavati | tanmadhye taḍitkoṭisamānakāntyā mṛṇālasūtravat sūkṣmāṅ‌gī kuṇḍalinīti prasiddhā’sti | tāṃ dṛṣṭvā manasaiva naraḥ sarvapāpavināśadvārā mukto bhavati | phālordhvagalalāṭaviśeṣamaṇḍale nirantaraṃ tejastārakayogavisphāraṇena paśyati cet siddho bhavati | tarjanyagronmīlitakarṇarandhadvaye tatra phūtkāraśabdo jāyate | tatra sthite manasi cakṣurmadhyagatanīlajyotissthalaṃ vilokya antardṛṣṭyā niratiśayasukhaṃ prāpnoti | evaṃ hṛdaye paśyati | evaṃ antarlakṣyalakṣaṇaṃ mumukṣubhirupāsyam || 5 ||\n\natha bahirlakṣyalakṣaṇam | nāsikāgre caturbhiḥ ṣaḍ‌bhiraṣṭabhiḥ daśabhiḥ dvādaśabhiḥ kramād aṅ‌gulānte nīladyutiśyāmatvasadṛgraktabhaṅ‌gīsphurat pītaśuklavarṇadvayopetaṃ vyoma yadi paśyati sa tu yogī bhavati | caladṛṣṭyā vyomabhāgavīkṣituḥ puruṣasya dṛṣṭyagre jyotirmayūkhā vartante | taddarśanena yogī bhavati | taptakāñcanasaṅkāśajyotirmayūkhā apāṅ‌gante bhūmau vā paśyati taddṛṣṭiḥ sthirā bhavati | śīrṣopari dvādaśāṅgulasamīkṣituḥ amṛtatvaṃ bhavati | yatra kutra sthitasya śirasi vyomajyotirdṛṣṭaṃ cet sa tu yogī bhavati || 6 ||\n\natha madhyalakṣyalakṣaṇaṃ prātaścitrādirṇākhaṇḍasūryacakravat vahnijvālāvalīvat tadvihīnāntarikṣavat paśyati | tadākārākāritayā avatiṣṭhati | tad‌bhūyodarśanena guṇarahitākāśaṃ bhavati | visphurat tārakākāradīpyamānāgāḍhatamopamaṃ paramākāśaṃ bhavati | kālānalasamadyotamānaṃ mahākāśaṃ bhavati | sarvotkṛṣṭaparamadyutipradyotamānaṃ tattvākāśaṃ bhavati | koṭisūryaprakāśavaibhavasaṅkāśaṃ sūryākāśaṃ bhavati | evaṃ bāhyābhyantarastha-vyomapañcakaṃ tārakalakṣyam | taddarśī vimuktaphalaḥ tādṛg vyomasamāno bhavati | tasmāt tāraka eva lakṣyaṃ anamaskaphalapradaṃ bhavati || 7 ||\n\ntattārakaṃ dvividhaṃ pūrvārdhaṃ tārakaṃ uttarārdhaṃ amanaskaṃ ceti | tadeṣa śloko bhavati | tadyogaṃ ca dvidhā viddhi pūrvottaravidhānataḥ | pūrvaṃ tu tārakaṃ vidyāt amanaskaṃ taduttaramiti || 8 ||",
+      "synonyms": [
+        {
+          "term": "Suṣumṇā",
+          "meaning": "the central channel described as the Brahma-channel"
+        },
+        {
+          "term": "Kuṇḍalinī",
+          "meaning": "the subtle power within the central channel"
+        },
+        {
+          "term": "antarlakṣya",
+          "meaning": "the inner meditative target"
+        },
+        {
+          "term": "bahirlakṣya",
+          "meaning": "the outer meditative target"
+        },
+        {
+          "term": "madhyalakṣya",
+          "meaning": "the middle target"
+        }
+      ],
+      "english_translation": "The inner target: Within the body is the Brahma-channel, Suṣumṇā, solar in nature and radiant like the full moon. It extends from the base center to the aperture of Brahman at the crown. Within it is Kuṇḍalinī, exceedingly subtle like a lotus fiber, shining with the brilliance of millions of lightning flashes. Seeing her with the mind, a person is freed through the destruction of all sins. If one continuously sees the light above the forehead through the unfolding of Tāraka yoga, one becomes accomplished. When the openings of the ears are gently closed with the tips of the index fingers, a hissing sound arises. Keeping the mind there, one sees the blue field of light between the eyes with inward vision and attains unsurpassed bliss; one also sees it in the heart. This is the inner target to be contemplated by seekers of liberation. The outer target: At distances of four, six, eight, ten, and twelve fingerbreadths from the tip of the nose, in succession, if one sees the sky shining dark blue, streaked with red and appearing to contain yellow and white, one becomes a yogin. For a person looking at the region of the sky with moving eyes, rays of light appear at the point of sight; by seeing them the yogin advances. If rays like heated gold are seen at the corners of the eyes or on the ground, the gaze becomes steady. For one who looks twelve fingerbreadths above the head, immortality follows. Wherever one may be, if the light of the sky is seen above the head, one becomes a yogin. The middle target: At dawn one sees a field of variegated colors, a complete solar disk, a garland of flames, and then sky without these. One remains shaped by that vision. Seeing it repeatedly, one reaches a sky free of qualities. The supreme sky is like deep darkness, flashing and shining like stars or lamps. The great sky shines like the fire at the end of time. The principle-sky shines with the most excellent supreme radiance. The sun-sky resembles the splendor of millions of suns. These five spaces, within and without, are the target of Tāraka; the one who sees them gains liberation and becomes like that sky. Therefore Tāraka itself is the target that grants its fruit without bowing [to another means]. Tāraka is twofold: the first part is Tāraka, and the later part is Amanaska, the state beyond mind. As the verse says: “Know that yoga to be twofold, according to the prior and later method: the prior is Tāraka; the later is Amanaska.”",
+      "review_flags": [
+        "This text gives detailed yogic visualization instructions and uses specialized terms; translation is a first pass, not practical guidance."
+      ]
+    },
+    {
+      "id": "advayataraka-text-3",
+      "kind": "prose",
+      "locator": "Verses 9–13: Tāraka practice and Śāmbhavī mudrā",
+      "original_sanskrit": "अक्ष्यन्तस्तारयोः चन्द्रसूर्यप्रतिफलनं भवति । तारकाभ्यां सूर्यचन्द्रमण्डलदर्शनं ब्रह्माण्डमिव पिण्डाण्डशिरोमध्यस्थाकाशे रवीन्दुमण्डलद्वितयमस्तीति निश्चित्य तारकाभ्यां तद्दर्शनम् । अत्रापि उभयैक्यदृष्ट्या मनोयुक्तं ध्यायेत् । तद्योगाभावे इन्द्रियप्रवृत्तेरनवकाशात् । तस्माद अन्तर्दृष्ट्या तारक एवानुसन्धेयः ॥ ९ ॥\n\nतत्तारकं द्विविधं, मूर्तितारकं अमूर्तितारकं चेति । यद् इन्द्रियान्तं तत् मूर्तिमत् । यद् भ्रूयुगातीतं तत् अमूर्तिमत् । सर्वत्र अन्तःपदार्थ- विवेचने मनोयुक्ताभ्यास इष्यते । तारकाभ्यां तदूर्ध्वस्थसत्त्वदर्शनात् मनोयुक्तेन अन्तरीक्षणेन सच्चिदानन्दस्वरूपं ब्रह्मैव । तस्मात् शुक्लतेजोमयं ब्रह्मेति सिद्धम् । तद्‌ब्रह्म मनःसहकारिचक्षुषा अन्तर्दृष्ट्या वेद्यं भवति । एवं अमूर्तितारकमपि । मनोयुक्तेन चक्षुषैव दहरादिकं वेद्यं भवति । रूपग्रहणप्रयोजनस्य मनश्चक्षुरधीनत्वात् बाह्यवदान्तरेऽपि आत्ममनश्चक्षुःसंयोगेनैव रूपग्रहणकार्योदयात् । तस्मात् मनोमयुक्ता अन्तर्दृष्टितारकप्रकाशाय भवति ॥ १० ॥\n\nभूयुगमध्यबिले दृष्टिं तद्द्वारा ऊर्ध्वस्थितजेज आविर्भूतं तारकयोगो भवति । तेन सह मनोयुक्तं तारकं सुसंयोज्य प्रयत्नेन भ्रूयुग्मं सावधानतया किञ्चित् ऊर्ध्वं उत्क्षेपयेत् । इति पूर्वतारकयोगः । उत्तरं तु अमूर्तिमत् अमनस्कं इत्युच्यते । तालुमूलोर्ध्वभागे महान् ज्योतिर्मयूखो वर्तते । तद्योगिभिर्ध्येयम् । तस्मात् अणिमादि सिद्धिर्भवति ॥ ११ ॥\n\nअन्तर्बाह्यलक्ष्ये दृष्टौ निमेषोन्मेषवर्जितायां सत्यां शाम्भवी मुद्रा भवति । तन्मुद्रारूढज्ञानिनिवासात् भूमिः पवित्रा भवति । तद्दृष्ट्वा सर्वे लोकाः पवित्रा भवन्ति । तादृशपरमयोगिपूजा यस्य लभ्यते सोऽपि मुक्तो भवति ॥ १२ ॥\n\nअन्तर्लक्ष्यज्वलज्योतिःस्वरूपं भवति । परमगुरूपदेशेन सहस्रारे जलज्ज्योतिर्वा बुद्धिगुहानिहितचिज्ज्योतिर्वा षोडशान्तस्थ तुरीयचैतन्यं वा अन्तर्लक्ष्यं भवति । तद्दर्शनं सदाचार्यमूलम् ॥ १३ ॥",
+      "roman_transliteration": "akṣyantastārayoḥ candrasūryapratiphalanaṃ bhavati | tārakābhyāṃ sūryacandramaṇḍaladarśanaṃ brahmāṇḍamiva piṇḍāṇḍaśiromadhyasthākāśe ravīndumaṇḍaladvitayamastīti niścitya tārakābhyāṃ taddarśanam | atrāpi ubhayaikyadṛṣṭyā manoyuktaṃ dhyāyet | tadyogābhāve indriyapravṛtteranavakāśāt | tasmāda antardṛṣṭyā tāraka evānusandheyaḥ || 9 ||\n\ntattārakaṃ dvividhaṃ, mūrtitārakaṃ amūrtitārakaṃ ceti | yad indriyāntaṃ tat mūrtimat | yad bhrūyugātītaṃ tat amūrtimat | sarvatra antaḥpadārtha- vivecane manoyuktābhyāsa iṣyate | tārakābhyāṃ tadūrdhvasthasattvadarśanāt manoyuktena antarīkṣaṇena saccidānandasvarūpaṃ brahmaiva | tasmāt śuklatejomayaṃ brahmeti siddham | tad‌brahma manaḥsahakāricakṣuṣā antardṛṣṭyā vedyaṃ bhavati | evaṃ amūrtitārakamapi | manoyuktena cakṣuṣaiva daharādikaṃ vedyaṃ bhavati | rūpagrahaṇaprayojanasya manaścakṣuradhīnatvāt bāhyavadāntare’pi ātmamanaścakṣuḥsaṃyogenaiva rūpagrahaṇakāryodayāt | tasmāt manomayuktā antardṛṣṭitārakaprakāśāya bhavati || 10 ||\n\nbhūyugamadhyabile dṛṣṭiṃ taddvārā ūrdhvasthitajeja āvirbhūtaṃ tārakayogo bhavati | tena saha manoyuktaṃ tārakaṃ susaṃyojya prayatnena bhrūyugmaṃ sāvadhānatayā kiñcit ūrdhvaṃ utkṣepayet | iti pūrvatārakayogaḥ | uttaraṃ tu amūrtimat amanaskaṃ ityucyate | tālumūlordhvabhāge mahān jyotirmayūkho vartate | tadyogibhirdhyeyam | tasmāt aṇimādi siddhirbhavati || 11 ||\n\nantarbāhyalakṣye dṛṣṭau nimeṣonmeṣavarjitāyāṃ satyāṃ śāmbhavī mudrā bhavati | tanmudrārūḍhajñāninivāsāt bhūmiḥ pavitrā bhavati | taddṛṣṭvā sarve lokāḥ pavitrā bhavanti | tādṛśaparamayogipūjā yasya labhyate so’pi mukto bhavati || 12 ||\n\nantarlakṣyajvalajyotiḥsvarūpaṃ bhavati | paramagurūpadeśena sahasrāre jalajjyotirvā buddhiguhānihitacijjyotirvā ṣoḍaśāntastha turīyacaitanyaṃ vā antarlakṣyaṃ bhavati | taddarśanaṃ sadācāryamūlam || 13 ||",
+      "synonyms": [
+        {
+          "term": "Tāraka",
+          "meaning": "the contemplative method that carries across saṃsāra"
+        },
+        {
+          "term": "Amanaska",
+          "meaning": "the state described as beyond mind"
+        },
+        {
+          "term": "Śāmbhavī mudrā",
+          "meaning": "the unblinking gaze on inner and outer targets"
+        },
+        {
+          "term": "ṣoḍaśānta",
+          "meaning": "the “sixteenth station” named as one possible inner target"
+        }
+      ],
+      "english_translation": "The reflections of the Moon and Sun occur within the two stars of the eyes. Through those two stars one sees the lunar and solar spheres in the sky located at the center of the head within the body, as if in a cosmic egg. Having ascertained that the two luminary spheres are there, one should view them through the two stars, meditating with the mind in a vision of their unity. Without that yoga there is no proper scope for the senses; therefore one should pursue Tāraka alone by inward vision. Tāraka is to be contemplated in two ways: with form and without form. That which lies within the range of the senses has form; that which is beyond the pair of brows is formless. In discerning the inner reality everywhere, practice should be joined with the mind. Through the two stars one sees the reality situated above them; by inward seeing joined with mind, it is Brahman itself, whose nature is being, consciousness, and bliss. Thus it is established as Brahman made of pure white light. That Brahman is known through inward vision with the mind cooperating with the eye; the formless Tāraka likewise is known by the mind-assisted eye, including the subtle space within the heart. Since seeing forms depends upon the mind and eye, the arising of perception within, as outside, depends on the conjunction of the inner self, mind, and eye. Therefore inward vision joined with mind reveals the light of Tāraka. The gaze entering the hollow between the brows, through which the light above appears, is Tāraka yoga. Carefully joining the mind-assisted Tāraka to that light, one should gently raise the pair of brows a little upward. This is the preliminary Tāraka yoga; the later is called formless and beyond mind. Above the root of the palate is a great ray of light, to be meditated upon by yogins; from it arise accomplishments such as minuteness. When the gaze upon the inner and outer targets is free from blinking, that is Śāmbhavī mudrā. By the residence of a wise person established in this mudrā, the earth becomes pure; seeing such a person purifies all beings. Whoever gains the opportunity to worship such a supreme yogin is also liberated. The inner target is the nature of a blazing light. By instruction from the supreme teacher it may be the shining light in the thousand-petaled lotus, the light of consciousness contained in the cave of the intellect, or the fourth-state consciousness at the sixteenth station. Its vision has its root in a true teacher.",
+      "review_flags": [
+        "This text gives detailed yogic visualization instructions and uses specialized terms; translation is a first pass, not practical guidance."
+      ]
+    },
+    {
+      "id": "advayataraka-text-4",
+      "kind": "prose",
+      "locator": "Verses 14–18 and promised fruits",
+      "original_sanskrit": "आचार्यो वेदसम्पन्नो विष्णुभक्तो विमत्सरः ।\nयोगज्ञो योगनिष्ठश्च सदा योगात्मकः शुचिः ॥ १४ ॥\nगुरुभक्तिसमायुक्तः पुरुषज्ञो विशेषतः ।\nएवं लक्षणसम्पन्नो गुरुरित्यभिधीयते ॥ १५ ॥\nगुशब्दस्त्वन्धकारः स्यात् रुशब्दस्तन्निरोधकः ।\nअन्धकारनिरोधित्वात् गुरुरित्यभिधीयते ॥ १६ ॥\nगुरुरेव परं ब्रह्म गुरुरेव परा गतिः ।\nगुरुरेव परा विद्या गुरुरेव परायणम् ॥ १७ ॥\nगुरुरेव पराकाष्ठा गुरुरेव परं धनम् ।\nयस्मात्तदुपदेष्टासौ तस्मात्-गुरुतरो गुरुरिति ॥ १८ ॥\nयः सकृदुच्चारयति तस्य संसारमोचनं भवति । सर्वजन्मकृतं पापं तत्क्षणादेव नश्यति । सर्वान् कामानवाप्नोति । सर्वपुरुषार्थ सिद्धिर्भवति । य एवं वेद । इति उपनिषत् ॥",
+      "roman_transliteration": "ācāryo vedasampanno viṣṇubhakto vimatsaraḥ |\nyogajño yoganiṣṭhaśca sadā yogātmakaḥ śuciḥ || 14 ||\ngurubhaktisamāyuktaḥ puruṣajño viśeṣataḥ |\nevaṃ lakṣaṇasampanno gururityabhidhīyate || 15 ||\nguśabdastvandhakāraḥ syāt ruśabdastannirodhakaḥ |\nandhakāranirodhitvāt gururityabhidhīyate || 16 ||\ngurureva paraṃ brahma gurureva parā gatiḥ |\ngurureva parā vidyā gurureva parāyaṇam || 17 ||\ngurureva parākāṣṭhā gurureva paraṃ dhanam |\nyasmāttadupadeṣṭāsau tasmāt-gurutaro gururiti || 18 ||\nyaḥ sakṛduccārayati tasya saṃsāramocanaṃ bhavati | sarvajanmakṛtaṃ pāpaṃ tatkṣaṇādeva naśyati | sarvān kāmānavāpnoti | sarvapuruṣārtha siddhirbhavati | ya evaṃ veda | iti upaniṣat ||",
+      "synonyms": [
+        {
+          "term": "guru",
+          "meaning": "the teacher who dispels ignorance"
+        },
+        {
+          "term": "jīvanmukti",
+          "meaning": "liberation while living"
+        },
+        {
+          "term": "puruṣārtha",
+          "meaning": "the aims of human life"
+        }
+      ],
+      "english_translation": "A teacher is rich in Vedic knowledge, devoted to Viṣṇu, free from envy, skilled in yoga, established in yoga, always identified with yoga, and pure. Especially endowed with devotion to the guru and knowledge of the Self, one possessing these marks is called a guru. The syllable gu means darkness; ru is that which dispels it. Because the guru dispels darkness, the guru is so called. The guru alone is supreme Brahman; the guru alone is the highest goal; the guru alone is supreme knowledge; the guru alone is the final refuge. The guru alone is the highest limit and the guru alone the greatest treasure. Since the guru teaches that [reality], the guru is therefore greater than the great. Whoever recites this even once is released from saṃsāra; the sins accumulated over all births are destroyed at once. One obtains all desires and accomplishes all the aims of human life. Whoever knows this [is thus fulfilled]. Here ends the teaching of the Upaniṣad.",
+      "review_flags": []
+    },
+    {
+      "id": "advayataraka-closing",
+      "kind": "invocation",
+      "locator": "Closing peace formula and colophon",
+      "original_sanskrit": "ॐ पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते । पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥ ॐ शान्तिः शान्तिः शान्तिः ॥ इति अद्वयतारकोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "oṃ pūrṇamadaḥ pūrṇamidaṃ pūrṇāt pūrṇamudacyate | pūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate || oṃ śāntiḥ śāntiḥ śāntiḥ || iti advayatārakopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "pūrṇam adaḥ",
+          "meaning": "“That is whole”; the closing peace formula"
+        }
+      ],
+      "english_translation": "Om. That is whole; this is whole. From the whole, the whole proceeds. Taking the whole from the whole, the whole alone remains. Om. Peace, peace, peace. Here ends the Advayatāraka Upaniṣad.",
+      "review_flags": []
+    }
+  ]
+}

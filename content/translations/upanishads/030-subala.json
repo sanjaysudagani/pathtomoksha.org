@@ -1,0 +1,481 @@
+{
+  "id": "subala",
+  "order": 30,
+  "name_iast": "Subāla",
+  "name_devanagari": "सुबाल उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Nirnaya Sagar 108 Upanishads, 1917; OCR extraction from raw scan, printed pp.207–211 / scan pages per project page index",
+    "archive_path": "content/sources/upanishads/raw/isha-etc-108-nirnaysagar-1917_ocr.txt",
+    "verification": "The local OCR span begins with the Subāla title, meditation verse and Pūrṇam peace formula, contains sixteen section-ending markers (some OCR-corrupt), and ends with the closing peace and colophon immediately before Kṣurikā. Scan-page collation remains pending."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "khanda-1",
+      "kind": "prose",
+      "locator": "Khaṇḍa 1 (opening invocation and colophon)",
+      "original_sanskrit": "खुबालोपनिषत्‌ ॥ ३२ ॥\nबीजाज्ञानमहामोहापद्वा्यद्धिरिष्यते ।\nनिर्बीजं तपदं तच्वं तदस्मीति विचिन्तये ॥\nॐ पूणैमद्‌ इति शान्तिः ॥\nॐ तदाहुः किं तद्ासीत्तसमं स होवाच न सन्नासन्न स स |\nमः संजायते तमसो भूतादि भूतादेराकाशमाकाद्याद्वायुवायारभरयराषा ञ्यः\nपृथिवी तदण्डं समभवत्तस्संवत्सरमात्रसुषित्वा द्विधाकरोदधस्ताद्दूमिसुपरि-\nति + (4 ॥\nश्रादाकार् मध्ये पुरुषो ददव्यः सहसखरीषो पुरषः सहसखाक्षः सह सपात्‌ ।\nसहखबाइरिति सोऽग्रे भूतानां त्युमखजब्यक्षर त्निशिरस्कं त्रिपाद्‌ क\nतद्य ब्रह्याभिधेति स ब्रह्माणमेव विवेदा स मानसान्सपक्त पुत्रानरजत्तह वेराजः\nसलयमानसानसजन्तेह ग्रजापरतयो बाद्यणोऽसखय सुखमासीदाहू राजन्यः कतः\nउरू तदस्य यद्वैरयः पन्यां शद्रो जजायत ॥ चन्द्रमा मनसो जातश्चक्षोः\nसूर्यो अजायत । श्रोत्ाद्वायुश्च प्राणश्च हद्यात्सवेमिदं जायते ॥ इति प्रथमः\nखण्डः ॥ ५ ॥",
+      "roman_transliteration": "khubālopaniṣat‌ || 32 ||\nbījājñānamahāmohāpadvāyaddhiriṣyate |\nnirbījaṃ tapadaṃ tacvaṃ tadasmīti vicintaye ||\noṃ pūṇaimad‌ iti śāntiḥ ||\noṃ tadāhuḥ kiṃ tadāsīttasamaṃ sa hovāca na sannāsanna sa sa |\nmaḥ saṃjāyate tamaso bhūtādi bhūtāderākāśamākādyādvāyuvāyārabharayarāṣā ñyaḥ\npṛthivī tadaṇḍaṃ samabhavattassaṃvatsaramātrasuṣitvā dvidhākarodadhastāddūmisupari-\nti + (4 ||\nśrādākār madhye puruṣo dadavyaḥ sahasakharīṣo puraṣaḥ sahasakhākṣaḥ saha sapāt‌ |\nsahakhabāiriti so’gre bhūtānāṃ tyumakhajabyakṣara tniśiraskaṃ tripād‌ ka\ntadya brahyābhidheti sa brahmāṇameva vivedā sa mānasānsapakta putrānarajattaha verājaḥ\nsalayamānasānasajanteha grajāparatayo bādyaṇo’sakhaya sukhamāsīdāhū rājanyaḥ kataḥ\nurū tadasya yadvairayaḥ panyāṃ śadro jajāyata || candramā manaso jātaścakṣoḥ\nsūryo ajāyata | śrotādvāyuśca prāṇaśca hadyātsavemidaṃ jāyate || iti prathamaḥ\nkhaṇḍaḥ || 5 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Raikva asked the Lord what had existed in the beginning. The Lord replied: “There was neither being nor nonbeing, nor a mixture of the two. From that arose darkness; from darkness, the first principle of beings; from it, space; from space, wind; from wind, fire; from fire, water; and from water, earth. The cosmic egg came to be. After remaining for a year, it divided in two: earth below, space above, and between them the divine Person, infinite, with countless heads, eyes, feet, and hands. Before the elements he brought forth Death, threefold, three-headed and three-footed, bearing a broken axe. The Person spoke to him and entered him; he then brought forth the seven mind-born sons and the progenitors. The social orders arose from the Person’s mouth, arms, thighs, and feet. The moon arose from his mind, the sun from his eye, wind from his ear, and vital breath from his heart. From him all this came to be.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-2",
+      "kind": "prose",
+      "locator": "Khaṇḍa 2",
+      "original_sanskrit": "अपानान्निषादा यक्षराक्षसगन्धवाश्चास्थिभ्य ; पर्वता रखोमभ्य ओपधिव-\nनस्पतयो खकाटाच्क्रोधजो रुद्रो जायते तस्यतस्य महतो भूतस्य निश्वसितमे-\nत्ैत्यदम्वेदो यजवदः सामवेदोऽथवैवेद्‌ः शिक्षा कल्पो व्याकरणं निरुक्तं\nछन्दो अ्योतिषामयनं न्यायो मीमांसा ध्मेशाखाणि व्याख्यानान्युपव्याख्या-\nनानि च सबीणि च भूतानि हिरण्यज्योतिथसिन्नयमातमाधिक्षियन्ति खव-\nनानि विश्वा ॥ आत्मानं द्विधाकरोद्धेन खी अधन पुरूषो देवो व\nभूत्वा ऋदीन्यक्षराक्षसगन्धवान्म्ास्यानारण्याश्च पद्यन\nना वडवेतरोऽश्च इतरा गदैभीतरो गदभ इतरा विश्वभरी\nतसे विश्वभरः सोऽन्ते वेश्वानरो भूत्वा संदग्ध्वा सवोणि भूतानि प्रथिव्यप्सु\nव्रङीयत आपस्तेजसि प्रलीयन्ते तेजो वायो विलीयते वायुराकाशो विलीयत\nआकादामिन्द्रियेष्विन्द्रियाणि तन्मात्रेषु तन्मात्राणि भूतादी विलीयन्ते भू-\nतादि्महति विरीयते महानव्यक्ते विलीयतेऽव्यक्तमक्षरे विलीयते अक्षरं त-\nमसि विलीयते तमः परे देव एकीभवति परस्तान्न सन्नासन्नासद्सदिये-\nतननिर्वाणाजुशाखनमिति वेदानुशासनमिति वेदानुशासनम्‌ ॥ इति द्टिती-\nयः खण्डः ॥ २॥ |",
+      "roman_transliteration": "apānānniṣādā yakṣarākṣasagandhavāścāsthibhya ; parvatā rakhomabhya opadhiva-\nnaspatayo khakāṭāckrodhajo rudro jāyate tasyatasya mahato bhūtasya niśvasitame-\ntaityadamvedo yajavadaḥ sāmavedo’thavaived‌ḥ śikṣā kalpo vyākaraṇaṃ niruktaṃ\nchando ayotiṣāmayanaṃ nyāyo mīmāṃsā dhmeśākhāṇi vyākhyānānyupavyākhyā-\nnāni ca sabīṇi ca bhūtāni hiraṇyajyotithasinnayamātamādhikṣiyanti khava-\nnāni viśvā || ātmānaṃ dvidhākaroddhena khī adhana purūṣo devo va\nbhūtvā ṛdīnyakṣarākṣasagandhavānmāsyānāraṇyāśca padyana\nnā vaḍavetaro’śca itarā gadaibhītaro gadabha itarā viśvabharī\ntase viśvabharaḥ so’nte veśvānaro bhūtvā saṃdagdhvā savoṇi bhūtāni prathivyapsu\nvraṅīyata āpastejasi pralīyante tejo vāyo vilīyate vāyurākāśo vilīyata\nākādāmindriyeṣvindriyāṇi tanmātreṣu tanmātrāṇi bhūtādī vilīyante bhū-\ntādimahati virīyate mahānavyakte vilīyate’vyaktamakṣare vilīyate akṣaraṃ ta-\nmasi vilīyate tamaḥ pare deva ekībhavati parastānna sannāsannāsadsadiye-\ntananirvāṇājuśākhanamiti vedānuśāsanamiti vedānuśāsanam‌ || iti dṭitī-\nyaḥ khaṇḍaḥ || 2|| |",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "From the downward breath arose Niṣādas, Yakṣas, Rākṣasas, and Gandharvas; from the bones, mountains; from the hair, herbs and trees; and from the forehead, Rudra, born of anger. The breath of the Great Being became the four Vedas, the disciplines of sound, ritual, grammar, etymology, meter, and astronomy, logic, Mīmāṃsā, the law books, their explanations and sub-explanations, and all beings. All worlds abide in this radiant Self. He divided himself into two: woman from one half, man from the other. Becoming a god, seer, and the many kinds of beings, he brought forth gods, sages, Yakṣas, Rākṣasas, Gandharvas, wild and domestic animals. At the end he became Vaiśvānara and consumed all beings. In dissolution earth enters water, water fire, fire wind, wind space, space the faculties, the faculties their subtle properties, those properties the elements’ source, that source the Great, the Great the Unmanifest, the Unmanifest the imperishable, and the imperishable darkness. Darkness becomes one with the Supreme. Beyond him there is neither being nor nonbeing nor both. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-3",
+      "kind": "prose",
+      "locator": "Khaṇḍa 3",
+      "original_sanskrit": "असद्वा इदम आसीदजातमभरूतमग्रतिष्ठितमशब्दमस्परमरूपमरसमग-\nन्धमव्ययममहान्तमन्रहन्तमजमात्मान मत्वा धीरो न शोचति ॥ अप्राणम-\nसुखमश्रोत्रमवागमनोऽतेजस्कम च्चुष्कमनामगोत्रमरिरस्कमपाणिपादमलि-\nग्धमरोहितमप्रमेयमहस्वमदीषेमस्थूरमनण्वनल्पमपारमनिरदेरयमनपावरतम-\nप्रतक्यमप्रकाद्यमसंबरतमनन्तरमवाद्यं न तदश्नाति किंचन न तदश्नाति क-\nशवनेतदरे सेन दानेन तपसाऽनाशकेन बह्मचर्यण निर्ेदनेनानाङकेन षडङ्-\nनेव साधयेदेतच्रयं वीक्षेत दमं दानं द्यामिति न तस्य प्राणा उच्कामन्य.\nत्रैव समवरीयन्तेबरह्मव सन्त्ह्मप्येति य एवं वेद्‌ ॥ इति तृतीयः खण्डः॥२॥",
+      "roman_transliteration": "asadvā idama āsīdajātamabharūtamagratiṣṭhitamaśabdamasparamarūpamarasamaga-\nndhamavyayamamahāntamanrahantamajamātmāna matvā dhīro na śocati || aprāṇama-\nsukhamaśrotramavāgamano’tejaskama ccuṣkamanāmagotramariraskamapāṇipādamali-\ngdhamarohitamaprameyamahasvamadīṣemasthūramanaṇvanalpamapāramaniraderayamanapāvaratama-\npratakyamaprakādyamasaṃbaratamanantaramavādyaṃ na tadaśnāti kiṃcana na tadaśnāti ka-\nśavanetadare sena dānena tapasā’nāśakena bahmacaryaṇa niredanenānāṅakena ṣaḍaṅ-\nneva sādhayedetacrayaṃ vīkṣeta damaṃ dānaṃ dyāmiti na tasya prāṇā uckāmanya.\ntraiva samavarīyantebarahmava santhmapyeti ya evaṃ ved‌ || iti tṛtīyaḥ khaṇḍaḥ||2||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "“At first this was the Unmanifest: unborn, unproduced, unsupported, without sound, touch, form, taste, or smell, undecaying and beyond measure. Knowing the Self as great, all-pervading, and unborn, the steadfast one does not grieve. The Self is without breath, mouth, ear, tongue, mind, radiance, or eye; without name, lineage, head, hand, or foot; without oiliness or blood; neither measurable nor long nor short, neither gross nor minute, neither great nor small; endless, indescribable, and unapproachable by return. It is not luminous or concealed; it has neither inside nor outside; it eats nothing and is eaten by none. A rare knower realizes it through six disciplines: truth, giving, austerity, non-harming, celibacy, and dispassion toward worldly objects. There is no other means. Whoever delights in the certainty ‘I know That’ is not carried away by the departing breath at death; the breath merges in Brahman, and the knower attains Brahman. Thus is the teaching.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-4",
+      "kind": "prose",
+      "locator": "Khaṇḍa 4",
+      "original_sanskrit": "हृदयस्य मध्ये रोहितं मांसपिण्डं यसिसदहरं पुण्डरीकं ऊुसुदमिवाने-\nकधा विकसितं हदयस्य दन दिद्राणि भवन्ति येषु प्राणाः प्रतिष्टिता; स\nयदा प्राणेन सह संयुज्यते तदा पश्यति नदयो नगराणि बहूनि विविधानि\nच यदा व्यानेन सह संयुज्यते तदा पश्यति देवांश्च ऋषींश्च यदापानेन सह\nसंयुज्यते तदा परयति यक्षराक्षसगन्धवोन्यदोदानेन सह संयुज्यते तदा\nपरयति देवरोकान्देवान्स्कन्दं जयन्तं 9 यदा समानेन सह संयुज्यते\nतदा परयति देवलोकान्धनानि च यदा ष सह्‌ सयुज्यते तदा परयति\nदष्टं च श्रुतं च भुक्तं चाजक्त च सचासच्च सव परयति अथेमा दृश दुरा\nनाड्यो भवन्ति तासामेकंकस्य हास्तातद्व।सप्ततिः शाखा नाडीसहखाणि\nभवन्ति यस्मिज्ञयमात्मा स्वपिति शब्दानां च करोत्यथ यद्भितीये सको\nस्वपिति तदेम च रोकं परं च खोक परयति सवोनज्छब्दान्विजानाति स\nसंप्रसाद इत्याचक्षते प्राणः शरीरं परिरक्षति हरितस्य नीकस्य पीतस्य लोदहि-\nतस्य शेतस्य नाड्यो रुधिरस्य पूणां अथात्रेतदहरं पुण्डरीकं कुमुदमिवानेकधा\nविकसितं यथा केशः सहस्रधा भिन्नस्तथा हिता नाम नाड्यो भवन्ति ह्या-\nकारो परे कोशे दिग्योऽयमात्मा खपिति यत्र सुसो न कंचन कामं कामयते\nन कंचन स्वरं परयति न तत्र देवा न देवलोका यत्ता न यत्ञावान माता\nन पिता न बन्धुम वान्धवो न स्तेनो न ब्रह्महा तेजस्कायमष्तं सलिल\nएवेदं सिरं वनं भूयस्तेनैव मागेण जाग्राय धावति सभ्राडिति होवाच ॥\nइति चतुर्थः खण्डः ॥ ४ ॥",
+      "roman_transliteration": "hṛdayasya madhye rohitaṃ māṃsapiṇḍaṃ yasisadaharaṃ puṇḍarīkaṃ ūusudamivāne-\nkadhā vikasitaṃ hadayasya dana didrāṇi bhavanti yeṣu prāṇāḥ pratiṣṭitā; sa\nyadā prāṇena saha saṃyujyate tadā paśyati nadayo nagarāṇi bahūni vividhāni\nca yadā vyānena saha saṃyujyate tadā paśyati devāṃśca ṛṣīṃśca yadāpānena saha\nsaṃyujyate tadā parayati yakṣarākṣasagandhavonyadodānena saha saṃyujyate tadā\nparayati devarokāndevānskandaṃ jayantaṃ 9 yadā samānena saha saṃyujyate\ntadā parayati devalokāndhanāni ca yadā ṣa sah‌ sayujyate tadā parayati\ndaṣṭaṃ ca śrutaṃ ca bhuktaṃ cājakta ca sacāsacca sava parayati athemā dṛśa durā\nnāḍyo bhavanti tāsāmekaṃkasya hāstātadva|saptatiḥ śākhā nāḍīsahakhāṇi\nbhavanti yasmijñayamātmā svapiti śabdānāṃ ca karotyatha yadbhitīye sako\nsvapiti tadema ca rokaṃ paraṃ ca khoka parayati savonajchabdānvijānāti sa\nsaṃprasāda ityācakṣate prāṇaḥ śarīraṃ parirakṣati haritasya nīkasya pītasya lodahi-\ntasya śetasya nāḍyo rudhirasya pūṇāṃ athātretadaharaṃ puṇḍarīkaṃ kumudamivānekadhā\nvikasitaṃ yathā keśaḥ sahasradhā bhinnastathā hitā nāma nāḍyo bhavanti hyā-\nkāro pare kośe digyo’yamātmā khapiti yatra suso na kaṃcana kāmaṃ kāmayate\nna kaṃcana svaraṃ parayati na tatra devā na devalokā yattā na yatñāvāna mātā\nna pitā na bandhuma vāndhavo na steno na brahmahā tejaskāyamaṣtaṃ salila\nevedaṃ siraṃ vanaṃ bhūyastenaiva māgeṇa jāgrāya dhāvati sabhrāḍiti hovāca ||\niti caturthaḥ khaṇḍaḥ || 4 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "In the heart’s midst is a red mass of flesh containing the small lotus, opening into many petals; there are ten openings in the heart where the vital breaths abide. When the Self is joined with Prāṇa, it sees cities with rivers and varied sights; with Vyāna, gods and seers; with Apāna, Yakṣas, Rākṣasas, and Gandharvas; with Udāna, the celestial worlds, gods, Skanda, and Jayanta; with Samāna, the divine worlds and their treasures; and with the channel called Rambhā, everything seen or unseen, heard or unheard, eaten or untouched, being and nonbeing.\n\nThere are ten principal channels, each with seventy-one branches, from which arise seventy-two thousand subsidiary channels. When the Self sleeps in one, it produces sound. When it sleeps in the second sheath, it sees this world and the higher world and knows all sounds; this is called serene deep sleep. Breath protects the body. The channels, filled with blood, are green, blue, yellow, red, and white. The heart-lotus unfolds like a water lily. The Hita channels are as fine as a hair split a thousandfold. In the highest sheath, in the heart’s space, the divine Self sleeps without desire or dream, without gods or divine worlds, sacrifice or sacrificer, mother, father, kin, thief, or slayer of a brāhmaṇa. Its body is radiance and immortality, like a lotus in water. It returns by the same path to waking. Thus he spoke.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-5",
+      "kind": "prose",
+      "locator": "Khaṇḍa 5",
+      "original_sanskrit": "स्थानानि स्थानिभ्यो यच्छति नाडी तेषां निवन्धनं चक्षुरध्यात्मं दरष्टव्यम-\nधिभूतमादिलस्तत्राधिदैवतं नाडी तेषां निबन्धनं यश्चक्षुषि यो दवषटव्ये य\nआदिल यो नाड्यां यः प्राणे यो चिक्ताने य आनन्दे यो हृद्याकाडो य एत-\nस्मिन्सर्वसि न्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरमदतमभय-\nसुबालोपनिषत्‌ ॥ ३२॥ २०७\nमक्ोकमनन्तम्‌ । ओरोत्रमध्यातमं ्रोतव्यमधिभूतं दिशस्तत्राधिदेवतं नाडी\nतेषां निबन्धनं यः श्रोत्रे यः श्रोतव्ये यो दिष्चु यो नाड्यां यः राणे यो\nवित्ताने य आनन्दे यो याकाश य एतस्मिन्सर्वस्मिन्न्तरे संचरति सोऽय-\nमात्मा तमात्मानसपासीताजरमण्टतमभयमशोकमनन्तम्‌ 2.8 ॥ नासाध्यात्सं\nप्रातव्यमधिभूतं पूथिवी तत्राधिदैवतं नाडी तेषां निबन्धनं यो नासायां यो\nघ्रातव्य यः परथिव्यां यो नाड्यां ° नन्तम्‌ ॥ 1 रसयितव्यमधि-\nभूतं वरुणस्तत्राधिदेवतं नाडी तेषां निबन्धन, यो जिह्वायां यो रसयितव्ये\nयो वरुणे यो नाञ्यां ° नन्तम्‌ ॥ त्वगध्यात्मं स्पशेयितव्यमधि भूतं वायुसत-\n ाधिदेवतं नाडी तेषां निबन्धन यस्त्वचि यः स्पशेयितन्ये यो वायो यो\nनाड्यां नन्तम्‌ ॥ मनोऽध्यात्मं मन्तव्यमधिभूतं चन्दस्तव्राधिदेवतं नाडी\nतेषां निबन्धनं यो मनसि यो मन्तव्ये यश्चन्द्र यो नाड्यां नन्तम्‌ ॥ इद्धि\nरध्यात्मं बोद्धव्यमधिभूतं ब्रह्मा तत्राधिदंवत नाडी तेषां निबन्धनं यो बद्धौ\nयो बोद्धव्ये यो ब्रह्मणि यो नाड्यां ° नन्तम्‌ ॥ अहंकारोऽध्यात्ममहंकतेव्य-\nमधिभूतं सूढस्तन्राधिदेवतं नाडी तेषां निबन्धनं योऽंकारे योऽहंकतेव्ये\nयो र्दे यो नाड्यां ° नन्तम्‌ ॥ वित्तमध्यात्मं चेतयितव्यमधि अत क्षे्रत्तस्त-\nज्राधिदेवतं नाडी तेषां निबन्धनं यश्चित्ते यश्वेतयितव्ये यः. कषेत्रे १\nनाञ्यां० नन्तम्‌ ॥ वागध्यात्म्‌ वक्तव्यमधि शूतमभ्निसतत्राधिर्दवत नाई\nतेषां निबन्धनं यो वाचि यो वक्तव्ये योऽञ्नो यो नाड्यां ° नन्तम्‌ ॥ हस्तावध्या-\nत्ममादातव्यमधि भूतमिन्द्रस्तन्राधिदं वत नाडी तेषां निबन्धनं यो हस्ते य\nदातव्ये य इन्द्रे यो नाड्यां ° नन्तम्‌ ॥ पादावध्यात्मं गन्तव्यमधिभूतं\nविष्ण॒स्न्राधिदेवतं नाडी तेषां निबन्धनं यः पादे यो गन्तव्ये यो विष्णो यो\nनाड्यां नन्तम्‌ ॥ पायुरभ्यात्म्‌ विसजेयितव्यमधिभूतं खटयुसतत्राधिदेवतं\nनाडी तेषां निबन्धनं यः पाया यो विसजेयितन्ये यो खल्यो यो नाञ्यां °\n॥ उपस्थोऽध्यात्ममानन्दयितव्यमधि शत प्रजापतिसतत्राधिदेवतं नाडी\n। ल त य उपस्थे य आनन्दयितव्ये यः प्रजापतौ यो नाड्यां यः\nप्राणो यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतसमिन्सर्वस्मिन्नन्तरे संचरति\nसोऽयमात्मा तमाव्मानसुपासीताजरमद्तमभयमश्ोकमनन्तम्‌ ॥ पुव सर्वत्त\nएष सर्वेश्वर एष सवौधिपतिरेषोऽन्तयोम्येष योनिः सर्वस्य सर्वसोख्यरुपास्य-\nमानो न च सर्वसैख्यान्युपास्यति वेदशाेरपास्यमानो न च वेदंशाखाप्यु-\nपास्यति यस्यामिदं सवे न च योऽ भवत्यतः परं . सर्बनयनः प्रह्नास्तान्न-\nमयो भूतात्मा प्राणमय इन्द्रियात्मा मनोमयः संकल्पात्मा विच्वानमयः\nकारात्मानन्दुमयो कयास्मकस्वं नासि द्वैत कतो मलयं नास्त तो\nनान्तःप्रज्तो न बहिःप्रज्ञो नोभयतःम्र्तो न प्र्ठानवनो न प्रक्ञो नाप्रोऽपि\nनो बिदितं वेद्यं नास्तीव्येतन्निवौणानुशासनमिति वेदानुशासनमिति वेदा-\nचुरासनम्‌ ॥ इति पञ्चमः खण्डः ॥ ५ ॥",
+      "roman_transliteration": "sthānāni sthānibhyo yacchati nāḍī teṣāṃ nivandhanaṃ cakṣuradhyātmaṃ daraṣṭavyama-\ndhibhūtamādilastatrādhidaivataṃ nāḍī teṣāṃ nibandhanaṃ yaścakṣuṣi yo davaṣaṭavye ya\nādila yo nāḍyāṃ yaḥ prāṇe yo ciktāne ya ānande yo hṛdyākāḍo ya eta-\nsminsarvasi ntare saṃcarati so’yamātmā tamātmānamupāsītājaramadatamabhaya-\nsubālopaniṣat‌ || 32|| 207\nmakokamanantam‌ | orotramadhyātamaṃ rotavyamadhibhūtaṃ diśastatrādhidevataṃ nāḍī\nteṣāṃ nibandhanaṃ yaḥ śrotre yaḥ śrotavye yo diṣcu yo nāḍyāṃ yaḥ rāṇe yo\nvittāne ya ānande yo yākāśa ya etasminsarvasminntare saṃcarati so’ya-\nmātmā tamātmānasapāsītājaramaṇṭatamabhayamaśokamanantam‌ 2.8 || nāsādhyātsaṃ\nprātavyamadhibhūtaṃ pūthivī tatrādhidaivataṃ nāḍī teṣāṃ nibandhanaṃ yo nāsāyāṃ yo\nghrātavya yaḥ parathivyāṃ yo nāḍyāṃ ° nantam‌ || 1 rasayitavyamadhi-\nbhūtaṃ varuṇastatrādhidevataṃ nāḍī teṣāṃ nibandhana, yo jihvāyāṃ yo rasayitavye\nyo varuṇe yo nāñyāṃ ° nantam‌ || tvagadhyātmaṃ spaśeyitavyamadhi bhūtaṃ vāyusata-\n ādhidevataṃ nāḍī teṣāṃ nibandhana yastvaci yaḥ spaśeyitanye yo vāyo yo\nnāḍyāṃ nantam‌ || mano’dhyātmaṃ mantavyamadhibhūtaṃ candastavrādhidevataṃ nāḍī\nteṣāṃ nibandhanaṃ yo manasi yo mantavye yaścandra yo nāḍyāṃ nantam‌ || iddhi\nradhyātmaṃ boddhavyamadhibhūtaṃ brahmā tatrādhidaṃvata nāḍī teṣāṃ nibandhanaṃ yo baddhau\nyo boddhavye yo brahmaṇi yo nāḍyāṃ ° nantam‌ || ahaṃkāro’dhyātmamahaṃkatevya-\nmadhibhūtaṃ sūḍhastanrādhidevataṃ nāḍī teṣāṃ nibandhanaṃ yo’ṃkāre yo’haṃkatevye\nyo rde yo nāḍyāṃ ° nantam‌ || vittamadhyātmaṃ cetayitavyamadhi ata kṣerattasta-\njrādhidevataṃ nāḍī teṣāṃ nibandhanaṃ yaścitte yaśvetayitavye yaḥ. kaṣetre 1\nnāñyāṃ0 nantam‌ || vāgadhyātm‌ vaktavyamadhi śūtamabhnisatatrādhirdavata nāī\nteṣāṃ nibandhanaṃ yo vāci yo vaktavye yo’ñno yo nāḍyāṃ ° nantam‌ || hastāvadhyā-\ntmamādātavyamadhi bhūtamindrastanrādhidaṃ vata nāḍī teṣāṃ nibandhanaṃ yo haste ya\ndātavye ya indre yo nāḍyāṃ ° nantam‌ || pādāvadhyātmaṃ gantavyamadhibhūtaṃ\nviṣṇa॒snrādhidevataṃ nāḍī teṣāṃ nibandhanaṃ yaḥ pāde yo gantavye yo viṣṇo yo\nnāḍyāṃ nantam‌ || pāyurabhyātm‌ visajeyitavyamadhibhūtaṃ khaṭayusatatrādhidevataṃ\nnāḍī teṣāṃ nibandhanaṃ yaḥ pāyā yo visajeyitanye yo khalyo yo nāñyāṃ °\n|| upastho’dhyātmamānandayitavyamadhi śata prajāpatisatatrādhidevataṃ nāḍī\n| la ta ya upasthe ya ānandayitavye yaḥ prajāpatau yo nāḍyāṃ yaḥ\nprāṇo yo vijñāne ya ānande yo hṛdyākāśe ya etasaminsarvasminnantare saṃcarati\nso’yamātmā tamāvmānasupāsītājaramadtamabhayamaśokamanantam‌ || puva sarvatta\neṣa sarveśvara eṣa savaudhipatireṣo’ntayomyeṣa yoniḥ sarvasya sarvasokhyarupāsya-\nmāno na ca sarvasaikhyānyupāsyati vedaśāerapāsyamāno na ca vedaṃśākhāpyu-\npāsyati yasyāmidaṃ save na ca yo’ bhavatyataḥ paraṃ . sarbanayanaḥ prahnāstānna-\nmayo bhūtātmā prāṇamaya indriyātmā manomayaḥ saṃkalpātmā vicvānamayaḥ\nkārātmānandumayo kayāsmakasvaṃ nāsi dvaita kato malayaṃ nāsta to\nnāntaḥprajto na bahiḥprajño nobhayataḥmrto na prṭhānavano na prakño nāpro’pi\nno biditaṃ vedyaṃ nāstīvyetannivauṇānuśāsanamiti vedānuśāsanamiti vedā-\ncurāsanam‌ || iti pañcamaḥ khaṇḍaḥ || 5 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "The channels join one center to another. The eye is the inner faculty; visible form is its external object; the sun is its presiding deity; the channels bind them. The Self that moves in the eye, the visible, the sun, the channels, vital breath, understanding, bliss, the heart’s space, and all things is to be worshipped as ageless, deathless, fearless, sorrowless, and endless.\n\nThe same teaching is given for hearing: ear, audible sound, and the quarters, joined by the channels; for smell: nose, what is smelled, and earth; for taste: tongue, what is tasted, and Varuṇa; for touch: skin, what is touched, and wind; for speech: voice, what is spoken, and fire; for grasping: hand, what is grasped, and Indra; for movement: foot, the path, and Viṣṇu; for elimination: the organ, what is cast out, and Death; and for generation and pleasure: the generative organ, what is enjoyed, and Prajāpati. Mind, what is thought, and the moon form another triad; intellect, what is known, and Brahmā another; ego, what is appropriated as ‘I,’ and Rudra another; and awareness, what is cognized, and the field-knower another. In every triad, the channels, vital breath, understanding, bliss, and heart-space are pervaded by this same inward Self.\n\nThis Self is the knower, lord, and ruler of all, the inner presence of all, and the source of all beings. It is not itself a seeker of pleasure, though all seek it; the Vedas and teachings are offerings to it, but it is not consumed by anything. As the food-made self it is the being of elements; as the breath-made self, the being of the faculties; as the mind-made self, the being of intention; as the knowledge-made self, the being of time; and as the bliss-made self, the ground of dissolution. It is one, without duality. It is neither inwardly aware nor outwardly aware nor both; neither a mass of awareness nor awareness nor non-awareness; neither known nor an object of knowing. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-6",
+      "kind": "prose",
+      "locator": "Khaṇḍa 6",
+      "original_sanskrit": "नेवेह किंचनाग्र आसीदमूरूमनाधारमिमाः प्रजाः प्रजायन्ते दिव्यो देव एको\nनारायणश्च्चुश्च दष्टव्यं च नारायणः श्रोत्र च श्रोतव्यं च नारायणो राणं च\nप्रातव्यं च नारायणो जिह्वा च रसयितव्यं च नारायणस््वक्‌ च स्पदयित्यं\nच नारायणो मतश्च मन्तन्यं च नारायणो बुद्धिश्च बोद्धव्यं च नारायणोऽह-\nकारश्चाहकतेग्यं च नारायणश्चित्तं च चेतयितव्यं च नारायणो वाच्च\nवक्तव्यं च नारायणो हस्तो चादातव्यं च नारायणः पादौ च गन्तव्यं च\nनारायणः पायुश्च विसजेयितन्यं च नारायण उपस्थश्चानन्दयितव्यं च नारा-\nयणो धाता विधाता कतौ विकतौ दिभ्यो देव एको नारायण आदित्या रुढा\nमरुतो वसवोऽश्िना्रचो यजूषि सामानि मत्रोऽभिराज्याहुतिनौरायण उद्धवः\nसंभवो दिव्यो देव एको नारायणो माता पिता आ्राता निवासः दारणं सुहद-\nतिनीरायणो विराजा सुद्देनाजितासोम्यामोघाङुमाराख़तासलयामध्यमाना-\nसीराशिश्यरासूरासूयौस्वरावित्तेयानि नाडीनामानि दिव्यानि गर्जति गायति\nवाति वषैति वरुणोऽथमा चन्द्रमाः करकठिघाता द्मा मजापतिर्ववा\nदिवसाश्चार्धदिवसाश्च कराः कल्पाश्चोध्वं च दिशश्च सर्वं नारायणः ॥ पुरुष\nएवेदं सर्वं॑यद्धूतं यचच भव्यम्‌ । उताद्धतव्वस्येदानो यदन्नेनातिरोहति ॥\nतद्विष्णोः परमं पदं सदा परयन्ति सूरयः । दिवीव चश्चुराततम्‌ ॥ तद्धि-\nभ्रास्रो बिपन्यवो जागृवांसः समिन्धते । विष्णोयत्परमं पद्म्‌ ॥ तदेतन्निवी-\nणानुज्ञासनमिति वेदानुशासनमिति वेदानुशासनम्‌ ॥ इति षष्ठः खण्ड; ॥ ६॥",
+      "roman_transliteration": "neveha kiṃcanāgra āsīdamūrūmanādhāramimāḥ prajāḥ prajāyante divyo deva eko\nnārāyaṇaśccuśca daṣṭavyaṃ ca nārāyaṇaḥ śrotra ca śrotavyaṃ ca nārāyaṇo rāṇaṃ ca\nprātavyaṃ ca nārāyaṇo jihvā ca rasayitavyaṃ ca nārāyaṇasvak‌ ca spadayityaṃ\nca nārāyaṇo mataśca mantanyaṃ ca nārāyaṇo buddhiśca boddhavyaṃ ca nārāyaṇo’ha-\nkāraścāhakategyaṃ ca nārāyaṇaścittaṃ ca cetayitavyaṃ ca nārāyaṇo vācca\nvaktavyaṃ ca nārāyaṇo hasto cādātavyaṃ ca nārāyaṇaḥ pādau ca gantavyaṃ ca\nnārāyaṇaḥ pāyuśca visajeyitanyaṃ ca nārāyaṇa upasthaścānandayitavyaṃ ca nārā-\nyaṇo dhātā vidhātā katau vikatau dibhyo deva eko nārāyaṇa ādityā ruḍhā\nmaruto vasavo’śināraco yajūṣi sāmāni matro’bhirājyāhutinaurāyaṇa uddhavaḥ\nsaṃbhavo divyo deva eko nārāyaṇo mātā pitā ārātā nivāsaḥ dāraṇaṃ suhada-\ntinīrāyaṇo virājā suddenājitāsomyāmoghāṅumārākḥatāsalayāmadhyamānā-\nsīrāśiśyarāsūrāsūyausvarāvitteyāni nāḍīnāmāni divyāni garjati gāyati\nvāti vaṣaiti varuṇo’thamā candramāḥ karakaṭhighātā dmā majāpatirvavā\ndivasāścārdhadivasāśca karāḥ kalpāścodhvaṃ ca diśaśca sarvaṃ nārāyaṇaḥ || puruṣa\nevedaṃ sarvaṃ॑yaddhūtaṃ yacaca bhavyam‌ | utāddhatavvasyedāno yadannenātirohati ||\ntadviṣṇoḥ paramaṃ padaṃ sadā parayanti sūrayaḥ | divīva caścurātatam‌ || taddhi-\nbhrāsro bipanyavo jāgṛvāṃsaḥ samindhate | viṣṇoyatparamaṃ padm‌ || tadetannivī-\nṇānujñāsanamiti vedānuśāsanamiti vedānuśāsanam‌ || iti ṣaṣṭhaḥ khaṇḍa; || 6||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "“In the beginning there was nothing here. These beings arise without root or support, from the one divine Nārāyaṇa. Eye and visible form are Nārāyaṇa; ear and sound, Nārāyaṇa; nose and scent, tongue and taste, skin and touch, mind and its objects, intellect and what it knows, ego and what it appropriates, awareness and what it cognizes, speech and what is spoken, hands and what is taken, feet and the path, the organs of elimination and generation and their objects—all are Nārāyaṇa.\n\nThe maker, ordainer, agent, and transformer is the one divine Nārāyaṇa. The Ādityas, Rudras, Maruts, Vasus, Aśvins; the Ṛg, Yajur, and Sāma; mantras, fire, clarified butter, and oblation are Nārāyaṇa. Origin and conjunction, mother, father, brother, home, refuge, friend, and dependent are Nārāyaṇa. The divine channels and their names, the powers that thunder, sing, and rain, Varuṇa, Aryaman, the moon, portions of time, the creator, Prajāpati, Indra, days and half-days, cycles, the heights and directions—all are Nārāyaṇa. All that was and will be is the Person alone. The seers ever behold the supreme station of Viṣṇu, spread out like an eye in heaven. The awakened sages praise and kindle that supreme station. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-7",
+      "kind": "prose",
+      "locator": "Khaṇḍa 7",
+      "original_sanskrit": "अन्तःशरीरे. निहितो गुहायामज एको नित्यो यस्य परथिवी शरीरं =\nपरथिवीमन्तरे सं चरन्‌ यं पृथिवी न वेद्‌ ॥ यस्यापः शरीरं ` योऽपोन्तरे संच-\nरन्यमापो न विदुः ॥ यस्य तेजः शरीरं यस्तेजोन्तरे संचरन्‌ यं तेजो न वेद्‌ ।\nयस्य वायुः शरीरं यो वायुमन्तरे संचरन्‌ यं वायुने वेद्‌ ॥ यस्याकाशः दारीरं\nय आंकाञ्चमन्तरे संचरन्‌ यमाकाशो न वेद्‌ ॥ यस्य मनः शरीरं यो मनोन्तरे\nसंचरन्‌ यं मनो न वेद्‌ ॥ यस्य उद्धिः शरीरं यो बुद्धिमन्तरे संचरन्‌ यं\nउद्धिर्म वेद्‌ ॥ य्याहंकारः शरीरं योऽहंकारमन्तरे संचरन्‌ यमहंकारो न\nवेद ॥ यस्य चित्तं शरीरं यशित्तमन्तरे संचरन्‌ यं चित्त न वेद्‌ ॥ यस्याव्यक्तं\nशरीरं योऽव्यक्तमन्तरे संचरन्‌ यमव्यक्तं न वेद्‌ ॥ यस्याक्षरं शरीरं योऽश्चरमन्तरे\nसंचरन्‌ यमक्षरं न वेद ॥ यस्य शल्युः शरीरं यो ल्युमन्तरे संचरन्‌ यं शवयुनं\nवेद्‌ ॥ ख एष सर्वभूतान्तरात्मापहतपाप्मा दिभ्यो देव एको नारायणः ॥ एतां\nविद्यामपान्तरतमाय ददावपान्तरतमो बरह्मणे ददौ ब्रह्मा घोराद्गिरसे ददो घोरा-\n सुबारोपनिषत्‌ ॥-३२ ॥ २०९\nक्िरारेक्राय ददौ रक्तो रामाय ददौ रामः सर्वेभ्यो भूतेभ्यो ददा वित्येवं निरवाणा-\nनुद्ासनमिति वेदानुशासनमिति वेदानुश्ासनम्‌ ॥ इति सक्षमः खण्डः ॥७॥",
+      "roman_transliteration": "antaḥśarīre. nihito guhāyāmaja eko nityo yasya parathivī śarīraṃ =\nparathivīmantare saṃ caran‌ yaṃ pṛthivī na ved‌ || yasyāpaḥ śarīraṃ ` yo’pontare saṃca-\nranyamāpo na viduḥ || yasya tejaḥ śarīraṃ yastejontare saṃcaran‌ yaṃ tejo na ved‌ |\nyasya vāyuḥ śarīraṃ yo vāyumantare saṃcaran‌ yaṃ vāyune ved‌ || yasyākāśaḥ dārīraṃ\nya āṃkāñcamantare saṃcaran‌ yamākāśo na ved‌ || yasya manaḥ śarīraṃ yo manontare\nsaṃcaran‌ yaṃ mano na ved‌ || yasya uddhiḥ śarīraṃ yo buddhimantare saṃcaran‌ yaṃ\nuddhirma ved‌ || yyāhaṃkāraḥ śarīraṃ yo’haṃkāramantare saṃcaran‌ yamahaṃkāro na\nveda || yasya cittaṃ śarīraṃ yaśittamantare saṃcaran‌ yaṃ citta na ved‌ || yasyāvyaktaṃ\nśarīraṃ yo’vyaktamantare saṃcaran‌ yamavyaktaṃ na ved‌ || yasyākṣaraṃ śarīraṃ yo’ścaramantare\nsaṃcaran‌ yamakṣaraṃ na veda || yasya śalyuḥ śarīraṃ yo lyumantare saṃcaran‌ yaṃ śavayunaṃ\nved‌ || kha eṣa sarvabhūtāntarātmāpahatapāpmā dibhyo deva eko nārāyaṇaḥ || etāṃ\nvidyāmapāntaratamāya dadāvapāntaratamo barahmaṇe dadau brahmā ghorādgirase dado ghorā-\n subāropaniṣat‌ ||-32 || 209\nkirārekrāya dadau rakto rāmāya dadau rāmaḥ sarvebhyo bhūtebhyo dadā vityevaṃ niravāṇā-\nnudāsanamiti vedānuśāsanamiti vedānuśāsanam‌ || iti sakṣamaḥ khaṇḍaḥ ||7||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Within the body, in the heart-cave, is the one unborn and eternal. Earth is his body, yet he moves within earth and earth does not know him. Water is his body; fire, wind, space, mind, intellect, ego, awareness, the Unmanifest, the imperishable, and Death are his body; he moves within each, yet none knows him. He is the inner Self of all beings, free from evil, the one divine Nārāyaṇa. This knowledge was given to Apāntaratamas, by him to Brahmā, by Brahmā to Ghora Āṅgirasa, then to Raikva, from Raikva to Rāma, and from Rāma to all beings. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-8",
+      "kind": "prose",
+      "locator": "Khaṇḍa 8",
+      "original_sanskrit": "अन्तःशरीरे निहितो गुहायां शद्धः सोऽयमात्मा सर्वस्य सेदोमांसछेदा-\nवकीर्णे दारीरमध्येऽल्यन्तोपहते वचिच्रभित्तिप्रतीकारो गन्धर्वनगरोपमे कद्‌-\nरीगर्मवनिःसारे जलबुद्दवचज्चटे निःखतमात्मानमविन्त्यरूप दिव्यं देवमसङ्ग\nअद्ध तेजस्कायमरूपं सर्वेश्चरमचिन्त्यमशरीरं निहितं गुहायामश्धत विज्नाज-\nमानमानन्दं तं परयन्ति विद्धांसस्तेन ख्ये न परयन्ति ॥ इल्यष्टमः खण्डः॥८॥",
+      "roman_transliteration": "antaḥśarīre nihito guhāyāṃ śaddhaḥ so’yamātmā sarvasya sedomāṃsachedā-\nvakīrṇe dārīramadhye’lyantopahate vacicrabhittipratīkāro gandharvanagaropame kad‌-\nrīgarmavaniḥsāre jalabuddavacajcaṭe niḥkhatamātmānamavintyarūpa divyaṃ devamasaṅga\naddha tejaskāyamarūpaṃ sarveścaramacintyamaśarīraṃ nihitaṃ guhāyāmaśdhata vijnāja-\nmānamānandaṃ taṃ parayanti viddhāṃsastena khye na parayanti || ilyaṣṭamaḥ khaṇḍaḥ||8||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "The stainless Self of all beings is hidden in the cave within the body. The body is filled with flesh and fluids, enclosed in a bright many-colored chamber like a celestial city, subtle channels spreading through it; it is fragile like a plantain’s core and unstable like a water bubble. Within this is the Self, of inconceivable form, divine, unattached and pure, whose body is radiance, who is all forms and lord of all, bodiless though lodged in the cave, immortal, luminous, and bliss itself. The wise one who knows the Self in this way truly knows; the one who does not, does not know.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-9",
+      "kind": "prose",
+      "locator": "Khaṇḍa 9",
+      "original_sanskrit": "अथ हेन रेकः पप्रच्छ भगवन्कस्मिन्सर्वेऽसत गच्छन्तीति ॥ तस्मे स होवाच\nचक्चुरेवाप्येति यश्चश्मरेवास्तमेति द्रष्टव्यमेवाप्येति यो दरष्टव्य॑मेवास्तमेल्यादि-\nलयसेवाप्येति य अआ दित्यमेवास्तमेति विराजमेवाप्येति यो विराजमेवास्तमेति\nग्राणसेवाप्येति यः ग्राणमेवास्तमेति विक्ञानमेवाप्येति यो विन्ञानमेवास्तमे-\nलयानन्दमेवाप्येति य आनन्दमेवास्तमेति तुरीयमेवाप्येति यस्तुरीयमेवास्त-\nमेति तदश्रतमभयमदोकमनन्तनिर्बींजमेवाप्येतीति होवाच ॥ श्रोच्रमेवा-\nप्येति यः श्रोच्रमेवास्तमेति श्रोतव्यमेवाप्येति यः श्रोतव्यमेवास्तमेति दिश-\nमेवाप्येति यो दिशमेवास्तमेति सुददोनामेवाप्येति यः सुददीनामेवास्तमेय-\nपानमेवाप्येति योऽपानमेवास्तमेति वित्तानमेवाप्येति यो विन्ञानमेव स्तमेति\nतदखतमभयमशोकमनन्तनिर्बीजमेवाप्येती ति होवाच ॥ नासामेवाप्येति यो\nनाखामेवास्तमेति घ्रातव्यमेवाप्येति यो धघातव्यमेवास्तमेति प्रथिवीमेवाप्येति\nयः प्रथिवीमेवास्तमेति जितामेवाप्येति यो जितामेवास्तमेति व्यानसमेवाप्येति\nयो व्यानमेवास्तमेति विन्ञानमेवाप्येति तद्‌० होवाच ॥ जिदह्वामेवाप्येति\nयो जिह्वामेवास्तमेति रसयितव्यमेवाप्येति यो रसयितव्यमेवास्तमेति वरण-\nमेवाप्येति यो वरुणमेवास्तमेति सोम्यामेवाप्येति यः सोम्यासेवास्मे्यु-\nदानमेवाप्येति य उदानमेवास्तमेति विक्ञानमेवाप्येति तद० होवाच ॥\nत्वचमेवाप्येति यसू चमेवास्तमेति स्परोयितव्यमेवाप्येति यः स्पर्शयितव्यमे-\nवास्तमेति वायुमेवाप्येति यो वायुमेवास्तमेति मोधामेवाप्येति यो मोधा-\nननैवास्तमेति समानमेवाप्येति यः समानमेवास्तमेति विज्ञानमेवाप्येति तद०\nहोवाच ॥ वाचमेवाप्येति यो बाचमेवास्तमेति वक्तव्यमेवाप्येति यो वक्तव्यं\nतरैवास्तमेल्यञ्चिमेवाप्येति योऽ्िमेवास्तमेति ऊमारामेवाप्येति यः: कुमारा-\n` मेवास्तमेति वैरम्भमेवाप्येति यो वेरम्भमेवास्तमेति विक्ञानमेवाप्येति तद्‌०\nहौवाच ॥ हस्तमेवाप्येति यो हस्तमेवास्तमेलयादातव्यमेवाप्येति य आदातव्य-\nननैवास्तमेतीन्द्रमेवाप्येति य इन्द्रमेवास्तमेलयसरतामेवाप्येति योऽग्नतामेवास्त-\nमेति अख्यमवाप्येति यो मुख्यमेवास्तमेति विज्ञानमेवाप्येति तद ० होवाच ॥\nपादमेवाप्येति यः पादमेवास्तमेति गन्तव्यमेवाप्येति यो गन्तव्यमेवास्तमेति\n२१० इेशादयुपनिषत्सु-\nविष्णुमेवाप्येति यो विष्णुमेवास्तमेति स्यामेवाप्येति यः सलयामेवास्तमे-\nलन्त्याममेवाप्येति योऽन्तयोममेवास्तमेति विक्तानमेवाप्येति तदण्होवाच॥\nपायुमेवाप्येति यः पायुमेवास्तमेति बिसजेयितव्यमेवाप्येति यो विसजयित-\nव्यसैवास्तमेति ल्युमेवप्येति यो श्त्युमेवास्तमेति मध्यमामेवाप्येति यो\nमघ्यमामे वास्तमेति प्रभज्ञनमेवाप्येति यः अ्रभञ्जनमेवास्तमेति विक्तानमे-\nचाप्येति तद ग्होवाच ॥ उपस्थमेवाप्येति य॒ उपस्थमेवास्तमेल्यानन्दयितव्य-\nननेचाप्येति य आनन्दयितव्यमेवास्तमेति प्रजापतिमेवाप्येति यः प्रजापति-\nन व।स्तमेति नासीरामे वाप्येति यो नासीरामेवास्तमेति ऊुमारभेवाप्येति यः\nकुमारमे वास्तमेति विक्ञानमेव।प्येति तद्‌० होवाच ॥ मन एवाप्येति यो\nमन एवास्तमेति मन्तव्यमेवाप्येति यो मन्तव्यमेवास्तमेति चन्द्रमेवाप्येति\nयश्वन्द्रमेवास्तमेति शिश्यमेवाप्येति यः शि्छुमेवास्तमेति इयेनमेवाप्येति यः\nदये नमेवास्तमेति विच्वानमेवःप्येति तद्‌° होवाच ॥ उुद्धिमेव'प्येति यो\nबुद्धिम वास्तमेति बोद्धग्यमेवप्येति यो वोदधुन्यमेवास्तमेति बह्याणमेवा-\nप्येति यो ब्ह्माणमेवास्तमेति सूयोमेवाप्येति यः सूर्यामेवास्तमेति\nङष्णेवाप्येति यः ृष्णमेवास्तमेति _ विक्तानमेवाप्येति ॥ तद्ण्होवाच ॥\nअहंकारमेवाप्येति योऽहंकारमेवास्तमेयहंकतेव्यमेवाप्येति योऽदंकैव्यमेवा-\nसमेति रुद्रमेवाप्येति यो रद्रमेवास्तमेलयसुरासेवाप्येति योऽसुरामेवा-\nस्तसेति अ्ेतमेवाप्येति यः शेतमेवास्तमेति . वित्तानमेवाप्येति तद्‌\nहोवाच ॥ चित्तमेवाप्येति यश्चित्तमेवास्तमेति चतयितव्यमेवाप्येति यश्चेत-\nयितव्यमेवास्तमे ति कषेत्रक्तमेवाप्येति यः षेत्रकमेवास्तमेति भास्रतीमेवाप्येति\nयो भास्रतीमेवास्तभेति नागमेवाप्येति यो नागमेवास्तमेति विक्षानमेवाप्येति\nयो विक्ञानमेवास्तमेलयानन्दमेवाप्येति य आनन्दमेवास्तमेति तुरीयमेवाप्येति\nयस्तुरीयमेवास्तमेति तददतमभयमशाकमनन्तं निर्बीजमेवाप्येति तद० हो-\nवाच॥ य एव निर्बाजं वेद्‌ निज एव स भवति न जायते न च्रियतेन\nयुद्यते न भिद्यते न द्यते न छिद्यते न कम्पते न कुप्यते सवंदहनोऽयमा-\nतेलयाचक्षते नवात्मा. म्रवचनशतेनापि रभ्यते न बहुशचतेन न उुद्धिक्ञाना-\nशितेन न मेधया न वेदैनं न्नेन तपोभिस्प्ेनं सांख्येन योगेनौश्रमेनौन्येरा-\nत्मानसु पभन्ते प्रवचनेन प्रशसया ्युल्थानेन तमेतं ब्राह्मणाः छुश्चवांसोऽ-\nनूचाना उपरभन्ते दान्तो दान्त उपरतस्तितिष्चुः समाहितो भूत्वारमन्येवा-\nत्मानं परयति स्वस्यारमा भवति य एवं वेद्‌ ॥ इति नवमः खण्डः ॥ ९ ॥",
+      "roman_transliteration": "atha hena rekaḥ papraccha bhagavankasminsarve’sata gacchantīti || tasme sa hovāca\ncakcurevāpyeti yaścaśmarevāstameti draṣṭavyamevāpyeti yo daraṣṭavya॑mevāstamelyādi-\nlayasevāpyeti ya aā dityamevāstameti virājamevāpyeti yo virājamevāstameti\ngrāṇasevāpyeti yaḥ grāṇamevāstameti vikñānamevāpyeti yo vinñānamevāstame-\nlayānandamevāpyeti ya ānandamevāstameti turīyamevāpyeti yasturīyamevāsta-\nmeti tadaśratamabhayamadokamanantanirbīṃjamevāpyetīti hovāca || śrocramevā-\npyeti yaḥ śrocramevāstameti śrotavyamevāpyeti yaḥ śrotavyamevāstameti diśa-\nmevāpyeti yo diśamevāstameti sudadonāmevāpyeti yaḥ sudadīnāmevāstameya-\npānamevāpyeti yo’pānamevāstameti vittānamevāpyeti yo vinñānameva stameti\ntadakhatamabhayamaśokamanantanirbījamevāpyetī ti hovāca || nāsāmevāpyeti yo\nnākhāmevāstameti ghrātavyamevāpyeti yo dhaghātavyamevāstameti prathivīmevāpyeti\nyaḥ prathivīmevāstameti jitāmevāpyeti yo jitāmevāstameti vyānasamevāpyeti\nyo vyānamevāstameti vinñānamevāpyeti tad‌0 hovāca || jidahvāmevāpyeti\nyo jihvāmevāstameti rasayitavyamevāpyeti yo rasayitavyamevāstameti varaṇa-\nmevāpyeti yo varuṇamevāstameti somyāmevāpyeti yaḥ somyāsevāsmeyu-\ndānamevāpyeti ya udānamevāstameti vikñānamevāpyeti tada0 hovāca ||\ntvacamevāpyeti yasū camevāstameti sparoyitavyamevāpyeti yaḥ sparśayitavyame-\nvāstameti vāyumevāpyeti yo vāyumevāstameti modhāmevāpyeti yo modhā-\nnanaivāstameti samānamevāpyeti yaḥ samānamevāstameti vijñānamevāpyeti tada0\nhovāca || vācamevāpyeti yo bācamevāstameti vaktavyamevāpyeti yo vaktavyaṃ\ntaraivāstamelyañcimevāpyeti yo’imevāstameti ūmārāmevāpyeti yaḥ: kumārā-\n` mevāstameti vairambhamevāpyeti yo verambhamevāstameti vikñānamevāpyeti tad‌0\nhauvāca || hastamevāpyeti yo hastamevāstamelayādātavyamevāpyeti ya ādātavya-\nnanaivāstametīndramevāpyeti ya indramevāstamelayasaratāmevāpyeti yo’gnatāmevāsta-\nmeti akhyamavāpyeti yo mukhyamevāstameti vijñānamevāpyeti tada 0 hovāca ||\npādamevāpyeti yaḥ pādamevāstameti gantavyamevāpyeti yo gantavyamevāstameti\n210 ieśādayupaniṣatsu-\nviṣṇumevāpyeti yo viṣṇumevāstameti syāmevāpyeti yaḥ salayāmevāstame-\nlantyāmamevāpyeti yo’ntayomamevāstameti viktānamevāpyeti tadaṇhovāca||\npāyumevāpyeti yaḥ pāyumevāstameti bisajeyitavyamevāpyeti yo visajayita-\nvyasaivāstameti lyumevapyeti yo śtyumevāstameti madhyamāmevāpyeti yo\nmaghyamāme vāstameti prabhajñanamevāpyeti yaḥ arabhañjanamevāstameti viktāname-\ncāpyeti tada ghovāca || upasthamevāpyeti ya॒ upasthamevāstamelyānandayitavya-\nnanecāpyeti ya ānandayitavyamevāstameti prajāpatimevāpyeti yaḥ prajāpati-\nna va|stameti nāsīrāme vāpyeti yo nāsīrāmevāstameti ūumārabhevāpyeti yaḥ\nkumārame vāstameti vikñānameva|pyeti tad‌0 hovāca || mana evāpyeti yo\nmana evāstameti mantavyamevāpyeti yo mantavyamevāstameti candramevāpyeti\nyaśvandramevāstameti śiśyamevāpyeti yaḥ śichumevāstameti iyenamevāpyeti yaḥ\ndaye namevāstameti vicvānamevaḥpyeti tad‌° hovāca || uuddhimeva'pyeti yo\nbuddhima vāstameti boddhagyamevapyeti yo vodadhunyamevāstameti bahyāṇamevā-\npyeti yo bhmāṇamevāstameti sūyomevāpyeti yaḥ sūryāmevāstameti\nṅaṣṇevāpyeti yaḥ ṛṣṇamevāstameti _ viktānamevāpyeti || tadṇhovāca ||\nahaṃkāramevāpyeti yo’haṃkāramevāstameyahaṃkatevyamevāpyeti yo’daṃkaivyamevā-\nsameti rudramevāpyeti yo radramevāstamelayasurāsevāpyeti yo’surāmevā-\nstaseti aetamevāpyeti yaḥ śetamevāstameti . vittānamevāpyeti tad‌\nhovāca || cittamevāpyeti yaścittamevāstameti catayitavyamevāpyeti yaśceta-\nyitavyamevāstame ti kaṣetraktamevāpyeti yaḥ ṣetrakamevāstameti bhāsratīmevāpyeti\nyo bhāsratīmevāstabheti nāgamevāpyeti yo nāgamevāstameti vikṣānamevāpyeti\nyo vikñānamevāstamelayānandamevāpyeti ya ānandamevāstameti turīyamevāpyeti\nyasturīyamevāstameti tadadatamabhayamaśākamanantaṃ nirbījamevāpyeti tada0 ho-\nvāca|| ya eva nirbājaṃ ved‌ nija eva sa bhavati na jāyate na criyatena\nyudyate na bhidyate na dyate na chidyate na kampate na kupyate savaṃdahano’yamā-\ntelayācakṣate navātmā. mravacanaśatenāpi rabhyate na bahuśacatena na uuddhikñānā-\nśitena na medhayā na vedainaṃ nnena tapobhispenaṃ sāṃkhyena yogenauśramenaunyerā-\ntmānasu pabhante pravacanena praśasayā yulthānena tametaṃ brāhmaṇāḥ chuścavāṃso’-\nnūcānā uparabhante dānto dānta uparatastitiṣcuḥ samāhito bhūtvāramanyevā-\ntmānaṃ parayati svasyāramā bhavati ya evaṃ ved‌ || iti navamaḥ khaṇḍaḥ || 9 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Raikva asked: “Lord, in what does everything disappear?” The answer teaches a sequence of dissolutions. What disappears in the eye becomes the eye; what disappears in visible form becomes visible form; what disappears in the sun becomes the sun; what disappears in Virāṭ becomes Virāṭ; what disappears in Prāṇa becomes Prāṇa; what disappears in understanding becomes understanding; what disappears in bliss becomes bliss; and what disappears in the fourth state becomes that state. All reach the deathless, fearless, sorrowless, endless, seedless reality.\n\nThe same sequence is given for hearing, audible sound, the quarters, the Sudarśanā channel, Apāna, and understanding; for smell, what is smelled, earth, Jitā, Vyāna, and understanding; for taste, what is tasted, Varuṇa, Saumyā, Udāna, and understanding; for touch, what is touched, wind, Meghā, Samāna, and understanding; for speech, what is spoken, fire, Kumārā, Vairambha, and understanding; for grasping, what is taken, Indra, nectar, Mukhya, and understanding; for walking, the path, Viṣṇu, Satya, Prabhañjana, and understanding; for elimination, what is cast out, Death, liquor, and the associated vital currents; for generation, what is enjoyed, Prajāpati, Nāsīrā, Kumārā, and understanding; for mind, what is thought, the moon, Śiśu, Śyena, and understanding; for intellect, what is known, Brahmā, the sun, Kṛṣṇa, and understanding; for ego, what is appropriated as ‘I,’ Rudra, Asura, Śveta, and understanding; and for awareness, what is cognized, Kṣetrajña, Bhāsvatī, Nāga, and understanding. In every series, the progression reaches bliss and the fourth state, then the deathless, fearless, sorrowless, endless, seedless reality.\n\nWhoever knows the seedless Self in this way becomes free of seed: not born, not dying, not deluded, divided, burned, cut, or shaken, and not overcome by anger. This is the Self, the power that consumes all. The Self is not attained by a hundred speeches, abundant scripture, mere intellect, memory or learning, the Vedas, austerity, Sāṃkhya, yoga, life-stage observances, or other external means. Devoted brāhmaṇas who recite the Vedas according to their rules and praise the Self attain it. Becoming tranquil, self-controlled, detached from worldly things, patient, and concentrated, one sees the Self through the Self and becomes the Self of all. Thus he spoke.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-10",
+      "kind": "prose",
+      "locator": "Khaṇḍa 10",
+      "original_sanskrit": "अथ हनं रेकः पप्रच्छ भगवन्कस्मिन्सवं संप्रतिष्ठिता भवन्तीति रसातख-\nलोकेष्विति होवाच कस्मित्रसातललोका ओताश्च प्रोताश्चेति भूछोकेष्विति\nहोवाच कस्सिन्भूरखोका ओताश्च प्रोताश्चेति सुवरोकेष्विति होवाच कस्िन्थु-\nसुबारोपनिषत्‌ ॥ ३२ ॥ २११.\nचर्खोका ओताश्च प्रोताश्चेति सुवरकेष्विति होवाच कसिन्सुवर(का ओताश्च\nप्रोताश्चेति महरछोकेष्वित्ति होवाच कस्मिन्महरखछौका ओताश्च श्रोताश्चेति\nजनोलोकेष्विति होवाच कस्मिन्‌ जनोलोका ओताश्च प्रोताश्चेति तपोल्येके-\nष्विति होवाच कस्मिस्तपोरोका ओताश्च प्रोताश्चेति सल्यरोकेभ्विति होवाच\n` कस्मिन्सललोका ओताश्च भोताश्चेति प्रजापतिरेकेष्विति होवाच कस्सिन्प्र-\n` जापतिलोक्छा ओताश्च प्रेताश्चेति बह्यलोकेष्विति होवाच कस्मिन्त्रह्मरोका\nओताश्च प्रोताश्रेति सर्वलोका आत्मनि ब्रह्मणि मणय इवेताश्च भ्रोताश्चेति\nस होवाचैवमेतान्‌ छोकानारमनि अ्रतिष्टितान्वेदातेमेव स भवतीत्येतक्निवीणा-\nनशासनमिति वेदाजुशासनमिति वेदानुशासनम्‌ ॥ इति दशमः खण्डः ॥१०॥",
+      "roman_transliteration": "atha hanaṃ rekaḥ papraccha bhagavankasminsavaṃ saṃpratiṣṭhitā bhavantīti rasātakha-\nlokeṣviti hovāca kasmitrasātalalokā otāśca protāśceti bhūchokeṣviti\nhovāca kassinbhūrakhokā otāśca protāśceti suvarokeṣviti hovāca kasinthu-\nsubāropaniṣat‌ || 32 || 211.\ncarkhokā otāśca protāśceti suvarakeṣviti hovāca kasinsuvara(kā otāśca\nprotāśceti maharachokeṣvitti hovāca kasminmaharakhachaukā otāśca śrotāśceti\njanolokeṣviti hovāca kasmin‌ janolokā otāśca protāśceti tapolyeke-\nṣviti hovāca kasmistaporokā otāśca protāśceti salyarokebhviti hovāca\n` kasminsalalokā otāśca bhotāśceti prajāpatirekeṣviti hovāca kassinpra-\n` jāpatilokchā otāśca pretāśceti bahyalokeṣviti hovāca kasmintrahmarokā\notāśca protāśreti sarvalokā ātmani brahmaṇi maṇaya ivetāśca bhrotāśceti\nsa hovācaivametān‌ chokānāramani aratiṣṭitānvedātemeva sa bhavatītyetaknivīṇā-\nnaśāsanamiti vedājuśāsanamiti vedānuśāsanam‌ || iti daśamaḥ khaṇḍaḥ ||10||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Raikva asked: “Lord, where are all things woven, warp and woof?” The Lord answered successively: in Rasātala, in Bhūḥ, in Bhuvaḥ, in Svaḥ, in Mahaḥ, in Jana, in Tapaḥ, in Satya, in Prajāpati’s world, and in Brahmā’s world. “And where are all the worlds woven?” “In all worlds, in the Self that is Brahman, like beads threaded along and across.” All these worlds rest in the Self; whoever knows this becomes the Self. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-11",
+      "kind": "prose",
+      "locator": "Khaṇḍa 11",
+      "original_sanskrit": "अथ हनं रेकः पप्रच्छ भगवन्वोऽयं वि्वानघन उत्कामन्स केन कतरद्वाव\nस्थानसुत्छज्यापक्रामतीति तस्मे स होवाच हृदयस्य मध्ये रोहितं मांसपिण्डं\nयस्मि सदहरं घुण्डरीकं ऊय दमिवानेकधा विकसितं तस्य मध्ये सयुद्रः ससु-\nदस मध्ये कोशस्तसिन्नाञ्यश्चतस्नो भवन्ति रमारमेच्छाऽपुनभवेति तत्र रमा\nपुण्येन पुण्यं रोकं नयत्यरमा पापेन पापमिच्छया यत्स्मरति तदभिसंपद्यते\nअपुनभवया कोशं भिनत्ति कोश भित्वा रीषेकपारु भिनत्ति शीषेकपालं\nभिस्वा परथिवीं भिनत्ति परथिवीं भिच्वापो भिनस्यापो भित्वा तेजो भिनत्ति\nतेजो भिच्वा व।युं भिनत्ति वायुं भिच्वाकारो भिनत््याकादं भित्वा मनो भिनत्ति\nमनो भिच्वा भूतादिं भिनत्ति भूतादिं भित्वा महान्तं भिनत्ति महान्तं\nभिचवाव्यक्तं भिनच्यव्यक्तं भिस्वाक्षरं भिनच्यक्षरं भित्वा त्युं भिनत्ति सृत्युवें\nपरे देव एकीभवतीति परस्तान्न सन्नासन्न सदसदित्ये तन्निवोणानुासनमिति\nवेदानुद्ासनमिति वेदानुशासनम्‌ ॥ इत्येकादशः खण्डः ॥ ११ ॥",
+      "roman_transliteration": "atha hanaṃ rekaḥ papraccha bhagavanvo’yaṃ vivānaghana utkāmansa kena kataradvāva\nsthānasutchajyāpakrāmatīti tasme sa hovāca hṛdayasya madhye rohitaṃ māṃsapiṇḍaṃ\nyasmi sadaharaṃ ghuṇḍarīkaṃ ūya damivānekadhā vikasitaṃ tasya madhye sayudraḥ sasu-\ndasa madhye kośastasinnāñyaścatasno bhavanti ramāramecchā’punabhaveti tatra ramā\npuṇyena puṇyaṃ rokaṃ nayatyaramā pāpena pāpamicchayā yatsmarati tadabhisaṃpadyate\napunabhavayā kośaṃ bhinatti kośa bhitvā rīṣekapāru bhinatti śīṣekapālaṃ\nbhisvā parathivīṃ bhinatti parathivīṃ bhicvāpo bhinasyāpo bhitvā tejo bhinatti\ntejo bhicvā va|yuṃ bhinatti vāyuṃ bhicvākāro bhinatyākādaṃ bhitvā mano bhinatti\nmano bhicvā bhūtādiṃ bhinatti bhūtādiṃ bhitvā mahāntaṃ bhinatti mahāntaṃ\nbhicavāvyaktaṃ bhinacyavyaktaṃ bhisvākṣaraṃ bhinacyakṣaraṃ bhitvā tyuṃ bhinatti sṛtyuveṃ\npare deva ekībhavatīti parastānna sannāsanna sadasaditye tannivoṇānuāsanamiti\nvedānudāsanamiti vedānuśāsanam‌ || ityekādaśaḥ khaṇḍaḥ || 11 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Raikva asked: “Lord, when this mass of awareness departs, by what path does it leave its seat and pervade the universe?” The Lord replied: “In the heart’s center is a red mass of flesh, and in it the small lotus, opening like a water lily. Within it is an ocean and, at its center, a bird; there are four channels called Ramā, Aramā, Icchā, and Punarbhava. Ramā leads the virtuous to a good world; Aramā leads the sinful to a world of sin; through Icchā one attains whatever one remembers. Through Punarbhava the departing one breaks through the sheaths, the skull, earth, water, fire, wind, space, mind, the source of elements, the Great, the Unmanifest, and the imperishable. Having passed through Death, Death becomes one with the supreme Lord, beyond being and nonbeing. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-12",
+      "kind": "prose",
+      "locator": "Khaṇḍa 12",
+      "original_sanskrit": "ॐ नारायणाद्वा अन्नमागतं पक्तं ब्रह्मलोके महासंवतेके पुनः पक्मादिव्ये\nसुनः पक्तं करभ्यादि पुनः पक्रं जाककिरुछ्चिन्नं पुषित पूतमन्नमयाचितमसं-\nछ्कक्षमश्चीयान्न कंचन याचेत ॥ इति दादशः खण्डः ॥ १२ ॥",
+      "roman_transliteration": "oṃ nārāyaṇādvā annamāgataṃ paktaṃ brahmaloke mahāsaṃvateke punaḥ pakmādivye\nsunaḥ paktaṃ karabhyādi punaḥ pakraṃ jākakiruchcinnaṃ puṣita pūtamannamayācitamasaṃ-\nchkakṣamaścīyānna kaṃcana yāceta || iti dādaśaḥ khaṇḍaḥ || 12 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "“Food arose from Nārāyaṇa. It was cooked in the great cosmic fire in Brahmā’s world, cooked again in the sun, and again by the fire that cooks raw flesh; it was cooked again in the blazing fire, then became pure and fit to eat. One should eat what comes to one without asking anyone for food.” Thus ends this section.",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-13",
+      "kind": "prose",
+      "locator": "Khaṇḍa 13",
+      "original_sanskrit": "बाल्येन तिष्ठा सेद्वारूस्वभावोऽसङ्गो निरवचयो मोनेन पाण्डित्येन निरबधि-\nकारतयोपरभ्येत ैःवल्यसुक्तं निगमनं प्रजापतिरुवाच महत्पदं ्ञात्वा बश्च\nभूरे वसेत ऊचेखोऽसहाय एकाको समाधिस्थ आत्मकाम आक्तकामो\nनिष्कामो जीणक्ामो हस्तिनि सिंहे दंशो मद्राके नऊुटे सर्षराश्चखगन्धर्वे\nश्रव्यो रूपाणि विदित्वा न बिमेति कुतश्चनेति चरक्षमिव तिष्टासेच्छियमानो-\nऽपि न कप्येत न कम्पेतोत्पकमिव तिष्टासेच्छिद्यमानोऽपि न कुप्येत न कम्पे-\nताकाशमिव तिष्टासेच्छिद्यमानोऽपि न ऊृमप्येत न कम्पेत सव्येन तिष्टासेत्सयो-\nअयमात्मा सचैवामेव गन्धानां पृथिवी हृदयं सर्वेषामेव रसानामापो हृद्यं\nसर्वेषामेव रूपाणां तेजो हदयं स्वेषामेव स्पशोनां वायुहैदयं सर्वेषामेव श-\n२,५.२. इशाद्युपनिषस्सु-\nब्दानामाकाश्ं हदयं सर्वेषामेव गतीनामव्यक्तं हद्यं स्वेषामेव सत्वानां\nखव्युहदयं शखत्युवै परे देव एकीभवतीति परस्तान्न सन्नासन्न सदस दित्येत-\nननिवौणानुश्ासनमिति वेदानुशासनमिति वेदानुशासनम्‌ ॥ इति चरयोदशः\nखण्डः ॥ १२ ॥",
+      "roman_transliteration": "bālyena tiṣṭhā sedvārūsvabhāvo’saṅgo niravacayo monena pāṇḍityena nirabadhi-\nkāratayoparabhyeta aiḥvalyasuktaṃ nigamanaṃ prajāpatiruvāca mahatpadaṃ ñātvā baśca\nbhūre vaseta ūcekho’sahāya ekāko samādhistha ātmakāma āktakāmo\nniṣkāmo jīṇakāmo hastini siṃhe daṃśo madrāke naūuṭe sarṣarāścakhagandharve\nśravyo rūpāṇi viditvā na bimeti kutaścaneti carakṣamiva tiṣṭāsecchiyamāno-\n’pi na kapyeta na kampetotpakamiva tiṣṭāsecchidyamāno’pi na kupyeta na kampe-\ntākāśamiva tiṣṭāsecchidyamāno’pi na ūṛmapyeta na kampeta savyena tiṣṭāsetsayo-\nayamātmā sacaivāmeva gandhānāṃ pṛthivī hṛdayaṃ sarveṣāmeva rasānāmāpo hṛdyaṃ\nsarveṣāmeva rūpāṇāṃ tejo hadayaṃ sveṣāmeva spaśonāṃ vāyuhaidayaṃ sarveṣāmeva śa-\n2,5.2. iśādyupaniṣassu-\nbdānāmākāśṃ hadayaṃ sarveṣāmeva gatīnāmavyaktaṃ hadyaṃ sveṣāmeva satvānāṃ\nkhavyuhadayaṃ śakhatyuvai pare deva ekībhavatīti parastānna sannāsanna sadasa dityeta-\nnanivauṇānuśāsanamiti vedānuśāsanamiti vedānuśāsanam‌ || iti carayodaśaḥ\nkhaṇḍaḥ || 12 ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Prajāpati declared the conduct of liberation: one should remain childlike in simplicity, unattached, blameless, silent, wise, and without exercising authority. Having known the supreme state with certainty, one should dwell alone beneath a tree in worn cloth, absorbed in samādhi, seeking the Self. Having attained it, one is free of desire and one’s desires have withered.\n\nSuch a one fears nothing, even amid elephants, lions, biting insects, serpents, Yakṣas, Rākṣasas, and Gandharvas. One stands like a tree: even when cut, one neither hates nor trembles; like a lotus, even when pierced; like space, even when struck. One abides in truth, for the Self is truth. Earth is the ground of scents, water of tastes, fire of forms, wind of touches, space of sounds, the Unmanifest of the unspoken, and Death of beings; Death becomes one with the Supreme, beyond being and nonbeing. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-14",
+      "kind": "prose",
+      "locator": "Khaṇḍa 14",
+      "original_sanskrit": "परथिवी वान्नमापोऽन्नादा जापो वान्नं ज्योतिरन्नादं ज्योतिवौन्नं वायुरन्नादोः\nवायुवौज्नमाकाद्योऽन्नाद्‌ आकाशो वान्नमिन्द्रियाण्यन्नादानीन्द्रियाणि वान्नं म~\nनोऽन्नादं मनो वान्नं बुद्धिरन्नादा जुद्धिवौन्नमव्यक्तमन्नादमव्यक्तं वान्नमश्चरम-\nन्नादमक्षरं वान्नं ्युरन्नादो खल्युवें परे देव एकीभवतीति परस्तान्न सन्ना-\nसन्न सदसदित्येतन्निवोणानुशासनमिति वेदाचुशासनमिति वेदानुशासनम्‌ ॥\nइति चतुदेशः खण्डः ॥ १४॥ ।",
+      "roman_transliteration": "parathivī vānnamāpo’nnādā jāpo vānnaṃ jyotirannādaṃ jyotivaunnaṃ vāyurannādoḥ\nvāyuvaujnamākādyo’nnād‌ ākāśo vānnamindriyāṇyannādānīndriyāṇi vānnaṃ ma~\nno’nnādaṃ mano vānnaṃ buddhirannādā juddhivaunnamavyaktamannādamavyaktaṃ vānnamaścarama-\nnnādamakṣaraṃ vānnaṃ yurannādo khalyuveṃ pare deva ekībhavatīti parastānna sannā-\nsanna sadasadityetannivoṇānuśāsanamiti vedācuśāsanamiti vedānuśāsanam‌ ||\niti catudeśaḥ khaṇḍaḥ || 14|| |",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "“Earth is food and water its eater; water is food and fire its eater; fire is food and wind its eater; wind is food and space its eater; space is food and the faculties their eater; the faculties are food and mind their eater; mind is food and intellect its eater; intellect is food and the Unmanifest its eater; the Unmanifest is food and the imperishable its eater; the imperishable is food and Death its eater. Death becomes one with the Supreme, beyond being and nonbeing. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-15",
+      "kind": "prose",
+      "locator": "Khaṇḍa 15",
+      "original_sanskrit": "अथ देनं रेकः प्रच्छ भगवन्योऽयं विक्ञानघन उत्कामन्स केन कतरटाव\nस्थानं दहतीति तस्मे ख होवाच योऽयं विज्ञानघन उत्क्रामन्प्राणं दहलयपानं\nव्यानयुदानं समानं वेरम्भं खुख्यमन्तयामं प्रभञ्जनं मारं उ्येनं श्वेतं क्ष्णं\nनागं दहति प्रथिच्यापस्तेजोवारवाकाशं दहति जागरितं सवसं सुषुतं तुरीयं\nच महतां च रोकं परं च खोक दहति लोकालोकं दहति धमाधम दहलय-\nभास्करमम्यादं निराखोकमतः. परं दहति महान्तं दहत्यव्यक्तं दहल्यक्चरं\nदहति श्त्युं दहति छल्युवें परे देव एकोभवतीति परस्तान्न सन्नासन्न सदस-\nदिव्येतन्िवीणानुदासनमिति वेदाजुशासनमिति वेदाजुशासनम्‌ ॥ इति पञ्च-\nद्राः खण्डः ॥ १५॥",
+      "roman_transliteration": "atha denaṃ rekaḥ praccha bhagavanyo’yaṃ vikñānaghana utkāmansa kena kataraṭāva\nsthānaṃ dahatīti tasme kha hovāca yo’yaṃ vijñānaghana utkrāmanprāṇaṃ dahalayapānaṃ\nvyānayudānaṃ samānaṃ verambhaṃ khukhyamantayāmaṃ prabhañjanaṃ māraṃ uyenaṃ śvetaṃ kṣṇaṃ\nnāgaṃ dahati prathicyāpastejovāravākāśaṃ dahati jāgaritaṃ savasaṃ suṣutaṃ turīyaṃ\nca mahatāṃ ca rokaṃ paraṃ ca khoka dahati lokālokaṃ dahati dhamādhama dahalaya-\nbhāskaramamyādaṃ nirākhokamataḥ. paraṃ dahati mahāntaṃ dahatyavyaktaṃ dahalyakcaraṃ\ndahati śtyuṃ dahati chalyuveṃ pare deva ekobhavatīti parastānna sannāsanna sadasa-\ndivyetanivīṇānudāsanamiti vedājuśāsanamiti vedājuśāsanam‌ || iti pañca-\ndrāḥ khaṇḍaḥ || 15||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "Raikva asked: “Lord, when the mass of awareness departs, what does it consume?” The Lord replied: “It consumes the vital breaths—Prāṇa, Apāna, Vyāna, Udāna, and Samāna—and the other currents and powers named here; it consumes earth, water, fire, wind, and space; waking, dream, deep sleep, and the fourth state; the higher worlds; the boundary between worlds; righteousness and unrighteousness; the sunless, limitless realm beyond; the Great, the Unmanifest, the imperishable, and Death. Death becomes one with the great Lord, beyond being and nonbeing. This is the teaching of liberation and of the Veda.”",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    },
+    {
+      "id": "khanda-16",
+      "kind": "prose",
+      "locator": "Khaṇḍa 16 (opening invocation and colophon)",
+      "original_sanskrit": "सोबाख्बीजव्रह्मो पनिषन्न प्रशान्ताय दातव्या नापुत्राय नारिष्याय नासं.\nवत्सररात्रोषिताय नापरिक्तातकुरशीखाय दातव्या नेव च प्रवक्तव्या । यख\nदेवे परा भक्तियेथा देवे तथा गुरो । तस्यते कथिता द्यौः प्रकाङान्ते महात्मन\nइत्येतन्निवाणानु शासनमिति वेदानुशासनमिति वेदानुशासनम्‌ ॥ इति षोडः\nच\nखण्डः ॥ १६ ॥ ॐ पूण॑मद्‌ इति शान्तिः ॥ इति सुवाोपनिषत्समाक्षा ॥",
+      "roman_transliteration": "sobākhbījavrahmo paniṣanna praśāntāya dātavyā nāputrāya nāriṣyāya nāsaṃ.\nvatsararātroṣitāya nāpariktātakuraśīkhāya dātavyā neva ca pravaktavyā | yakha\ndeve parā bhaktiyethā deve tathā guro | tasyate kathitā dyauḥ prakāṅānte mahātmana\nityetannivāṇānu śāsanamiti vedānuśāsanamiti vedānuśāsanam‌ || iti ṣoḍaḥ\nca\nkhaṇḍaḥ || 16 || oṃ pūṇa॑mad‌ iti śāntiḥ || iti suvāopaniṣatsamākṣā ||",
+      "synonyms": [
+        {
+          "term": "ātman",
+          "meaning": "the inward Self and ultimate reality"
+        },
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Self, identified here with all that exists"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "a subtle channel"
+        },
+        {
+          "term": "vijñānaghana",
+          "meaning": "a mass or fullness of consciousness"
+        }
+      ],
+      "english_translation": "This Subāla-Bīja-Brahma Upaniṣad is not to be imparted to one whose passions are unmastered, who has not approached a teacher as a student and lived with that teacher for a year, or whose family and conduct are unknown; neither should it be indiscriminately taught. These truths are to be taught to one whose devotion to the Lord is supreme and whose devotion to the teacher is equal. Then they shine forth in that great soul. This is the teaching of liberation and of the Veda. Om. May That nourish us; peace, peace, peace. Thus the Subāla Upaniṣad is complete.",
+      "review_flags": [
+        "First-pass translation from the local 1917 Nirnaya Sagar OCR. The OCR has damaged characters, headers, and at least some misrecognized section numerals; English follows the 16-section structure and the visible Sanskrit, with uncertain names/readings requiring scan collation."
+      ]
+    }
+  ]
+}

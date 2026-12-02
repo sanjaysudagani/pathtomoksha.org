@@ -1,0 +1,141 @@
+{
+  "id": "amritanada",
+  "order": 21,
+  "name_iast": "Amṛtanāda",
+  "name_devanagari": "अमृतनाद उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      166,
+      168
+    ],
+    "printed_pages": [
+      153,
+      155
+    ],
+    "verification": "Title, opening verse, thirty-nine numbered verses, closing peace formula, and colophon were checked against scan images 166–168. OCR assisted transcription; uncertain readings are flagged.",
+    "source_boundaries": "Amṛtanāda begins on scan page 166 (printed p. 153) after the Brahma Upaniṣad colophon and concludes on scan page 168 (printed p. 155), immediately before the Atharvaśiras title. It has thirty-nine numbered verses, an opening benediction, closing Śānti formula, and colophon."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "amritanada-opening-verses-1-8",
+      "kind": "mantra",
+      "locator": "Printed p. 153, title, benediction and verses 1–8",
+      "original_sanskrit": "अमृतनादोपनिषत् ॥ २२ ॥\nअमृतनादोपनिषत्प्रतिपाद्यं पराक्षरम् ॥\nत्रिपदानन्दसाम्राज्यं हृदि मे भातु संततम् ॥\nॐ सह नाववत्विति शान्तिः ॥ शास्त्राण्यधीत्य मेधावी अभ्यस्य च पुनः पुनः ॥ परमं ब्रह्म विज्ञाय उल्कावत् तान्यथोत्सृजेत् ॥ १ ॥ ओंकाररथमारुह्य विष्णुं कृत्वाथ सारथिम् ॥ ब्रह्मलोकपदान्वेषी रुद्राराधनतत्परः ॥ २ ॥ तावद्रथेन गन्तव्यं यावद्रथपथि स्थितः ॥ स्थाता रथपतिस्थानं रथमुत्सृज्य गच्छति ॥ ३ ॥ मात्रालिङ्गपदं कृत्वा शब्दव्यञ्जनवर्जितम् ॥ अस्वरेण मकारेण पदं सूक्ष्मं हि गच्छति ॥ ४ ॥ शब्दादिविषयान्पञ्च मनश्चैवातिचञ्चलम् ॥ चिन्तयेदात्मनो रश्मीन् प्रत्याहारः स उच्यते ॥ ५ ॥ प्रत्याहारस्तथा ध्यानं प्राणायामोऽथ धारणा ॥ तर्कश्चैव समाधिश्च षडङ्गो योग उच्यते ॥ ६ ॥ यथा पर्वतधातूनां दह्यन्ते धमनान्मलाः ॥ तथैन्द्रियकृता दोषा दह्यन्ते प्राणधारणात् ॥ ७ ॥ प्राणायामैर्दहेद्दोषान्धारणाभिश्च किल्बिषम् ॥ प्रत्याहारेण संसर्गान्ध्यानेनानीश्वरान्गुणान् ॥ ८ ॥",
+      "roman_transliteration": "amṛtanādopaniṣat || 22 ||\namṛtanādopaniṣatpratipādyaṃ parākṣaram ||\ntripadānandasāmrājyaṃ hṛdi me bhātu saṃtatam ||\noṃ saha nāvavatviti śāntiḥ || śāstrāṇyadhītya medhāvī abhyasya ca punaḥ punaḥ || paramaṃ brahma vijñāya ulkāvat tānyathotsṛjet || 1 || oṃkārarathamāruhya viṣṇuṃ kṛtvātha sārathim || brahmalokapadānveṣī rudrārādhanatatparaḥ || 2 || tāvadrathena gantavyaṃ yāvadrathapathi sthitaḥ || sthātā rathapatisthānaṃ rathamutsṛjya gacchati || 3 || mātrāliṅgapadaṃ kṛtvā śabdavyañjanavarjitam || asvareṇa makāreṇa padaṃ sūkṣmaṃ hi gacchati || 4 || śabdādiviṣayānpañca manaścaivāticañcalam || cintayedātmano raśmīn pratyāhāraḥ sa ucyate || 5 || pratyāhārastathā dhyānaṃ prāṇāyāmo’tha dhāraṇā || tarkaścaiva samādhiśca ṣaḍaṅgo yoga ucyate || 6 || yathā parvatadhātūnāṃ dahyante dhamanānmalāḥ || tathaindriyakṛtā doṣā dahyante prāṇadhāraṇāt || 7 || prāṇāyāmairdaheddoṣāndhāraṇābhiśca kilbiṣam || pratyāhāreṇa saṃsargāndhyānenānīśvarānguṇān || 8 ||",
+      "synonyms": [
+        {
+          "term": "amṛtanāda",
+          "meaning": "the sound of immortality"
+        },
+        {
+          "term": "pratyāhāra",
+          "meaning": "withdrawal of the senses"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration"
+        },
+        {
+          "term": "ṣaḍaṅga yoga",
+          "meaning": "six-limbed yoga"
+        }
+      ],
+      "english_translation": "Amṛtanāda Upaniṣad, number 22. May the supreme syllable taught by the Amṛtanāda shine continually in my heart, the sovereignty of the bliss of the three states. Om. May he protect us both. Having studied the scriptures and repeatedly practiced their teaching, the wise one should know supreme Brahman and then cast the texts aside like a torch used to find something. Mounting the chariot of Om, taking Viṣṇu as charioteer, one intent on worshiping Rudra seeks the state of Brahman. One rides the chariot only as long as one remains on the road; once the chariot’s destination is reached, one leaves it and proceeds. By making the syllable’s mark subtle and free of articulated sound, one reaches the subtle state through the soundless resonance of the final m. Withdrawal is turning the mind, exceedingly restless, away from the five objects of sound and the rest and directing its rays toward the self. Withdrawal, meditation, breath control, concentration, reasoning, and absorption are called the six limbs of yoga. As impurities in mountain ores are burned away by smelting, so faults caused by the senses are burned by holding the breath. Breath control burns faults, concentration burns defilement, withdrawal removes entanglements, and meditation overcomes qualities that obstruct mastery.",
+      "review_flags": [
+        "Verses 1–8 are OCR-assisted; some technical terms and the clause in verse 8 are difficult in this print."
+      ]
+    },
+    {
+      "id": "amritanada-verses-9-17",
+      "kind": "mantra",
+      "locator": "Printed pp. 153–154, verses 9–17",
+      "original_sanskrit": "किल्बिषं हि क्षयं नीत्वा रुचिरं चैव चिन्तयेत् ॥ ९ ॥ रेचकं पूरकं चैव वायोराकर्षणं तथा ॥ प्राणायामास्त्रयः प्रोक्ता रेचपूरककुम्भकाः ॥ १० ॥ सव्याहृतिं सप्रणवां गायत्रीं शिरसा सह ॥ त्रिः पठेदायतप्राणः प्राणायामः स उच्यते ॥ ११ ॥ उत्क्षिप्य वायुमाकाशं शून्यं कृत्वा निरात्मकम् ॥ शून्यभावे नियुञ्जीयाद्रेचकस्येति लक्षणम् ॥ १२ ॥ वक्त्रेणोत्पलनालेन तोयमाकर्षयेन्नरः ॥ एवं वायुर्ग्रहीतव्यः पूरकस्येति लक्षणम् ॥ १३ ॥ नोच्छ्वसेन्न च निश्वसेज्जैव गात्राणि चालयेत् ॥ एवं भावं नियुञ्जीयात्कुम्भकस्येति लक्षणम् ॥ १४ ॥ अन्धवत्पश्य रूपाणि शब्दं बधिरवच्छृणु ॥ काष्ठवत्पश्य वै देहं प्रशान्तस्येति लक्षणम् ॥ १५ ॥ मनःसंकल्पकं ध्यात्वा संक्षिप्यात्मनि बुद्धिमान् ॥ धारयित्वा तथात्मानं धारणा परिकीर्तिता ॥ १६ ॥ आगमस्याविरोधेन ऊहनं तर्क उच्यते ॥ समं मन्येत यल्लब्ध्वा स समाधिः प्रकीर्तितः ॥ १७ ॥",
+      "roman_transliteration": "kilbiṣaṃ hi kṣayaṃ nītvā ruciraṃ caiva cintayet || 9 || recakaṃ pūrakaṃ caiva vāyorākarṣaṇaṃ tathā || prāṇāyāmāstrayaḥ proktā recapūrakakumbhakāḥ || 10 || savyāhṛtiṃ sapraṇavāṃ gāyatrīṃ śirasā saha || triḥ paṭhedāyataprāṇaḥ prāṇāyāmaḥ sa ucyate || 11 || utkṣipya vāyumākāśaṃ śūnyaṃ kṛtvā nirātmakam || śūnyabhāve niyuñjīyādrecakasyeti lakṣaṇam || 12 || vaktreṇotpalanālena toyamākarṣayennaraḥ || evaṃ vāyurgrahītavyaḥ pūrakasyeti lakṣaṇam || 13 || nocchvasenna ca niśvasejjaiva gātrāṇi cālayet || evaṃ bhāvaṃ niyuñjīyātkumbhakasyeti lakṣaṇam || 14 || andhavatpaśya rūpāṇi śabdaṃ badhiravacchṛṇu || kāṣṭhavatpaśya vai dehaṃ praśāntasyeti lakṣaṇam || 15 || manaḥsaṃkalpakaṃ dhyātvā saṃkṣipyātmani buddhimān || dhārayitvā tathātmānaṃ dhāraṇā parikīrtitā || 16 || āgamasyāvirodhena ūhanaṃ tarka ucyate || samaṃ manyeta yallabdhvā sa samādhiḥ prakīrtitaḥ || 17 ||",
+      "synonyms": [
+        {
+          "term": "recaka",
+          "meaning": "exhalation"
+        },
+        {
+          "term": "pūraka",
+          "meaning": "inhalation"
+        },
+        {
+          "term": "kumbhaka",
+          "meaning": "breath retention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorption"
+        }
+      ],
+      "english_translation": "Having brought defilement to an end, one should contemplate what is beautiful. Exhalation, inhalation, and drawing in the breath are named as the three practices of breath control: exhaling, filling, and retaining. With breath extended, one recites the Gāyatrī together with its vyāhṛtis, Om, and the head formula three times; this is called breath control. Lifting the breath into space and making it empty and selfless, one should settle into emptiness: this describes exhalation. A person should draw in air as if through a lotus stalk; this describes inhalation. One should neither breathe out nor breathe in, nor move the limbs, but remain steadily in that condition; this describes retention. See forms as though blind, hear sound as though deaf, and regard the body as wood: this is the mark of serenity. The wise one gathers the mind’s intentions and intellect into the self and holds the self there; this is called concentration. Reasoning is inquiry that does not contradict revelation. Having attained evenness, one regards all as equal; this is called absorption.",
+      "review_flags": [
+        "The printed descriptions of breath-control techniques are obscure and should not be treated as practical medical guidance; some terms in verses 12–14 are textually uncertain."
+      ]
+    },
+    {
+      "id": "amritanada-verses-18-27",
+      "kind": "mantra",
+      "locator": "Printed p. 154, verses 18–27",
+      "original_sanskrit": "भूमौ दर्भासने रम्ये सर्वदोषविवर्जिते ॥ रज्वा मनोमयीं दृष्टिं बद्ध्वा वै रथमण्डले ॥ १८ ॥ पद्मकं स्वस्तिकं वापि भद्रासनमथापि वा ॥ बद्ध्वा योगासनं सम्यगुत्तराभिमुखः स्थितः ॥ १९ ॥ नासिकापुटमङ्गुल्या पिधायैकेन मारुतम् ॥ आकृष्य धारयेद्दिव्यं शब्दमेव विचिन्तयेत् ॥ २० ॥ ओमित्येकाक्षरं ब्रह्म ओमित्येतेन रेचयेत् ॥ दिव्यमन्त्रेण बहुधा ज्योतिषामलमुक्तये ॥ २१ ॥ पश्चाद्वायेत्पूर्वोक्तक्रमेण मन्त्रविद्बुधः ॥ स्थूलादिस्थूलसूक्ष्मं च नाभेरूर्ध्वमुपक्रमः ॥ २२ ॥ तिर्यगूर्ध्वमधोदृष्टं विहाय च महामतिः ॥ स्थिरस्थायी विनिष्कम्पः सदा योगं समभ्यसेत् ॥ २३ ॥ नाभिमात्रविनिष्कम्पो धारणा योजनं तथा ॥ द्वादशमात्रो योगस्तु कालतो नियमः स्मृतः ॥ २४ ॥ अघोषमव्यञ्जनमस्वरं च यत्तालुकण्ठोष्ठमनासिकं च यत् ॥ अरेफजातमुभोष्मवर्जितं यदक्षरं न क्षरते कथञ्चित् ॥ २५ ॥ येनासौ गच्छते मार्गं प्राणस्तेनाभिगच्छति ॥ अतस्तमभ्यसेन्नित्यं यन्मार्गगमनाय वै ॥ २६ ॥ हृद्द्वारं वायुद्वारं च मूर्ध्नि द्वारमथापरम् ॥ मोक्षद्वारं विदुश्चैव सुषिरं मण्डलं विदुः ॥ २७ ॥",
+      "roman_transliteration": "bhūmau darbhāsane ramye sarvadoṣavivarjite || rajvā manomayīṃ dṛṣṭiṃ baddhvā vai rathamaṇḍale || 18 || padmakaṃ svastikaṃ vāpi bhadrāsanamathāpi vā || baddhvā yogāsanaṃ samyaguttarābhimukhaḥ sthitaḥ || 19 || nāsikāpuṭamaṅgulyā pidhāyaikena mārutam || ākṛṣya dhārayeddivyaṃ śabdameva vicintayet || 20 || omityekākṣaraṃ brahma omityetena recayet || divyamantreṇa bahudhā jyotiṣāmalamuktaye || 21 || paścādvāyetpūrvoktakrameṇa mantravidbudhaḥ || sthūlādisthūlasūkṣmaṃ ca nābherūrdhvamupakramaḥ || 22 || tiryagūrdhvamadhodṛṣṭaṃ vihāya ca mahāmatiḥ || sthirasthāyī viniṣkampaḥ sadā yogaṃ samabhyaset || 23 || nābhimātraviniṣkampo dhāraṇā yojanaṃ tathā || dvādaśamātro yogastu kālato niyamaḥ smṛtaḥ || 24 || aghoṣamavyañjanamasvaraṃ ca yattālukaṇṭhoṣṭhamanāsikaṃ ca yat || arephajātamubhoṣmavarjitaṃ yadakṣaraṃ na kṣarate kathañcit || 25 || yenāsau gacchate mārgaṃ prāṇastenābhigacchati || atastamabhyasennityaṃ yanmārgagamanāya vai || 26 || hṛddvāraṃ vāyudvāraṃ ca mūrdhni dvāramathāparam || mokṣadvāraṃ viduścaiva suṣiraṃ maṇḍalaṃ viduḥ || 27 ||",
+      "synonyms": [
+        {
+          "term": "darbha",
+          "meaning": "sacred grass"
+        },
+        {
+          "term": "āsana",
+          "meaning": "yogic seat or posture"
+        },
+        {
+          "term": "Oṃ",
+          "meaning": "the single-syllable Brahman"
+        },
+        {
+          "term": "mokṣadvāra",
+          "meaning": "gateway to liberation"
+        }
+      ],
+      "english_translation": "On a pleasant seat of darbha grass, free of faults, the practitioner should bind the mind’s vision to the chariot’s course. Taking the lotus, svastika, or auspicious posture, one should establish the yoga seat properly and face north. Closing one nostril with a finger, draw in and hold the breath, contemplating the divine sound. Exhale with Om, the single syllable that is Brahman, the divine mantra that releases the pure lights in their manifold forms. Then, wise in mantra, practice in the order already taught, proceeding from the gross to the subtler above the navel. Giving up the gaze directed sideways, upward, or downward, the great-minded practitioner should practice yoga continually, steady and unmoving. Fixity at the navel, concentration, and the joining of the limbs are prescribed; twelve measures of time are the rule for yoga. The imperishable syllable is without voiced sound, consonant, or vowel, formed neither at palate, throat, lips, nor nose, without r or sibilants, and never decays. The breath travels by the path through which the practitioner goes; therefore that path should be practiced continually. The heart, the breath, and the crown are gateways; the subtle aperture and the circle are known as the gateway to liberation.",
+      "review_flags": [
+        "Several technical phrases and the description of the imperishable syllable are damaged or obscure in the scan; some word forms are normalized from the visible print."
+      ]
+    },
+    {
+      "id": "amritanada-verses-28-39-closing",
+      "kind": "mantra",
+      "locator": "Printed pp. 154–155, verses 28–39, closing peace formula and colophon",
+      "original_sanskrit": "भयं क्रोधमथालस्यमतिस्वप्नमतिजागरम् ॥ अत्याहारमनाहारं नित्यं योगी विवर्जयेत् ॥ २८ ॥ अनेन विधिना सम्यक्किलमभ्यस्यते क्रमात् ॥ स्वयं उत्पद्यते ज्ञानं त्रिभिर्मासैर्न संशयः ॥ २९ ॥ चतुर्भिः पश्यते देवान्पञ्चभिर्विततक्रमान् ॥ इच्छयाप्नोति कैवल्यं षष्ठे मासि न संशयः ॥ ३० ॥ पार्थिवः पञ्चमात्रस्तु चतुर्मात्रस्तु वारुणः ॥ आग्नेयस्तु त्रिमात्रोऽसौ वायव्यस्तु द्विमात्रकः ॥ ३१ ॥ एकमात्रस्तथाकाशो ह्यमात्रं तु विचिन्तयेत् ॥ संधिं कृत्वा तु मनसा विचिन्तयेदात्मनात्मनि ॥ ३२ ॥ त्रिंशत्पर्वाङ्गुलः प्राणो यच्च प्राणे प्रतिष्ठितः ॥ एष प्राण इति ख्यातो बाह्यप्राणस्य गोचरः ॥ ३३ ॥ अशीतिश्च शतं चैव सहस्राणि त्रयोदश ॥ लक्षरेको विनिश्वासोऽहोरात्रप्रमाणतः ॥ ३४ ॥ प्राण आद्यो हृदि स्थाने अपानस्तु पुनर्गुदे ॥ समानो नाभिदेशे तु उदानः कण्ठमाश्रितः ॥ ३५ ॥ व्यानः सर्वेषु चाङ्गेषु व्याप्य तिष्ठति सर्वदा ॥ अथ वर्णास्तु पञ्चानां प्राणादीनामनुक्रमात् ॥ ३६ ॥ रक्तवर्णो मणिप्रख्यः प्राणवायुः प्रकीर्तितः ॥ अपानस्तस्य मध्ये तु इन्द्रगोपसमप्रभः ॥ ३७ ॥ समानस्तु द्वयोर्मध्ये गोक्षीरधवलप्रभः ॥ आपाण्डर उदानश्च व्यानो ह्यर्चिःसमप्रभः ॥ ३८ ॥ यस्येदं मण्डलं भित्त्वा मारुतो याति मूर्धनि ॥ यत्र यत्र म्रियते वापि न स भूयोऽभिजायते ॥ ३९ ॥ ॐ सह नाववत्विति शान्तिः ॥ इत्यमृतनादोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "bhayaṃ krodhamathālasyamatisvapnamatijāgaram || atyāhāramanāhāraṃ nityaṃ yogī vivarjayet || 28 || anena vidhinā samyakkilamabhyasyate kramāt || svayaṃ utpadyate jñānaṃ tribhirmāsairna saṃśayaḥ || 29 || caturbhiḥ paśyate devānpañcabhirvitatakramān || icchayāpnoti kaivalyaṃ ṣaṣṭhe māsi na saṃśayaḥ || 30 || pārthivaḥ pañcamātrastu caturmātrastu vāruṇaḥ || āgneyastu trimātro’sau vāyavyastu dvimātrakaḥ || 31 || ekamātrastathākāśo hyamātraṃ tu vicintayet || saṃdhiṃ kṛtvā tu manasā vicintayedātmanātmani || 32 || triṃśatparvāṅgulaḥ prāṇo yacca prāṇe pratiṣṭhitaḥ || eṣa prāṇa iti khyāto bāhyaprāṇasya gocaraḥ || 33 || aśītiśca śataṃ caiva sahasrāṇi trayodaśa || lakṣareko viniśvāso’horātrapramāṇataḥ || 34 || prāṇa ādyo hṛdi sthāne apānastu punargude || samāno nābhideśe tu udānaḥ kaṇṭhamāśritaḥ || 35 || vyānaḥ sarveṣu cāṅgeṣu vyāpya tiṣṭhati sarvadā || atha varṇāstu pañcānāṃ prāṇādīnāmanukramāt || 36 || raktavarṇo maṇiprakhyaḥ prāṇavāyuḥ prakīrtitaḥ || apānastasya madhye tu indragopasamaprabhaḥ || 37 || samānastu dvayormadhye gokṣīradhavalaprabhaḥ || āpāṇḍara udānaśca vyāno hyarciḥsamaprabhaḥ || 38 || yasyedaṃ maṇḍalaṃ bhittvā māruto yāti mūrdhani || yatra yatra mriyate vāpi na sa bhūyo’bhijāyate || 39 || oṃ saha nāvavatviti śāntiḥ || ityamṛtanādopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "kaivalya",
+          "meaning": "liberation; absolute freedom"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "apāna",
+          "meaning": "downward-moving breath"
+        },
+        {
+          "term": "vyāna",
+          "meaning": "diffusive vital breath"
+        }
+      ],
+      "english_translation": "The yogin should always avoid fear, anger, laziness, excessive sleep and wakefulness, overeating, and fasting. By properly practicing this method in sequence, knowledge arises spontaneously within three months, without doubt. In four months one sees the gods; in five, their extended order; by one’s own will one attains liberation in the sixth month, without doubt. The earth element is five measures, water four, fire three, and air two; space is one measure, while the measureless should be contemplated. Joining the mind, one should contemplate the self within the self. The breath extends through thirty joints and fingers, and that which is established in breath is known as the vital breath, the domain of external respiration. In a day and night there are 21,600 breaths. The primary breath is in the heart, apāna in the lower abdomen, samāna at the navel, udāna in the throat, and vyāna pervades all the limbs continually. The five vital breaths are then described by color: prāṇa is red and jewel-like; apāna shines like the indragopa insect; samāna is white like cow’s milk; udāna is pale; and vyāna shines like a flame. Whoever pierces this circle and the breath rises to the crown is not born again, wherever death may occur. Om. Peace, with the formula “May he protect us both.” Here ends the Amṛtanāda Upaniṣad.",
+      "review_flags": [
+        "The breath counts and promised timetable are traditional yogic claims from the source. Some measurements, colors, and the first half of verse 39 are difficult; readings should be collated."
+      ]
+    }
+  ]
+}
