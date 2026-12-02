@@ -1,0 +1,327 @@
+{
+  "id": "darshana",
+  "order": 90,
+  "name_iast": "Darśana (Jābāla-darśana)",
+  "name_devanagari": "जाबालदर्शन उपनिषद्",
+  "veda": "Sāmaveda",
+  "source": {
+    "source_id": "antigravity-ebharati-jabala-darshana",
+    "edition": "eBhāratī Sampat Sanskrit-only witness, Jābāla-darśana Upaniṣad",
+    "verification": "Nine explicit khāṇḍa headings and closing colophons identified in the local witness. The source includes a title, meditation verse, Āpyāyantu peace invocation and nine khāṇḍas.",
+    "source_boundaries": "Full supplied witness through ninth khāṇḍa colophon; no commentary or Hindi material included."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "needs_collation",
+  "records": [
+    {
+      "id": "darshana-khanda-1",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 1",
+      "original_sanskrit": "जाबालदर्शनोपनिषत्\nजाबालदर्शनोपनिषत् ।\nयमाद्यष्टाङ्गयोगेद्धं ब्रह्ममात्रप्रबोधतः ।\nयोगिनो यत्पदं यान्ति तत्कैवल्यपदं भजे ॥\nॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्शुः श्रोत्रमथो बलमिन्द्रियाणि च ॥\nसर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकरोदनिराकरणमस्त्वनिराकरणं मेस्तु तदात्मनि निरते य उपनिषत्सु\nधर्मास्ते मयि सन्तु ते मयि सन्तु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nप्रथमः खण्डः।\nहरिः ॐ ॥ दत्तात्रेयो महायोगी भगवान्भूतभावनः ।\nचतुर्भुजो महाविष्णुर्योगसाम्राज्यदीक्शितः ॥ १॥\nतस्य शिष्यो मुनिवरः साङ्कृतिर्नाम भक्तिमान् ।\nपप्रच्च्ह गुरुमेकान्ते प्राञ्जलिर्विनयान्वितः ॥ २॥\nभगवन्ब्रूहि मे योगं साष्टाङ्गं सप्रपञ्चकम् ।\nयेन विज्ञातमात्रेण जीवन्मुक्तो भवाम्यहम् ॥ ३॥\nसाङ्कृते श्रुणु वक्श्यामि योगं साष्टाङ्गदर्शनम् ।\nयमश्च नियमश्चैव तथैवासनमेव च ॥ ४॥\nप्राणायामस्तथा ब्रह्मन्प्रत्याहारस्ततः परम् ।\nधारणा च तथा ध्यानं समाधिश्चाष्टमं मुने ॥ ५॥\nअहिंसा सत्यमस्तेयं ब्रह्मचर्यं दयार्जवम् ।\nक्शमा धृतिर्मिताहारः शौचं चैव यमा दश ॥ ६॥\nवेदोक्तेन प्रकारेण विना सत्यं तपोधन ।\nकायेन मनसा वाचा हिंसाऽहिंसा न चान्यथा ॥ ७॥\nआत्मा सर्वगतोऽच्च्हेद्यो न ग्राह्य इति मे मतिः ।\nस चाहिंसा वरा प्रोक्ता मुने वेदान्तवेदिभिः ॥ ८॥\nचक्शुरादीन्द्रियैर्दृष्टं श्रुतं घ्रातं मुनीश्वर ।\nतस्यैवोक्तिर्भवेत्सत्यं विप्र तन्नान्यथा भवेत् ॥ ९॥\nसर्वं सत्यं परं ब्रह्म न चान्यदिति या मतिः ।\nतच्च सत्यं वरं प्रोक्तं वेदान्तज्ञानपारगैः ॥ १०॥\nअन्यदीये तृणे रत्ने काञ्चने मौक्तिकेऽपि च ।\nमनसा विनिवृत्तिर्या तदस्तेयं विदुर्बुधाः ॥ ११॥\nआत्मन्यनात्मभावेन व्यवहारविवर्जितम् ।\nयत्तदस्तेयमित्युक्तमात्मविद्भिर्महामते ॥ १२॥\nकायेन वाचा मनसा स्त्रीणां परिविवर्जनम् ।\nऋतौ भार्यां तदा स्वस्य ब्रह्मचर्यं तदुच्यते ॥ १३॥\nब्रह्मभावे मनश्चारं ब्रह्मचर्यं परन्तप ॥ १४॥\nस्वात्मवत्सर्वभूतेषु कायेन मनसा गिरा ।\nअनुज्ञा या दया सैव प्रोक्ता वेदान्तवेदिभिः ॥ १५॥\nपुत्रे मित्रे कलत्रे च रिपौ स्वात्मनि सन्ततम् ।\nएकरूपं मुने यत्तदार्जवं प्रोच्यते मया ॥ १६॥\nकायेन मनसा वाचा शत्रुभिः परिपीडिते ।\nबुद्धिक्शोभनिवृत्तिर्या क्शमा सा मुनिपुङ्गव ॥ १७॥\nवेदादेव विनिर्मोक्शः संसारस्य न चान्यथा ।\nइति विज्ञाननिष्पत्तिर्धृतिः प्रोक्ता हि वैदिकैः ।\nअहमात्मा न चान्योऽस्मीत्येवमप्रच्युता मतिः ॥ १८॥\nअल्पमृष्टाशनाभ्यां च चतुर्थांशावशेषकम् ।\nतस्माद्योगानुगुण्येन भोजनं मितभोजनम् ॥ १९॥\nस्वदेहमलनिर्मोक्शो मृज्जलाभ्यां महामुने ।\nयत्तच्च्हौचं भवेद्बाह्यं मानसं मननं विदुः ।\nअहं शुद्ध इति ज्ञानं शौचमाहुर्मनीषिणः ॥ २०॥\nअत्यन्तमलिनो देहो देही चात्यन्तनिर्मलः ।\nउभयोरन्तरं ज्ञात्वा कस्य शौचं विधीयते ॥ २१॥\nज्ञानशौचं परित्यज्य बाह्ये यो रमते नरः ।\nस मूढः का~चनं त्यक्त्वा लोष्ठं गृह्णाति सुव्रत ॥ २२॥\nज्ञानामृतेन तृप्तस्य कृतकृत्यस्य योगिनः ।\nन चास्ति किञ्चित्कर्तव्यमस्ति चेन्न स तत्त्ववित् ॥ २३॥\nलोकत्रयेऽपि कर्तव्यं किञ्चिन्नास्त्यात्मवेदिनाम् ॥ २४॥\nतस्मात्सर्वप्रयत्नेन मुनेऽहिंसादिसाधनैः ।\nआत्मानमक्शरं ब्रह्म विद्धि ज्ञानात्तु वेदनात् ॥ २५॥\nइति प्रथमः खण्डः ॥ १॥",
+      "roman_transliteration": "jābāladarśanopaniṣat\njābāladarśanopaniṣat |\nyamādyaṣṭāṅgayogeddhaṃ brahmamātraprabodhataḥ |\nyogino yatpadaṃ yānti tatkaivalyapadaṃ bhaje ||\noṃ āpyāyantu mamāṅgāni vākprāṇaścakśuḥ śrotramatho balamindriyāṇi ca ||\nsarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma\nnirākarodanirākaraṇamastvanirākaraṇaṃ mestu tadātmani nirate ya upaniṣatsu\ndharmāste mayi santu te mayi santu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nprathamaḥ khaṇḍaḥ|\nhariḥ oṃ || dattātreyo mahāyogī bhagavānbhūtabhāvanaḥ |\ncaturbhujo mahāviṣṇuryogasāmrājyadīkśitaḥ || 1||\ntasya śiṣyo munivaraḥ sāṅkṛtirnāma bhaktimān |\npapraccha gurumekānte prāñjalirvinayānvitaḥ || 2||\nbhagavanbrūhi me yogaṃ sāṣṭāṅgaṃ saprapañcakam |\nyena vijñātamātreṇa jīvanmukto bhavāmyaham || 3||\nsāṅkṛte śruṇu vakśyāmi yogaṃ sāṣṭāṅgadarśanam |\nyamaśca niyamaścaiva tathaivāsanameva ca || 4||\nprāṇāyāmastathā brahmanpratyāhārastataḥ param |\ndhāraṇā ca tathā dhyānaṃ samādhiścāṣṭamaṃ mune || 5||\nahiṃsā satyamasteyaṃ brahmacaryaṃ dayārjavam |\nkśamā dhṛtirmitāhāraḥ śaucaṃ caiva yamā daśa || 6||\nvedoktena prakāreṇa vinā satyaṃ tapodhana |\nkāyena manasā vācā hiṃsā’hiṃsā na cānyathā || 7||\nātmā sarvagato’cchedyo na grāhya iti me matiḥ |\nsa cāhiṃsā varā proktā mune vedāntavedibhiḥ || 8||\ncakśurādīndriyairdṛṣṭaṃ śrutaṃ ghrātaṃ munīśvara |\ntasyaivoktirbhavetsatyaṃ vipra tannānyathā bhavet || 9||\nsarvaṃ satyaṃ paraṃ brahma na cānyaditi yā matiḥ |\ntacca satyaṃ varaṃ proktaṃ vedāntajñānapāragaiḥ || 10||\nanyadīye tṛṇe ratne kāñcane mauktike’pi ca |\nmanasā vinivṛttiryā tadasteyaṃ vidurbudhāḥ || 11||\nātmanyanātmabhāvena vyavahāravivarjitam |\nyattadasteyamityuktamātmavidbhirmahāmate || 12||\nkāyena vācā manasā strīṇāṃ parivivarjanam |\nṛtau bhāryāṃ tadā svasya brahmacaryaṃ taducyate || 13||\nbrahmabhāve manaścāraṃ brahmacaryaṃ parantapa || 14||\nsvātmavatsarvabhūteṣu kāyena manasā girā |\nanujñā yā dayā saiva proktā vedāntavedibhiḥ || 15||\nputre mitre kalatre ca ripau svātmani santatam |\nekarūpaṃ mune yattadārjavaṃ procyate mayā || 16||\nkāyena manasā vācā śatrubhiḥ paripīḍite |\nbuddhikśobhanivṛttiryā kśamā sā munipuṅgava || 17||\nvedādeva vinirmokśaḥ saṃsārasya na cānyathā |\niti vijñānaniṣpattirdhṛtiḥ proktā hi vaidikaiḥ |\nahamātmā na cānyo’smītyevamapracyutā matiḥ || 18||\nalpamṛṣṭāśanābhyāṃ ca caturthāṃśāvaśeṣakam |\ntasmādyogānuguṇyena bhojanaṃ mitabhojanam || 19||\nsvadehamalanirmokśo mṛjjalābhyāṃ mahāmune |\nyattacchaucaṃ bhavedbāhyaṃ mānasaṃ mananaṃ viduḥ |\nahaṃ śuddha iti jñānaṃ śaucamāhurmanīṣiṇaḥ || 20||\natyantamalino deho dehī cātyantanirmalaḥ |\nubhayorantaraṃ jñātvā kasya śaucaṃ vidhīyate || 21||\njñānaśaucaṃ parityajya bāhye yo ramate naraḥ |\nsa mūḍhaḥ kā~canaṃ tyaktvā loṣṭhaṃ gṛhṇāti suvrata || 22||\njñānāmṛtena tṛptasya kṛtakṛtyasya yoginaḥ |\nna cāsti kiñcitkartavyamasti cenna sa tattvavit || 23||\nlokatraye’pi kartavyaṃ kiñcinnāstyātmavedinām || 24||\ntasmātsarvaprayatnena mune’hiṃsādisādhanaiḥ |\nātmānamakśaraṃ brahma viddhi jñānāttu vedanāt || 25||\niti prathamaḥ khaṇḍaḥ || 1||",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "The opening meditation salutes the state attained through the eight-limbed yoga and invokes peace. Dattātreya, the great yogin, teaches Sāṃkṛti the eight limbs: restraint, observance, posture, breath regulation, withdrawal, concentration, meditation, and absorption. He explains the ten restraints, including non-harm, truth, non-stealing, continence, compassion, straightforwardness, patience, steadiness, moderation in food, and purity. These are grounded in seeing the imperishable Self in all beings. The section explains the inner meanings of truth, non-stealing, continence, compassion, and patience, and concludes by urging knowledge of the imperishable Brahman through realization.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    },
+    {
+      "id": "darshana-khanda-2",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 2",
+      "original_sanskrit": "अथ द्वितीयखण्डः।\nतपः सन्तोषमास्तिक्यं दानमीश्वरपूजनम् ।\nसिद्धान्तश्रवणं चैव ह्रीर्मतिश्च जपो व्रतम् ॥ १॥\nएते च नियमाः प्रोक्तास्तान्वक्श्यामि क्रमाच्च्हृणु ॥ २॥\nवेदोक्तेन प्रकारेण कृच्च्ह्रचान्द्रयणादिभिः ।\nशरीरशोषणं यत्तत्तप इत्युच्यते बुधैः ॥ ३॥\nको वा मोक्शः कथं तेन संसारं प्रतिपन्नवान् ।\nइत्यालोकनमर्थज्ञास्तपः शंसन्ति पण्डिताः ॥ ४॥\nयदृच्च्हालाभतो नित्यं प्रीतिर्या जायते नृणाम् ।\nतत्सन्तोषं विदुः प्राज्ञाः परिज्ञानैकतत्पराः ॥ ५॥\nब्रह्मादिलोकपर्यन्ताद्विरक्त्या यल्लभेत्प्रियम् ।\nसर्वत्र विगतस्नेहः सन्तोषं परमं विदुः ।\nश्रौते स्मार्ते च विश्वासो यत्तदास्तिक्यमुच्यते ॥ ६॥\nन्यायार्जितधनं श्रान्ते श्रद्धया वैदिके जने ।\nअन्यद्वा यत्प्रदीयन्ते तद्दानं प्रोच्यते मया ॥ ७॥\nरागाद्यपेतं हृदयं वागदुष्टानृतादिना ।\nहिंसादिरहितं कर्म यत्तदीश्वरपूजनम् ॥ ८॥\nसत्यं ज्ञानमनन्तं च परानन्दं परं ध्रुवम् ।\nप्रत्यगित्यवगन्तव्यं वेदान्तश्रवणं बुधाः ॥ ९॥\nवेदलौकिकमार्गेषु कुत्सितं कर्म यद्भवेत् ।\nतस्मिन्भवति या लज्जा ह्रीः सैवेति प्रकीर्तिता ।\nवैदिकेषु च सर्वेषु श्रद्धा या सा मतिर्भवेत् ॥ १०॥\nगुरुणा चोपदिष्टोऽपि तत्र सम्बन्धवर्जितः ।\nवेदोक्तेनैव मार्गेण मन्त्राभ्यासो जपः स्मृतः ॥ ११॥\nकल्पसूत्रे तथा वेदे धर्मशास्त्रे पुराणके ।\nइतिहासे च वृत्तिर्या स जपः प्रोच्यते मया ॥ १२॥\nजपस्तु द्विविधः प्रोक्तो वाचिको मानसस्तथा ॥ १३॥\nवाचिकोपांशुरुच्चैश्च द्विविधः परिकीर्तितः ।\nमानसोमननध्यानभेदाद्द्वैविध्यमाश्रितः ॥ १४॥\nउच्चैर्जपादुपांशुश्च सहस्रगुणमुच्यते ।\nमानसश्च तथोपांशोः सहस्रगुणमुच्यते ॥ १५॥\nउच्चैर्जपश्च सर्वेषां यथोक्तफलदो भवेत् ।\nनीचैःश्रोत्रेण चेन्मन्त्रः श्रुतश्चेन्निष्फलं भवेत् ॥ १६॥ इति॥\nइति द्वितीयः खण्डः ॥ २॥",
+      "roman_transliteration": "atha dvitīyakhaṇḍaḥ|\ntapaḥ santoṣamāstikyaṃ dānamīśvarapūjanam |\nsiddhāntaśravaṇaṃ caiva hrīrmatiśca japo vratam || 1||\nete ca niyamāḥ proktāstānvakśyāmi kramācchṛṇu || 2||\nvedoktena prakāreṇa kṛcchracāndrayaṇādibhiḥ |\nśarīraśoṣaṇaṃ yattattapa ityucyate budhaiḥ || 3||\nko vā mokśaḥ kathaṃ tena saṃsāraṃ pratipannavān |\nityālokanamarthajñāstapaḥ śaṃsanti paṇḍitāḥ || 4||\nyadṛcchālābhato nityaṃ prītiryā jāyate nṛṇām |\ntatsantoṣaṃ viduḥ prājñāḥ parijñānaikatatparāḥ || 5||\nbrahmādilokaparyantādviraktyā yallabhetpriyam |\nsarvatra vigatasnehaḥ santoṣaṃ paramaṃ viduḥ |\nśraute smārte ca viśvāso yattadāstikyamucyate || 6||\nnyāyārjitadhanaṃ śrānte śraddhayā vaidike jane |\nanyadvā yatpradīyante taddānaṃ procyate mayā || 7||\nrāgādyapetaṃ hṛdayaṃ vāgaduṣṭānṛtādinā |\nhiṃsādirahitaṃ karma yattadīśvarapūjanam || 8||\nsatyaṃ jñānamanantaṃ ca parānandaṃ paraṃ dhruvam |\npratyagityavagantavyaṃ vedāntaśravaṇaṃ budhāḥ || 9||\nvedalaukikamārgeṣu kutsitaṃ karma yadbhavet |\ntasminbhavati yā lajjā hrīḥ saiveti prakīrtitā |\nvaidikeṣu ca sarveṣu śraddhā yā sā matirbhavet || 10||\nguruṇā copadiṣṭo’pi tatra sambandhavarjitaḥ |\nvedoktenaiva mārgeṇa mantrābhyāso japaḥ smṛtaḥ || 11||\nkalpasūtre tathā vede dharmaśāstre purāṇake |\nitihāse ca vṛttiryā sa japaḥ procyate mayā || 12||\njapastu dvividhaḥ prokto vāciko mānasastathā || 13||\nvācikopāṃśuruccaiśca dvividhaḥ parikīrtitaḥ |\nmānasomananadhyānabhedāddvaividhyamāśritaḥ || 14||\nuccairjapādupāṃśuśca sahasraguṇamucyate |\nmānasaśca tathopāṃśoḥ sahasraguṇamucyate || 15||\nuccairjapaśca sarveṣāṃ yathoktaphalado bhavet |\nnīcaiḥśrotreṇa cenmantraḥ śrutaścenniṣphalaṃ bhavet || 16|| iti||\niti dvitīyaḥ khaṇḍaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "The ten observances are austerity, contentment, faith, giving, worship of the Lord, listening to the teaching, modesty, discernment, recitation, and vows. The text explains their meaning and distinguishes verbal and mental recitation. Subtle and mental repetition are praised, while practice is joined to understanding.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    },
+    {
+      "id": "darshana-khanda-3",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 3",
+      "original_sanskrit": "अथ तृतीयः खण्डः।\nस्वस्तिकं गोमुखं पद्मं वीरसिंहासने तथा ।\nभद्रं मुक्तासनं चैव मयूरासनमेव च ॥ १॥\nसुखासनसमाख्यं च नवमं मुनिपुङ्गव ।\nजानूर्वोरन्तरे कृत्वा सम्यक् पादतले उभे ॥ २॥\nसमग्रीवशिरःकायः स्वस्तिकं नित्यमभ्यसेत् ।\nसव्ये दक्शिणगुल्फं तु पृष्ठपार्श्वे नियोजयेत् ॥ ३॥\nदक्शिणेऽपि तथा सव्यं गोमुखं तत्प्रचक्शते ।\nअङ्गुष्ठावधि गृह्णीयाद्धस्ताभ्यां व्युत्क्रमेण तु ॥ ४॥\nऊर्वोरुपरि विप्रेन्द्र कृत्वा पादतलद्वयम् ।\nपद्मासनं भवेत्प्राज्ञ सर्वरोगभयापहम् ॥ ५॥\nदक्शिणेतरपादं तु दक्शिणोरुणि विन्यसेत् ।\nऋजुकायः समासीनो वीरासनमुदाहृतम् ॥ ६॥\nगुल्फौ तु वृषणस्याधः सीवन्याः पार्श्वयोः क्शिपेत् ।\nपार्श्वपादौ च पाणिभ्यां दृढं बद्ध्वा सुनिश्चलम् ।\nभद्रासनं भवेदेतद्विषरोगविनाशनम् ॥ ७॥\nनिपीड्य सीवनीं सूक्श्मं दक्शिणेतरगुल्फतः ।\nवामं याम्येन गुल्फेन मुक्तासनमिदं भवेत् ॥ ८॥\nमेढ्रादुपरि निक्शिप्य सव्यं गुल्फं ततोपरि ।\nगुल्फान्तरं च सङ्क्शिप्य मुक्तासनमिदं मुने ॥ ९॥\nकूर्पराग्रे मुनिश्रेष्ठ निक्शिपेन्नाभिपार्श्वयोः ।\nभूम्यां पाणितलद्वन्द्वं निक्शिप्यैकाग्रमानसः ॥ १०॥\nसमुन्नतशिरःपादो दण्डवद्व्योम्निसंस्थितः ।\nमयूरासनमेतत्स्यात्सर्वपापप्रणाशनम् ॥ ११॥\nयेन केन प्रकारेण सुखं धैर्यं च जायते ।\nतत्सुखासनमित्युक्तमशक्तस्तत्समाश्रयेत् ॥ १२॥\nआसनं विजितं येन जितं तेन जगत्त्रयम् ।\nअनेन विधिना युक्तः प्राणायामं सदा कुरु ॥ १३॥ इति॥\nइति तृतीयः खण्डः ॥ ३॥\n-",
+      "roman_transliteration": "atha tṛtīyaḥ khaṇḍaḥ|\nsvastikaṃ gomukhaṃ padmaṃ vīrasiṃhāsane tathā |\nbhadraṃ muktāsanaṃ caiva mayūrāsanameva ca || 1||\nsukhāsanasamākhyaṃ ca navamaṃ munipuṅgava |\njānūrvorantare kṛtvā samyak pādatale ubhe || 2||\nsamagrīvaśiraḥkāyaḥ svastikaṃ nityamabhyaset |\nsavye dakśiṇagulphaṃ tu pṛṣṭhapārśve niyojayet || 3||\ndakśiṇe’pi tathā savyaṃ gomukhaṃ tatpracakśate |\naṅguṣṭhāvadhi gṛhṇīyāddhastābhyāṃ vyutkrameṇa tu || 4||\nūrvorupari viprendra kṛtvā pādataladvayam |\npadmāsanaṃ bhavetprājña sarvarogabhayāpaham || 5||\ndakśiṇetarapādaṃ tu dakśiṇoruṇi vinyaset |\nṛjukāyaḥ samāsīno vīrāsanamudāhṛtam || 6||\ngulphau tu vṛṣaṇasyādhaḥ sīvanyāḥ pārśvayoḥ kśipet |\npārśvapādau ca pāṇibhyāṃ dṛḍhaṃ baddhvā suniścalam |\nbhadrāsanaṃ bhavedetadviṣarogavināśanam || 7||\nnipīḍya sīvanīṃ sūkśmaṃ dakśiṇetaragulphataḥ |\nvāmaṃ yāmyena gulphena muktāsanamidaṃ bhavet || 8||\nmeḍhrādupari nikśipya savyaṃ gulphaṃ tatopari |\ngulphāntaraṃ ca saṅkśipya muktāsanamidaṃ mune || 9||\nkūrparāgre muniśreṣṭha nikśipennābhipārśvayoḥ |\nbhūmyāṃ pāṇitaladvandvaṃ nikśipyaikāgramānasaḥ || 10||\nsamunnataśiraḥpādo daṇḍavadvyomnisaṃsthitaḥ |\nmayūrāsanametatsyātsarvapāpapraṇāśanam || 11||\nyena kena prakāreṇa sukhaṃ dhairyaṃ ca jāyate |\ntatsukhāsanamityuktamaśaktastatsamāśrayet || 12||\nāsanaṃ vijitaṃ yena jitaṃ tena jagattrayam |\nanena vidhinā yuktaḥ prāṇāyāmaṃ sadā kuru || 13|| iti||\niti tṛtīyaḥ khaṇḍaḥ || 3||\n-",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "The teacher describes suitable seats and the practice of posture, followed by breath regulation. The yogin steadies body and mind, guides the vital air through the channels, and cultivates retention. Breath practice quiets the mind and prepares it for knowledge; its aim is inward steadiness.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    },
+    {
+      "id": "darshana-khanda-4",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 4",
+      "original_sanskrit": "अथ चतुर्थः खण्डः।\nशरीरं तावदेव स्यात्षण्णवत्यङ्गुलात्मकम् ।\nदेहमध्ये शिखिस्थानं तप्तजाम्बूनदप्रभम् ॥ १॥\nत्रिकोणं मनुजानां तु सत्यमुक्तं हि साङ्कृते ।\nगुदात्तु द्व्यङ्गुलादूर्ध्वं मेढ्रात्तु द्व्यन्ङ्गुलादधः ॥ २॥\nदेहमध्यं मुनिप्रोक्तमनुजानीहि साङ्कृते ।\nकन्दस्थानं मुनिश्रेष्ठ मूलाधारान्नवाङ्गुलम् ॥ ३॥\nचतुरङ्गुलमायामविस्तारं मुनिपुङ्गव ।\nकुक्कुटाण्डसमाकारं भूषितं तु त्वगादिभिः ॥ ४॥\nतन्मध्ये नाभिरित्युक्तं योगज्ञैर्मुनिपुङ्गव ।\nकन्दमध्यस्थिता नाडी सुषुम्नेति प्रकीर्तिता ॥ ५॥\nतिष्ठन्ति परितस्तस्या नाडयो मुनिपुङ्गव ।\nद्विसप्ततिसहस्राणि तासां मुख्याश्चतुर्दश ॥ ६॥\nसुषुम्ना पिङ्गला तद्वदिडा चैव सरस्वती ।\nपूषा च वरुणा चैव हस्तिजिह्वा यशस्विनी ॥ ७॥\nअलम्बुसा कुहुश्चैव विश्वोदरी तपस्विनी ।\nशङ्खिनी चैव गान्धारा इति मुख्याश्चतुर्दश ॥ ८॥\nतासां मुख्यतमास्तिस्रस्तिसृष्वेकोत्तमोत्तमा ।\nब्रह्मनाडीति सा प्रोक्ता मुने वेदान्तवेदिभिः ॥ ९॥\nपृष्ठमध्यस्थितेनान्स्था वीणादण्डेन सुव्रत ।\nसह मस्तकपर्यन्तं सुषुम्ना सुप्रतिष्ठिता ॥ १०॥\nनाभिकन्दादधः स्थानं कुण्डल्या द्व्यङ्गुलं मुने ।\nअष्टप्रकृतिरूपा सा कुण्डली मुनिसत्तम ॥ ११॥\nयथावद्वायुचेष्टां च जलान्नादीनि नित्यशः ।\nपरितः कन्दपार्श्वेषु निरुध्यैव सदा स्थिता ॥ १२॥\nस्वमुखेन समावेष्ट्य ब्रह्मरन्ध्रमुखं मुने ।\nसुषुम्नाया इडा सव्ये दक्शिणे पिङ्गला स्थिता ॥ १३॥\nसरस्वती कुहुश्चैव सुषुम्नापार्श्वयोः स्थिते ।\nगान्धारा हस्तिजिह्वा च इडायाः पृष्ठपार्श्वयोः ॥ १४॥\nपूषा यशस्विनी चैव पिङ्गला पृष्ठपूर्वयोः ।\nकुहोश्च हस्तिजिह्वाया मध्ये विश्वोदरी स्थिता ॥ १५॥\nयशस्विन्याः कुहोर्मध्ये वरुणा सुप्रतिष्ठिता ।\nपूषाश्च सरस्वत्या मध्ये प्रोक्ता यशस्विनी ॥ १६॥\nगान्धारायाः सरस्वत्या मध्ये प्रोक्ता च शङ्खिनी ।\nअलम्बुसा स्थिता पायुपर्यन्तं कन्दमध्यगा ॥ १७॥\nपूर्वभागे सुषुम्नाया राकायाः संस्थिता कुहूः ।\nअधश्चोर्ध्वं स्थिता नाडी याम्यनासान्तमिष्यते ॥ १८॥\nइअडा तु सव्यनासान्तं संस्थिता मुनिपुङ्गव ।\nयशस्विनी च वामस्य पादाङ्गुष्ठान्तमिष्यते ॥ १९॥\nपूषा वामाक्शिपर्यन्ता पिङ्गलायास्तु पृष्ठतः ।\nपयस्विनी च याम्यस्य कर्णान्तं प्रोच्यते बुधैः ॥ २०॥\nसरस्वती तथा चोर्ध्वगता जिह्वा तथा मुने ।\nहस्तिजिह्वा तथा सव्यपादाङ्गुष्ठान्तमिष्यते ॥ २१॥\nशङ्खिनी नाम या नाडी सव्यकर्णान्तमिष्यते ।\nगान्धारा सव्यनेत्रान्ता प्रोक्ता वेदान्तवेदिभिः ॥ २२॥\nविश्वोदराभिधा नाडी कन्दमध्ये व्यवस्थिता ।\nप्राणोऽपानस्तथा व्यानः समानोदान एव च ॥ २३॥\nनागः कूर्मश्च कृकरो देवदत्तो धनञ्जयः ।\nएते नाडीषु सर्वासु चरन्ति दश वायवः ॥ २४॥\nतेषु प्राणादयः पञ्च मुख्याः पञ्चसु सुव्रत ।\nप्राणसञ्ज्ञस्तथापानः पूज्यः प्राणस्तयोर्मुने ॥ २५॥\nआस्यनासिकयोर्मध्ये नाभिमध्ये तथा हृदि ।\nप्राणसञ्ज्ञोऽनिलो नित्यं वर्तते मुनिसत्तम ॥ २६॥\nअपानो वर्तते नित्यं गुदमध्योरुजानुषु ।\nउदरे सकले कट्यां नाभौ जङ्घे च सुव्रत ॥ २७॥\nव्यानः श्रोत्राक्शिमध्ये च कुकुभ्द्यां गुल्फयोरपि ।\nप्राणस्थाने गले चैव वर्तते मुनिपुङ्गव ॥ २८॥\nउदानसञ्ज्ञो विज्ञेयः पादयोर्हस्तयोरपि ।\nसमानः सर्वदेहेषु व्याप्य तिष्ठत्यसंशयः ॥ २९॥\nनागादिवायवः पञ्चत्वगस्थ्यादिषु संस्थिताः ।\nनिःश्वासोच्च्ह्वासकासाश्च प्राणकर्म हि साङ्कृते ॥ ३०॥\nअपानाख्यस्य वायोस्तु विण्मूत्रादिविसर्जनम् ।\nसमानः सर्वसामीप्यं करोति मुनिपुङ्गव ॥ ३१॥\nउदान ऊर्ध्वगमनं करोत्येव न संशयः ।\nव्यानो विवादकृत्प्रोक्तो मुने वेदान्तवेदिभिः ॥ ३२॥\nउद्गारादिगुणः प्रोक्तो व्यानाख्यस्य महामुने ।\nधनञ्जयस्य शोभादि कर्म प्रोक्तं हि साङ्कृते ॥ ३३॥\nनिमीलनादि कूर्मस्य क्शुधा तु कृकरस्य च ।\nदेवदत्तस्य विप्रेन्द्र तन्द्रीकर्म प्रकीर्तितम् ॥ ३४॥\nसुषुम्नायाः शिवो देव इडाया देवता हरिः ।\nपिङ्गलाया विरञ्चिः स्यात्सरस्वत्या विराण्मुने ॥ ३५॥\nपूषाधिदेवता प्रोक्ता वरुणा वायुदेवता ।\nहस्तिजिह्वाभिधायास्तु वरुणो देवता भवेत् ॥ ३६॥\nयशस्विन्या मुनिश्रेष्ठ भगवान्भास्करस्तथा ।\nअलम्बुसाया अबात्मा वरुणः परिकीर्तितः ॥ ३७॥\nकुहोः क्शुद्देवता प्रोक्ता गान्धारी चन्द्रदेवता ।\nशङ्खिन्याश्चन्द्रमास्तद्वत्पयस्विन्याः प्रजापतिः ॥ ३८॥\nविश्वोदराभिधायास्तु भगवान्पावकः पतिः ।\nइडायां चन्द्रमा नित्यं चरत्येव महामुने ॥ ३९॥\nपिङ्गलायां रविस्तद्वन्मुने वेदविदां वर ।\nपिङ्गलायामिडायां तु वायोः सङ्क्रमणं तु यत् ॥ ४०॥\nतदुत्तरायणं प्रोक्तं मुने वेदान्तवेदिभिः ।\nइडायां पिङ्गलायां तु प्राणसङ्क्रमणं मुने ॥ ४१॥\nदक्शिणायनमित्युक्तं पिङ्गलायामिति श्रुतिः ।\nइडापिङ्गलयोः सन्धिं यदा प्राणः समागतः ॥ ४२॥\nअमावास्या तदा प्रोक्ता देहे देहभृतां वर ।\nमूलाधारं यदा प्राणः प्रविष्टः पण्डितोत्तम ॥ ४३॥\nतदाद्यं विषुवं प्रोक्तं तपसैस्तापतोत्तम ।\nप्राणसञ्ज्ञो मुनिश्रेष्ठ मूर्धानं प्राविशद्यदा ॥ ४४॥\nतदन्त्यं विषुवं प्रोक्तं तापसैस्तत्त्वचिन्तकैः ।\nनिःश्वासोच्च्ह्वासनं सर्वं मासानां सङ्क्रमो भवेत् ॥ ४५॥\nइडायाः कुण्डलीस्थानं यदा प्राणः समागतः ।\nसोमग्रहणमित्युक्तं तदा तत्त्वविदां वर ॥ ४६॥\nयदा पिङ्गलया प्राणः कुण्डलीस्थानमागतः ।\nतदातदा भवेत्सूर्यग्रहण मुनिपुङ्गव ॥ ४७॥\nश्रीपर्वतं शिरःस्थाने केदारं तु ललाटके ।\nवाराणसी महाप्राज्ञ भ्रुवोर्घ्राणस्य मध्यमे ॥ ४८॥\nकुरुक्शेत्रं कुचस्थाने प्रयागं हृत्सरोरुहे ।\nचिदम्बरं तु हृन्मध्ये आधारे कमलालयम् ॥ ४९॥\nआत्मतीर्थं समुत्सृज्य बहिस्तीर्थानि यो व्रजेत् ।\nकरस्थं स महारत्नं त्यक्त्वा काचं विमार्गते ॥ ५०॥\nभावतीर्थं परं तीर्थं प्रमाणं सर्वकर्मसु ।\nअन्यथालिङ्ग्यते कान्ता अन्यथालिङ्ग्यते सुता ॥ ५१॥\nतीर्थानि तोयपूर्णानि देवान्काष्ठादिनिर्मितान् ।\nयोगिनो न प्रपूज्यन्ते स्वात्मप्रत्ययकारणात् ॥ ५२॥\nबहिस्तीर्थात्परं तीर्थमन्तस्तीर्थं महामुने ।\nआत्मतीर्थं महातीर्थमन्यत्तीर्थं निरर्थकम् ॥ ५३॥\nचित्तमन्तर्गतं दुष्टं तीर्थस्नानैर्न शुद्ध्यति ।\nशतशोऽपि जलैर्धौतं सुराभाण्डमिवशुचि ॥ ५४॥\nविषुवायनकालेषु ग्रहणे चान्तरे सदा ।\nवाराणस्यादिके स्थाने स्नात्वा शुद्धो भवेन्नरः ॥ ५५॥\nज्ञानयोगपराणां तु पादप्रक्शालितं जलम् ।\nभावशुद्ध्यर्थमज्ञानां तत्तीर्थं मुनिपुङ्गव ॥ ५६॥\nतीर्थे ज्ञाने जपे यज्ञे काष्ठे पाषाणके सदा ।\nशिवं पश्यति मूढात्मा शिवे देहे प्रतिष्ठिते ॥ ५७॥\nअन्तस्थं मां परित्यज्य बहिष्ठं यस्तु सेवते ।\nहस्तस्थं पिण्डमुत्सृज्य लिहेत्कूर्परमात्मनः ॥ ५८॥\nशिवमात्मनि पश्यन्ति प्रतिमासु न योगिनः ।\nअज्ञानं भावनार्थाय प्रतिमाः परिकल्पिताः ॥ ५९॥\nअपूर्वमपरं ब्रह्म स्वात्मानं सत्यमद्वयम् ।\nप्रज्ञानघनमानन्दं यः पश्यति स पश्यति ॥ ६०॥\nनाडीपुञ्जं सदा सारं नरभावं महामुने ।\nसमुत्सृज्यात्मनात्मानमहमित्येव धारय ॥ ६१॥\nअशरीरं शरीरेषु महान्तं विभुमीश्वरम् ।\nआनन्दमक्शरं साक्शान्मत्वा धीरो न शोचति ॥ ६२॥\nविभेदजनके ज्ञाने नष्टे ज्ञानबलान्मुने ।\nआत्मनो ब्रह्मणो भेदमसन्तं किं करिष्यति ॥ ६३॥ इति॥\nइति चतुर्थः खण्डः ॥ ४॥",
+      "roman_transliteration": "atha caturthaḥ khaṇḍaḥ|\nśarīraṃ tāvadeva syātṣaṇṇavatyaṅgulātmakam |\ndehamadhye śikhisthānaṃ taptajāmbūnadaprabham || 1||\ntrikoṇaṃ manujānāṃ tu satyamuktaṃ hi sāṅkṛte |\ngudāttu dvyaṅgulādūrdhvaṃ meḍhrāttu dvyanṅgulādadhaḥ || 2||\ndehamadhyaṃ muniproktamanujānīhi sāṅkṛte |\nkandasthānaṃ muniśreṣṭha mūlādhārānnavāṅgulam || 3||\ncaturaṅgulamāyāmavistāraṃ munipuṅgava |\nkukkuṭāṇḍasamākāraṃ bhūṣitaṃ tu tvagādibhiḥ || 4||\ntanmadhye nābhirityuktaṃ yogajñairmunipuṅgava |\nkandamadhyasthitā nāḍī suṣumneti prakīrtitā || 5||\ntiṣṭhanti paritastasyā nāḍayo munipuṅgava |\ndvisaptatisahasrāṇi tāsāṃ mukhyāścaturdaśa || 6||\nsuṣumnā piṅgalā tadvadiḍā caiva sarasvatī |\npūṣā ca varuṇā caiva hastijihvā yaśasvinī || 7||\nalambusā kuhuścaiva viśvodarī tapasvinī |\nśaṅkhinī caiva gāndhārā iti mukhyāścaturdaśa || 8||\ntāsāṃ mukhyatamāstisrastisṛṣvekottamottamā |\nbrahmanāḍīti sā proktā mune vedāntavedibhiḥ || 9||\npṛṣṭhamadhyasthitenānsthā vīṇādaṇḍena suvrata |\nsaha mastakaparyantaṃ suṣumnā supratiṣṭhitā || 10||\nnābhikandādadhaḥ sthānaṃ kuṇḍalyā dvyaṅgulaṃ mune |\naṣṭaprakṛtirūpā sā kuṇḍalī munisattama || 11||\nyathāvadvāyuceṣṭāṃ ca jalānnādīni nityaśaḥ |\nparitaḥ kandapārśveṣu nirudhyaiva sadā sthitā || 12||\nsvamukhena samāveṣṭya brahmarandhramukhaṃ mune |\nsuṣumnāyā iḍā savye dakśiṇe piṅgalā sthitā || 13||\nsarasvatī kuhuścaiva suṣumnāpārśvayoḥ sthite |\ngāndhārā hastijihvā ca iḍāyāḥ pṛṣṭhapārśvayoḥ || 14||\npūṣā yaśasvinī caiva piṅgalā pṛṣṭhapūrvayoḥ |\nkuhośca hastijihvāyā madhye viśvodarī sthitā || 15||\nyaśasvinyāḥ kuhormadhye varuṇā supratiṣṭhitā |\npūṣāśca sarasvatyā madhye proktā yaśasvinī || 16||\ngāndhārāyāḥ sarasvatyā madhye proktā ca śaṅkhinī |\nalambusā sthitā pāyuparyantaṃ kandamadhyagā || 17||\npūrvabhāge suṣumnāyā rākāyāḥ saṃsthitā kuhūḥ |\nadhaścordhvaṃ sthitā nāḍī yāmyanāsāntamiṣyate || 18||\niaḍā tu savyanāsāntaṃ saṃsthitā munipuṅgava |\nyaśasvinī ca vāmasya pādāṅguṣṭhāntamiṣyate || 19||\npūṣā vāmākśiparyantā piṅgalāyāstu pṛṣṭhataḥ |\npayasvinī ca yāmyasya karṇāntaṃ procyate budhaiḥ || 20||\nsarasvatī tathā cordhvagatā jihvā tathā mune |\nhastijihvā tathā savyapādāṅguṣṭhāntamiṣyate || 21||\nśaṅkhinī nāma yā nāḍī savyakarṇāntamiṣyate |\ngāndhārā savyanetrāntā proktā vedāntavedibhiḥ || 22||\nviśvodarābhidhā nāḍī kandamadhye vyavasthitā |\nprāṇo’pānastathā vyānaḥ samānodāna eva ca || 23||\nnāgaḥ kūrmaśca kṛkaro devadatto dhanañjayaḥ |\nete nāḍīṣu sarvāsu caranti daśa vāyavaḥ || 24||\nteṣu prāṇādayaḥ pañca mukhyāḥ pañcasu suvrata |\nprāṇasañjñastathāpānaḥ pūjyaḥ prāṇastayormune || 25||\nāsyanāsikayormadhye nābhimadhye tathā hṛdi |\nprāṇasañjño’nilo nityaṃ vartate munisattama || 26||\napāno vartate nityaṃ gudamadhyorujānuṣu |\nudare sakale kaṭyāṃ nābhau jaṅghe ca suvrata || 27||\nvyānaḥ śrotrākśimadhye ca kukubhdyāṃ gulphayorapi |\nprāṇasthāne gale caiva vartate munipuṅgava || 28||\nudānasañjño vijñeyaḥ pādayorhastayorapi |\nsamānaḥ sarvadeheṣu vyāpya tiṣṭhatyasaṃśayaḥ || 29||\nnāgādivāyavaḥ pañcatvagasthyādiṣu saṃsthitāḥ |\nniḥśvāsocchvāsakāsāśca prāṇakarma hi sāṅkṛte || 30||\napānākhyasya vāyostu viṇmūtrādivisarjanam |\nsamānaḥ sarvasāmīpyaṃ karoti munipuṅgava || 31||\nudāna ūrdhvagamanaṃ karotyeva na saṃśayaḥ |\nvyāno vivādakṛtprokto mune vedāntavedibhiḥ || 32||\nudgārādiguṇaḥ prokto vyānākhyasya mahāmune |\ndhanañjayasya śobhādi karma proktaṃ hi sāṅkṛte || 33||\nnimīlanādi kūrmasya kśudhā tu kṛkarasya ca |\ndevadattasya viprendra tandrīkarma prakīrtitam || 34||\nsuṣumnāyāḥ śivo deva iḍāyā devatā hariḥ |\npiṅgalāyā virañciḥ syātsarasvatyā virāṇmune || 35||\npūṣādhidevatā proktā varuṇā vāyudevatā |\nhastijihvābhidhāyāstu varuṇo devatā bhavet || 36||\nyaśasvinyā muniśreṣṭha bhagavānbhāskarastathā |\nalambusāyā abātmā varuṇaḥ parikīrtitaḥ || 37||\nkuhoḥ kśuddevatā proktā gāndhārī candradevatā |\nśaṅkhinyāścandramāstadvatpayasvinyāḥ prajāpatiḥ || 38||\nviśvodarābhidhāyāstu bhagavānpāvakaḥ patiḥ |\niḍāyāṃ candramā nityaṃ caratyeva mahāmune || 39||\npiṅgalāyāṃ ravistadvanmune vedavidāṃ vara |\npiṅgalāyāmiḍāyāṃ tu vāyoḥ saṅkramaṇaṃ tu yat || 40||\ntaduttarāyaṇaṃ proktaṃ mune vedāntavedibhiḥ |\niḍāyāṃ piṅgalāyāṃ tu prāṇasaṅkramaṇaṃ mune || 41||\ndakśiṇāyanamityuktaṃ piṅgalāyāmiti śrutiḥ |\niḍāpiṅgalayoḥ sandhiṃ yadā prāṇaḥ samāgataḥ || 42||\namāvāsyā tadā proktā dehe dehabhṛtāṃ vara |\nmūlādhāraṃ yadā prāṇaḥ praviṣṭaḥ paṇḍitottama || 43||\ntadādyaṃ viṣuvaṃ proktaṃ tapasaistāpatottama |\nprāṇasañjño muniśreṣṭha mūrdhānaṃ prāviśadyadā || 44||\ntadantyaṃ viṣuvaṃ proktaṃ tāpasaistattvacintakaiḥ |\nniḥśvāsocchvāsanaṃ sarvaṃ māsānāṃ saṅkramo bhavet || 45||\niḍāyāḥ kuṇḍalīsthānaṃ yadā prāṇaḥ samāgataḥ |\nsomagrahaṇamityuktaṃ tadā tattvavidāṃ vara || 46||\nyadā piṅgalayā prāṇaḥ kuṇḍalīsthānamāgataḥ |\ntadātadā bhavetsūryagrahaṇa munipuṅgava || 47||\nśrīparvataṃ śiraḥsthāne kedāraṃ tu lalāṭake |\nvārāṇasī mahāprājña bhruvorghrāṇasya madhyame || 48||\nkurukśetraṃ kucasthāne prayāgaṃ hṛtsaroruhe |\ncidambaraṃ tu hṛnmadhye ādhāre kamalālayam || 49||\nātmatīrthaṃ samutsṛjya bahistīrthāni yo vrajet |\nkarasthaṃ sa mahāratnaṃ tyaktvā kācaṃ vimārgate || 50||\nbhāvatīrthaṃ paraṃ tīrthaṃ pramāṇaṃ sarvakarmasu |\nanyathāliṅgyate kāntā anyathāliṅgyate sutā || 51||\ntīrthāni toyapūrṇāni devānkāṣṭhādinirmitān |\nyogino na prapūjyante svātmapratyayakāraṇāt || 52||\nbahistīrthātparaṃ tīrthamantastīrthaṃ mahāmune |\nātmatīrthaṃ mahātīrthamanyattīrthaṃ nirarthakam || 53||\ncittamantargataṃ duṣṭaṃ tīrthasnānairna śuddhyati |\nśataśo’pi jalairdhautaṃ surābhāṇḍamivaśuci || 54||\nviṣuvāyanakāleṣu grahaṇe cāntare sadā |\nvārāṇasyādike sthāne snātvā śuddho bhavennaraḥ || 55||\njñānayogaparāṇāṃ tu pādaprakśālitaṃ jalam |\nbhāvaśuddhyarthamajñānāṃ tattīrthaṃ munipuṅgava || 56||\ntīrthe jñāne jape yajñe kāṣṭhe pāṣāṇake sadā |\nśivaṃ paśyati mūḍhātmā śive dehe pratiṣṭhite || 57||\nantasthaṃ māṃ parityajya bahiṣṭhaṃ yastu sevate |\nhastasthaṃ piṇḍamutsṛjya lihetkūrparamātmanaḥ || 58||\nśivamātmani paśyanti pratimāsu na yoginaḥ |\najñānaṃ bhāvanārthāya pratimāḥ parikalpitāḥ || 59||\napūrvamaparaṃ brahma svātmānaṃ satyamadvayam |\nprajñānaghanamānandaṃ yaḥ paśyati sa paśyati || 60||\nnāḍīpuñjaṃ sadā sāraṃ narabhāvaṃ mahāmune |\nsamutsṛjyātmanātmānamahamityeva dhāraya || 61||\naśarīraṃ śarīreṣu mahāntaṃ vibhumīśvaram |\nānandamakśaraṃ sākśānmatvā dhīro na śocati || 62||\nvibhedajanake jñāne naṣṭe jñānabalānmune |\nātmano brahmaṇo bhedamasantaṃ kiṃ kariṣyati || 63|| iti||\niti caturthaḥ khaṇḍaḥ || 4||",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "Sāṃkṛti asks how the yogin should understand the body and its inner channels. Dattātreya locates the body’s central region and the bulb from which the nāḍīs spread, and describes the central channel, suṣumṇā, with iḍā and piṅgalā and the other principal channels. Around them are said to extend seventy-two thousand nāḍīs; fourteen are named as principal, including Sarasvatī, Pūṣā, Varuṇā, Hastijihvā, Yaśasvinī, Ālambusā, Kuhū, Viśvodarī, Śaṅkhinī, and Gāndhārī. The text maps these channels through the body and relates them to the nose, eyes, ears, tongue, feet, and other locations. Kuṇḍalinī is said to coil at the root and close the entrance to the central channel.\n\nThe teaching then describes the ten vital airs: prāṇa, apāna, vyāna, samāna, and udāna, along with nāga, kūrma, kṛkara, devadatta, and dhanañjaya. It assigns their movements and functions throughout the body, including breathing, elimination, circulation, swallowing, blinking, hunger, sleepiness, and other bodily actions. Their presiding deities and the movement of breath in iḍā and piṅgalā are explained through the imagery of lunar and solar passage, solstices, equinoxes, and eclipses.\n\nThe sacred geography of the body is then revealed: Śrīparvata at the head, Kedāra at the forehead, Vārāṇasī between the brows, Kurukṣetra at the chest, Prayāga in the heart-lotus, and other pilgrimage places within. The inner Self is the supreme tīrtha. External bathing cannot purify a mind still clouded by ignorance, just as washing a vessel that held liquor does not make it pure. Yogins worship Śiva as established within the body; images are supports for those who have not yet realized this inward presence. The wise see the imperishable, nondual Brahman as the very Self, the mass of consciousness and bliss. Abandoning the identity imposed by the body, one should know the bodiless, all-pervading Lord within embodied beings. When knowledge destroys the imagined division between Self and Brahman, what power can that false division retain? Thus ends the fourth khāṇḍa.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image.",
+        "Khāṇḍa 4 expanded to include the fourteen principal nāḍīs, ten vital airs, inner pilgrimage places, and nondual teaching. The source has OCR-like spelling variants requiring collation.",
+        "Khāṇḍa 4 expanded to include the fourteen principal nāḍīs, ten vital airs, inner pilgrimage places, and nondual teaching; OCR-like spelling variants need collation."
+      ]
+    },
+    {
+      "id": "darshana-khanda-5",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 5",
+      "original_sanskrit": "अथ पञ्चमः खण्डः\nसम्यक्कथय मे ब्रह्मनाडीशुद्धिं समासतः ।\nयथा शुद्ध्या सदा ध्यायञ्जीवन्मुक्तो भवाम्यहम् ॥ १॥\nसाङ्कृते श्रुणु वक्श्यामि नाडीशुद्धिं समासतः ।\nविध्युक्तकर्मसंयुक्तः कामसङ्कल्पवर्जितः ॥ २॥\nयमाद्यष्टाङ्गसंयुक्तः शान्तः सत्यपरायणः ।\nस्वात्मन्यवस्थितः सम्यग्ज्ञानिभिश्च सुशिक्शितः ॥ ३॥\nपर्वताग्रे नदीतीरे बिल्वमूले वनेऽथवा ।\nमनोरमे शुचौ देशे मठं कृत्वा समाहितः ॥ ४॥\nआरभ्य चासनं पश्चात्प्राङ्मुखोदङ्मुखोऽपि वा ।\nसमग्रीवशिरःकायः संवृतास्यः सुनिश्चलः ॥ ५॥\nनासाग्रे शशभृद्बिम्बे बिन्दुमध्ये तुरीयकम् ।\nस्रवन्तममृतं पश्येन्नेत्राभ्यां सुसमाहितः ॥ ६॥\nइडया प्राणमाकृष्य पूरयित्वोदरे स्थितम् ।\nततोऽग्निं देहमध्यस्थं ध्यायञ्ज्वालावलीयुतम् ॥ ७॥\nबिन्दुनादसमायुक्तमग्निबीजं विचिन्तयेत् ।\nपश्चाद्विरेचयेत्सम्यक्प्राणं पिङ्गलया बुधः ॥ ८॥\nपुनः पिङ्गलयापूर्य वह्निबीजमनुस्मरेत् ।\nपुनर्विरचयेद्धीमानिडयैव शनैः शनैः ॥ ९॥\nत्रिचतुर्वासरं वाथ त्रिचतुर्वारमेव च ।\nषट्कृत्वा विचरेन्नित्यं रहस्येवं त्रिसन्धिषु ॥ १०॥\nनाडीशुद्धिमवाप्नोति पृथक् चिह्नोपलक्शितः ।\nशरीरलघुता दीप्तिर्वह्नेर्जाठरवर्तिनः ॥ ११॥\nनादाभिव्यक्तिरित्येतच्चिह्नं तत्सिद्धिसूचकम् ।\nयावदेतानि सम्पश्येत्तावदेवं समाचरेत् ॥ १२॥\nअथवैतत्परित्यज्य स्वात्मशुद्धिं समाचरेत् ।\nआत्मा शुद्धः सदा नित्यः सुखरूपः स्वयम्प्रभः ॥ १३॥\nअज्ञानान्मलिनो भाति ज्ञानच्च्हुद्धो भवत्ययम् ।\nअज्ञानमलपङ्कं यः क्शालयेज्ज्ञानतो यतः ।\nस एव सर्वदा शुद्धो नान्यः कर्मरतो हि सः ॥ १४॥ इति॥\nइति पञ्चमः खण्डः ॥ ५॥",
+      "roman_transliteration": "atha pañcamaḥ khaṇḍaḥ\nsamyakkathaya me brahmanāḍīśuddhiṃ samāsataḥ |\nyathā śuddhyā sadā dhyāyañjīvanmukto bhavāmyaham || 1||\nsāṅkṛte śruṇu vakśyāmi nāḍīśuddhiṃ samāsataḥ |\nvidhyuktakarmasaṃyuktaḥ kāmasaṅkalpavarjitaḥ || 2||\nyamādyaṣṭāṅgasaṃyuktaḥ śāntaḥ satyaparāyaṇaḥ |\nsvātmanyavasthitaḥ samyagjñānibhiśca suśikśitaḥ || 3||\nparvatāgre nadītīre bilvamūle vane’thavā |\nmanorame śucau deśe maṭhaṃ kṛtvā samāhitaḥ || 4||\nārabhya cāsanaṃ paścātprāṅmukhodaṅmukho’pi vā |\nsamagrīvaśiraḥkāyaḥ saṃvṛtāsyaḥ suniścalaḥ || 5||\nnāsāgre śaśabhṛdbimbe bindumadhye turīyakam |\nsravantamamṛtaṃ paśyennetrābhyāṃ susamāhitaḥ || 6||\niḍayā prāṇamākṛṣya pūrayitvodare sthitam |\ntato’gniṃ dehamadhyasthaṃ dhyāyañjvālāvalīyutam || 7||\nbindunādasamāyuktamagnibījaṃ vicintayet |\npaścādvirecayetsamyakprāṇaṃ piṅgalayā budhaḥ || 8||\npunaḥ piṅgalayāpūrya vahnibījamanusmaret |\npunarviracayeddhīmāniḍayaiva śanaiḥ śanaiḥ || 9||\ntricaturvāsaraṃ vātha tricaturvārameva ca |\nṣaṭkṛtvā vicarennityaṃ rahasyevaṃ trisandhiṣu || 10||\nnāḍīśuddhimavāpnoti pṛthak cihnopalakśitaḥ |\nśarīralaghutā dīptirvahnerjāṭharavartinaḥ || 11||\nnādābhivyaktirityetaccihnaṃ tatsiddhisūcakam |\nyāvadetāni sampaśyettāvadevaṃ samācaret || 12||\nathavaitatparityajya svātmaśuddhiṃ samācaret |\nātmā śuddhaḥ sadā nityaḥ sukharūpaḥ svayamprabhaḥ || 13||\najñānānmalino bhāti jñānacchuddho bhavatyayam |\najñānamalapaṅkaṃ yaḥ kśālayejjñānato yataḥ |\nsa eva sarvadā śuddho nānyaḥ karmarato hi saḥ || 14|| iti||\niti pañcamaḥ khaṇḍaḥ || 5||",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "The teaching continues with the disciplines and signs of yoga, restraint of mind, and contemplative absorption. The yogin remains steady, moderate, and devoted to Brahman. External observances are distinguished from the inward purification that comes through knowledge.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    },
+    {
+      "id": "darshana-khanda-6",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 6",
+      "original_sanskrit": "अथ षष्ठः खण्डः\nप्राणायामक्रमं वक्श्ये साङ्कृते श्रुणु सादरम् ।\nप्राणायाम इति प्रोक्तो रेचपूरककुम्भकैः ॥ १॥\nवर्णत्रयात्मकाः प्रोक्ता रेचपूरककुम्भकाः ।\nस एष प्रणवः प्रोक्तः प्राणायामस्तु तन्मयः ॥ २॥\nइडया वायुमाकृष्य पूरयित्वोदरे स्थितम् ।\nशनैः षोडशभिर्मात्रैरकारं तत्र संस्मरेत् ॥ ३॥\nपूरितं धारयेत्पश्चाच्चतुःषष्ट्या तु मात्रया ।\nउकारमूर्तिमन्त्रापि संस्मरन्प्रणवं जपेत् ॥ ४॥\nयावद्वा शक्यते तावद्धारयेज्जपतत्परः ।\nपूरितं रेचयेत्पश्चान्मकारेणानिलं बुधः ॥ ५॥\nशनैः पिङ्गलया तत्र द्वात्रिंशन्मात्रया पुनः ।\nप्राणायामो भवेदेवं ततश्चैवं समभ्यसेत् ॥ ६॥\nपुनः पिङ्गलयापूर्य मात्रैः षोडशभिस्तथा ।\nअकारमूर्तिमत्रापि स्मरेदेकाग्रमानसः ॥ ७॥\nधारयेत्पूरितं विद्वान्प्रणवं सञ्जपन्वशी ।\nउकारमूर्तिं स ध्यायंश्चतुःषष्ट्या तु मात्रया ॥ ८॥\nमकारं तु स्मरन्पश्चाद्रेचयेदिडयानिलम् ।\nएवमेव पुनः कुर्यादिडयापूर्य बुद्धिमान् ॥ ९॥\nएवं समभ्यसेन्नित्यं प्राणायामं मुनीश्वर ।\nएवमभ्यासतो नित्यं षण्मासाद्यत्नवान्भवेत् ॥ १०॥\nवत्सराद्ब्रह्मविद्वान्स्यात्तस्मान्नित्यं समभ्यसेत् ।\nयोगाभ्यासरतो नित्यं स्वधर्मनिरतश्च यः ॥ ११॥\nप्राणसंयमनेनैव ज्ञानान्मुक्तो भविष्यति ।\nबाह्यादापूरणं वायोःरुदरे पूरको हि सः ॥ १२॥\nसम्पूर्णकुम्भवद्वायोर्धारणं कुम्भको भवेत् ।\nबहिर्विरचनं वायोरुदराद्रचेकः स्मृतः ॥ १३॥\nप्रस्वेदजनको यस्तु प्राणायामेषु सोऽधमः ।\nकम्पनं मध्यमं विद्यादुत्थानं cओत्तमं विदुः ॥ १४॥\nपूर्वम्पूर्वं प्रकुर्वीत यावदुत्थानसम्भवः ।\nसम्भवत्युत्तमे प्राज्ञः प्राणायामे सुखी भवेत् ॥ १५॥\nप्राणायमेन चित्तं तु शुद्धं भवति सुव्रत ।\nचित्ते शुद्धे शुचिः साक्शात्प्रत्यग्ज्योतिर्व्यवस्थितः ॥ १६॥\nप्राणश्चित्तेन संयुक्तः परमात्मनि तिष्ठति ।\nप्राणायामपरस्यास्य पुरुषस्य महात्मनः ॥ १७॥\nदेहश्चोत्तिष्ठते तेन किञ्चिज्ज्ञानाद्विमुक्तता ।\nरेचकं पूरकं मुक्त्वा कुम्भकं नित्यमभ्यसेत् ॥ १८॥\nसर्वपापविनिर्मुक्तः सम्यग्ज्ञानमवाप्नुयात् ।\nमनोजवत्वमाप्नोति पलितादि च नश्यति ॥ १९॥\nप्राणायामैकनिष्ठस्य न किञ्चिदपि दुर्लभम् ।\nतस्मात्सर्वप्रयत्नेन प्राणायामान्समभ्यसेत् ॥ २०॥\nविनियोगान्प्रवक्श्यामि प्राणायामस्य सुव्रत ।\nसन्ध्ययोर्ब्राह्मकालेऽपि मध्याह्ने वाथवा सदा ॥ २१॥\nबाह्यं प्राणं समाकृष्य पूरयित्वोदरेण च ।\nनासाग्रे नाभिमध्ये च पादाङ्गुष्ठे च धारयेत् ॥ २२॥\nसर्वरोगविनिर्मुक्तो जीवेद्वर्षशतं नरः ।\nनासाग्रधारणाद्वापि जितो भवति सुव्रत ॥ २३॥\nसर्वरोगनिवृत्तिः स्यान्नाभिमध्ये तु धारणात् ।\nशरीरलघुता विप्र पादाङ्गुष्ठनिरोधनात् ॥ २४॥\nजिह्वया वायुमाकृष्य यः पिबेत्सततं नरः ।\nश्रमदाहविनिर्मुक्तो योगी नीरोगतामियात् ॥ २५॥\nजिह्वया वायुमाकृष्य जिह्वामूले निरोधयेत् ।\nपिबेदमृतमव्यग्रं सकलं सुखमाप्नुयात् ॥ २६॥\nइडया वायुमाकृष्य भ्रुवोर्मध्ये निरोधयेत् ।\nयः पिबेदमृतं शुद्धं व्याधिभिर्मुच्यते हि सः ॥ २७॥\nइडया वेदतत्त्वज्ञस्तथा पिङ्गलयैव च ।\nनाभौ निरोधयेत्तेन व्याधिभिर्मुच्यते नरः ॥ २८॥\nमासमात्रं त्रिसन्ध्यायां जिह्वयारोप्य मारुतम् ।\nअमृतं च पिबेन्नाभौ मन्दम्मन्दं निरोधयेत् ॥ २९॥\nवातजाः पित्तजा दोषा नश्यन्त्येव न संशयः ।\nनासाभ्यां वायुमाकृष्य नेत्रद्वन्द्वे निरोधयेत् ॥ ३०॥\nनेत्ररोगा विनश्यन्ति तथा श्रोत्रनिरोधनात् ।\nतथा वायुं समारोप्य धारयेच्च्हिरसि स्थितम् ॥ ३१॥\nशिरोरोगा विनश्यन्ति सत्यमुक्तं हि साङ्कृते ।\nस्वस्तिकासनमास्थाय समाहितमनास्तथा ॥ ३२॥\nअपानमूर्ध्वमुत्थाप्य प्रणवेन शनैः शनैः ।\nहस्ताभ्यां धारयेत्सम्यक्कर्णादिकरणानि च ॥ ३३॥\nअङ्गुष्ठाभ्यां मुने श्रोत्रे तर्जनीभ्यां तु चक्शुषी ।\nनासापुटवधानाभ्यां प्रच्च्हाद्य करणानि वै ॥ ३४॥\nआनन्दाविर्भवो यावत्तावन्मूर्धनि धारणात् ।\nप्राणः प्रयात्यनेनैव ब्रह्मरन्ध्रं महामुने ॥ ३५॥\nब्रह्मरन्ध्रं गते वायौ नादश्चोत्पद्यतेऽनघ ।\nशङ्खध्वनिनिभश्चादौ मध्ये मेघध्वनिर्यथा ॥ ३६॥\nशिरोमध्यगते वायौ गिरिप्रस्रवणं यथा ।\nपश्चात्प्रीतो महाप्राज्ञः साक्शादात्मोन्मुखो भवेत् ॥ ३७॥\nपुनस्तज्ज्ञाननिष्पत्तिर्योगात्संसारनिह्नुतिः ।\nदक्शिणोत्तरगुल्फेन सीविनीं पीडयेत्स्थिरम् ॥ ३८॥\nसव्येतरेण गुल्फेन पीडयेद्बुद्धिमान्नरः ।\nजान्वोरधः स्थितां सन्धिं स्मृत्वा देवं त्रियम्बकम् ॥ ३९॥\nविनायकं च संस्मृत्य तथा वागीश्वरीं पुनः ।\nलिङ्गनालात्समाकृष्य वायुमप्यग्रतो मुने ॥ ४०॥\nप्रणवेन नियुक्तेन बिन्दुयुक्तेन बुद्धिमान् ।\nमूलाधारस्य विप्रेन्द्र मध्ये तं तु निरोधयेत् ॥ ४१॥\nनिरुध्य वायुना दीप्तो वह्निरूहति कुण्डलीम् ।\nपुनः सुषुम्नया वायुर्वह्निना सह गच्च्हति ॥ ४२॥\nएवमभ्यासतस्तस्य जितो वायुर्भवेद्भृशम् ।\nप्रस्वेदः प्रथमः पश्चात्कम्पनं मुनिपुङ्गव ॥ ४३॥\nउत्थानं च शरीरस्य चिह्नमेतज्जितेऽनले ।\nएवमभ्यासतस्तस्य मूलरोगो विनश्यति ॥ ४४॥\nभगन्दरं च नष्टं स्यात्सर्वरोगाश्च साङ्कृते ।\nपातकानि विनश्यन्ति क्शुद्राणि च महान्ति च ॥ ४५॥\nनष्टे पापे विशुद्धं स्याच्चित्तदर्पणमद्भुतम् ।\nपुनर्ब्रह्मादिभोगेभ्यो वैराग्यं जयते हृदि ॥ ४६॥\nविरक्तस्य तु संसाराज्ज्ञानं कैवल्यसाधनम् ।\nतेन पापापहानिः स्याज्ज्ञात्वा देवं सदाशिवम् ॥ ४७॥\nज्ञानामृतरसो येन सकृदास्वादितो भवेत् ।\nस सर्वकार्यमुत्सृज्य तत्रैव परिधावति ॥ ४८॥\nज्ञानस्वरूपमेवाहुर्जगदेतद्विलक्शणम् ।\nअर्थस्वरूपमज्ञानात्पश्यन्त्यन्ये कुदृष्टयः ॥ ४९॥\nआत्मस्वरूपविज्ञानादज्ञानस्य परिक्शयः ।\nक्शीणेऽज्ञाने महाप्राज्ञ रागादीनां परिक्शयः ॥ ५०॥\nरागाद्यसम्भवे प्राज्ञ पुण्यपापविमर्दनम् ।\nतयोर्नाशे शरीरेण न पुनः सम्प्रयुज्यते ॥ ५१॥ इति॥\nइति षष्ठः खण्डः ॥ ६॥\n-",
+      "roman_transliteration": "atha ṣaṣṭhaḥ khaṇḍaḥ\nprāṇāyāmakramaṃ vakśye sāṅkṛte śruṇu sādaram |\nprāṇāyāma iti prokto recapūrakakumbhakaiḥ || 1||\nvarṇatrayātmakāḥ proktā recapūrakakumbhakāḥ |\nsa eṣa praṇavaḥ proktaḥ prāṇāyāmastu tanmayaḥ || 2||\niḍayā vāyumākṛṣya pūrayitvodare sthitam |\nśanaiḥ ṣoḍaśabhirmātrairakāraṃ tatra saṃsmaret || 3||\npūritaṃ dhārayetpaścāccatuḥṣaṣṭyā tu mātrayā |\nukāramūrtimantrāpi saṃsmaranpraṇavaṃ japet || 4||\nyāvadvā śakyate tāvaddhārayejjapatatparaḥ |\npūritaṃ recayetpaścānmakāreṇānilaṃ budhaḥ || 5||\nśanaiḥ piṅgalayā tatra dvātriṃśanmātrayā punaḥ |\nprāṇāyāmo bhavedevaṃ tataścaivaṃ samabhyaset || 6||\npunaḥ piṅgalayāpūrya mātraiḥ ṣoḍaśabhistathā |\nakāramūrtimatrāpi smaredekāgramānasaḥ || 7||\ndhārayetpūritaṃ vidvānpraṇavaṃ sañjapanvaśī |\nukāramūrtiṃ sa dhyāyaṃścatuḥṣaṣṭyā tu mātrayā || 8||\nmakāraṃ tu smaranpaścādrecayediḍayānilam |\nevameva punaḥ kuryādiḍayāpūrya buddhimān || 9||\nevaṃ samabhyasennityaṃ prāṇāyāmaṃ munīśvara |\nevamabhyāsato nityaṃ ṣaṇmāsādyatnavānbhavet || 10||\nvatsarādbrahmavidvānsyāttasmānnityaṃ samabhyaset |\nyogābhyāsarato nityaṃ svadharmanirataśca yaḥ || 11||\nprāṇasaṃyamanenaiva jñānānmukto bhaviṣyati |\nbāhyādāpūraṇaṃ vāyoḥrudare pūrako hi saḥ || 12||\nsampūrṇakumbhavadvāyordhāraṇaṃ kumbhako bhavet |\nbahirviracanaṃ vāyorudarādracekaḥ smṛtaḥ || 13||\nprasvedajanako yastu prāṇāyāmeṣu so’dhamaḥ |\nkampanaṃ madhyamaṃ vidyādutthānaṃ cottamaṃ viduḥ || 14||\npūrvampūrvaṃ prakurvīta yāvadutthānasambhavaḥ |\nsambhavatyuttame prājñaḥ prāṇāyāme sukhī bhavet || 15||\nprāṇāyamena cittaṃ tu śuddhaṃ bhavati suvrata |\ncitte śuddhe śuciḥ sākśātpratyagjyotirvyavasthitaḥ || 16||\nprāṇaścittena saṃyuktaḥ paramātmani tiṣṭhati |\nprāṇāyāmaparasyāsya puruṣasya mahātmanaḥ || 17||\ndehaścottiṣṭhate tena kiñcijjñānādvimuktatā |\nrecakaṃ pūrakaṃ muktvā kumbhakaṃ nityamabhyaset || 18||\nsarvapāpavinirmuktaḥ samyagjñānamavāpnuyāt |\nmanojavatvamāpnoti palitādi ca naśyati || 19||\nprāṇāyāmaikaniṣṭhasya na kiñcidapi durlabham |\ntasmātsarvaprayatnena prāṇāyāmānsamabhyaset || 20||\nviniyogānpravakśyāmi prāṇāyāmasya suvrata |\nsandhyayorbrāhmakāle’pi madhyāhne vāthavā sadā || 21||\nbāhyaṃ prāṇaṃ samākṛṣya pūrayitvodareṇa ca |\nnāsāgre nābhimadhye ca pādāṅguṣṭhe ca dhārayet || 22||\nsarvarogavinirmukto jīvedvarṣaśataṃ naraḥ |\nnāsāgradhāraṇādvāpi jito bhavati suvrata || 23||\nsarvaroganivṛttiḥ syānnābhimadhye tu dhāraṇāt |\nśarīralaghutā vipra pādāṅguṣṭhanirodhanāt || 24||\njihvayā vāyumākṛṣya yaḥ pibetsatataṃ naraḥ |\nśramadāhavinirmukto yogī nīrogatāmiyāt || 25||\njihvayā vāyumākṛṣya jihvāmūle nirodhayet |\npibedamṛtamavyagraṃ sakalaṃ sukhamāpnuyāt || 26||\niḍayā vāyumākṛṣya bhruvormadhye nirodhayet |\nyaḥ pibedamṛtaṃ śuddhaṃ vyādhibhirmucyate hi saḥ || 27||\niḍayā vedatattvajñastathā piṅgalayaiva ca |\nnābhau nirodhayettena vyādhibhirmucyate naraḥ || 28||\nmāsamātraṃ trisandhyāyāṃ jihvayāropya mārutam |\namṛtaṃ ca pibennābhau mandammandaṃ nirodhayet || 29||\nvātajāḥ pittajā doṣā naśyantyeva na saṃśayaḥ |\nnāsābhyāṃ vāyumākṛṣya netradvandve nirodhayet || 30||\nnetrarogā vinaśyanti tathā śrotranirodhanāt |\ntathā vāyuṃ samāropya dhārayecchirasi sthitam || 31||\nśirorogā vinaśyanti satyamuktaṃ hi sāṅkṛte |\nsvastikāsanamāsthāya samāhitamanāstathā || 32||\napānamūrdhvamutthāpya praṇavena śanaiḥ śanaiḥ |\nhastābhyāṃ dhārayetsamyakkarṇādikaraṇāni ca || 33||\naṅguṣṭhābhyāṃ mune śrotre tarjanībhyāṃ tu cakśuṣī |\nnāsāpuṭavadhānābhyāṃ pracchādya karaṇāni vai || 34||\nānandāvirbhavo yāvattāvanmūrdhani dhāraṇāt |\nprāṇaḥ prayātyanenaiva brahmarandhraṃ mahāmune || 35||\nbrahmarandhraṃ gate vāyau nādaścotpadyate’nagha |\nśaṅkhadhvaninibhaścādau madhye meghadhvaniryathā || 36||\nśiromadhyagate vāyau giriprasravaṇaṃ yathā |\npaścātprīto mahāprājñaḥ sākśādātmonmukho bhavet || 37||\npunastajjñānaniṣpattiryogātsaṃsāranihnutiḥ |\ndakśiṇottaragulphena sīvinīṃ pīḍayetsthiram || 38||\nsavyetareṇa gulphena pīḍayedbuddhimānnaraḥ |\njānvoradhaḥ sthitāṃ sandhiṃ smṛtvā devaṃ triyambakam || 39||\nvināyakaṃ ca saṃsmṛtya tathā vāgīśvarīṃ punaḥ |\nliṅganālātsamākṛṣya vāyumapyagrato mune || 40||\npraṇavena niyuktena binduyuktena buddhimān |\nmūlādhārasya viprendra madhye taṃ tu nirodhayet || 41||\nnirudhya vāyunā dīpto vahnirūhati kuṇḍalīm |\npunaḥ suṣumnayā vāyurvahninā saha gacchati || 42||\nevamabhyāsatastasya jito vāyurbhavedbhṛśam |\nprasvedaḥ prathamaḥ paścātkampanaṃ munipuṅgava || 43||\nutthānaṃ ca śarīrasya cihnametajjite’nale |\nevamabhyāsatastasya mūlarogo vinaśyati || 44||\nbhagandaraṃ ca naṣṭaṃ syātsarvarogāśca sāṅkṛte |\npātakāni vinaśyanti kśudrāṇi ca mahānti ca || 45||\nnaṣṭe pāpe viśuddhaṃ syāccittadarpaṇamadbhutam |\npunarbrahmādibhogebhyo vairāgyaṃ jayate hṛdi || 46||\nviraktasya tu saṃsārājjñānaṃ kaivalyasādhanam |\ntena pāpāpahāniḥ syājjñātvā devaṃ sadāśivam || 47||\njñānāmṛtaraso yena sakṛdāsvādito bhavet |\nsa sarvakāryamutsṛjya tatraiva paridhāvati || 48||\njñānasvarūpamevāhurjagadetadvilakśaṇam |\narthasvarūpamajñānātpaśyantyanye kudṛṣṭayaḥ || 49||\nātmasvarūpavijñānādajñānasya parikśayaḥ |\nkśīṇe’jñāne mahāprājña rāgādīnāṃ parikśayaḥ || 50||\nrāgādyasambhave prājña puṇyapāpavimardanam |\ntayornāśe śarīreṇa na punaḥ samprayujyate || 51|| iti||\niti ṣaṣṭhaḥ khaṇḍaḥ || 6||\n-",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "Dattātreya now explains the sequence of breath regulation: exhalation, inhalation, and retention, corresponding to the three sounds of Oṃ. Drawing breath through the iḍā channel, the practitioner fills the abdomen and meditates on A for sixteen counts, retains the breath while contemplating U for sixty-four counts, then exhales with M. The same cycle is performed through piṅgalā, with the return through iḍā. The text urges steady practice and says it purifies the mind; when the mind is clear, the inward light is directly realized. It defines inhalation as filling the body, retention as holding the breath like a full vessel, and exhalation as releasing it. The text ranks the signs of practice as sweating, trembling, and finally bodily rising, and says one should progress gradually.\n\nIt gives further contemplations: at dawn, noon, or twilight the breath may be gathered and attention fixed at the nose-tip, navel, or great toe. Other passages describe drawing breath with the tongue, directing it to the brow, navel, or head, and using a seated posture and sensory restraint. These practices are said to lead to inward sound, first like a conch and later like thunder, and to turn awareness toward the Self. The practitioner is instructed to sit steadily, raise the downward-moving breath, close the ears, eyes, and nostrils with the fingers, and attend to the inner resonance. The section also describes the movement of breath and heat through the central channel and the awakening of kuṇḍalinī. It names sweating, trembling, and rising as progressive signs. The text attributes bodily and mental purification to the discipline, but culminates in dispassion and knowledge: when ignorance and desire are destroyed, the knower is no longer bound to embodied return. Thus ends the sixth khāṇḍa.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image.",
+        "Khāṇḍa 6 has been expanded with the numbered breath counts, iḍā/piṅgalā sequence, Oṃ components, sensory restraint, inner sound, and kuṇḍalinī passage. OCR-style spelling variants in the source need collation.",
+        "Khāṇḍa 6 expanded with breath counts, iḍā/piṅgalā, Oṃ components, sensory restraint, inner sound and kuṇḍalinī; OCR spellings need collation."
+      ]
+    },
+    {
+      "id": "darshana-khanda-7",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 7",
+      "original_sanskrit": "अथ सप्तमः खण्डः।\nअथातः सम्प्रवक्श्यामि प्रत्याहारं महामुने ।\nइन्द्रियाणां विचरतां विषयेषु स्वभावतः ॥ १॥\nबलादाहरणां तेषां प्रत्याहारः स उच्यते ।\nयत्पश्यति तु तत्सर्वं ब्रह्म पश्यन्समाहितः ॥ २॥\nप्रत्याहारो भवेदेष ब्रह्मविद्भिः पुरोदितः ।\nयद्यच्च्हुद्धमशुद्धं वा करोत्यामरणान्तिकम् ॥ ३॥\nतत्सर्वं ब्रह्मणे कुर्यात्प्रत्याहारः स उच्यते ।\nअथवा नित्यकर्माणि ब्रह्माराधनबुद्धितः ॥ ४॥\nकाम्यानि च तथा कुर्यात्प्रत्याहारः स उच्यते ।\nअथवा वायुमाकृष्य स्थानात्स्थानं निरोधयेत् ॥ ५॥\nदन्तमूलात्तथा कण्ठे कण्ठादुरसि मारुतम् ।\nउरोदेशात्समाकृष्य नाभिदेशे निरोधयेत् ॥ ६॥\nनाभिदेशात्समाकृष्य कुण्डल्यां तु निरोधयेत् ।\nकुण्डलीदेशतो विद्वान्मूलाधारे निरोधयेत् ॥ ७॥\nअथापानात्कटिद्वन्द्वे तथोरौ च सुमध्यमे ।\nतस्माज्जानुद्वये जङ्घे पादाङ्गुष्ठे निरोधयेत् ॥ ८॥\nप्रत्याहारोऽयमुक्तस्तु प्रत्याहारस्मरैः पुरा ।\nएवमभ्यासयुक्तस्य पुरुषस्य महात्मनः ॥ ९॥\nसर्वपापानि नश्यन्ति भवरोगश्च सुव्रत ।\nनासाभ्यां वायुमाकृष्य निश्चलः स्वस्तिकासनः ॥ १०॥\nपूरयेदनिलं विद्वानापादतलमस्तकम् ।\nपश्चात्पादद्वये तद्वन्मूलाधरे तथैव च ॥ ११॥\nनाभिकन्दे च हृन्मध्ये कण्ठमूले च तालुके ।\nभ्रुवोर्मध्ये ललाटे च तथा मूर्धनि धारयेत् ॥ १२॥\nदेहे स्वात्ममतिं विद्वान्समाकृष्य समाहितः ।\nआत्मनात्मनि निर्द्वन्द्वे निर्विकल्पे निरोधयेत् ॥ १३॥\nप्रत्याहारः समाख्यातः साक्शाद्वेदान्तवेदिभिः ।\nएवमभ्यसतस्तस्य न किञ्चिदपि दुर्लभम् ॥ १४॥ इति॥\nइति सप्तमः खण्डः ॥ ७॥\n---",
+      "roman_transliteration": "atha saptamaḥ khaṇḍaḥ|\nathātaḥ sampravakśyāmi pratyāhāraṃ mahāmune |\nindriyāṇāṃ vicaratāṃ viṣayeṣu svabhāvataḥ || 1||\nbalādāharaṇāṃ teṣāṃ pratyāhāraḥ sa ucyate |\nyatpaśyati tu tatsarvaṃ brahma paśyansamāhitaḥ || 2||\npratyāhāro bhavedeṣa brahmavidbhiḥ puroditaḥ |\nyadyacchuddhamaśuddhaṃ vā karotyāmaraṇāntikam || 3||\ntatsarvaṃ brahmaṇe kuryātpratyāhāraḥ sa ucyate |\nathavā nityakarmāṇi brahmārādhanabuddhitaḥ || 4||\nkāmyāni ca tathā kuryātpratyāhāraḥ sa ucyate |\nathavā vāyumākṛṣya sthānātsthānaṃ nirodhayet || 5||\ndantamūlāttathā kaṇṭhe kaṇṭhādurasi mārutam |\nurodeśātsamākṛṣya nābhideśe nirodhayet || 6||\nnābhideśātsamākṛṣya kuṇḍalyāṃ tu nirodhayet |\nkuṇḍalīdeśato vidvānmūlādhāre nirodhayet || 7||\nathāpānātkaṭidvandve tathorau ca sumadhyame |\ntasmājjānudvaye jaṅghe pādāṅguṣṭhe nirodhayet || 8||\npratyāhāro’yamuktastu pratyāhārasmaraiḥ purā |\nevamabhyāsayuktasya puruṣasya mahātmanaḥ || 9||\nsarvapāpāni naśyanti bhavarogaśca suvrata |\nnāsābhyāṃ vāyumākṛṣya niścalaḥ svastikāsanaḥ || 10||\npūrayedanilaṃ vidvānāpādatalamastakam |\npaścātpādadvaye tadvanmūlādhare tathaiva ca || 11||\nnābhikande ca hṛnmadhye kaṇṭhamūle ca tāluke |\nbhruvormadhye lalāṭe ca tathā mūrdhani dhārayet || 12||\ndehe svātmamatiṃ vidvānsamākṛṣya samāhitaḥ |\nātmanātmani nirdvandve nirvikalpe nirodhayet || 13||\npratyāhāraḥ samākhyātaḥ sākśādvedāntavedibhiḥ |\nevamabhyasatastasya na kiñcidapi durlabham || 14|| iti||\niti saptamaḥ khaṇḍaḥ || 7||\n---",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "The section explains further contemplative disciplines and the stages by which the mind becomes quiet. The adept gathers the faculties into the Self and recognizes the same consciousness in all beings. The teaching culminates in nondual vision, free from attachment and agitation.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    },
+    {
+      "id": "darshana-khanda-8",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 8",
+      "original_sanskrit": "अथ अष्टमः खण्डः।\nअथातः सम्प्रवक्श्यामि धारणाः पञ्च सुव्रत ।\nदेहमध्यगते व्योम्नि बाह्याकाशं तु धारयेत् ॥ १॥\nप्राणे बाह्यानिलं तद्वज्ज्वलने चाग्निमौदरे ।\nतोयं तोयांशके भूमिं भूमिभागे महामुने ॥ २॥\nहयवरलकाराख्यं मन्त्रमुच्चारयेत्क्रमात् ।\nधारणैषा परा प्रोक्ता सर्वपापविशोधिनी ॥ ३॥\nजान्वन्तं पृथिवी ह्यंशो ह्यपां पय्वन्तमुच्यते ।\nहृदयांशस्तथाग्नंशो भ्रूमध्यान्तोऽनिलांशकः ॥ ४॥\nआकाशांशस्तथा प्राज्ञ मूर्धांशः परिकीर्तितः ।\nब्रह्माणं पृथिवीभागे विष्णुं तोयांशके तथा ॥ ५॥\nअग्न्यंशे चे महेशानमीश्वरं चानिलांशके ।\nआकाशांशे महाप्राज्ञ धारयेत्तु सदाशिवम् ॥ ६॥\nअथवा तव वक्श्यामि धारणां मुनिपुङ्गव ।\nपुरुषे सर्वशास्तारं बोधानन्दमयं शिवम् ॥ ७॥\nधारयेद्बुद्धिमान्नित्यं सर्वपापविशुद्धये ।\nब्रह्मादिकार्यरूपाणि स्वे स्वे संहृत्य कारणे ॥ ८॥\nसर्वकारणमव्यक्तमनिरूप्यमचेतनम् ।\nसाक्शादात्मनि सम्पूर्णे धारयेत्प्रणवेन तु ।\nइन्द्रियाणि समाहृत्य मनसात्मनि योजयेत् ॥ ९॥ इति॥\nइत्यष्टमः खण्डः ॥ ८॥",
+      "roman_transliteration": "atha aṣṭamaḥ khaṇḍaḥ|\nathātaḥ sampravakśyāmi dhāraṇāḥ pañca suvrata |\ndehamadhyagate vyomni bāhyākāśaṃ tu dhārayet || 1||\nprāṇe bāhyānilaṃ tadvajjvalane cāgnimaudare |\ntoyaṃ toyāṃśake bhūmiṃ bhūmibhāge mahāmune || 2||\nhayavaralakārākhyaṃ mantramuccārayetkramāt |\ndhāraṇaiṣā parā proktā sarvapāpaviśodhinī || 3||\njānvantaṃ pṛthivī hyaṃśo hyapāṃ payvantamucyate |\nhṛdayāṃśastathāgnaṃśo bhrūmadhyānto’nilāṃśakaḥ || 4||\nākāśāṃśastathā prājña mūrdhāṃśaḥ parikīrtitaḥ |\nbrahmāṇaṃ pṛthivībhāge viṣṇuṃ toyāṃśake tathā || 5||\nagnyaṃśe ce maheśānamīśvaraṃ cānilāṃśake |\nākāśāṃśe mahāprājña dhārayettu sadāśivam || 6||\nathavā tava vakśyāmi dhāraṇāṃ munipuṅgava |\npuruṣe sarvaśāstāraṃ bodhānandamayaṃ śivam || 7||\ndhārayedbuddhimānnityaṃ sarvapāpaviśuddhaye |\nbrahmādikāryarūpāṇi sve sve saṃhṛtya kāraṇe || 8||\nsarvakāraṇamavyaktamanirūpyamacetanam |\nsākśādātmani sampūrṇe dhārayetpraṇavena tu |\nindriyāṇi samāhṛtya manasātmani yojayet || 9|| iti||\nityaṣṭamaḥ khaṇḍaḥ || 8||",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "Sāṃkṛti is taught to withdraw the faculties and contemplate the all-pervading Lord, consciousness and bliss. The section describes inward concentration on the elements and their presiding deities, then directs the yogin to resolve differentiated functions into their cause and rest in the complete Self through Oṃ.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    },
+    {
+      "id": "darshana-khanda-9",
+      "kind": "khanda",
+      "locator": "Khāṇḍa 9",
+      "original_sanskrit": "अथ नवमः खण्डः।\nअथातः सम्प्रवक्श्यामि ध्यानं संसारनाशनम् ।\nऋतं सत्यं परं ब्रह्म सर्वसंसारभेषजम् ॥ १॥\nऊर्ध्वरेतं विश्वरूपं विरूपाक्शं महेश्वरम् ।\nसोऽहमित्यादरेणैव ध्यायेदोगीश्वरेश्वरम् ॥ २॥\nअथवा सत्यमीशानं ज्ञानमानन्दमद्वयम् ।\nअत्यर्थमचलं नित्यमादिमध्यान्तवर्जितम् ॥ ३॥\nतथा स्थूलमनाकाशमसंस्पृश्यमचाक्शुषम् ।\nन रसं न च गन्धाख्यमप्रमेयमनूपमम् ॥ ४॥\nआत्मानं सच्चिदानन्दमनन्तं ब्रह्म सुव्रत ।\nअहमस्मीत्यभिध्यायेद्ध्येयातीतं विमुक्तये ॥ ५॥\nएवमभ्यासयुक्तस्य पुरुषस्य महात्मनः ।\nक्रमाद्वेदान्तविज्ञानं विजायेत न संशयः ॥ ६॥ इति॥\nइति नवमः खण्डः ॥ ९॥",
+      "roman_transliteration": "atha navamaḥ khaṇḍaḥ|\nathātaḥ sampravakśyāmi dhyānaṃ saṃsāranāśanam |\nṛtaṃ satyaṃ paraṃ brahma sarvasaṃsārabheṣajam || 1||\nūrdhvaretaṃ viśvarūpaṃ virūpākśaṃ maheśvaram |\nso’hamityādareṇaiva dhyāyedogīśvareśvaram || 2||\nathavā satyamīśānaṃ jñānamānandamadvayam |\natyarthamacalaṃ nityamādimadhyāntavarjitam || 3||\ntathā sthūlamanākāśamasaṃspṛśyamacākśuṣam |\nna rasaṃ na ca gandhākhyamaprameyamanūpamam || 4||\nātmānaṃ saccidānandamanantaṃ brahma suvrata |\nahamasmītyabhidhyāyeddhyeyātītaṃ vimuktaye || 5||\nevamabhyāsayuktasya puruṣasya mahātmanaḥ |\nkramādvedāntavijñānaṃ vijāyeta na saṃśayaḥ || 6|| iti||\niti navamaḥ khaṇḍaḥ || 9||",
+      "synonyms": [
+        {
+          "term": "aṣṭāṅga-yoga",
+          "meaning": "the eight-limbed discipline of yoga"
+        },
+        {
+          "term": "saṃkṛti",
+          "meaning": "the sage addressed by Dattātreya in this text"
+        },
+        {
+          "term": "dhāraṇā",
+          "meaning": "concentration, the fixing of attention"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive contemplative integration"
+        },
+        {
+          "term": "ātman",
+          "meaning": "the witnessing Self"
+        }
+      ],
+      "english_translation": "The final section teaches meditation on the true, eternal, nondual Brahman, the remedy for worldly bondage. The seeker meditates on the inner Self, beyond limitation, and contemplates “I am that.” Through sustained practice, Vedānta knowledge arises. Thus ends the ninth section and the Jābāla-darśana Upaniṣad.",
+      "review_flags": [
+        "eBhāratī Sanskrit-only witness; provenance and edition relationship to the 1917 scan need review.",
+        "English is a section-level first pass; confirm detailed verse-by-verse wording and OCR readings against a page image."
+      ]
+    }
+  ]
+}

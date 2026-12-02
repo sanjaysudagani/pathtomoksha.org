@@ -1,0 +1,58 @@
+{
+  "id": "skanda",
+  "order": 51,
+  "name_iast": "Skanda",
+  "name_devanagari": "स्कन्द उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      321,
+      321
+    ],
+    "printed_pages": [
+      307,
+      307
+    ],
+    "verification": "Title, opening verse and peace invocation, verses 1–15, closing peace invocation, and colophon checked against scan page 321. The page follows the Śarabha Upaniṣad. Folio marker 358 excluded.",
+    "source_boundaries": "Begins and ends on scan page 321 (printed p. 307), before the Tripādvibhūti Mahānārāyaṇa Upaniṣad. Edition number 53; canonical Muktikā order 51."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "skanda-verses-1-15",
+      "kind": "prose",
+      "locator": "Opening and verses 1–15: identity of Śiva, Viṣṇu, and the Self",
+      "original_sanskrit": "स्कन्दोपनिषत् ॥ ५३॥यत्रासम्भिन्नतां यातिस्वातिरिक्तभिदाततिः ।संविन्मात्रं परंब्रह्म तत्स्वमात्रं विजृम्भते ॥ॐ स ह नाववत्विति शान्तिः ॥अच्युतोऽस्मिमहादेव तव कारुण्यलेशकः । विज्ञानघन एवास्मि शिवोऽस्मिकिमतः परम् ॥ १॥ ननिजं निजवद्भात्यन्तःकरणजृम्भणात् । अन्तः करणनाशेनसंविन्मात्रस्थितो हरिः॥ २॥ संविन्मात्रस्थितश्चाहमजोऽस्मि किमतः परम् ।व्यतिरिक्तं जडं सर्वंस्वप्नवच्च विनश्यति ॥ ३॥ चिज्जडानां तु यो द्रष्टासोऽच्युतोज्ञानविग्रहः । स एव हि महादेवः स एव हि महाहरिः ॥ ४॥स एव ज्योतिषां ज्योतिः स एव परमेश्वरः । स एव हि परं ब्रह्मतद्ब्रह्माहन्न संशयः ॥ ५॥ जीवः शिवः शिवो जीवःस जीवः केवलः शिवः । तुषेणबद्धो व्रीहिः स्यात्तुषाभावेन तण्डुलः ॥ ६॥एवं बद्धस्तथा जीवः कर्मनाशेसदाशिवः । पाशबद्धस्तथा जीवः पाशमुक्तःसदाशिवः ॥ ७॥ शिवायविष्णुरूपाय शिवरूपाय विष्णवे । शिवस्य हृदयंविष्णुर्विष्णोश्च हृदयं शिवः॥ ८॥ यथा शिवमयो विष्णुरेवं विष्णुमयःशिवः । यथान्तरं न पश्यामितथा मे स्वस्तिरायुषि ॥ ९॥ यथान्तरं नभेदाः स्युः शिवकेशवयोस्तथा । देहोदेवालयः प्रोक्तः स जीवः केवलःशिवः । त्यजेदज्ञाननिर्माल्यं सोऽहम्भावेनपूजयेत् ॥ १०॥ अभेददर्शनंज्ञानं ध्यानं निर्विषयं मनः । स्नानं मनोमल-त्यागःशौचमिन्द्रियनिग्रहः ॥ ११॥ ब्रह्मामृतंपिबेद्भैक्षमाचरेद्देहरक्षणे ।वसेदेकान्तिको भूत्वा चैकान्तेद्वैतवर्जिते । इत्येवमाचरेद्धीमान्त्स एवम्मुक्तिमाप्नुयात् ॥१२॥ श्रीपरमधाम्ने स्वस्ति चिरायुष्योन्नम इति ।विरिञ्चिना-रायणशङ्करात्मकंनृसिंह देवेश तव प्रसादतः । अचिन्त्यमव्यक्तमनन्तमव्ययंवेदात्मकंब्रह्म निजं विजानते ॥ १३॥ तद्विष्णोः परमं पदं सदा पश्यन्तिसूरयः। दिवीव चक्षुराततम् ॥ १४॥ तद्विप्रासो विपन्यवोजागृवांसःसमिन्धते ।विष्णोर्यत्परमं पदमित्येतन्निर्वाणानुशासनमितिवेदानुशासन-मिति वेदानुशासनमित्युपनिषत् ॥ १५॥ ॐस ह नाववत्विति शान्तिः ॥इति स्कन्दोपनिषत्समाप्ता ॥ ५३",
+      "roman_transliteration": "skandopaniṣat || 53||yatrāsambhinnatāṃ yātisvātiriktabhidātatiḥ |saṃvinmātraṃ paraṃbrahma tatsvamātraṃ vijṛmbhate ||oṃ sa ha nāvavatviti śāntiḥ ||acyuto’smimahādeva tava kāruṇyaleśakaḥ | vijñānaghana evāsmi śivo’smikimataḥ param || 1|| nanijaṃ nijavadbhātyantaḥkaraṇajṛmbhaṇāt | antaḥ karaṇanāśenasaṃvinmātrasthito hariḥ|| 2|| saṃvinmātrasthitaścāhamajo’smi kimataḥ param |vyatiriktaṃ jaḍaṃ sarvaṃsvapnavacca vinaśyati || 3|| cijjaḍānāṃ tu yo draṣṭāso’cyutojñānavigrahaḥ | sa eva hi mahādevaḥ sa eva hi mahāhariḥ || 4||sa eva jyotiṣāṃ jyotiḥ sa eva parameśvaraḥ | sa eva hi paraṃ brahmatadbrahmāhanna saṃśayaḥ || 5|| jīvaḥ śivaḥ śivo jīvaḥsa jīvaḥ kevalaḥ śivaḥ | tuṣeṇabaddho vrīhiḥ syāttuṣābhāvena taṇḍulaḥ || 6||evaṃ baddhastathā jīvaḥ karmanāśesadāśivaḥ | pāśabaddhastathā jīvaḥ pāśamuktaḥsadāśivaḥ || 7|| śivāyaviṣṇurūpāya śivarūpāya viṣṇave | śivasya hṛdayaṃviṣṇurviṣṇośca hṛdayaṃ śivaḥ|| 8|| yathā śivamayo viṣṇurevaṃ viṣṇumayaḥśivaḥ | yathāntaraṃ na paśyāmitathā me svastirāyuṣi || 9|| yathāntaraṃ nabhedāḥ syuḥ śivakeśavayostathā | dehodevālayaḥ proktaḥ sa jīvaḥ kevalaḥśivaḥ | tyajedajñānanirmālyaṃ so’hambhāvenapūjayet || 10|| abhedadarśanaṃjñānaṃ dhyānaṃ nirviṣayaṃ manaḥ | snānaṃ manomala-tyāgaḥśaucamindriyanigrahaḥ || 11|| brahmāmṛtaṃpibedbhaikṣamācareddeharakṣaṇe |vasedekāntiko bhūtvā caikāntedvaitavarjite | ityevamācareddhīmāntsa evammuktimāpnuyāt ||12|| śrīparamadhāmne svasti cirāyuṣyonnama iti |viriñcinā-rāyaṇaśaṅkarātmakaṃnṛsiṃha deveśa tava prasādataḥ | acintyamavyaktamanantamavyayaṃvedātmakaṃbrahma nijaṃ vijānate || 13|| tadviṣṇoḥ paramaṃ padaṃ sadā paśyantisūrayaḥ| divīva cakṣurātatam || 14|| tadviprāso vipanyavojāgṛvāṃsaḥsamindhate |viṣṇoryatparamaṃ padamityetannirvāṇānuśāsanamitivedānuśāsana-miti vedānuśāsanamityupaniṣat || 15|| oṃsa ha nāvavatviti śāntiḥ ||iti skandopaniṣatsamāptā || 53",
+      "synonyms": [
+        {
+          "term": "Acyuta",
+          "meaning": "the infallible one, a name of Viṣṇu"
+        },
+        {
+          "term": "Sadāśiva",
+          "meaning": "the eternal auspicious one, Śiva"
+        },
+        {
+          "term": "Keśava",
+          "meaning": "a name of Viṣṇu"
+        },
+        {
+          "term": "antar-karaṇa",
+          "meaning": "the inner instrument, including mind and intellect"
+        },
+        {
+          "term": "mokṣa",
+          "meaning": "liberation from bondage"
+        }
+      ],
+      "english_translation": "Where the series of distinctions separate from the Self becomes undivided, pure consciousness alone—the supreme Brahman—shines forth as one’s own true measure. Om. Peace invocation. “I am Acyuta, O Mahādeva, a mere particle of your compassion. I am a solid mass of consciousness; I am Śiva. What more is there?” (1) One’s own Self does not appear as one’s own because of the activity of the inner organ. When the inner organ ceases, Hari remains established as pure consciousness. (2) “I abide as pure consciousness, unborn. What more is there? All inert things that are separate from it perish like a dream.” (3) The witness of the conscious and the inert is Acyuta, whose form is knowledge. He alone is Mahādeva; he alone is Mahāhari. (4) He alone is the light of lights, the Supreme Lord, the supreme Brahman. I am that Brahman—there is no doubt. (5) The individual self is Śiva; Śiva is the individual self. That individual self is Śiva alone. Rice still bound by its husk is paddy; without the husk it is rice. (6) Thus the individual self is bound; when karma is destroyed, it is Sadāśiva. Bound by the fetter, it is the individual self; released from the fetter, it is Sadāśiva. (7) Salutation to Śiva whose form is Viṣṇu, and to Viṣṇu whose form is Śiva. Viṣṇu is Śiva’s heart, and Śiva is Viṣṇu’s heart. (8) As Viṣṇu is pervaded by Śiva, so Śiva is pervaded by Viṣṇu. May I prosper throughout my life, seeing no distinction between them. (9) As there is no difference between Śiva and Keśava, so too the body is called a temple of God; the individual self is Śiva alone. One should abandon the refuse of ignorance and worship with the conviction “I am He.” (10) Seeing non-difference is knowledge; meditation is a mind free of objects. Bathing is giving up the mind’s impurities; purity is restraint of the senses. (11) One should drink the alms that are the nectar of Brahman and beg only to maintain the body. Living alone in solitude, free of duality, the wise person should act thus and attain liberation. (12) “Through your grace, O Lord of gods, whose nature is Brahmā, Nārāyaṇa, and Śaṅkara, they know their own Brahman—unthinkable, unmanifest, infinite, imperishable, and of the nature of the Veda. May there be well-being and long life for the supreme abode; homage.” (13) “That supreme station of Viṣṇu the seers always behold, stretched out like an eye in the heavens.” (14) The thoughtful seers, awake and discerning, kindle it. This is the instruction on liberation, the instruction of the Veda, the instruction of the Veda. Thus ends the Upaniṣad. Om. Peace invocation. (15)",
+      "review_flags": [
+        "First-pass translation; terse non-dual formulations and the final Vedic quotation need specialist review."
+      ]
+    }
+  ]
+}

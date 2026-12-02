@@ -1,0 +1,58 @@
+{
+  "id": "ekakshara",
+  "order": 69,
+  "name_iast": "Ekākṣara",
+  "name_devanagari": "एकाक्षर उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      440,
+      440
+    ],
+    "printed_pages": [
+      426,
+      426
+    ],
+    "verification": "Title, opening verse and peace invocation, all 13 numbered verses, closing colophon, and final peace invocation checked against scan page 440. Folio marker 493 excluded.",
+    "source_boundaries": "Begins and ends on scan page 440 (printed p. 426), before the Annapūrṇā Upaniṣad. Edition number 72; canonical Muktikā order 69."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "ekakshara-complete",
+      "kind": "verse",
+      "locator": "Opening and verses 1–13: the single syllable as the cosmic Lord",
+      "original_sanskrit": "एकाक्षरोपनिषत् ॥ ७२ ॥एकाक्षरपदारूढं सर्वात्मकमखण्डितम्।सर्ववर्जितचिन्मात्रं त्रिपान्नारायणं भजे॥ १ ॥ॐ स ह नाववत्विति शान्तिः ॥हरिः ॐ ॥ एकाक्षरं त्वक्षरेऽत्रास्तिसोमे सुषुम्नायां चेह दृढी स एकः । त्वंविश्वभूर्भूतपतिः पुराणःपर्जन्य एको भुवनस्य गोप्ता ॥ १ ॥ विश्वे निमग्नपदवीः कवीनां त्वंजातवेदो भुवनस्य नाथः । अजातमग्रे स हिरण्यरेतायज्ञस्त्वमेवैकविभुःपुराणः ॥ २ ॥ प्राणः प्रसूतिर्भुवनस्य योनिर्व्याप्तं त्वयाएकपदेनविश्वम् । त्वं विश्वभूर्योनिपराः स्वगर्भे कुमार एको विशिखः सुधन्वा॥ ३॥ वितत्य बाणं तरुणार्कवर्णं व्योमान्तरे भासि हिरण्यगर्भः । भासात्वयाव्योम्नि कृतः सुतार्क्ष्यस्त्वं वै कुमारस्त्वमरिष्टनेमिः ॥ ४ ॥ त्वंवज्रभृ-द्भूतपतिस्त्वमेव कामः प्रजानां निहितोऽसि सोमे । स्वाहा स्वधायच्च वषट्करोति रुद्रः पशूनां गुहया निमग्नः ॥ ५ ॥ धाता विधाता पवनःसुपर्णोविष्णुर्वराहो रजनी रहश्च । भूतं भविष्यत्प्रभवः क्रियाश्च कालःक्रमस्त्वम्परमाक्षरं च ॥ ६ ॥ ऋचो यजूंषि प्रसवन्ति वक्त्रात्सामानिसम्राड्वसुरन्तरि-क्षम् । त्वं यज्ञनेता हुतभुग्विभुश्चरुद्रास्तथा दैत्यगणा वसुश्च ॥ ७ ॥ सएषदेवोऽम्बरगश्च चक्रे अन्येऽभ्यधिष्ठेत तमोनिरुन्ध्यः । हिरण्मयं यस्य विभातिसर्वं व्योमान्तरे रश्मिमिवांशुनाभिः ॥ ८॥ स सर्ववेत्ता भुवनस्य गोप्ताताभिः प्रजानां निहिता जनानाम् । प्रोतात्वमोता विचितिः क्रमाणां प्रजा-पतिश्छन्दमयो विगर्भः ॥ ९ ॥सामैश्चिदन्तो विरजश्च बाहु हिरण्मयं वेदविदां वरिष्टम् ।यमध्वरे ब्रह्मविदः स्तुवन्ति सामैर्यजुर्भिः क्रतुभिस्त्वमेव॥१० ॥ त्वं स्त्री पुमांस्त्वं च कुमार एकस्त्वं वै कुमारी ह्यथ भूस्त्वमेव।त्वमेव धाता वरुणश्च राजा त्वं वत्सरोऽग्न्यर्यम एव सर्वम् ॥ ११ ॥मित्रःसुपर्णश्चन्द्र इन्द्रो वरुणो रुद्रस्त्वष्टा विष्णुःसविता गोपतिस्त्वम् । त्वं विष्णु-र्भूतानि तु त्रासिदैत्यांस्त्वयाऽऽवृतं जगदुद्भवगर्भः ॥ १२ ॥त्वं भूर्भुवः स्वस्त्वंहि स्वयम्भूरथविश्वतोमुखः । य एवं नित्यं वेदयते गुहाशयं प्रभुं पुराणंसर्वभूतं हिरण्मयम् ॥ १३ ॥ हिरण्मयं बुद्धिमतां परां गतिं सबुद्धिमान्बुद्धि-मतीत्य तिष्ठतीत्युपनिषत् ॥ १ ॥ हरिः ॐतत्सत् ॥ॐ स ह नाववत्विति शान्तिः ॥इत्येकाक्षरोपनिषत्समाप्ता ॥ ७२",
+      "roman_transliteration": "ekākṣaropaniṣat || 72 ||ekākṣarapadārūḍhaṃ sarvātmakamakhaṇḍitam|sarvavarjitacinmātraṃ tripānnārāyaṇaṃ bhaje|| 1 ||oṃ sa ha nāvavatviti śāntiḥ ||hariḥ oṃ || ekākṣaraṃ tvakṣare’trāstisome suṣumnāyāṃ ceha dṛḍhī sa ekaḥ | tvaṃviśvabhūrbhūtapatiḥ purāṇaḥparjanya eko bhuvanasya goptā || 1 || viśve nimagnapadavīḥ kavīnāṃ tvaṃjātavedo bhuvanasya nāthaḥ | ajātamagre sa hiraṇyaretāyajñastvamevaikavibhuḥpurāṇaḥ || 2 || prāṇaḥ prasūtirbhuvanasya yonirvyāptaṃ tvayāekapadenaviśvam | tvaṃ viśvabhūryoniparāḥ svagarbhe kumāra eko viśikhaḥ sudhanvā|| 3|| vitatya bāṇaṃ taruṇārkavarṇaṃ vyomāntare bhāsi hiraṇyagarbhaḥ | bhāsātvayāvyomni kṛtaḥ sutārkṣyastvaṃ vai kumārastvamariṣṭanemiḥ || 4 || tvaṃvajrabhṛ-dbhūtapatistvameva kāmaḥ prajānāṃ nihito’si some | svāhā svadhāyacca vaṣaṭkaroti rudraḥ paśūnāṃ guhayā nimagnaḥ || 5 || dhātā vidhātā pavanaḥsuparṇoviṣṇurvarāho rajanī rahaśca | bhūtaṃ bhaviṣyatprabhavaḥ kriyāśca kālaḥkramastvamparamākṣaraṃ ca || 6 || ṛco yajūṃṣi prasavanti vaktrātsāmānisamrāḍvasurantari-kṣam | tvaṃ yajñanetā hutabhugvibhuścarudrāstathā daityagaṇā vasuśca || 7 || saeṣadevo’mbaragaśca cakre anye’bhyadhiṣṭheta tamonirundhyaḥ | hiraṇmayaṃ yasya vibhātisarvaṃ vyomāntare raśmimivāṃśunābhiḥ || 8|| sa sarvavettā bhuvanasya goptātābhiḥ prajānāṃ nihitā janānām | protātvamotā vicitiḥ kramāṇāṃ prajā-patiśchandamayo vigarbhaḥ || 9 ||sāmaiścidanto virajaśca bāhu hiraṇmayaṃ vedavidāṃ variṣṭam |yamadhvare brahmavidaḥ stuvanti sāmairyajurbhiḥ kratubhistvameva||10 || tvaṃ strī pumāṃstvaṃ ca kumāra ekastvaṃ vai kumārī hyatha bhūstvameva|tvameva dhātā varuṇaśca rājā tvaṃ vatsaro’gnyaryama eva sarvam || 11 ||mitraḥsuparṇaścandra indro varuṇo rudrastvaṣṭā viṣṇuḥsavitā gopatistvam | tvaṃ viṣṇu-rbhūtāni tu trāsidaityāṃstvayā’’vṛtaṃ jagadudbhavagarbhaḥ || 12 ||tvaṃ bhūrbhuvaḥ svastvaṃhi svayambhūrathaviśvatomukhaḥ | ya evaṃ nityaṃ vedayate guhāśayaṃ prabhuṃ purāṇaṃsarvabhūtaṃ hiraṇmayam || 13 || hiraṇmayaṃ buddhimatāṃ parāṃ gatiṃ sabuddhimānbuddhi-matītya tiṣṭhatītyupaniṣat || 1 || hariḥ oṃtatsat ||oṃ sa ha nāvavatviti śāntiḥ ||ityekākṣaropaniṣatsamāptā || 72",
+      "synonyms": [
+        {
+          "term": "Ekākṣara",
+          "meaning": "the one syllable, identified with the imperishable Brahman"
+        },
+        {
+          "term": "Suṣumṇā",
+          "meaning": "the central subtle channel"
+        },
+        {
+          "term": "Hiraṇyagarbha",
+          "meaning": "the golden cosmic source or embryo"
+        },
+        {
+          "term": "Jātavedas",
+          "meaning": "the all-knowing, fire-like divine power"
+        },
+        {
+          "term": "Vaṣaṭ",
+          "meaning": "a ritual exclamation accompanying an offering"
+        }
+      ],
+      "english_translation": "I worship the three-footed Nārāyaṇa, risen on the one syllable, all-pervading and undivided, pure consciousness alone, beyond all. Om. Peace invocation. Hariḥ Om. The one syllable is here in the imperishable, in Soma and in Suṣumṇā; it is firmly established as the One. You are the source of the world, Lord of beings, the Ancient One; you alone are the rain-god, guardian of the universe. (1) You are the path of the seers, Jātavedas, Lord of the world. Unborn at the beginning, golden-seeded, you are the sacrifice, the one all-powerful Ancient One. (2) You are prāṇa, the source, the womb of the universe; by one step you pervade the world. You are the source of all, in your own womb; the one youth, the archer with the good bow. (3) Stretching the arrow, golden like the young sun, you shine in the midst of heaven as Hiraṇyagarbha. By your radiance the sky is made bright; you are the young one, the unfailing-rimmed [Lord]. (4) You are the bearer of the thunderbolt, Lord of beings, and Kāma, dwelling in Soma. You are the offerings Svāhā, Svadā, and Vaṣaṭ; Rudra, hidden in the cave, is Lord of creatures. (5) You are creator and ordainer, wind, Garuḍa, Viṣṇu, the Boar, night and day; past and future, source, actions, time, order, and the supreme imperishable. (6) The Ṛks and Yajus proceed from your mouth; the Sāmans, the sovereign, the Vasus, and the atmosphere [are you]. You lead the sacrifice, consume the oblation, and are the Lord; you are the Rudras, the hosts of demons, and the Vasus. (7) This God, moving in the heavens, fashioned the wheel; he restrains darkness. Golden is everything that shines in the sky, like rays around the sun. (8) He is all-knowing, guardian of the world; through him all beings are established. You are woven through all and the warp of every order, Prajāpati, embodied in the meters and the cosmic embryo. (9) At the end of the Sāman, pure and stainless, with golden arms, you are the foremost of knowers of the Veda. In the sacrifice the knowers of Brahman praise you with Sāman, Yajus, and ritual acts; you alone are [all this]. (10) You are woman and man; you are the one youth and the young maiden; you yourself are the earth. You are the creator, Varuṇa, the king, the year, Agni, Aryaman—you are everything. (11) You are Mitra, Garuḍa, the moon, Indra, Varuṇa, Rudra, Tvaṣṭṛ, Viṣṇu, Savitṛ, and the Lord of creatures. As Viṣṇu, you protect beings and demons; the world is enveloped in you, the womb of its arising. (12) You are Earth, Atmosphere, and Heaven; you are the Self-born, facing in every direction. Whoever constantly knows the ancient Lord, hidden in the heart, all-beings, golden, reaches the highest goal beyond the intellect. Thus ends the Upaniṣad. Hariḥ Om. That is Truth. Om. Peace invocation. (13)",
+      "review_flags": [
+        "First-pass translation; several compressed identifications and the terms in verses 4, 7, and 9–10 need specialist review."
+      ]
+    }
+  ]
+}

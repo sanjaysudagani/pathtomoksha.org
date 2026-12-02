@@ -1,0 +1,111 @@
+{
+  "id": "ganapati",
+  "order": 89,
+  "name_iast": "Gaṇapati",
+  "name_devanagari": "गणपत्युपनिषत्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      509,
+      511
+    ],
+    "printed_pages": [
+      495,
+      497
+    ],
+    "verification": "Title and boundary were checked on scan page 509; text continuation and ending were checked on scan pages 510–511. The 1917 scan identifies the edition number 92 and closes before Śālabha Upaniṣad. Archive Sanskrit witness used as transcription aid; its editorial footnotes were excluded.",
+    "source_boundaries": "Begins on scan page 509 (printed p. 495), continues on p. 510 and ends on p. 511 (printed p. 497), before Śālabha Upaniṣad. Edition number 92; canonical Muktikā order 89."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "ganapati-opening",
+      "kind": "invocation",
+      "locator": "Title, benedictory verse, peace formula, and opening teaching",
+      "original_sanskrit": "गणपत्युपनिषत्॥ ९२ ॥\nयं नत्वा मुनयः सर्वे निर्विघ्नं यान्ति तत्पदम्।\nगणेशोपनिषद्वेद्यं तद्ब्रह्मैवास्मि सर्वगम्॥ १ ॥\nॐ भद्रं कर्णेभिरिति शान्तिः॥\nहरिः ॐ॥ नमस्ते गणपतये। त्वमेव प्रत्यक्षं तत्त्वमसि। त्वमेव केवलं कर्तासि। त्वमेव केवलं धर्तासि। त्वमेव केवलं हर्तासि। त्वमेव सर्वं खल्विदं ब्रह्मासि। त्वं साक्षादात्मासि नित्यम्। ऋतं वच्मि। सत्यं वच्मि। अव त्वं माम्। अव वक्तारम्। अव  श्रोतारम्। अव दातारम्। अव धातारम्। अवानूचानमव शिष्यम्। अव पश्चात्तात्। अव पुरस्तात्। अव चोत्तरात्तात्। अव दक्षिणात्तात्। अव चोर्ध्वात्तात्। अवाधरात्तात्। सर्वतो मां पाहि पाहि समन्तात्। त्वं वाङ्मयस्त्वं चिन्मयः। त्वमानन्दमयस्त्वं ब्रह्ममयः। त्वं सच्चिदानन्दाद्वितीयोऽसि। त्वं प्रत्यक्षं ब्रह्मासि। त्वं ज्ञानमयो विज्ञानमयोऽसि। सर्वं जगदिदं त्वत्तो जायते। सर्वं जगदिदं त्वत्तस्तिष्ठति। सर्वं जगदिदं त्वयि लयमेष्यति। सर्वं जगदिदं त्वयि प्रत्येति। त्वं भूमिरापोऽनलोऽनिलो नभः। त्वं चत्वारि वाक्पदानि। त्वं गुणत्रयातीतः। त्वं कालत्रयातीतः। त्वं देहत्रयातीतः। त्वं मूलाधारस्थितोऽसि नित्यम्। त्वं शक्तित्रयात्मकः। त्वां योगिनो ध्यायन्ति नित्यम्। त्वं ब्रह्मा त्वं विष्णुस्त्वं रुद्रस्त्वमिन्द्रस्त्वमग्निस्त्वं वायुस्त्वं सूर्यस्त्वं चन्द्रमास्त्वं ब्रह्म भूर्भुवःस्वरोम्।",
+      "roman_transliteration": "gaṇapatyupaniṣat|| 92 ||\nyaṃ natvā munayaḥ sarve nirvighnaṃ yānti tatpadam|\ngaṇeśopaniṣadvedyaṃ tadbrahmaivāsmi sarvagam|| 1 ||\noṃ bhadraṃ karṇebhiriti śāntiḥ||\nhariḥ oṃ|| namaste gaṇapataye| tvameva pratyakṣaṃ tattvamasi| tvameva kevalaṃ kartāsi| tvameva kevalaṃ dhartāsi| tvameva kevalaṃ hartāsi| tvameva sarvaṃ khalvidaṃ brahmāsi| tvaṃ sākṣādātmāsi nityam| ṛtaṃ vacmi| satyaṃ vacmi| ava tvaṃ mām| ava vaktāram| ava  śrotāram| ava dātāram| ava dhātāram| avānūcānamava śiṣyam| ava paścāttāt| ava purastāt| ava cottarāttāt| ava dakṣiṇāttāt| ava cordhvāttāt| avādharāttāt| sarvato māṃ pāhi pāhi samantāt| tvaṃ vāṅmayastvaṃ cinmayaḥ| tvamānandamayastvaṃ brahmamayaḥ| tvaṃ saccidānandādvitīyo’si| tvaṃ pratyakṣaṃ brahmāsi| tvaṃ jñānamayo vijñānamayo’si| sarvaṃ jagadidaṃ tvatto jāyate| sarvaṃ jagadidaṃ tvattastiṣṭhati| sarvaṃ jagadidaṃ tvayi layameṣyati| sarvaṃ jagadidaṃ tvayi pratyeti| tvaṃ bhūmirāpo’nalo’nilo nabhaḥ| tvaṃ catvāri vākpadāni| tvaṃ guṇatrayātītaḥ| tvaṃ kālatrayātītaḥ| tvaṃ dehatrayātītaḥ| tvaṃ mūlādhārasthito’si nityam| tvaṃ śaktitrayātmakaḥ| tvāṃ yogino dhyāyanti nityam| tvaṃ brahmā tvaṃ viṣṇustvaṃ rudrastvamindrastvamagnistvaṃ vāyustvaṃ sūryastvaṃ candramāstvaṃ brahma bhūrbhuvaḥsvarom|",
+      "synonyms": [
+        {
+          "term": "Gaṇapati",
+          "meaning": "Lord of the hosts, identified with the supreme reality"
+        },
+        {
+          "term": "tattva",
+          "meaning": "the fundamental reality"
+        },
+        {
+          "term": "Mūlādhāra",
+          "meaning": "the body’s foundational center"
+        }
+      ],
+      "english_translation": "Gaṇapati Upaniṣad. I am that all-pervading Brahman, known through the Gaṇeśa Upaniṣad, the goal reached without obstruction by all sages who bow to him. Om. This is the peace invocation. Hariḥ Om. Salutations to you, Gaṇapati. You alone are the directly perceptible reality. You alone are the creator, sustainer, and destroyer. You alone are all this—indeed Brahman. You are directly the eternal Self. I speak what is right; I speak what is true. Protect me; protect the speaker, the hearer, the giver, the supporter, the teacher, and the student. Protect me from behind, before, from the north, south, above, and below; protect me on every side. You are made of speech, consciousness, bliss, and Brahman. You are existence-consciousness-bliss, without a second. You are directly Brahman; you are knowledge and discernment. This entire universe arises from you, remains in you, dissolves into you, and returns to you. You are earth, water, fire, air, and space. You are the four levels of speech. You transcend the three qualities, the three times, and the three bodies. You eternally abide in the Mūlādhāra. You are formed of the three powers. Yogins meditate on you always. You are Brahmā, Viṣṇu, Rudra, Indra, Agni, Vāyu, the sun, the moon, and the sacred utterance Bhūr Bhuvaḥ Svaḥ Om.",
+      "review_flags": [
+        "First-pass translation; the text mixes Upaniṣadic declarations, mantra instruction, and ritual fruit statements that need specialist review.",
+        "The archive witness records several variants in footnotes; editorial notes are excluded, while its mūla reading is used as transcription aid."
+      ]
+    },
+    {
+      "id": "ganapati-mantra",
+      "kind": "verse",
+      "locator": "Gaṇeśa mantra, its analysis, and meditation",
+      "original_sanskrit": "गणादिं पूर्वमुच्चार्य वर्णादिं तदनन्तरम्। अनुस्वारः परतः। अर्धेन्दुलसितम्॥ १ ॥ तारेण रुद्धम्। एतत्तव मनुस्वरूपम्। गकारः पूर्वरूपम्। अकारो मध्यरूपम्। अनुस्वारश्चान्त्यरूपम्। बिन्दुरुत्तररूपम्। नादः सन्धानम्। संहिता सन्धिः। सैषा गणेशविद्या। गणक ऋषिः निचृद्गायत्री छन्दः। श्रीमहागणपतिर्देवता। ॐ गम्। (गणपतये नमः)। एकदन्ताय विद्महे वक्रतुण्डाय धीमहि। तन्नो दन्ती प्रचोदयात्॥ एकदन्तं चतुर्हस्तं पाशमङ्कुशधारिणम्। अभयं वरदं हस्तैर्बिभ्राणं मूषकध्वजम्॥ रक्तं लम्बोदरं शूर्पकर्णकं रक्तवाससम्। रक्तगन्धानुलिप्ताङ्गं रक्तपुष्पैः सुपुजितम्॥ भक्तानुकम्पिनं देवं जगत्कारणमच्युतम्। आविर्भूतं च सृष्ट्यादौ प्रकृतेः पुरुषात्परम्॥ एवं ध्यायति यो नित्यं स योगी योगिनां वरः। नमो व्रातपतये नमो गणपतये नमः प्रमथपतये नमस्तेऽस्तु लम्बोदरायैकदन्ताय विघ्नविनाशिने शिवसुताय श्रीवरदमूर्तये नमो नमः॥",
+      "roman_transliteration": "gaṇādiṃ pūrvamuccārya varṇādiṃ tadanantaram| anusvāraḥ parataḥ| ardhendulasitam|| 1 || tāreṇa ruddham| etattava manusvarūpam| gakāraḥ pūrvarūpam| akāro madhyarūpam| anusvāraścāntyarūpam| binduruttararūpam| nādaḥ sandhānam| saṃhitā sandhiḥ| saiṣā gaṇeśavidyā| gaṇaka ṛṣiḥ nicṛdgāyatrī chandaḥ| śrīmahāgaṇapatirdevatā| oṃ gam| (gaṇapataye namaḥ)| ekadantāya vidmahe vakratuṇḍāya dhīmahi| tanno dantī pracodayāt|| ekadantaṃ caturhastaṃ pāśamaṅkuśadhāriṇam| abhayaṃ varadaṃ hastairbibhrāṇaṃ mūṣakadhvajam|| raktaṃ lambodaraṃ śūrpakarṇakaṃ raktavāsasam| raktagandhānuliptāṅgaṃ raktapuṣpaiḥ supujitam|| bhaktānukampinaṃ devaṃ jagatkāraṇamacyutam| āvirbhūtaṃ ca sṛṣṭyādau prakṛteḥ puruṣātparam|| evaṃ dhyāyati yo nityaṃ sa yogī yogināṃ varaḥ| namo vrātapataye namo gaṇapataye namaḥ pramathapataye namaste’stu lambodarāyaikadantāya vighnavināśine śivasutāya śrīvaradamūrtaye namo namaḥ||",
+      "synonyms": [
+        {
+          "term": "Gaṇeśa-vidyā",
+          "meaning": "the mantra teaching concerning Gaṇeśa"
+        },
+        {
+          "term": "Ekadanta",
+          "meaning": "the One-Tusked Lord"
+        },
+        {
+          "term": "vakratuṇḍa",
+          "meaning": "the curved-trunked one"
+        },
+        {
+          "term": "mūṣaka-dhvaja",
+          "meaning": "whose emblem is the mouse"
+        }
+      ],
+      "english_translation": "Having first uttered “gaṃ,” then the initial sound of the syllable, and after it the nasal resonance, adorned by the crescent and enclosed by the sacred sound, one obtains your mantra-form. “Ga” is its first form; “a” its middle form; the nasal its final form; the bindu its concluding form. Resonance is the joining; the combined sound is the union. This is the Gaṇeśa knowledge. The seer is Gaṇaka, the meter is Nicṛt Gāyatrī, and the deity is Śrī Mahāgaṇapati. Om Gaṃ. Salutations to Gaṇapati. We know the One-Tusked Lord; we meditate upon the curved-trunked one; may that tusked Lord inspire us. I meditate on the One-Tusked Lord, four-armed, holding noose and goad, with the gestures of fearlessness and boon-giving, and bearing the mouse as his emblem; red, pot-bellied, with winnowing-fan-like ears, dressed in red, anointed with red fragrance and beautifully worshipped with red flowers; the compassionate god, cause of the universe, imperishable, who appeared at the beginning of creation, beyond primordial nature and the cosmic person. Whoever meditates thus always is the foremost of yogins. Salutations to the Lord of hosts, to Gaṇapati, to the lord of Śiva’s attendants. Salutations to the pot-bellied, One-Tusked destroyer of obstacles, son of Śiva, the auspicious giver of boons; salutations again and again.",
+      "review_flags": [
+        "First-pass translation; the text mixes Upaniṣadic declarations, mantra instruction, and ritual fruit statements that need specialist review.",
+        "The archive witness records several variants in footnotes; editorial notes are excluded, while its mūla reading is used as transcription aid."
+      ]
+    },
+    {
+      "id": "ganapati-benefits",
+      "kind": "prose",
+      "locator": "Recitation, ritual observances, benefits, closing formula, and colophon",
+      "original_sanskrit": "एतदथर्वशिरो योऽधीते स ब्रह्मभूयाय कल्पते। स सर्वविघ्नैर्न बाध्यते। स सर्वतः सुखमेधते। स पञ्च महापातकोपपातकात्प्रमुच्यते। सायमधीयानो दिवसकृतं पापं नाशयति। प्रातरधीयानो रात्रिकृतं पापं नाशयति। सायम्प्रातः प्रयुञ्जानोऽपापो भवति। धर्मार्थकाममोक्षं च विन्दति। इदमथर्वशीर्षमशिष्याय न देयम्। यो यदि मोहाद्दास्यति स पापीयान्भवति। सहस्रावर्तनाद्यं यं काममधीते तं तमनेन साधयेत्। अनेन गणपतिमभिषिञ्चति स वाग्मी भवति। चतुर्थ्यामनश्नञ्जपति स विद्यावान्भवति। इत्यथर्वणवाक्यम्। ब्रह्माद्याचरणं विद्यात्। न बिभेति कदाचनेति। यो दूर्वाङ्कुरैर्यजति स वैश्रवणोपमो भवति। यो लाजैर्यजति स यशोवान्भवति। स मेधावान्भवति। यो मोदकसहस्रेण यजति स वाञ्छितफलमवाप्नोति। यः साज्यसमिद्भिर्यजति स सर्वं लभते स सर्वं लभते। अष्टौ ब्राह्मणान्सम्यग्ग्राहयित्वा सूर्यवर्चस्वी भवति। सूर्यग्रहे महानद्यां प्रतिमासन्निधौ वा जप्त्वा सिद्धमन्त्रो भवति। महाविघ्नात्प्रमुच्यते। महापापात्प्रमुच्यते। महादोषात्प्रमुच्यते। स सर्वविद्भवति स सर्वविद्भवति। य एवं वेदेत्युपनिषत्॥ हरिः ॐ तत्सत्॥",
+      "roman_transliteration": "etadatharvaśiro yo’dhīte sa brahmabhūyāya kalpate| sa sarvavighnairna bādhyate| sa sarvataḥ sukhamedhate| sa pañca mahāpātakopapātakātpramucyate| sāyamadhīyāno divasakṛtaṃ pāpaṃ nāśayati| prātaradhīyāno rātrikṛtaṃ pāpaṃ nāśayati| sāyamprātaḥ prayuñjāno’pāpo bhavati| dharmārthakāmamokṣaṃ ca vindati| idamatharvaśīrṣamaśiṣyāya na deyam| yo yadi mohāddāsyati sa pāpīyānbhavati| sahasrāvartanādyaṃ yaṃ kāmamadhīte taṃ tamanena sādhayet| anena gaṇapatimabhiṣiñcati sa vāgmī bhavati| caturthyāmanaśnañjapati sa vidyāvānbhavati| ityatharvaṇavākyam| brahmādyācaraṇaṃ vidyāt| na bibheti kadācaneti| yo dūrvāṅkurairyajati sa vaiśravaṇopamo bhavati| yo lājairyajati sa yaśovānbhavati| sa medhāvānbhavati| yo modakasahasreṇa yajati sa vāñchitaphalamavāpnoti| yaḥ sājyasamidbhiryajati sa sarvaṃ labhate sa sarvaṃ labhate| aṣṭau brāhmaṇānsamyaggrāhayitvā sūryavarcasvī bhavati| sūryagrahe mahānadyāṃ pratimāsannidhau vā japtvā siddhamantro bhavati| mahāvighnātpramucyate| mahāpāpātpramucyate| mahādoṣātpramucyate| sa sarvavidbhavati sa sarvavidbhavati| ya evaṃ vedetyupaniṣat|| hariḥ oṃ tatsat||",
+      "synonyms": [
+        {
+          "term": "Atharvaśiras",
+          "meaning": "the “head of the Atharvaveda,” title used in the recitation passage"
+        },
+        {
+          "term": "dūrvā",
+          "meaning": "sacred grass offered to Gaṇapati"
+        },
+        {
+          "term": "lāja",
+          "meaning": "popped grain offered in worship"
+        },
+        {
+          "term": "caturthī",
+          "meaning": "the lunar fourth day"
+        }
+      ],
+      "english_translation": "One who studies this Atharvaśiras becomes fit for union with Brahman and is not obstructed by any impediment; happiness increases on every side. One is released from the five great sins and their subsidiary sins. Reciting it in the evening destroys sins committed during the day; reciting it in the morning destroys sins committed at night. Reciting it both evening and morning, one becomes sinless and attains the aims of life: righteousness, prosperity, pleasure, and liberation. This Atharvaśīrṣa should not be given to an undeserving student; one who gives it through delusion becomes more sinful. By a thousand recitations, whatever desire one studies it for, that desire is accomplished. Anointing Gaṇapati with it makes one eloquent. One who fasts and recites it on the fourth lunar day becomes endowed with knowledge. This is the Atharvan declaration: one should know the practice beginning with Brahman and the others, and never be afraid. Whoever worships with shoots of dūrvā becomes like Kubera; whoever worships with popped grain becomes renowned and wise. Whoever worships with a thousand modakas obtains the desired result. Whoever worships with ghee and firewood obtains everything—obtains everything. Having properly taught it to eight Brahmins, one becomes radiant like the sun. Reciting it during a solar eclipse, at a great river, or near an image, one’s mantra becomes perfected. One is released from great obstacles, great sins, and great faults; one becomes all-knowing, all-knowing. Thus whoever knows this knows the Upaniṣad. Hariḥ Om. That is Truth. Om, this is the peace invocation. Here ends the Gaṇapati Upaniṣad, numbered 92 in this edition.",
+      "review_flags": [
+        "First-pass translation; the text mixes Upaniṣadic declarations, mantra instruction, and ritual fruit statements that need specialist review.",
+        "The archive witness records several variants in footnotes; editorial notes are excluded, while its mūla reading is used as transcription aid."
+      ]
+    }
+  ]
+}

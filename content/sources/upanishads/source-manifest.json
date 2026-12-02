@@ -1,0 +1,1950 @@
+{
+  "candidate_editions": [
+    {
+      "id": "nirnaya-sagara-108-1917",
+      "title": "Īśādy-aṣṭottaraśatopaniṣadaḥ (Isha Etc. 108 Upanishads)",
+      "edition": "2nd edition, Nirṇaya Sāgara Press, Bombay, Śaka 1838 / 1917",
+      "editor": "Vāsudeva Lakṣmaṇa Śāstrī Paṇasīkar",
+      "publisher": "Tukārām Jāvajī",
+      "archive_identifier": "ishaetc108upanishadsnirnaysagar_202001",
+      "provenance_url": "https://archive.org/details/ishaetc108upanishadsnirnaysagar_202001",
+      "archive_item_license": "CC0 1.0 (Internet Archive item metadata)",
+      "original_edition_status": "public_domain_edition; digitization and OCR provenance recorded separately",
+      "local_ocr": "content/sources/upanishads/raw/isha-etc-108-nirnaysagar-1917_ocr.txt",
+      "local_scan": "content/sources/upanishads/raw/isha-etc-108-nirnaysagar-1917.pdf",
+      "coverage_status": "candidate_collection_coverage_not_yet_checked_text_by_text",
+      "notes": "OCR is a navigation aid only. Verify Sanskrit against page images before accepting each source passage. Commentary and editorial matter must be distinguished from mūla text.",
+      "local_scan_sha256": "770b9157afde57cbb217efda70b885564a0ca9a4753b8e96fe8082bd3be41e73",
+      "local_scan_bytes": 227707542,
+      "local_ocr_sha256": "2aa18e2a9ba43b55bc4123dacd2ad6b716855c5f88300ba4b1b9bca4038854ca",
+      "local_ocr_bytes": 3325936,
+      "archive_metadata_file": "content/sources/upanishads/raw/archive-metadata.json",
+      "archive_item_license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "local_ocr_xml": "content/sources/upanishads/raw/isha-etc-108-nirnaysagar-1917_ocr.xml",
+      "local_ocr_xml_sha256": "973e28ecb6e0e46b667ee3bf72abf71404e98bd666891f85cdc73fc39083b1ed",
+      "local_ocr_xml_bytes": 15808869,
+      "candidate_page_index": "content/sources/upanishads/candidate-page-index.json"
+    },
+    {
+      "id": "antigravity-sanskrit-only",
+      "title": "User-supplied Antigravity Upaniṣad Sanskrit-only archive",
+      "edition": "Mixed Sanskrit–Marathi witness for Devī; source edition unidentified",
+      "archive_identifier": "upanishads-sanskrit-only.zip",
+      "archive_sha256": "7d12c1f032a163937d4a7ade8baa7cef780148ac9d8eff0daf72a89c6bfec791",
+      "local_witness": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/vedaH__misc__upaniShat__shAktA__devi_a.txt",
+      "local_witness_sha256": "cba143213ed25bc28e60efe607d9465facf531b1babe27b00fdb8136494292be",
+      "coverage_status": "candidate_witness_for_devi_only; edition and scan collation pending",
+      "license_review": "pending",
+      "notes": "The file is a mixed Sanskrit–Marathi witness. The Marathi synopsis and translations are excluded from the mūla translation."
+    },
+    {
+      "id": "antigravity-hamsa-shodha",
+      "title": "User-supplied Antigravity Sanskrit-only archive witness for Haṃsaṣoḍhā",
+      "edition": "Edition unidentified",
+      "archive_identifier": "upanishads-sanskrit-only.zip",
+      "local_witness": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/mixed__ebhAratI-sampat__upaniShadaH__anyAH_upaniShadaH__haMsaShoDhopaniShat.txt",
+      "local_witness_sha256": "62a1c1b222afe6d6b6f068ae400a5dbeb45787862b0e6065515d6e52188b3612",
+      "coverage_status": "noncanonical_related_witness_not_in_muktika_108",
+      "license_review": "pending",
+      "notes": "This witness is Haṃsaṣoḍhā, distinct from the canonical standalone Haṃsa Upaniṣad. Retained for future research; it is not counted among the Muktikā 108 translations."
+    },
+    {
+      "id": "antigravity-atharvashiras-shaiva",
+      "title": "User-supplied Antigravity witness for Atharvaśiras",
+      "edition": "Unidentified; contains Sanskrit text preceded by a Marathi synopsis",
+      "archive_identifier": "upanishads-sanskrit-only.zip",
+      "local_witness": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/vedaH__misc__upaniShat__shaivI__atharvashira.txt",
+      "local_witness_sha256": "e5570fc83ba388e1503fbd5c8c074dd0407decbba2aa79382b58856bc59578ca",
+      "coverage_status": "candidate_complete_text_for_atharvashiras; selected scan collation pending",
+      "license_review": "pending",
+      "notes": "Marathi synopsis was excluded; Sanskrit mūla includes opening material, sections 1–7, closing peace, and colophon."
+    },
+    {
+      "id": "antigravity-garuda",
+      "title": "User-supplied Antigravity Gāruḍa Upaniṣad witness",
+      "edition": "Unidentified Sanskrit-only witness",
+      "archive_identifier": "upanishads-sanskrit-only.zip",
+      "local_witness": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/vedaH__misc__upaniShat__vaiShNavI__garudopanishad.txt",
+      "local_witness_sha256": "86a392978ebac68cdc38df4c2455fb9fe035fb0b973547c6ed4713a93a57abd3",
+      "coverage_status": "candidate_complete_text_for_garuda; selected scan collation pending",
+      "license_review": "pending",
+      "notes": "Contains ritual, visualization, poison-removal mantras, serpent-specific formulas, and colophon."
+    },
+    {
+      "id": "antigravity-maitreyi",
+      "title": "User-supplied Antigravity Sanskrit-only Maitreyī witness",
+      "edition": "Unidentified source edition",
+      "archive_identifier": "upanishads-sanskrit-only.zip",
+      "local_witness": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/mixed__ebhAratI-sampat__upaniShadaH__upaniShadasambaddhapustakAni__maitreyyupaniShat.txt",
+      "local_witness_sha256": "f2ffc17c9a300c008aca49937d6551e03377fe4abee11a954c92a3e716c9e8cf",
+      "coverage_status": "candidate_complete_text_for_maitreyi; selected scan collation pending",
+      "license_review": "pending",
+      "notes": "Three chapters, peace invocations, and colophon. No vernacular synopsis is interleaved."
+    },
+    {
+      "id": "antigravity-tripuratapini",
+      "title": "User-supplied Antigravity Sanskrit-only Tripurātāpinī witness",
+      "edition": "Unidentified source edition",
+      "archive_identifier": "upanishads-sanskrit-only.zip",
+      "local_witness": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/vedaH__misc__upaniShat__shAktA__tripuratapani.txt",
+      "local_witness_sha256": "801c450b32b767b4c9ce0d56aa18e8b58569329d141a48622edbcc3830e0733e",
+      "coverage_status": "candidate_complete_text_for_tripuratapini; selected scan collation pending",
+      "license_review": "pending",
+      "notes": "Five section colophons and completion formula represented."
+    }
+  ],
+  "per_upanishad": [
+    {
+      "id": "isha",
+      "order": 1,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        15,
+        16
+      ],
+      "text_units": 21,
+      "textual_notes": [
+        "18 numbered mantras, opening and closing śānti invocation, and colophon in this edition.",
+        "Transcription compared directly with scan page images."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "kena",
+      "order": 2,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        16,
+        18
+      ],
+      "text_units": 41,
+      "textual_notes": [
+        "34 numbered mantras, section markers, opening and closing invocations, and colophon represented.",
+        "Continuous and local numbering in sections 2–4 is retained as printed.",
+        "Apparent doubled-य readings are preserved and flagged for collation."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "katha",
+      "order": 3,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        18,
+        23
+      ],
+      "text_units": 37,
+      "textual_notes": [
+        "Complete six-vallī text, both invocations, section colophons, and final colophon verified on scan pages 18–23; worn ligatures and some numerals are flagged."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        4,
+        9
+      ]
+    },
+    {
+      "id": "prashna",
+      "order": 4,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        24,
+        28
+      ],
+      "text_units": 8,
+      "textual_notes": [
+        "All six question-and-answer sections, opening/closing śānti formulae, and colophon verified across scan pages 24–28; uncertain letterforms are flagged."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "mundaka",
+      "order": 5,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        28,
+        32
+      ],
+      "text_units": 9,
+      "textual_notes": [
+        "All three muṇḍakas and six sections, opening/closing invocations, and colophon are present on scan pages 28–32. The opening verse is split across scan pp. 29–30; the page-header OCR contamination was removed. Remaining glyph uncertainties are flagged for collation."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        14,
+        18
+      ]
+    },
+    {
+      "id": "mandukya",
+      "order": 6,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        32,
+        33
+      ],
+      "text_units": 17,
+      "textual_notes": [
+        "12 numbered mantras, an opening śānti invocation, a closing śānti invocation, printed separator, and two completion markers are represented.",
+        "Text checked against the page images; Gauḍapāda Kārikā lies outside the source span."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        18,
+        19
+      ]
+    },
+    {
+      "id": "taittiriya",
+      "order": 7,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        33,
+        42
+      ],
+      "text_units": 47,
+      "textual_notes": [
+        "Direct inspection of scan pages 33–42 (printed pp. 19–28) covers all three vallīs, section material, invocations, and colophons. The compressed count mnemonic after Brahmānanda-vallī anuvāka 9 is treated as editorial. Bhṛgu-vallī anuvāka 10 includes the printed compressed summary; uncertain count glyphs are flagged for review."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        19,
+        28
+      ]
+    },
+    {
+      "id": "aitareya",
+      "order": 8,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        42,
+        44
+      ],
+      "text_units": 41,
+      "textual_notes": [
+        "33 numbered mantras across three adhyāyas, section boundaries, opening vāṅ-me invocation, divider, and printed ending markers represented.",
+        "Transcribed against scan pages 42–44; OCR used only for navigation."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        28,
+        30
+      ]
+    },
+    {
+      "id": "chandogya",
+      "order": 9,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "in_progress_partial",
+      "page_range": [
+        45,
+        55
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 45–47 (printed pp. 31–33) visually checked for title and chapter-one sections 1–2; 24 numbered mantras covered.",
+        "Chapter 2 section 24 visually checked on scan pages 54–55 (printed pp. 40–41) and transcribed through numbered verse 16; verse 12 is present in the scan but absent from the GRETIL mūla witness.",
+        "Other sections remain unverified; selected source edition remains the 1917 scan."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "brihadaranyaka",
+      "order": 10,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "in_progress_partial",
+      "page_range": null,
+      "text_units": 33,
+      "textual_notes": [
+        "The local mixedPF Kāṇva mūla witness is the primary Sanskrit transcription used in this first pass. Supplied GRETIL Kāṇva texts provide comparison for selected passages; exact witness identity and relation to the 1917 edition remain under review.",
+        "Adhyāyas 1–4 are now fully translated in 33 four-field records, including invocations, prose, dialogues, verse passages and colophons. Adhyāya 1 covers all six brāhmaṇas; adhyāya 2 covers all six; adhyāya 3 covers all six; adhyāya 4 covers all six.",
+        "Adhyāyas 5–6 remain in progress. OCR/page-image and cross-witness collation remain outstanding; difficult readings are flagged in the records."
+      ],
+      "license_review": "1917 edition is public domain; supplied local Sanskrit witness provenance/edition metadata and redistribution terms need review."
+    },
+    {
+      "id": "brahma",
+      "order": 11,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        165,
+        166
+      ],
+      "text_units": 26,
+      "textual_notes": [
+        "All 26 saved source units were checked against scan pages 165–166.",
+        "The Muktikā list assigns Brahma to Kṛṣṇa Yajurveda; the text colophon gives no alternate Veda attribution.",
+        "The text begins after the Paramahaṃsa colophon and ends before the Amṛtanāda title."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        151,
+        152
+      ]
+    },
+    {
+      "id": "kaivalya",
+      "order": 12,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        142,
+        143
+      ],
+      "text_units": 30,
+      "textual_notes": [
+        "24 numbered mantras, prefatory verse, invocations, section markers, and colophon represented.",
+        "This edition calls Kaivalya Atharvavedīya; Muktikā classifies it under Kṛṣṇa Yajurveda. Preserve both attributions.",
+        "Transcribed and checked against scan images."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        128,
+        129
+      ]
+    },
+    {
+      "id": "jabala_yajur",
+      "order": 13,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        143,
+        144
+      ],
+      "text_units": 8,
+      "textual_notes": [
+        "A complete standalone six-section Jābāla Sanskrit witness from the supplied Antigravity archive is saved in the translation records.",
+        "The 1917 Nirṇaya Sāgara scan OCR confirms the text boundary, six-section sequence, and Atharvaveda colophon at printed pp. 130–131 (scan pp. 143–144), but has substantial OCR corruption and variant readings; translation records explicitly mark image collation pending.",
+        "The Muktikā inventory associates Jābāla with Śukla Yajurveda, while this 1917 edition’s colophon identifies it as Atharvaveda. The discrepancy is retained."
+      ],
+      "license_review": "Supplied Antigravity archive witness; source-site licensing details not established. 1917 edition is public domain; Internet Archive digitization item metadata labels CC0 1.0."
+    },
+    {
+      "id": "shvetashvatara",
+      "order": 14,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "in_progress_partial",
+      "page_range": [
+        135,
+        141
+      ],
+      "text_units": 114,
+      "textual_notes": [
+        "All six chapters (113 verses), plus closing śānti invocation and colophon, represented in first-pass translation.",
+        "Chapter boundaries and closing material visually checked against 1917 scan pages 135–141; full character-level collation remains pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "hamsa",
+      "order": 15,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        147,
+        148
+      ],
+      "printed_page_range": [
+        132,
+        133
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "Complete standalone Haṃsa Upaniṣad, distinct from Haṃsaṣoḍhā."
+      ],
+      "license_review": "1917 edition; archive item labels digitization CC0 1.0."
+    },
+    {
+      "id": "aruneya",
+      "order": 16,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        146,
+        147
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Scan pages 146–147 (printed pp. 132–133) visually checked.",
+        "Opening and closing invocations, five sections, and colophon transcribed in five records.",
+        "The 1917 edition identifies this as Āruṇika/Atharvavedīya; the Muktikā inventory lists Āruṇeya/Sāmavedic. Both attributions retained.",
+        "Folio marker 149 excluded."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "garbha",
+      "order": 17,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        148,
+        149
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Complete four-section text checked against scan images 148–149, including body composition, embryological sequence, karmic recollection, bodily-sacrifice analogy, anatomical inventory, invocation and colophon. OCR-assisted transcription; damaged readings and numerals flagged."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        134,
+        135
+      ]
+    },
+    {
+      "id": "narayana",
+      "order": 18,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        149,
+        150
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Scan pages 149–150 (printed pp. 134–135) visually checked.",
+        "Opening verse, five numbered sections, closing peace invocation, and colophon transcribed in five records.",
+        "Folio marker 152 excluded.",
+        "Edition number 18; canonical Muktikā order 18."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "paramahamsa",
+      "order": 19,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        164,
+        165
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "Complete dialogue, conduct instructions, gold prohibition, concluding realization and colophon checked against scan images 164–165; the colophon occurs at the top of page 165 before Brahma Upaniṣad. OCR-assisted transcription; uncertain readings flagged."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        150,
+        151
+      ]
+    },
+    {
+      "id": "amritabindu",
+      "order": 20,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        141,
+        142
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "All 22 verses, opening benediction, closing peace formula and colophon checked against scan images 141–142. This printing heads and closes the text as Brahmabindu/Atharvaveda, while its benediction names Amṛtabindu and the Muktikā catalogue places Amṛtabindu under Kṛṣṇa Yajurveda; this source variance is flagged."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        127,
+        128
+      ]
+    },
+    {
+      "id": "amritanada",
+      "order": 21,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        166,
+        168
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "The title, opening benediction, all thirty-nine numbered verses, closing śānti formula, and colophon were transcribed from scan images 166–168 (printed pp. 153–155). OCR was used only to aid navigation; uncertain readings remain flagged in the translation records.",
+        "The supplied Antigravity Sanskrit-only archive includes a standalone Amṛtanāda witness. It is supporting evidence only; its readings differ from the 1917 scan and some forms appear corrupt. It was not substituted for the base edition."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0."
+    },
+    {
+      "id": "atharvashiras",
+      "order": 22,
+      "source_id": "antigravity-atharvashiras-shaiva",
+      "coverage": "partial_unverified",
+      "page_range": [],
+      "text_units": 5,
+      "textual_notes": [
+        "Sanskrit mūla separated from the archive Marathi synopsis.",
+        "Seven numbered sections represented; scan and exact-text collation pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "atharvashikha",
+      "order": 23,
+      "source_id": "antigravity-atharvashikha",
+      "coverage": "in_progress_partial",
+      "page_range": null,
+      "text_units": 3,
+      "textual_notes": [
+        "Local Sanskrit witness includes opening invocation and peace formula, all three numbered sections, repeated closing peace formula, and Atharvaveda colophon.",
+        "Edition provenance, license status, and collation against the selected 1917 scan remain pending."
+      ],
+      "license_review": "pending; witness is from the user-supplied Sanskrit-only ZIP"
+    },
+    {
+      "id": "maitrayani",
+      "order": 24,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 7,
+      "textual_notes": [
+        "First-pass translation covers seven prapāṭhakas and closing peace/colophon from the supplied eBhāratī Maitrāyaṇī witness. Exact 1917 scan pages and line-by-line recensional alignment remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "kaushitaki",
+      "order": 25,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 4,
+      "textual_notes": [
+        "Standalone supplied witness contains four adhyāyas and matching Kauṣītaki Brāhmaṇa Upaniṣad title. First-pass translation covers all four chapters and closing formulas. Selected 1917 scan range, recension alignment, and line-by-line readings remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "brihajjabala",
+      "order": 26,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "unchecked",
+      "page_range": null,
+      "text_units": null,
+      "textual_notes": [],
+      "license_review": "pending"
+    },
+    {
+      "id": "nrisimhatapaniya",
+      "order": 27,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        199,
+        214
+      ],
+      "text_units": 14,
+      "textual_notes": [
+        "Nirnaya Sagar 1917 scan pages 199–214 (printed pages 185–200) contain both parts of the canonical Nṛsiṃhatāpanīya: Nṛsiṃha Pūrvātāpanīya (printed pp. 185–192; five numbered divisions) followed by the separately titled Nṛsiṃha Uttaratāpanīya (printed pp. 192–200; nine khaṇḍas).",
+        "Visual boundary check: scan page 199 begins with the Pūrvātāpanīya title and opening invocation; scan page 206 contains the close of Pūrvā before the Uttara title; scan page 214 closes Uttara and begins the next work, Kālāgnirudra. OCR also records the full nine-khaṇḍa Uttara colophon and closing śānti.",
+        "For order 27, include both Pūrva and Uttara portions. The supplied eBhāratī Pūrva text is clipped/combined; its standalone Uttara witness covers khaṇḍas 2–8 only. Use the complete 1917 scan OCR as source text and the scan images for collation.",
+        "A bounded OCR extract is saved at the archive path; it preserves the scan OCR and running page headers and is intended for locating passages, not as a corrected transcription.",
+        "First-pass translation is saved in content/translations/upanishads/027-nrisimhatapaniya.json: the five Pūrva divisions are translated; nine Uttara khaṇḍas remain.",
+        "First-pass translation now covers all fourteen divisions: five Pūrva sections and nine Uttara khaṇḍas. See content/translations/upanishads/027-nrisimhatapaniya.json. All records retain scan/OCR review flags; the text is translated but not critically collated."
+      ],
+      "license_review": "1917 edition; project metadata identifies its digitization as CC0 1.0.",
+      "printed_page_range": [
+        185,
+        200
+      ],
+      "archive_path": "content/sources/upanishads/raw/nrisimhatapaniya-1917-ocr-extract.txt"
+    },
+    {
+      "id": "kalagnirudra",
+      "order": 28,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial",
+      "page_range": [
+        214,
+        215
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Complete short mūla through colophon represented; line-by-line orthographic collation pending.",
+        "Sanskrit OCR spelling is not normalized silently; visual scan review confirmed section boundaries and principal readings."
+      ],
+      "license_review": "1917 edition; Archive.org digitization metadata identifies CC0 1.0.",
+      "printed_page_range": [
+        200,
+        201
+      ]
+    },
+    {
+      "id": "maitreyi",
+      "order": 29,
+      "source_id": "antigravity-maitreyi",
+      "coverage": "partial_unverified",
+      "page_range": [],
+      "text_units": 3,
+      "textual_notes": [
+        "Three chapters, opening and closing peace formulas, and colophon represented.",
+        "The text is complete in the local witness; scan and edition collation pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "subala",
+      "order": 30,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        207,
+        211
+      ],
+      "text_units": 16,
+      "textual_notes": [
+        "Local 1917 Nirnaya Sagar OCR yields all sixteen section endings, opening meditation/peace formula, and final colophon.",
+        "OCR has significant character errors and some section numbers are corrupted; scan collation remains pending.",
+        "Translation follows the mūla and excludes all page furniture and commentary."
+      ],
+      "license_review": "1917 edition public domain; Archive.org digitization metadata in project source record identifies CC0 1.0.",
+      "printed_page_range": [
+        207,
+        211
+      ]
+    },
+    {
+      "id": "kshurika",
+      "order": 31,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        226,
+        227
+      ],
+      "text_units": 6,
+      "textual_notes": [
+        "Complete title, opening invocation, twenty-five numbered verses, closing peace formula and colophon checked against scan images 226–227. OCR assisted transcription; several difficult readings and compounds are flagged for review."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        212,
+        213
+      ]
+    },
+    {
+      "id": "mantrika",
+      "order": 32,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        228,
+        228
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Title, opening, all nineteen numbered verses, closing formula and colophon checked against scan page 228. OCR-assisted transcription; difficult readings are flagged for review."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        214,
+        214
+      ]
+    },
+    {
+      "id": "sarvasara",
+      "order": 33,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        229,
+        230
+      ],
+      "text_units": 14,
+      "textual_notes": [
+        "Full text checked against scan pages 229–230; includes benedictory verses, prose exposition, closing verses/declarations, invocations, and colophon."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        215,
+        216
+      ]
+    },
+    {
+      "id": "niralamba",
+      "order": 34,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        231,
+        232
+      ],
+      "text_units": 9,
+      "textual_notes": [
+        "Complete two-page text checked against scan images, including opening verse/invocation, all prose question-and-answer topics, conclusion, peace formula, and colophon. Prose has no numbered divisions in this edition; thematically grouped into records."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        217,
+        218
+      ]
+    },
+    {
+      "id": "shukarahasya",
+      "order": 35,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial",
+      "page_range": [
+        233,
+        234,
+        235,
+        236
+      ],
+      "text_units": 2,
+      "textual_notes": [
+        "Full mūla through colophon represented; page headers and OCR artifacts excluded from text records.",
+        "Orthographic transcription requires line-by-line scan collation, especially the mantra placement section."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels digitization CC0 1.0.",
+      "printed_page_range": [
+        219,
+        220,
+        221,
+        222
+      ]
+    },
+    {
+      "id": "vajrasuchi",
+      "order": 36,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        236,
+        237
+      ],
+      "text_units": 11,
+      "textual_notes": [
+        "Full text checked against scan pages 236–237; includes prefatory verse, abbreviated invocations, six refutations, definition, conclusion, and colophon."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        222,
+        223
+      ]
+    },
+    {
+      "id": "tejobindu",
+      "order": 37,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 6,
+      "textual_notes": [
+        "First-pass translation covers all six adhyāyas from the supplied standalone witness, with separate records for opening chapters, closing chapter, śānti, and colophon. Exact selected-scan page span and recension alignment remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "nadabindu",
+      "order": 38,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        256,
+        258
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, Oṃ, all 20 numbered verses, and colophon checked across scan pages 256–258.",
+        "GRETIL Devanagari mūla based on the 1872 Calcutta edition was used; exact character-by-character collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting GRETIL witness terms and provenance are recorded in its source header.",
+      "printed_page_range": [
+        242,
+        244
+      ]
+    },
+    {
+      "id": "dhyanabindu",
+      "order": 39,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        258,
+        263
+      ],
+      "text_units": 6,
+      "textual_notes": [
+        "Scan pages 258–263 (printed pp. 244–249) visually checked.",
+        "Opening invocation, all 105 numbered verses, closing peace invocation, and colophon transcribed in six four-field records.",
+        "Folio markers 287–292 excluded; the next Ātmabodha heading is outside the text."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "brahmavidya",
+      "order": 40,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        264,
+        268
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Complete first-pass text includes opening verse and Śānti invocation, verses 1–110, concluding declaration, and colophon; scan pages 264–268 visually inspected. Detailed orthographic collation remains pending; verse 88 apūrṇa is flagged."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "yogatattva",
+      "order": 41,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        269,
+        274
+      ],
+      "text_units": 6,
+      "textual_notes": [
+        "Complete first-pass text includes opening praise, verses 1–142, closing Śānti, and colophon; scan pages 269–274 visually inspected. Detailed orthographic collation and specialist review of technical practices remain pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "atmabodha",
+      "order": 42,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        274,
+        276
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, opening mantra and prose, verses 1–30, closing invocation, and colophon checked across scan pages 274–276.",
+        "Antigravity standalone mūla used for transcription; exact orthographic collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        260,
+        262
+      ]
+    },
+    {
+      "id": "naradaparivrajaka",
+      "order": 43,
+      "source_id": "antigravity-narada-parivrajaka-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 9,
+      "textual_notes": [
+        "Standalone witness spans the title, opening verse, all nine upadeśas, final peace invocation and explicit colophon.",
+        "Separate subhāṣita collection and commentary excluded; translation aligned to the nine discourse boundaries.",
+        "OCR-like orthography and markup artifacts remain; no printed-edition collation or independent license review completed."
+      ],
+      "license_review": "Supplied eBhāratī witness; underlying publication rights not verified."
+    },
+    {
+      "id": "trishikhibrahmana",
+      "order": 44,
+      "source_id": "antigravity-trishikhi-yaugiki",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 174,
+      "textual_notes": [
+        "The complete standalone witness includes title, opening and closing invocations, the opening prose dialogue and cosmology, yogic teachings, verses 1–165, and colophon. All source characters are represented in sequential translation records.",
+        "Commentary-bearing alternate M00297 excluded. Provenance, selected 1917 scan alignment, and line-by-line readings remain unverified."
+      ],
+      "license_review": "Supplied local witness; underlying eBhāratī corpus attribution and publication rights not verified."
+    },
+    {
+      "id": "sita",
+      "order": 45,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        303,
+        305
+      ],
+      "text_units": 12,
+      "textual_notes": [
+        "Full root text checked against scan pages 303–305, including opening verse/invocations, the prose body across printed pp. 289–291, closing peace formula, and colophon. The editorial footnote below the opening text is omitted; difficult readings and compounds are flagged for review."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        289,
+        291
+      ]
+    },
+    {
+      "id": "yogachudamani",
+      "order": 46,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        305,
+        311
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Full source boundaries visually verified on scan pages 305–311; first-pass translation covers opening, verses 1–121, closing invocation, and colophon. Character-level collation remains pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "nirvana",
+      "order": 47,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        311,
+        312
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Scan pages 311–312 (printed pp. 297–298) visually checked.",
+        "Complete symbolic teaching, opening and closing peace invocations, and colophon transcribed in one four-field record.",
+        "Folio marker 347 excluded; Maṇḍalabrāhmaṇa heading excluded."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "mandalabrahmana",
+      "order": 48,
+      "source_id": "antigravity-mandalabrahmana-sanskrit",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": "Five brāhmaṇas covering aṣṭāṅga yoga, Tāraka vision, Śāmbhavī/amanaska, five spaces, mind dissolution, and colophon.",
+      "textual_notes": [
+        "First-pass translation uses the supplied standalone Sanskrit witness. Some yogic visual descriptions have OCR-like spellings; selected 1917 scan and recension alignment remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "dakshinamurti",
+      "order": 49,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        317,
+        318
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, opening dialogue, mantra formulas, contemplations, verses 1–20, peace invocation, and colophon checked across scan pages 317–318.",
+        "Antigravity standalone mūla used for transcription; exact orthographic collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Archive.org item metadata labels digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        303,
+        304
+      ]
+    },
+    {
+      "id": "sharabha",
+      "order": 50,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        319,
+        321
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 319–321 (printed pp. 305–307) visually checked.",
+        "Opening verse, 36 numbered verses, closing invocation, and colophon transcribed in three records.",
+        "Folio markers 355–357 excluded; Skanda heading excluded.",
+        "Edition number 52; canonical Muktikā order 50."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "skanda",
+      "order": 51,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        321,
+        321
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Scan page 321 (printed p. 307) visually checked.",
+        "Opening verse, 15 numbered verses, closing peace invocation, and colophon transcribed in one four-field record.",
+        "Folio marker 358 excluded; the Tripādvibhūti Mahānārāyaṇa heading is not part of Skanda.",
+        "Edition number 53; canonical Muktikā order 51."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "mahanarayana",
+      "order": 52,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 6,
+      "textual_notes": [
+        "First-pass translation covers 25 khaṇḍas and final colophon from the supplied standalone Sanskrit witness. Exact selected 1917 edition recension, scan page range, and line-by-line textual alignment remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "advayataraka",
+      "order": 53,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        344,
+        346
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "The title, opening benediction, eighteen numbered units, unnumbered recitation-fruit passage, closing peace formula, and colophon were checked against scan images 344–346 (printed pp. 330–332).",
+        "The supplied Sanskrit witness assisted transcription; its Marathi summary and editorial section labels were excluded.",
+        "The 1917 edition numbers the text 55; the Muktikā inventory assigns Advayatāraka order 53."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive digitization item metadata labels CC0 1.0. Supporting archive witness licensing not separately verified."
+    },
+    {
+      "id": "ramarahasya",
+      "order": 54,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        333,
+        340
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "The OCR span includes the opening, all four numbered chapters, concluding mantra-meaning teaching, closing Śānti, and colophon.",
+        "OCR page furniture and marginal footnotes excluded; character-level scan collation remains pending.",
+        "Section 5 is the unnumbered concluding teaching following the fourth adhyāya in this witness."
+      ],
+      "license_review": "1917 Nirnaya Sagar edition is public domain; source scan metadata retained in the project.",
+      "printed_page_range": [
+        333,
+        340
+      ]
+    },
+    {
+      "id": "ramatapaniya",
+      "order": 55,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        341,
+        349
+      ],
+      "text_units": 14,
+      "textual_notes": [
+        "First-pass translation now covers both Rāma Pūrvātāpanīya (all five internal teachings, 93 verses, recap/colophon) and Rāma Uttarātāpanīya through its close, across 14 four-field records. English follows a normalized secondary eBhāratī witness for the Pūrva text; technical mantras, damaged OCR readings, and relation to the 1917 edition remain flagged. Source coverage remains partial_unverified pending witness attribution and scan collation."
+      ],
+      "license_review": "1917 edition public domain; verify digitization metadata before production redistribution.",
+      "printed_page_range": [
+        341,
+        349
+      ]
+    },
+    {
+      "id": "vasudeva",
+      "order": 56,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        363,
+        365
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, opening verse, Nārada dialogue, mark-application procedures, meditation, benefits, peace invocation, and colophon checked across scan pages 363–365.",
+        "Antigravity mūla used for transcription; exact character-level collation remains pending. Ash-mantra sequence is incomplete in the witness and flagged."
+      ],
+      "license_review": "1917 edition is public domain; Archive.org item metadata labels digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        349,
+        351
+      ]
+    },
+    {
+      "id": "mudgala",
+      "order": 57,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        365,
+        367
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Boundaries visually verified on source scans; first-pass Sanskrit witness and translation saved; character-level collation pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "shandilya",
+      "order": 58,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        367,
+        376
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "First-pass translation now covers all three chapters and the complete mūla in three four-field records. Chapter 1 includes 66 verse/section marker occurrences in source order; only three running heads and folio numbers are excluded. The alternate witness’s mūla was used, with commentary excluded. OCR uncertainties and the 8-vs-9 posture count remain flagged; source coverage remains partial_unverified pending scan collation."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        353,
+        362
+      ]
+    },
+    {
+      "id": "paingala",
+      "order": 59,
+      "source_id": "antigravity-paingala-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": "Four adhyāyas indicated; chapter 1 translated from a supplied OCR witness, full source boundaries and scan alignment unverified.",
+      "textual_notes": [
+        "Supplied eBhāratī witness has a four-adhyāya Paiṅgala text with visible OCR corruption; first adhyāya opening and colophon captured. Full witness completeness and 1917 scan alignment require verification."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "bhikshuka",
+      "order": 60,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        382,
+        382
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Scan page 382 (printed p. 366) visually checked.",
+        "Opening verse, complete description of four renunciant orders, closing invocation, and colophon transcribed in one record.",
+        "Folio marker 427 excluded.",
+        "Edition number 63; canonical Muktikā order 60."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "mahat",
+      "order": 61,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        383,
+        406
+      ],
+      "text_units": 23,
+      "textual_notes": [
+        "The 1917 collection prints Mahopaniṣat as edition text 64 on pp. 369–392 (estimated scan pp. 383–406), ending before Śārīraka. SanskritDocuments identifies Maha Upanishad/Mahopaniṣat as 61/108 and Sāmaveda Samanya, corresponding to canonical Muktikā order 61 Mahat; the six-chapter structure and opening/closing also match.",
+        "All six chapters are translated from the local eBhāratī-sampat Sanskrit witness, with English, original Sanskrit, IAST, and contextual meanings across 23 records. Chapter 1 includes the full Āpyāyantu invocation; the closing recitation fruit, peace invocation, and colophon are included.",
+        "The 1917 scan-image collation remains outstanding. The local eBhāratī witness’s precise edition/provenance and licensing need review; source coverage therefore remains partial_unverified. Linguistic uncertainties are flagged in the translation records."
+      ],
+      "license_review": "The underlying Sanskrit is an ancient text; eBhāratī-sampat digital source terms and attribution need review. The 1917 Nirṇaya Sāgara edition is public domain; Archive.org metadata labels its digitization CC0 1.0."
+    },
+    {
+      "id": "shariraka",
+      "order": 62,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        406,
+        407
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Complete title-to-colophon span recovered from local 1917 OCR at lines 18562–18630; next Upaniṣad is Yogaśikhā.",
+        "Edition no. 65; canonical Muktikā order 62. Printed pp. 392–393 correspond to scan pages 406–407.",
+        "Page headers and furniture excluded. OCR damage affects the body constituents, guṇa catalogues, and four-state passage; uncertain readings are flagged in the translation.",
+        "Scan image collation remains outstanding; source coverage therefore remains partial_unverified."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "yogashikha",
+      "order": 63,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 390,
+      "textual_notes": [
+        "First-pass translation covers opening formulas and all six adhyāyas through sixth-adhyāya verse 79, colophon, and closing peace invocation, based on the supplied standalone Sanskrit witness. Edition provenance and line-by-line correspondence to the selected 1917 scan remain unverified; scan page range is still to be established."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "turiyatita",
+      "order": 64,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        424,
+        425
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, opening verses, invocation, complete avadhūta teaching, and colophon checked across scan pages 424–425.",
+        "Antigravity mūla witness used for transcription; exact character-by-character collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        410,
+        411
+      ]
+    },
+    {
+      "id": "sannyasa",
+      "order": 65,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        425,
+        431
+      ],
+      "text_units": 104,
+      "textual_notes": [
+        "The complete Sannyāsa Upaniṣad begins on scan page 425 (printed p. 411), following the Turīyātīta colophon, and ends on scan page 431 (printed p. 417), immediately before the Paramahaṃsa-parivrājaka heading.",
+        "All seven scan pages 425–431 were visually inspected. The witness contains the opening meditation, śānti invocation, first adhyāya, second adhyāya through verse 104, final invocation, and colophon.",
+        "The OCR is a navigation aid only; no translation record is yet complete."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "paramahamsaparivrajaka",
+      "order": 66,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        454,
+        456
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "OCR span located from explicit title and terminal colophon, between Sannyāsa and Akṣamālikā. First-pass English saved in three records; no visual scan collation yet.",
+        "Page estimates based on adjacent edition pagination and must be verified."
+      ],
+      "license_review": "1917 public-domain edition; confirm digitization metadata.",
+      "printed_page_range": [
+        440,
+        442
+      ]
+    },
+    {
+      "id": "akshamalika",
+      "order": 67,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        434,
+        437
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "The title, opening invocation, rosary teaching, alphabetic bead-installation sequence, praise, benefits, closing invocation, and colophon were verified as the text span on scan pages 434–437.",
+        "Antigravity standalone Sanskrit witness used for mūla transcription; exact orthographic collation against the 1917 scan remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        420,
+        423
+      ]
+    },
+    {
+      "id": "avyakta",
+      "order": 68,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        437,
+        440
+      ],
+      "text_units": 8,
+      "textual_notes": [
+        "The title, benedictory verse, six numbered sections, closing invocation, and colophon were checked against scan images 437–440 (printed pp. 423–426).",
+        "The supplied standalone witness assisted transcription; its normalized word divisions were not treated as a diplomatic rendering of the 1917 scan. Exact orthographic collation remains pending.",
+        "The 1917 edition labels this item 71; the Muktikā inventory lists Avyakta at order 68."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive digitization item metadata labels CC0 1.0. Supporting archive witness licensing not separately verified."
+    },
+    {
+      "id": "ekakshara",
+      "order": 69,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        440,
+        440
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Scan page 440 (printed p. 426) visually checked.",
+        "Opening verse, 13 numbered verses, colophon, and invocations transcribed in one record.",
+        "Folio marker 493 excluded; Annapūrṇā heading excluded.",
+        "Edition number 72; canonical Muktikā order 69."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0"
+    },
+    {
+      "id": "annapurna",
+      "order": 70,
+      "source_id": "antigravity-annapurna-sanskrit",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": "Five adhyāyas; chapter 4 verses 1–92, chapter 5 verses 1–120, opening/closing invocations and colophon.",
+      "textual_notes": [
+        "Two supplied witnesses broadly concordant; first-pass work uses standalone Sanskrit witness. Chapter 4 is substantially longer than the first three chapters. Source provenance and selected 1917 scan alignment remain unverified.",
+        "Source inspection of the full standalone witness shows five adhyāyas, not four: chapters 1–3 close at verses 57, 44, and 24; chapter 4 closes at verse 92; chapter 5 closes at verse 120, followed by a final Śānti invocation and colophon. Earlier four-chapter note was incorrect. Source remains partial_unverified pending provenance and 1917 alignment."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "surya",
+      "order": 71,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        455,
+        456
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "The title, opening invocations, complete prose text, closing mantras, and colophon were checked across scan pages 455–456.",
+        "Sanskrit-only archive witness used for transcription; exact orthographic collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        441,
+        442
+      ]
+    },
+    {
+      "id": "akshi",
+      "order": 72,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "in_progress_partial",
+      "page_range": [
+        456,
+        459
+      ],
+      "text_units": 51,
+      "textual_notes": [
+        "Opening invocation and prose khaṇḍa, second khaṇḍa verses 1–49, abbreviated peace formulas and completion colophon translated.",
+        "1917 scan pages 456–459 visually confirm the full span and 49 verses; supplied Sanskrit-only witness combines final verses 48–49, now split to match scan.",
+        "The printed edition abbreviates the opening/closing peace formulas; Sanskrit record now follows scan. Full line-by-line collation remains pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "adhyatma",
+      "order": 73,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "in_progress_partial",
+      "page_range": [
+        459,
+        461
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Complete first-pass text transcribed from the standalone Sanskrit witness, including opening matter and colophon. Scan-page visual and character-level collation remains pending; archive Marathi editorial preface excluded."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "kundika",
+      "order": 74,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        462,
+        464
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "The title, opening peace invocation, verses 1–28, closing invocation, and colophon were checked as a complete span on scan pages 462–464.",
+        "Antigravity standalone Sanskrit witness used for mūla transcription; exact orthographic collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        448,
+        450
+      ]
+    },
+    {
+      "id": "savitri",
+      "order": 75,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        464,
+        465
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, opening verses, nine Savitṛ–Sāvitrī correspondences, Gāyatrī exposition, Bala–Atibala section, peace invocations, and colophon checked as a complete span across scan pages 464–465.",
+        "Antigravity mūla witness used for transcription; exact orthographic collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        450,
+        451
+      ]
+    },
+    {
+      "id": "atman",
+      "order": 76,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        465,
+        467
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "The title, opening invocation, threefold Self teaching, all 31 verses, closing invocation, and colophon were checked as a complete span across scan pages 465–467.",
+        "Antigravity standalone Sanskrit witness used for transcription; exact orthographic collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        451,
+        453
+      ]
+    },
+    {
+      "id": "pashupata",
+      "order": 77,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        467,
+        470
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "Title, continuous text, and closing colophon boundaries visually verified on scan pages 467–470; text witness transcribed from Antigravity; detailed orthographic collation pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "parabrahma",
+      "order": 78,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        471,
+        473
+      ],
+      "text_units": 2,
+      "textual_notes": [
+        "Complete first-pass mūla span represented from the Parabrahma title through its closing colophon (local OCR lines 21659–21776).",
+        "The OCR interleaves running page furniture and footnotes; these were excluded. Verses 8–15 resume after the following Avadhūta running title and were restored to sequence.",
+        "OCR transcription and densely technical prose remain uncollated against page images; printed page range is 457–459 (scan pages 471–473)."
+      ],
+      "license_review": "1917 edition; Archive.org item metadata labels the digitization CC0 1.0.",
+      "printed_page_range": [
+        457,
+        459
+      ]
+    },
+    {
+      "id": "avadhuta",
+      "order": 79,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        473,
+        474
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "The title, opening verse and peace invocation, Dattātreya dialogue, 32 numbered verses, and colophon were checked across scan pages 473–474.",
+        "Antigravity standalone Sanskrit witness used for mūla transcription; exact character collation remains pending."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive item metadata labels the digitization CC0 1.0. Supporting archive witness licensing not separately verified.",
+      "printed_page_range": [
+        459,
+        460
+      ]
+    },
+    {
+      "id": "tripuratapini",
+      "order": 80,
+      "source_id": "antigravity-tripuratapini",
+      "coverage": "partial_unverified",
+      "page_range": [],
+      "text_units": 5,
+      "textual_notes": [
+        "Five section colophons, Śānti invocations, ritual material, mantra exegesis, and final Brahman teaching represented.",
+        "Detailed review of the mantra-letter exegesis and ritual directions remains pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "devi",
+      "order": 81,
+      "source_id": "antigravity-devi-a",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 27,
+      "textual_notes": [
+        "First-pass translation covers invocation, verses 1–27, closing formula, and colophon from the supplied Sanskrit witness. Marathi synopsis/commentary excluded; selected 1917 scan range and line-by-line alignment remain unverified."
+      ],
+      "license_review": "pending; archive member is part of the user-supplied Sanskrit-only ZIP"
+    },
+    {
+      "id": "tripura",
+      "order": 82,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        486,
+        487
+      ],
+      "text_units": 6,
+      "textual_notes": [
+        "Title, benedictory verse, opening Vāc peace invocation, all sixteen numbered verses, closing Hrīṃ formula, repeated Vāc peace invocation, and colophon were checked against scan images 486–487 (printed pp. 472–473).",
+        "A supplied standalone Sanskrit witness was used to assist transcription; its unrelated Marathi editorial summary was excluded.",
+        "The 1917 collection numbers Tripurā 85 in its internal sequence; the Muktikā inventory places it at order 82."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive digitization item metadata labels CC0 1.0. The supporting Antigravity witness has not been separately license-verified."
+    },
+    {
+      "id": "katharudra",
+      "order": 83,
+      "source_id": "antigravity-katharudra-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": "Renunciation dialogue and 42 numbered teachings, with closing peace formula and colophon.",
+      "textual_notes": [
+        "The supplied standalone witness contains the title, benedictory verse, opening peace invocation, renunciation dialogue, all 42 numbered teachings, closing peace invocation, and colophon. All mūla content is represented in sequential translation records.",
+        "Editorial footnotes excluded from mūla records. OCR readings, selected 1917 scan alignment, recension alignment, and provenance remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "bhavana",
+      "order": 84,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        490,
+        491
+      ],
+      "text_units": 6,
+      "textual_notes": [
+        "Title, benedictory verse, four numbered prose sections, closing peace invocation, Hariḥ Om tat sat formula, and Atharvaveda colophon were checked against scan images 490–491 (printed pp. 476–477).",
+        "The supplied witness contains a Marathi editorial summary and footnotes; these were excluded. Its Sanskrit mūla was used as transcription aid, while scanned images remained primary.",
+        "The 1917 edition labels the item 87; the Muktikā inventory places Bhāvanā at order 84."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive digitization item metadata labels CC0 1.0. Supporting archive witness licensing not separately verified."
+    },
+    {
+      "id": "rudrahridaya",
+      "order": 85,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        484,
+        486
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Complete OCR span bounded by title and colophon between Bhāvanā and Yogakuṇḍalinī. Five record first-pass translation saved. OCR corruption is substantial; scan-page verification is required."
+      ],
+      "license_review": "1917 public-domain print edition; digitization metadata indicates CC0.",
+      "printed_page_range": [
+        470,
+        472
+      ]
+    },
+    {
+      "id": "yogakundalini",
+      "order": 86,
+      "source_id": "antigravity-yogakundalini-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 3,
+      "textual_notes": [
+        "Standalone witness contains title, invocation, all three chapter colophons and the final Upaniṣad colophon.",
+        "A parallel commentary-bearing witness supports structural comparison; commentary excluded.",
+        "Full reading and edition collation remain pending."
+      ],
+      "license_review": "eBhāratī archive licensing not separately verified; retain source attribution and review before redistribution."
+    },
+    {
+      "id": "bhasma",
+      "order": 87,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        501,
+        506
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pp. 487–492 (scan pages 501–506) checked visually.",
+        "Edition labels the text no. 90; canonical Muktikā order is 87.",
+        "Standalone archive witness has OCR/normalization artifacts and a different full opening/closing śānti witness; translation follows 1917 scan where visible.",
+        "Long prose is grouped into the opening/chapter 1, chapter 2, and closing colophon records."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "rudrakshajabala",
+      "order": 88,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        507,
+        509
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "Scan pages 507–509 (printed pp. 493–495) checked visually for title, boundaries, continuity, and ending.",
+        "Edition numbering is 91; canonical Muktikā order is 88.",
+        "Archive collection has line/page break hyphenation, normalized in preserved source text.",
+        "Verse numbering restarts for the fourteen bead-face descriptions."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "ganapati",
+      "order": 89,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        509,
+        511
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 509–511 (printed pp. 495–497) checked for beginning, continuation, and ending.",
+        "Edition numbers the text 92; canonical Muktikā order is 89.",
+        "Archive mūla used for transcription support; Marathi/Sanskrit editorial footnotes excluded.",
+        "Selected archive reading preserves its internal repeated clauses and Atharvan invocation."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "darshana",
+      "order": 90,
+      "source_id": "antigravity-ebharati-jabala-darshana",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 9,
+      "textual_notes": [
+        "Local eBhāratī Sanskrit-only source is titled Jābāla-darśana Upaniṣad; used as the Muktikā Sāmaveda Darśana entry with title variant documented.",
+        "Nine khāṇḍas and colophons retained; source attribution, licensing and collation against 1917 witness pending.",
+        "Normalized concatenated text in all nine records exactly matches the complete normalized local source witness; editorial titles and colophons are included. Source witness provenance and 1917 collation remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "tarasara",
+      "order": 91,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        521,
+        522
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 521–522 (printed pp. 507–508) visually checked.",
+        "Edition numbers it 94; canonical Muktikā order is 91.",
+        "Text internally names three sections as Ṛgveda, Yajurveda, and Sāmaveda padas; canonical assigned Veda remains Śukla Yajurveda.",
+        "Archive footnote variant “tenāsau” adopted; editorial footnotes excluded."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "mahavakya",
+      "order": 92,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        523,
+        523
+      ],
+      "text_units": 1,
+      "textual_notes": [
+        "Title, benedictory verse, Vedic peace invocation, all twelve numbered verses, closing peace invocation, and colophon were verified against scan image 523 (printed p. 509).",
+        "The 1917 edition labels the text item 96 in its collected order; the Muktikā inventory places it at order 92. The text’s concluding benefit passage refers to it as Atharvaśiras.",
+        "Editorial section headings in a supplied standalone witness were excluded; they are absent from the scanned mūla."
+      ],
+      "license_review": "1917 edition is public domain; Internet Archive digitization item metadata labels CC0 1.0."
+    },
+    {
+      "id": "panchabrahma",
+      "order": 93,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        524,
+        525
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "Scan pages 524–525 (printed pp. 510–511) visually checked.",
+        "Edition numbers the text 96; canonical Muktikā order is 93.",
+        "Verse 4 has a likely typographic/OCR corruption in the supplied witness (“इच्च्ह”); translation follows contextual sense and is flagged."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "pranagnihotra",
+      "order": 94,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        526,
+        528
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 526–528 (printed pp. 512–514) checked visually for boundaries and internal section structure.",
+        "Edition number 97; canonical Muktikā order 94.",
+        "Archive has a second-khaṇḍa heading OCR form “घ्राणग्निहोत्र”; corrected to prāṇāgnihotra based on scan title/context.",
+        "Printed text states the interlinear body sacrifice offers liberation in one birth; preserved as a textual claim."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "gopalatapani",
+      "order": 95,
+      "source_id": "antigravity-gopalatapani-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 5,
+      "textual_notes": [
+        "Complete combined Pūrva and Uttara mūla spans identified through their explicit section colophons and closing peace formula.",
+        "Translation records use the supplied eBhāratī Sanskrit-only combined witness; structural comparison made with the standalone Pūrva witness.",
+        "OCR-like spellings and eBhāratī markup artifacts remain; no scan collation or license review completed."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "krishna",
+      "order": 96,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        535,
+        537
+      ],
+      "text_units": 2,
+      "textual_notes": [
+        "Scan pages 535–537 (printed pp. 521–523) checked visually for title and boundaries.",
+        "Edition number 100; canonical Muktikā order 96.",
+        "Text includes 25 numbered verses and a closing Śānti formula.",
+        "Archive page markers 600–601 and broken line hyphens excluded or rejoined."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "yajnavalkya",
+      "order": 97,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        537,
+        539
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 537–539 (printed pp. 523–525) checked visually.",
+        "Edition number 101; canonical Muktikā order 97.",
+        "Polemical anti-householder and anti-women verses preserved in translation and flagged for contextual review.",
+        "Folio markers 602–603 excluded; split line hyphenation joined."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "varaha",
+      "order": 98,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "partial_unverified",
+      "page_range": [
+        540,
+        550
+      ],
+      "text_units": 5,
+      "textual_notes": [
+        "Full OCR span recovered between the standalone Varāha title and closing colophon; five adhyāyas are present.",
+        "Edition number 102; canonical Muktikā order 98. Printed pp. 526–536 correspond to scan pages 540–550.",
+        "Running headers and page furniture excluded from chapter source chunks. OCR was not visually collated against the scan.",
+        "Translation file preserves all five chapter source chunks, but English renderings remain chapter-level summaries; detailed verse-by-verse translation is still required.",
+        "OCR readings are uncertain throughout, especially chapter 5; compare marked passages with scan images.",
+        "Five chapter-level first-pass English translations have replaced summary-only renderings; Sanskrit OCR and individual readings/verse boundaries still require scan collation."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "shatyayani",
+      "order": 99,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        551,
+        553
+      ],
+      "text_units": 4,
+      "textual_notes": [
+        "Scan pages 551–553 (printed pp. 537–539) checked visually.",
+        "Edition number 103; canonical Muktikā order 99.",
+        "Text contains 37 numbered verses plus opening and closing invocations.",
+        "Folio markers 617–619 excluded; line-break hyphenation joined."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "hayagriva",
+      "order": 100,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        553,
+        555
+      ],
+      "text_units": 2,
+      "textual_notes": [
+        "Scan pages 553–555 (printed pp. 539–541) visually checked.",
+        "Edition number 104; canonical Muktikā order 100.",
+        "Two sections; bīja syllables and mantra-letter counts retained from the source.",
+        "Folio markers 620–621 excluded and split line hyphenation rejoined."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "dattatreya",
+      "order": 101,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        555,
+        557
+      ],
+      "text_units": 3,
+      "textual_notes": [
+        "Scan pages 555–557 (printed pp. 541–543) visually checked.",
+        "Edition number 105; canonical Muktikā order 101.",
+        "Three sections; mantra syllables and nyāsa instructions retained.",
+        "Folio markers 622–623 excluded; section colophons retained."
+      ],
+      "license_review": "public_domain_1917_scan_cc0_metadata"
+    },
+    {
+      "id": "garuda",
+      "order": 102,
+      "source_id": "antigravity-garuda",
+      "coverage": "partial_unverified",
+      "page_range": [],
+      "text_units": 3,
+      "textual_notes": [
+        "Full local witness represented in four records; exact scan collation pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "kalisantarana",
+      "order": 103,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        560
+      ],
+      "text_units": 9,
+      "textual_notes": [
+        "Full single-page text checked against scan page 560, including prefatory verse, abbreviated śānti formulae, dialogue, mantra, exposition, procedure/results, and colophon."
+      ],
+      "license_review": "pending",
+      "printed_page_range": [
+        546,
+        546
+      ]
+    },
+    {
+      "id": "jabala_sama",
+      "order": 104,
+      "source_id": "antigravity-jabala-sama-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": "Dialogue on the bound individual and Pāśupati, sacred ash ritual and Tripuṇḍra, benefits, two Āpyāyantu peace formulas, and colophon.",
+      "textual_notes": [
+        "First-pass translation uses supplied standalone eBhāratī Sanskrit witness. Selected 1917 scan mapping and Sāmaveda recension alignment remain unverified; witness has OCR-like spellings."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "saubhagyalakshmi",
+      "order": 105,
+      "source_id": "nirnaya-sagara-108-1917",
+      "coverage": "complete_verified",
+      "page_range": [
+        562,
+        565
+      ],
+      "text_units": null,
+      "textual_notes": [
+        "All four scan pages 562–565 were visually inspected. The text begins on scan page 562 (printed p. 576), after the preceding Upaniṣad colophon, and concludes on scan page 565 (printed p. 579), immediately before the Sarasvatīrahasya Upaniṣad heading.",
+        "The witness contains the opening meditation and śānti invocation, the Śrīsūkta ritual exposition, further yoga/chakra teaching, closing peace formula, and colophon. Exact verse/unit segmentation and line-by-line transcription collation remain pending."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "sarasvatirahasya",
+      "order": 106,
+      "source_id": "antigravity-sarasvatirahasya-sanskrit",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": "Opening and closing Vāṅ me manasi invocation; Sarasvatī mantra-nyāsa and ten praise verses; prose and verses 11–33 on māyā, samādhi and liberation.",
+      "textual_notes": [
+        "First-pass source uses supplied Sanskrit mūla; Marathi synopsis excluded. Provenance, selected 1917 scan alignment, and line-level readings remain unverified."
+      ],
+      "license_review": "pending"
+    },
+    {
+      "id": "bahvricha",
+      "order": 107,
+      "source_id": "antigravity-bahvricha",
+      "coverage": "in_progress_partial",
+      "page_range": null,
+      "text_units": 9,
+      "textual_notes": [
+        "Supplied witness contains the prefatory invocation, opening and closing Vāk–Manas peace formulas, verses 1–9, and colophon.",
+        "The file includes a Marathi synopsis between the invocation and mūla; synopsis excluded from translation.",
+        "Edition/license attribution and collation against the 1917 scan are pending."
+      ],
+      "license_review": "pending; witness is from the user-supplied Sanskrit-only ZIP"
+    },
+    {
+      "id": "muktika",
+      "order": 108,
+      "source_id": "antigravity-muktika-ebharati",
+      "coverage": "partial_unverified",
+      "page_range": null,
+      "text_units": 2,
+      "textual_notes": [
+        "Complete two-adhyāya mūla is represented, including 108-name enumeration, five Veda-wise śānti lists, final Ṛk, closing peace, and colophon.",
+        "The source is a supplied standalone eBhāratī witness; exact edition and orthographic alignment with the 1917 Nirṇaya Sāgara remain unverified.",
+        "A second supplied Muktikā witness preserves variant spellings; no harmonization was silently applied."
+      ],
+      "license_review": "eBhāratī archive licensing not separately verified; retain source attribution and review before redistribution."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "surya",
+  "order": 71,
+  "name_iast": "Sūrya",
+  "name_devanagari": "सूर्य उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      455,
+      456
+    ],
+    "printed_pages": [
+      441,
+      442
+    ],
+    "verification": "Sūrya Upaniṣad title, opening invocations, prose mūla, closing mantras and colophon checked across scan pages 455–456. The Sanskrit-only archive witness was used for transcription; exact orthographic collation remains pending.",
+    "source_boundaries": "Begins with the Sūrya Upaniṣad title and opening verses on scan page 455 (printed p. 441); ends with its closing śānti and colophon on scan page 456 (printed p. 442), before Akṣi Upaniṣad."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "surya-complete",
+      "kind": "prose",
+      "locator": "Opening invocations, solar doctrine, Savitṛ formulas, recitation benefits, closing invocation and colophon",
+      "original_sanskrit": "॥ सूर्योपनिषत् ॥\nयत्सप्तभूमिकाविद्यावेद्यानन्दकलेवरम् ।\nविकलेवरकैवल्यं रामचन्द्रपदं भजे ॥\nॐ सह नाववतु सह नौ भुनक्तु सह वीर्यं करवावहै ।\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nब्रह्मा ऋषिः । गायत्री छन्दः । आदित्यो देवता ।\nहंसः सोऽहमग्निनारायणयुक्तं बीजम् । हृल्लेखा शक्तिः ।\nवियदादिसर्गसंयुक्तं कीलकम् ।\nचतुर्विधपुरुषार्थसिद्ध्यर्थे विनियोगः ।\nषट्स्वरारूढेन बीजेन षडङ्‌गं रक्ताम्बुजसंस्थितम् ।\nसप्ताश्वरथिनं हिरण्यवर्णं चतुर्भुजं\nपद्मद्वयाभयवरदहस्तं कालचक्रप्रणेतारं\nश्रीसूर्यनारायणं य एवं वेद स वै ब्राह्मणः ।\nॐ भूर्भुवःसुवः । ॐ तत्सवितुर्वरेण्यं भर्गो देवस्य\nधीमहि । धियो यो नः प्रचोदयात् । सूर्य आत्मा\nजगतस्तस्थुषश्च । सूर्याद्वै खल्विमानि भूतानि जायन्ते ।\nसूर्याद्यज्ञः पर्जन्योऽन्नमात्मा नमस्त आदित्य ।\nत्वमेव प्रत्यक्षं कर्मकर्तासि । त्वमेव प्रत्यक्षं ब्रह्मासि ।\nत्वमेव प्रत्यक्षं विष्णुरसि । त्वमेव प्रत्यक्षं रुद्रोऽसि ।\nत्वमेव प्रत्यक्षमृगसि । त्वमेव प्रत्यक्षं यजुरसि ।\nत्वमेव प्रत्यक्षं सामासि । त्वमेव प्रत्यक्षमथर्वासि ।\nत्वमेव सर्वं छन्दोऽसि । आदित्याद्वायुर्जायते ।\nआदित्याद्भूमिर्जायते । आदित्यादापो जायन्ते ।\nआदित्याज्ज्योतिर्जायते । आदित्याद्‌व्योम दिशो जायन्ते ।\nआदित्याद्देवा जायन्ते । आदित्याद्वेदा जायन्ते ।\nआदित्यो वा एष एतन्मण्डलं तपति । असावादित्यो ब्रह्म ।\nआदित्योऽन्तःकरणमनोबुद्धिचित्ताहङ्‌काराः । आदित्यो वै\nव्यानः समानोदानोऽपानः प्राणः । आदित्यो वै\nश्रोत्रत्वक्चक्षूरसनघ्राणाः । आदित्यो वै वाक्पाणिपादपायूपस्थाः ।\nआदित्यो वै शब्दस्पर्शरूपरसगन्धाः । आदित्यो वै\nवचनादानागमनविसर्गानन्दाः । आनन्दमयो ज्ञानमयो\nविज्ञानानमय आदित्यः । नमो मित्राय भानवे मृत्योर्मा पाहि ।\nभ्राजिष्णवे विश्वहेतवे नमः । सूर्याद्‌भवन्ति भूतानि\nसूर्येण पालितानि तु । सूर्ये लयं प्राप्नुवन्ति यः सूर्यः सोऽहमेव च ।\nचक्षुर्नोदेवः सविता चक्षुर्न उत पर्वतः । चक्षुर्धाता दधातु नः ।\nआदित्याय विद्महे सहस्रकिरणाय धीमहि । तन्नः सूर्यः प्रचोदयात् ।\nसविता पश्चात्तात्सविता पुरस्तात्सवितोत्तरात्तात्सविताधरात्तात् ।\nसविता नः सुवतु सर्वतातिं सविता नो रासतां दीर्घमायुः ।\nॐइत्येकाक्षरं ब्रह्म । घृणिरिति द्वे अक्षरे । सूर्य इत्यक्षरद्वयम् ।\nआदित्य इति त्रीण्यक्षराणि । एतस्यैव सूर्यस्याष्टाक्षरो मनुः ।\nयः सदाहरहर्जपति स वै ब्राह्मणो भवति स वै ब्राह्मणो भवति ।\nसूर्याभिमुखो जप्त्वा महाव्याधिभयात्प्रमुच्यते ।\nअलक्ष्मीर्नश्यति । अभक्ष्यभक्षणात्पूतो भवति ।\nअगम्यागमनात्पूतो भवति । पतितसम्भाषणात्पूतो भवति ।\nअसत्सम्भाषणात्पूतो भवति । मध्याह्ने सूर्याभिमुखः पठेत् ।\nसद्योत्पन्नपञ्चमहापातकात्प्रमुच्यते । सैषां सावित्रीं विद्यां न\nकिञ्चिदपि न कस्मैचित्प्रशंसयेत् । य एतां महाभागः प्रातः\nपठति स भाग्यवाञ्जायते । पशून्विन्दति । वेदार्थं लभते ।\nत्रिकालमेतज्जप्त्वा क्रतुशतफलमवाप्नोति । यो हस्तादित्ये\nजपति स महामृत्युं तरति य एवं वेद ॥\nइत्युपनिषत् ॥\nॐ भद्रं कर्णेभिः श्रुणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः ।\nस्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ।\nस्वस्ति न इन्द्रो वृद्धश्रवाः । स्वस्ति नः पूषा विश्ववेदाः ।\nस्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः । स्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nइति सूर्योपनिषत्समाप्ता ॥",
+      "roman_transliteration": "|| sūryopaniṣat ||\nyatsaptabhūmikāvidyāvedyānandakalevaram |\nvikalevarakaivalyaṃ rāmacandrapadaṃ bhaje ||\noṃ saha nāvavatu saha nau bhunaktu saha vīryaṃ karavāvahai |\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nbrahmā ṛṣiḥ | gāyatrī chandaḥ | ādityo devatā |\nhaṃsaḥ so’hamagninārāyaṇayuktaṃ bījam | hṛllekhā śaktiḥ |\nviyadādisargasaṃyuktaṃ kīlakam |\ncaturvidhapuruṣārthasiddhyarthe viniyogaḥ |\nṣaṭsvarārūḍhena bījena ṣaḍaṅ‌gaṃ raktāmbujasaṃsthitam |\nsaptāśvarathinaṃ hiraṇyavarṇaṃ caturbhujaṃ\npadmadvayābhayavaradahastaṃ kālacakrapraṇetāraṃ\nśrīsūryanārāyaṇaṃ ya evaṃ veda sa vai brāhmaṇaḥ |\noṃ bhūrbhuvaḥsuvaḥ | oṃ tatsaviturvareṇyaṃ bhargo devasya\ndhīmahi | dhiyo yo naḥ pracodayāt | sūrya ātmā\njagatastasthuṣaśca | sūryādvai khalvimāni bhūtāni jāyante |\nsūryādyajñaḥ parjanyo’nnamātmā namasta āditya |\ntvameva pratyakṣaṃ karmakartāsi | tvameva pratyakṣaṃ brahmāsi |\ntvameva pratyakṣaṃ viṣṇurasi | tvameva pratyakṣaṃ rudro’si |\ntvameva pratyakṣamṛgasi | tvameva pratyakṣaṃ yajurasi |\ntvameva pratyakṣaṃ sāmāsi | tvameva pratyakṣamatharvāsi |\ntvameva sarvaṃ chando’si | ādityādvāyurjāyate |\nādityādbhūmirjāyate | ādityādāpo jāyante |\nādityājjyotirjāyate | ādityād‌vyoma diśo jāyante |\nādityāddevā jāyante | ādityādvedā jāyante |\nādityo vā eṣa etanmaṇḍalaṃ tapati | asāvādityo brahma |\nādityo’ntaḥkaraṇamanobuddhicittāhaṅ‌kārāḥ | ādityo vai\nvyānaḥ samānodāno’pānaḥ prāṇaḥ | ādityo vai\nśrotratvakcakṣūrasanaghrāṇāḥ | ādityo vai vākpāṇipādapāyūpasthāḥ |\nādityo vai śabdasparśarūparasagandhāḥ | ādityo vai\nvacanādānāgamanavisargānandāḥ | ānandamayo jñānamayo\nvijñānānamaya ādityaḥ | namo mitrāya bhānave mṛtyormā pāhi |\nbhrājiṣṇave viśvahetave namaḥ | sūryād‌bhavanti bhūtāni\nsūryeṇa pālitāni tu | sūrye layaṃ prāpnuvanti yaḥ sūryaḥ so’hameva ca |\ncakṣurnodevaḥ savitā cakṣurna uta parvataḥ | cakṣurdhātā dadhātu naḥ |\nādityāya vidmahe sahasrakiraṇāya dhīmahi | tannaḥ sūryaḥ pracodayāt |\nsavitā paścāttātsavitā purastātsavitottarāttātsavitādharāttāt |\nsavitā naḥ suvatu sarvatātiṃ savitā no rāsatāṃ dīrghamāyuḥ |\noṃityekākṣaraṃ brahma | ghṛṇiriti dve akṣare | sūrya ityakṣaradvayam |\nāditya iti trīṇyakṣarāṇi | etasyaiva sūryasyāṣṭākṣaro manuḥ |\nyaḥ sadāharaharjapati sa vai brāhmaṇo bhavati sa vai brāhmaṇo bhavati |\nsūryābhimukho japtvā mahāvyādhibhayātpramucyate |\nalakṣmīrnaśyati | abhakṣyabhakṣaṇātpūto bhavati |\nagamyāgamanātpūto bhavati | patitasambhāṣaṇātpūto bhavati |\nasatsambhāṣaṇātpūto bhavati | madhyāhne sūryābhimukhaḥ paṭhet |\nsadyotpannapañcamahāpātakātpramucyate | saiṣāṃ sāvitrīṃ vidyāṃ na\nkiñcidapi na kasmaicitpraśaṃsayet | ya etāṃ mahābhāgaḥ prātaḥ\npaṭhati sa bhāgyavāñjāyate | paśūnvindati | vedārthaṃ labhate |\ntrikālametajjaptvā kratuśataphalamavāpnoti | yo hastāditye\njapati sa mahāmṛtyuṃ tarati ya evaṃ veda ||\nityupaniṣat ||\noṃ bhadraṃ karṇebhiḥ śruṇuyāma devāḥ | bhadraṃ paśyemākṣabhiryajatrāḥ |\nsthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ |\nsvasti na indro vṛddhaśravāḥ | svasti naḥ pūṣā viśvavedāḥ |\nsvasti nastārkṣyo ariṣṭanemiḥ | svasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\niti sūryopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "Āditya",
+          "meaning": "the Sun, as cosmic deity and Self"
+        },
+        {
+          "term": "Savitṛ",
+          "meaning": "the impelling solar deity"
+        },
+        {
+          "term": "Hṛllekhā",
+          "meaning": "the subtle power associated with the heart and mantra"
+        },
+        {
+          "term": "vyāna, samāna, udāna, apāna, prāṇa",
+          "meaning": "the five vital breaths"
+        },
+        {
+          "term": "kratu",
+          "meaning": "sacrificial rite"
+        },
+        {
+          "term": "mahāmṛtyu",
+          "meaning": "great death; mortality or its ultimate danger"
+        }
+      ],
+      "english_translation": "The sage is Brahmā; the meter is Gāyatrī; the deity is Āditya. “Haṃsaḥ so’ham” joined with Agni-Nārāyaṇa is the seed; Hṛllekhā is the power; the creation beginning with space is the pin. It is applied for the accomplishment of the four human aims. With the seed established on the six vowels, the six limbs are placed on a red lotus. One who knows Śrī Sūryanārāyaṇa as riding a chariot drawn by seven horses, golden in color, four-armed, bearing two lotuses and the gestures of fearlessness and boon-giving, the initiator of the wheel of time, is truly a knower of Brahman.\n\n“Oṃ, earth, atmosphere, heaven. We meditate on the adorable radiance of the god Savitṛ; may he impel our thoughts. The Sun is the Self of the moving and the stationary world. From the Sun indeed these beings are born; from the Sun come sacrifice, rain-cloud, food, and the self. Salutation to you, Āditya. You alone are the action and its agent, directly; you alone are directly Brahman, Viṣṇu, Rudra, Ṛg, Yajus, Sāman, and Atharvan. You are all the meters. From Āditya the wind is born; from Āditya the earth, waters, and light are born; from Āditya the sky and directions arise; from Āditya the gods and Vedas are born.\n\n“This Āditya shines as this orb. That Āditya is Brahman. Āditya is the inner faculty, mind, intellect, thought, and ego; he is the vital breaths—vyāna, samāna, udāna, apāna, and prāṇa; he is the senses of hearing, touch, sight, taste, and smell; he is the organs of speech, grasping, movement, excretion, and generation; he is sound, touch, form, taste, and smell; he is speaking, taking, going, releasing, and delight. Āditya is blissful and made of knowledge. He is the source of all beings. He is the support of all beings. All beings arise from him, are protected by him, and dissolve in him. I am that Sun.”\n\n“May the divine Savitṛ grant us sight; may the mountain grant us sight; may the Ordainer bestow sight upon us. We know Āditya and meditate on the thousand-rayed one; may the Sun impel us. Savitṛ is behind us, before us, to the north, and to the south. May Savitṛ grant us every protection and bestow long life. ‘Oṃ’ is the one syllable, Brahman; ‘ghṛṇi’ has two syllables; ‘sūrya’ has two syllables; ‘āditya’ has three syllables. This is the eight-syllabled formula of the Sun. Whoever repeats it every day becomes a knower of Brahman. Repeating it while facing the Sun, one is freed from fear of grave illness. Misfortune perishes. One becomes purified from eating what should not be eaten, from forbidden intercourse, from speaking with an outcast, and from speaking falsehood. At midday, one should recite facing the Sun; one is freed from the five great sins just incurred. This Savitrī knowledge should not be disclosed or praised to just anyone. The fortunate person who recites it in the morning becomes prosperous, obtains livestock, and gains the meaning of the Veda. Repeating it at the three times of day yields the fruit of a hundred sacrifices. Whoever recites it with the hand raised toward the Sun crosses beyond great death. Thus one who knows.” Thus ends the Upaniṣad. The closing peace invocation says: “O gods, may we hear what is auspicious with our ears; O worshipful ones, may we see what is auspicious with our eyes. Praising you with steady limbs, may we attain the full span of life allotted by the gods. May Indra of great fame grant us well-being; may all-knowing Pūṣan grant us well-being; may Tārkṣya of unbroken wheel grant us well-being; may Bṛhaspati grant us well-being.” Peace, peace, peace. Thus ends the Sūrya Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; exact Sanskrit character collation against the scan remains pending.",
+        "Some compact identifications in the solar catalog and ritual terminology merit later specialist review."
+      ]
+    }
+  ]
+}

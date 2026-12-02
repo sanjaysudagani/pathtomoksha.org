@@ -1,0 +1,62 @@
+{
+  "id": "nirvana",
+  "order": 47,
+  "name_iast": "Nirvāṇa",
+  "name_devanagari": "निर्वाण उपनिषद्",
+  "veda": "Ṛgveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      311,
+      312
+    ],
+    "printed_pages": [
+      297,
+      298
+    ],
+    "verification": "Title, complete symbolic teaching, closing peace invocation, and colophon checked against scan pages 311–312; the Maṇḍalabrāhmaṇa heading follows. Folio marker 347 excluded.",
+    "source_boundaries": "Begins on scan page 311 (printed p. 297) and ends on scan page 312 (printed p. 298), immediately before the Maṇḍalabrāhmaṇa Upaniṣad. Edition number 49; canonical Muktikā order 47."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "nirvana-complete",
+      "kind": "prose",
+      "locator": "The renunciant as the living Nirvāṇa teaching",
+      "original_sanskrit": "निर्वाणोपनिषत् ॥ ४९॥निर्वाणोपनिषद्वेद्यं निर्वाणानन्दतुन्दिलम्।त्रैपदानन्दसाम्राज्यं स्वमात्रमिति चिन्तयेत् ॥ॐ वाङ्मे मनसीतिशान्ति ।अथ निर्वाणोपनिषदं व्याख्यास्यामः । परमहंसः सोऽहम् ॥परिव्राजकाःपश्चिमलिङ्गाः । मन्मथक्षेत्रपालाः । गगनसिद्धान्तःअमृतकल्लोलनदी । अक्षयन्निरञ्जनम् । निःसंशय ऋषिः । निर्वाणो देवता ।निष्कुलप्रवृत्तिः । निष्केवलज्ञानम् । ऊर्ध्वाम्नायः ।निरालम्बपीठः । संयोगदीक्षा । वियोगोपदेशः।दीक्षासन्तोषपानं च । द्वादशादित्यावलोकनम् । निवेकरक्षा ।करुणैव केलिः ।आनन्दमाला एकान्तगुहायां मुक्तासनसुखगोष्ठी ।अकल्पितभिक्षाशी ।हंसाचारः ।सर्वभूतान्तर्वर्ती हंस इति प्रतिपादनम् ।धैर्यकन्था । उदासीनकौपीनम् । विचारदण्डः । ब्रह्मावलोकयोगपट्टः ।श्रियां पादुका । परेच्छाचरणम् । कुण्डलिनीबन्धः । परापवादमुक्तोजीवन्मुक्तः । शिवयोगनिद्रा च ।खेचरीमुद्रा च । परमानन्दी ।निर्गतगुणत्रयम् । विवेकलभ्यम् । मनोवागगोचरम्। अनित्यं जगद्यज्जनितं स्वप्नजगदभ्रगजादितुल्यम् । तथादेहादिसङ्घातम्मोहगुणजालकलितंतद्रज्जुसर्पवत्कल्पितम् ।विष्णुविध्यादिशताभिधानलक्ष्यम्। अङ्कुशो मार्गः । शून्यं न सङ्केतः परमेश्वरसत्ता । सत्यसिद्धयोगोमठः ।अमरपदं तत्स्वरूपम् । आदिब्रह्मस्वसंवित् । अजपा गायत्री ।विकारदण्डो ध्येयः । मनोनिरोधिनी कन्था । योगेनसदानन्दस्वरूपदर्शनम् । आनन्दभिक्षाशी ।महाश्मशानेऽप्यानन्दवने वासः ।एकान्तस्थानम् । आनन्दमठम् । उन्मन्यवस्था । शारदाचेष्टा । उन्मनी गतिः । निर्मलगात्रम् ।निरालम्बपीठम् ।अमृतकल्लोलानन्दक्रिया ।पाण्डरगगनम् । महासिद्धान्तः ।शमदमादिदिव्यशक्त्याचरणेक्षेत्रपात्रपटुता । परावरसंयोगः । तारकोपदेशः ।अद्वैतसदानन्दो देवता ।नियमः स्वान्तरिन्द्रियनिग्रहः । भयमोहशोकक्रोधत्या-गस्त्यागः ।परावरैक्यरसास्वादनम् । अनियामकत्वनिर्मलशक्तिः ।स्वप्रकाशब्रह्मतत्त्वे शिवशक्तिसम्पुटितप्रपञ्चच्छ्रेदनम् । तथापत्राक्षाक्षिकमण्डलुः ।भावाभावदहनम् । बिभ्रत्याकाशाधारम् । शिवंतुरीयं यज्ञोपवीतम् । तन्मयाशिखा । चिन्मयं चोत्सृष्टिदण्डम् ।सन्तताक्षिकमण्डलुम् । कर्मनिर्मूलनं कन्था।मायाममताहङ्कारदहनम् । श्मशाने अनाहताङ्गीनिस्त्रैग्ण्यस्वरूपानुसन्धानंसमयम् । भ्रान्तिहरणम् ।कामादिवृत्तिदहनम् । काठिन्यदृढकौपीनम् ।चीराजिनवासः ।अनाहतमन्त्रः । अक्रिययैव जुष्टम् ।स्वेच्छाचारस्वस्वभावोमोक्षः परं ब्रह्म ।प्लववदाचरणम् । ब्रह्मचर्यशान्तिसङ्ग्रहणम् ।ब्रह्मचर्याश्रमेऽ-धीत्यवानप्रस्थाश्रमेऽधीत्य ससर्वसंविन्न्यासं सन्न्यासम् । अन्तेब्रह्माखण्डाका-रम् । नित्यं सर्वसन्देहनाशनम् । एतन्निर्वाणदर्शनं शिष्यंपुत्रं विना न देयमित्युपनिषत् ॥ ॐ वाङ्मे मनसीति शान्तिः ॥इतिनिर्वाणोपनिषत्समाप्ता ॥ ४९",
+      "roman_transliteration": "nirvāṇopaniṣat || 49||nirvāṇopaniṣadvedyaṃ nirvāṇānandatundilam|traipadānandasāmrājyaṃ svamātramiti cintayet ||oṃ vāṅme manasītiśānti |atha nirvāṇopaniṣadaṃ vyākhyāsyāmaḥ | paramahaṃsaḥ so’ham ||parivrājakāḥpaścimaliṅgāḥ | manmathakṣetrapālāḥ | gaganasiddhāntaḥamṛtakallolanadī | akṣayannirañjanam | niḥsaṃśaya ṛṣiḥ | nirvāṇo devatā |niṣkulapravṛttiḥ | niṣkevalajñānam | ūrdhvāmnāyaḥ |nirālambapīṭhaḥ | saṃyogadīkṣā | viyogopadeśaḥ|dīkṣāsantoṣapānaṃ ca | dvādaśādityāvalokanam | nivekarakṣā |karuṇaiva keliḥ |ānandamālā ekāntaguhāyāṃ muktāsanasukhagoṣṭhī |akalpitabhikṣāśī |haṃsācāraḥ |sarvabhūtāntarvartī haṃsa iti pratipādanam |dhairyakanthā | udāsīnakaupīnam | vicāradaṇḍaḥ | brahmāvalokayogapaṭṭaḥ |śriyāṃ pādukā | parecchācaraṇam | kuṇḍalinībandhaḥ | parāpavādamuktojīvanmuktaḥ | śivayoganidrā ca |khecarīmudrā ca | paramānandī |nirgataguṇatrayam | vivekalabhyam | manovāgagocaram| anityaṃ jagadyajjanitaṃ svapnajagadabhragajāditulyam | tathādehādisaṅghātammohaguṇajālakalitaṃtadrajjusarpavatkalpitam |viṣṇuvidhyādiśatābhidhānalakṣyam| aṅkuśo mārgaḥ | śūnyaṃ na saṅketaḥ parameśvarasattā | satyasiddhayogomaṭhaḥ |amarapadaṃ tatsvarūpam | ādibrahmasvasaṃvit | ajapā gāyatrī |vikāradaṇḍo dhyeyaḥ | manonirodhinī kanthā | yogenasadānandasvarūpadarśanam | ānandabhikṣāśī |mahāśmaśāne’pyānandavane vāsaḥ |ekāntasthānam | ānandamaṭham | unmanyavasthā | śāradāceṣṭā | unmanī gatiḥ | nirmalagātram |nirālambapīṭham |amṛtakallolānandakriyā |pāṇḍaragaganam | mahāsiddhāntaḥ |śamadamādidivyaśaktyācaraṇekṣetrapātrapaṭutā | parāvarasaṃyogaḥ | tārakopadeśaḥ |advaitasadānando devatā |niyamaḥ svāntarindriyanigrahaḥ | bhayamohaśokakrodhatyā-gastyāgaḥ |parāvaraikyarasāsvādanam | aniyāmakatvanirmalaśaktiḥ |svaprakāśabrahmatattve śivaśaktisampuṭitaprapañcacchredanam | tathāpatrākṣākṣikamaṇḍaluḥ |bhāvābhāvadahanam | bibhratyākāśādhāram | śivaṃturīyaṃ yajñopavītam | tanmayāśikhā | cinmayaṃ cotsṛṣṭidaṇḍam |santatākṣikamaṇḍalum | karmanirmūlanaṃ kanthā|māyāmamatāhaṅkāradahanam | śmaśāne anāhatāṅgīnistraigṇyasvarūpānusandhānaṃsamayam | bhrāntiharaṇam |kāmādivṛttidahanam | kāṭhinyadṛḍhakaupīnam |cīrājinavāsaḥ |anāhatamantraḥ | akriyayaiva juṣṭam |svecchācārasvasvabhāvomokṣaḥ paraṃ brahma |plavavadācaraṇam | brahmacaryaśāntisaṅgrahaṇam |brahmacaryāśrame’-dhītyavānaprasthāśrame’dhītya sasarvasaṃvinnyāsaṃ sannyāsam | antebrahmākhaṇḍākā-ram | nityaṃ sarvasandehanāśanam | etannirvāṇadarśanaṃ śiṣyaṃputraṃ vinā na deyamityupaniṣat || oṃ vāṅme manasīti śāntiḥ ||itinirvāṇopaniṣatsamāptā || 49",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "the supreme renunciant, established in the Self"
+        },
+        {
+          "term": "parivrājaka",
+          "meaning": "wandering renunciant"
+        },
+        {
+          "term": "ajapā",
+          "meaning": "a mantra said to repeat spontaneously with the breath"
+        },
+        {
+          "term": "unmanī",
+          "meaning": "the yogic state beyond ordinary mental activity"
+        },
+        {
+          "term": "Khecarī",
+          "meaning": "a yogic seal and contemplative practice"
+        },
+        {
+          "term": "Nirvāṇa",
+          "meaning": "liberation, the extinguishing of bondage"
+        }
+      ],
+      "english_translation": "One should contemplate as one’s own true measure that Nirvāṇa known through the Nirvāṇa Upaniṣad, swelling with the bliss of liberation, the sovereignty of bliss in its threefold fullness. Om. Peace invocation. Now we shall explain the Nirvāṇa Upaniṣad. The supreme haṃsa is “I am He.” The wandering ascetics bear the insignia of the west; their field-guard is Kāma; their doctrine is the sky; their river is a flood of nectar; they are imperishable and stainless. The seer is free from doubt; liberation is the deity. Their conduct is beyond clan; their knowledge is nondual; their tradition is the higher teaching; their seat has no support. Their initiation is union and their instruction is separation. They drink the satisfaction of initiation and behold the twelve suns; discernment is their protection and compassion their play. Their garland is bliss; their joyful assembly on the liberated seat is in a solitary cave. They eat alms obtained without planning and follow the way of the haṃsa, teaching that the haṃsa dwells within all beings. Patience is their patched garment, indifference their loincloth, inquiry their staff, and vision of Brahman their yoga strap. Prosperity is their sandals; they walk according to the will of the Supreme. Kuṇḍalinī is their bond; free from blame of others, they are liberated while living. Their sleep is the yoga of Śiva and their seal is Khecarī. They are full of supreme bliss, beyond the three qualities, attainable through discernment and beyond the reach of mind and speech. (Opening teaching) The world, being impermanent and produced, is like a dream, a cloud, or an elephant in the sky. The aggregate of body and the rest, woven with the qualities of delusion, is imagined like a snake upon a rope. Its aim is the hundred names of Viṣṇu, Brahmā, and the rest. The goad is the path; the void is not a sign; the reality of the Supreme Lord is. The monastery is the yoga that is truly accomplished; the immortal state is its nature. Primordial Brahman is awareness of one’s own Self. The Gāyatrī is the mantra that repeats without deliberate recitation; the staff is the restraint of modification, and the patched garment restrains the mind. Through yoga one sees one’s nature as ever-blissful; bliss itself is the alms one eats. One dwells in the great cremation ground that is also the grove of bliss, in solitude, in the monastery of bliss. The state beyond mind is one’s condition; discernment is one’s activity; the unmanī state is one’s course; the body is pure; the seat is unsupported; the practice is the blissful action of waves of nectar; the sky is clear. One’s great doctrine is skill in practicing divine powers such as calm and self-control. The union of the higher and lower is one’s bond; instruction in the liberating sound is one’s teaching; nondual, constant bliss is the deity. The rule is restraint of the inner senses; fear, delusion, grief, and anger are to be abandoned. One tastes the unity of what is higher and lower; self-governance is the pure power. In the self-luminous truth of Brahman, the world conjoined with Śiva and Śakti is cut away. The begging bowl is [the vision of] the lotus-eyed one; the fire burns existence and nonexistence; one bears the support of space. The fourth state, Śiva, is the sacred thread; its tuft is one’s identity with that state; the staff relinquished is consciousness itself; the begging bowl is constant awareness. The patched garment uproots karma; one burns māyā, possessiveness, and ego. In the cremation ground one abides as the unstruck [sound], contemplating one’s nature beyond the three qualities; this is the observance. Delusion is dispelled and the movements beginning with desire are burned. Firmness is the loincloth; bark and antelope hide are one’s clothing; the unstruck sound is the mantra. One is sustained by actionlessness. Liberation is one’s own freely chosen nature; it is the supreme Brahman. Conduct is like a raft; celibacy and peace are gathered together. Having studied in the stages of celibacy and forest-dwelling, one renounces with complete awareness. At the end, one becomes the indivisible form of Brahman, the destroyer of every doubt forever. This vision of Nirvāṇa should not be given to a disciple who is not one’s son. Thus says the Upaniṣad. Om. Peace invocation. Here ends the Nirvāṇa Upaniṣad.",
+      "review_flags": [
+        "First-pass translation of a dense symbolic renunciant teaching; several compressed metaphors and terms need specialist review."
+      ]
+    }
+  ]
+}

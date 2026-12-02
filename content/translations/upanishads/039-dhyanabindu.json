@@ -1,0 +1,223 @@
+{
+  "id": "dhyanabindu",
+  "order": 39,
+  "name_iast": "Dhyānabindu",
+  "name_devanagari": "ध्यानबिन्दु उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      258,
+      263
+    ],
+    "printed_pages": [
+      244,
+      249
+    ],
+    "verification": "Title, opening invocation, sequence through verse 105, and closing colophon checked against scan pages 258–263. Folio markers 287–292 excluded; Sanskrit archive used to assist transcription, with scan as selected publication source.",
+    "source_boundaries": "Complete text begins on scan page 258 (printed p. 244) and ends on scan page 263 (printed p. 249), before the Ātmabodha Upaniṣad. It comprises an opening invocation, 105 numbered verses, and the closing peace invocation and colophon."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "dhyanabindu-opening-24",
+      "kind": "verse",
+      "locator": "Opening invocation and verses 1–24",
+      "original_sanskrit": "ध्यानबिन्दूपनिषत् ॥ ४१॥ध्यात्वायद्ब्रह्ममात्रं ते स्वावशेषधिया ययुः ।योगतत्त्वज्ञानफलंतत्स्वमात्रं विचिन्तये ॥ॐ सह नाववत्विति शान्तिः॥यदि शैलसमं पापं विस्तीर्णं बहुयोजनम् । भिद्यते ध्यानयोगेननान्योभेदः कदाचन ॥ १॥ बीजाक्षरं परं बिन्दुं नादंतस्योपरि स्थितम् । सशब्दञ्चाक्षरे क्षीणे निःशब्दं परमं पदम्॥ २॥ अनाहतं तु यच्छब्दं तस्य शब्दस्ययत्परम् । तत्परं विन्दते यस्तु सयोगी छिन्नसंशयः ॥ ३॥ वालाग्रशतसा-हस्रं तस्य भागस्य भागिनः । तस्यभागस्य भागार्धं तत्क्षये तु निरञ्जनम्॥ ४॥ पुष्पमध्ये यथा गन्धःपयोमध्ये यथा घृतम् । तिलमध्ये यथा तैलम्पाषाणेष्विव काञ्चनम्॥ ५॥ एवं सर्वाणि भूतानि मणौ सूत्रमिवात्मनि ।स्थिरबुद्धिरसम्मूढोब्रह्मविद्ब्रह्मणि स्थितः ॥ ६॥ तिलानां तु यथा तैलंपुष्पेगन्ध इवाश्रितः । पुरुषस्य शरीरे तु सबाह्याभ्यन्तरे स्थितः ॥७॥ वृक्षन्तु विद्याच्छाया सकलं तस्यैव निष्कला । सकले निष्कले भावेसर्वत्रात्माव्यवस्\\!थितः ॥ ८॥ ओमित्येकाक्षरं ब्रह्म ध्येयंसर्वमुमुक्षुभिः । पृथिव्यग्निश्चऋग्वेदो भूरित्येव पितामहः ॥ ९॥अकारे तु लयं प्राप्ते प्रथमे प्रणवांशके ।अन्तरिक्षंयजुर्वायुर्भुवो विष्णुर्जनार्दनः ॥ १०॥उकारे तु लयं प्राप्ते द्वितीयेप्रणवांशके । द्योः सूर्यः सामवेदश्चस्वरित्येव महेश्वरः ॥ ११॥ मकारे तुलयं प्राप्ते तृतीये प्रणवांशके ।अकारः पीतवर्णः स्याद्रजोगुण उदीरितः ॥ १२॥उकारः सात्त्विकः शुक्लोमकारः कृष्णतामसः । अष्टाङ्गं च चतुष्पादं त्रिस्थानम्पञ्चदैवतम् ॥ १३॥ॐकारं यो न जानाति ब्रह्मणो न भवेत्तु सः । प्रणवोधनुः शरो ह्यात्माब्रह्म तल्लेक्ष्यमुच्यते ॥ १४॥ अप्रमत्तेन वेद्धव्यंशरवत्तन्मयो भवेत् । निवर्तन्तेक्रियाः सर्वास्तस्मिन्दृष्टे परावरे ॥ १५॥ ॐकार-प्रभवा देवाॐकारप्रभवाः स्वराः । ॐकारप्रभवं सर्वं त्रैलोक्यंसचराच-रम् ॥ १६॥ ह्रस्वो दहति पापानि दीर्घः सम्पत्प्रदोऽव्ययः ।अर्धमात्रासमा-युक्तः प्रणवो मोक्षदायकः ॥ १७॥तैलधारामिवाच्छिन्नं दीर्घघण्टानिना-दवत् ।अवाच्यं प्रणवस्याग्रं यस्तं वेद स वेदवित् ॥ १८॥ हृत्पद्मकर्णिका-मध्येस्थिरदीपनिभाकृतिम् । अङ्गुष्ठमात्रमचलं ध्यायेदॐकारमीश्वरम् ॥ १९॥इडयावायुमापूर्य पूरयित्वोदरस्थितम् । ॐकारं देहमध्यस्थंध्यायेज्ज्वालाव-लीवृतम् ॥ २०॥ ब्रह्मापूरक इत्युक्तो विष्णुः कुम्भक उच्यते । रेचो रुद्रैति प्रोक्तःप्राणायामस्य देवताः ॥ २१॥ आत्मानमरणिं कृत्वा प्रणवञ्चोत्तरारणिम् ।ध्याननिर्मथनाभ्यासादेव पश्येन्निगूढवत् ॥ २२॥ ॐकार-ध्वनिनादेन वायोःसंहरणान्तिकम् । यावद्बलं समादध्यात्सम्यङ्नादलयावधि॥ २३॥गमागमस्थं गमनादिशून्यमॐकारमेकं रविकोटिदीप्तिम् । पश्यन्तियेसर्वजनान्तरस्थं हंसात्मकं ते विरजा भवन्ति ॥ २४",
+      "roman_transliteration": "dhyānabindūpaniṣat || 41||dhyātvāyadbrahmamātraṃ te svāvaśeṣadhiyā yayuḥ |yogatattvajñānaphalaṃtatsvamātraṃ vicintaye ||oṃ saha nāvavatviti śāntiḥ||yadi śailasamaṃ pāpaṃ vistīrṇaṃ bahuyojanam | bhidyate dhyānayogenanānyobhedaḥ kadācana || 1|| bījākṣaraṃ paraṃ binduṃ nādaṃtasyopari sthitam | saśabdañcākṣare kṣīṇe niḥśabdaṃ paramaṃ padam|| 2|| anāhataṃ tu yacchabdaṃ tasya śabdasyayatparam | tatparaṃ vindate yastu sayogī chinnasaṃśayaḥ || 3|| vālāgraśatasā-hasraṃ tasya bhāgasya bhāginaḥ | tasyabhāgasya bhāgārdhaṃ tatkṣaye tu nirañjanam|| 4|| puṣpamadhye yathā gandhaḥpayomadhye yathā ghṛtam | tilamadhye yathā tailampāṣāṇeṣviva kāñcanam|| 5|| evaṃ sarvāṇi bhūtāni maṇau sūtramivātmani |sthirabuddhirasammūḍhobrahmavidbrahmaṇi sthitaḥ || 6|| tilānāṃ tu yathā tailaṃpuṣpegandha ivāśritaḥ | puruṣasya śarīre tu sabāhyābhyantare sthitaḥ ||7|| vṛkṣantu vidyācchāyā sakalaṃ tasyaiva niṣkalā | sakale niṣkale bhāvesarvatrātmāvyavas\\!thitaḥ || 8|| omityekākṣaraṃ brahma dhyeyaṃsarvamumukṣubhiḥ | pṛthivyagniścaṛgvedo bhūrityeva pitāmahaḥ || 9||akāre tu layaṃ prāpte prathame praṇavāṃśake |antarikṣaṃyajurvāyurbhuvo viṣṇurjanārdanaḥ || 10||ukāre tu layaṃ prāpte dvitīyepraṇavāṃśake | dyoḥ sūryaḥ sāmavedaścasvarityeva maheśvaraḥ || 11|| makāre tulayaṃ prāpte tṛtīye praṇavāṃśake |akāraḥ pītavarṇaḥ syādrajoguṇa udīritaḥ || 12||ukāraḥ sāttvikaḥ śuklomakāraḥ kṛṣṇatāmasaḥ | aṣṭāṅgaṃ ca catuṣpādaṃ tristhānampañcadaivatam || 13||oṃkāraṃ yo na jānāti brahmaṇo na bhavettu saḥ | praṇavodhanuḥ śaro hyātmābrahma tallekṣyamucyate || 14|| apramattena veddhavyaṃśaravattanmayo bhavet | nivartantekriyāḥ sarvāstasmindṛṣṭe parāvare || 15|| oṃkāra-prabhavā devāoṃkāraprabhavāḥ svarāḥ | oṃkāraprabhavaṃ sarvaṃ trailokyaṃsacarāca-ram || 16|| hrasvo dahati pāpāni dīrghaḥ sampatprado’vyayaḥ |ardhamātrāsamā-yuktaḥ praṇavo mokṣadāyakaḥ || 17||tailadhārāmivācchinnaṃ dīrghaghaṇṭāninā-davat |avācyaṃ praṇavasyāgraṃ yastaṃ veda sa vedavit || 18|| hṛtpadmakarṇikā-madhyesthiradīpanibhākṛtim | aṅguṣṭhamātramacalaṃ dhyāyedaoṃkāramīśvaram || 19||iḍayāvāyumāpūrya pūrayitvodarasthitam | oṃkāraṃ dehamadhyasthaṃdhyāyejjvālāva-līvṛtam || 20|| brahmāpūraka ityukto viṣṇuḥ kumbhaka ucyate | reco rudraiti proktaḥprāṇāyāmasya devatāḥ || 21|| ātmānamaraṇiṃ kṛtvā praṇavañcottarāraṇim |dhyānanirmathanābhyāsādeva paśyennigūḍhavat || 22|| oṃkāra-dhvaninādena vāyoḥsaṃharaṇāntikam | yāvadbalaṃ samādadhyātsamyaṅnādalayāvadhi|| 23||gamāgamasthaṃ gamanādiśūnyamaoṃkāramekaṃ ravikoṭidīptim | paśyantiyesarvajanāntarasthaṃ haṃsātmakaṃ te virajā bhavanti || 24",
+      "synonyms": [
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "Udgītha",
+          "meaning": "the exalted chant, here a meditation on Om"
+        },
+        {
+          "term": "Iḍā",
+          "meaning": "the subtle channel associated with the left side of the body"
+        },
+        {
+          "term": "mātrā",
+          "meaning": "a temporal unit or measure in the articulation of Om"
+        }
+      ],
+      "english_translation": "“Having meditated on that which is solely Brahman, they attained it with awareness that nothing else remained. I contemplate that alone, the fruit of knowledge of Yoga’s truth.” Om. Peace invocation. (Invocation) If a sin as vast as a mountain and extending many leagues is broken apart by the yoga of meditation, there is no other means of its destruction. (1) The seed syllable is the supreme point, with sound situated above it. When the syllable with sound has subsided, the soundless state is the supreme goal. (2) Whoever reaches what is beyond the sound of the unstruck [inner resonance] is a yogin whose doubts are cut away. (3) The subtlest reality is divided as a hundred thousandth part of a hair-tip, and again by a portion of that portion; when even half of that portion disappears, the stainless is [realized]. (4) As fragrance is within a flower, ghee within milk, oil within sesame, and gold within stone, so the Self is present. (5) All beings are in the Self as a thread is in a jewel. The Brahman-knower, steady in understanding and undeluded, is established in Brahman. (6) As oil is present in sesame and fragrance in a flower, so the Self is present throughout a person’s body, within and without. (7) One should understand the tree as whole and its shadow as fractional; in both the whole and the part, the Self is present everywhere. (8) All who seek liberation should meditate on Brahman, the one syllable Om. Earth, fire, the Ṛgveda, and “bhūḥ” are [associated with] the first part; thus says the Grandsire. (9) When the first component, “A,” is absorbed, the atmosphere, the Yajurveda, wind, “bhuvaḥ,” Viṣṇu, and Janārdana are [contemplated]. (10) When “U,” the second component of the praṇava, is absorbed, heaven, the sun, the Sāmaveda, “svaḥ,” and Maheśvara are [contemplated]. (11) When “M,” the third component, is absorbed, “A” is yellow and is declared to be the quality of rajas. (12) “U” is sattvic and white; “M” is black and tamasic. [Om] has eight limbs, four feet, three stations, and five deities. (13) One who does not know Om cannot attain Brahman. The praṇava is the bow, the Self the arrow, and Brahman is said to be the target. (14) One must aim without distraction; like an arrow, one becomes absorbed in it. All actions cease upon seeing that which is both higher and lower. (15) The gods arise from Om, the svaras arise from Om; all the three worlds, both moving and unmoving, arise from Om. (16) The short [Om] burns sins; the long [Om] gives imperishable prosperity. Joined with the half-mātrā, the praṇava grants liberation. (17) Like an unbroken stream of oil, like the prolonged sound of a bell: whoever knows the inexpressible end of Om is a knower. (18) In the center of the lotus of the heart, resembling a steady lamp, one should meditate upon the Lord Om, motionless and the measure of a thumb. (19) Drawing in the breath through Iḍā and filling the abdomen, one should meditate on Om, situated in the middle of the body and surrounded by a garland of flame. (20) Brahmā is said to be inhalation, Viṣṇu is called retention, and Rudra is said to be exhalation: these are the deities of breath control. (21) Making the Self the lower fire-stick and Om the upper fire-stick, through the practice of kindling meditation one should see [the Self] as though hidden. (22) With the resonance of Om’s sound, one should restrain the breath, gathering it with full strength until it is properly dissolved into resonance. (23) Those who see the one Om, present in coming and going yet beyond all movement, shining with the radiance of millions of suns, abiding within all beings as the haṃsa, become free of taint. (24)",
+      "review_flags": [
+        "First-pass translation; subtle metaphysical passages and yogic breath practices need specialist review."
+      ]
+    },
+    {
+      "id": "dhyanabindu-verses-25-40",
+      "kind": "verse",
+      "locator": "Verses 25–40: meditation on the heart lotus and breath",
+      "original_sanskrit": "॥ २५॥ अष्टपत्रं तु हृत्पद्मंद्वात्रिंशत्केसरान्वितम् । तस्य मध्ये स्थितोभानुर्भानुमध्यगतः शशी॥ २६॥ शशिमध्यगतो वह्निर्वह्निमध्यगता प्रभा ।प्रभामध्यगतं पीतंनानारत्नप्रवेष्टितम् ॥ २७॥ तस्य मध्यगतं देवंवासुदेवन्निरञ्जनम् । श्रीवत्सकौस्तुभोरस्कंमुक्तामणिविभूषितम् ॥ २८॥ शुद्धस्फटि-कसङ्काशंचन्द्रकोटिसमप्रभम् । एवं ध्यायेन्महाविष्णुमेवं वाविनयान्वितः॥ २९॥ अतसीपुप्पसङ्काशं नाभिस्थाने प्रतिष्ठितम् ।चतुर्भुजं महाविष्णुम्पूरकेण विचिन्तयेत् ॥ ३०॥ कुम्भकेनहृदि स्थाने चिन्तयेत्कमलासनम् ।ब्रह्माणं रक्तगौराभं चतुर्वक्त्रंपितामहम् ॥ ३१॥ रेचकेन तु विद्यात्मा ललाटस्थन्त्रिलोचनम् ।शुद्धस्फटिकसङ्काशं निष्कलं पापनाशनम् ॥ ३२॥अब्जपत्रम-धःपुष्पमूर्ध्वनालमधोमुखम् । कदलीपुष्पसङ्काशं सर्ववेदमयं शिवम् ॥३३॥शतारं शतपत्राढ्यं विकीर्णाम्बुजकर्णिकम् ।तत्रार्कचन्द्रवह्नीनामुपर्युपरिचिन्तयेत्॥ ३४॥ पद्मस्योद्घाटनं कृत्वा बोधचन्द्राग्निसूर्यकम् । तस्यहृद्बी-जमाहृत्य आत्मानं चरते ध्रुवम् ॥ ३५॥त्रिस्थानं च त्रिपात्रं च त्रिब्रह्म चत्रयाक्षरम् ।त्रिमात्रमर्धमात्रं वा यस्तं वेद स वेदवित् ॥ ३६॥तैलधारा-मिवाच्छिन्नदीर्घघण्टानिनादवत् । बिन्दुनादकलातीतं यस्तं वेद सवेदवित्॥ ३७॥ यथैवोत्पलनालेनत्योमाकर्षयेन्नरः । तथैवोत्कर्षयेद्वायुंयोगीयोगपथे स्थितः ॥ ३८॥ अर्धमात्रात्मकं कृत्वा कोशीभूतंतु पङ्कजम् ।कर्षयेन्नालमात्रेण भ्रुवोर्मध्ये लयं नयेत् ॥ ३९॥भ्रुवोर्मध्ये ललाटे तु नासि-कायास्तु मूलतः ।जानीयादमृतं स्थानं तद्ब्रह्मायतनं महत् ॥ ४०",
+      "roman_transliteration": "|| 25|| aṣṭapatraṃ tu hṛtpadmaṃdvātriṃśatkesarānvitam | tasya madhye sthitobhānurbhānumadhyagataḥ śaśī|| 26|| śaśimadhyagato vahnirvahnimadhyagatā prabhā |prabhāmadhyagataṃ pītaṃnānāratnapraveṣṭitam || 27|| tasya madhyagataṃ devaṃvāsudevannirañjanam | śrīvatsakaustubhoraskaṃmuktāmaṇivibhūṣitam || 28|| śuddhasphaṭi-kasaṅkāśaṃcandrakoṭisamaprabham | evaṃ dhyāyenmahāviṣṇumevaṃ vāvinayānvitaḥ|| 29|| atasīpuppasaṅkāśaṃ nābhisthāne pratiṣṭhitam |caturbhujaṃ mahāviṣṇumpūrakeṇa vicintayet || 30|| kumbhakenahṛdi sthāne cintayetkamalāsanam |brahmāṇaṃ raktagaurābhaṃ caturvaktraṃpitāmaham || 31|| recakena tu vidyātmā lalāṭasthantrilocanam |śuddhasphaṭikasaṅkāśaṃ niṣkalaṃ pāpanāśanam || 32||abjapatrama-dhaḥpuṣpamūrdhvanālamadhomukham | kadalīpuṣpasaṅkāśaṃ sarvavedamayaṃ śivam ||33||śatāraṃ śatapatrāḍhyaṃ vikīrṇāmbujakarṇikam |tatrārkacandravahnīnāmuparyuparicintayet|| 34|| padmasyodghāṭanaṃ kṛtvā bodhacandrāgnisūryakam | tasyahṛdbī-jamāhṛtya ātmānaṃ carate dhruvam || 35||tristhānaṃ ca tripātraṃ ca tribrahma catrayākṣaram |trimātramardhamātraṃ vā yastaṃ veda sa vedavit || 36||tailadhārā-mivācchinnadīrghaghaṇṭāninādavat | bindunādakalātītaṃ yastaṃ veda savedavit|| 37|| yathaivotpalanālenatyomākarṣayennaraḥ | tathaivotkarṣayedvāyuṃyogīyogapathe sthitaḥ || 38|| ardhamātrātmakaṃ kṛtvā kośībhūtaṃtu paṅkajam |karṣayennālamātreṇa bhruvormadhye layaṃ nayet || 39||bhruvormadhye lalāṭe tu nāsi-kāyāstu mūlataḥ |jānīyādamṛtaṃ sthānaṃ tadbrahmāyatanaṃ mahat || 40",
+      "synonyms": [
+        {
+          "term": "bindu",
+          "meaning": "the concentrated point or seed of sound"
+        },
+        {
+          "term": "nāda",
+          "meaning": "resonant inner sound"
+        },
+        {
+          "term": "kalā",
+          "meaning": "a subtle component or phase"
+        },
+        {
+          "term": "mātrā",
+          "meaning": "a temporal measure in the articulation of Om"
+        },
+        {
+          "term": "Vāsudeva",
+          "meaning": "the indwelling divine form of Viṣṇu"
+        }
+      ],
+      "english_translation": "The mind performs the work of creating, sustaining, and dissolving the three worlds. When that mind dissolves, that is Viṣṇu’s supreme state. (25) The lotus of the heart has eight petals and thirty-two filaments. In its center is the sun, and within the sun is the moon. (26) Within the moon is fire; within the fire, its radiance; and within that radiance is a yellow form, encircled by many jewels. (27) At its center is the stainless deity Vāsudeva, with Śrīvatsa and Kaustubha upon his chest and adorned with pearl jewels. (28) One should meditate on Great Viṣṇu, pure as crystal and shining like millions of moons, with humility. (29) During inhalation, one should contemplate the four-armed Great Viṣṇu, the color of the atasi flower, established at the navel. (30) During retention, one should contemplate Brahmā, seated on a lotus in the heart, reddish-golden, four-faced, the Grandsire. (31) During exhalation, one should contemplate the knowing Self, three-eyed, situated at the forehead, pure as crystal, partless, and destroyer of sin. (32) [The lotus] has petals below, its stalk above, and faces downward; it is like a banana blossom and embodies all the Vedas: it is Śiva. (33) It has a hundred spokes and a hundred petals, with its lotus pericarp spread out. There one should meditate successively on the sun, moon, and fire. (34) Opening the lotus, with awakening, moon, fire, and sun [within], one draws in its heart-seed; the Self then moves steadily. (35) It has three stations, three vessels, three Brahmans, three syllables, and three measures—or the half-measure. Whoever knows it is a knower of the Veda. (36) Whoever knows that which is beyond bindu, nāda, and kalā, continuous like a stream of oil and like the long resonance of a bell, is a knower of the Veda. (37) Just as a person might draw space through the stem of a blue lotus, so the yogin established on the path of yoga should draw up the breath. (38) Making the lotus into a ball shaped as the half-mātrā, one should draw it by the measure of the stalk and bring it to dissolution between the eyebrows. (39) Between the eyebrows, at the forehead, at the root of the nose, one should know the place of immortality, the great abode of Brahman. (40)",
+      "review_flags": [
+        "First-pass translation; yogic visualization and subtle-body terminology need specialist review."
+      ]
+    },
+    {
+      "id": "dhyanabindu-verses-41-58",
+      "kind": "verse",
+      "locator": "Verses 41–58: limbs of yoga and subtle channels",
+      "original_sanskrit": "॥ ४१॥ आसनानि चतावन्ति यावन्त्यो जीवजातयः । एतेषामतुला-न्भेदान्विजानातिमहेश्वरः ॥ ४२॥ छिद्रं भद्रं तथा सिंहं पद्मं चेति चतु-ष्टयम् । आधारंप्रथमं चक्रं स्वाधिष्ठानं द्वितीयकम् ॥ ४३॥ योनिस्थानन्तयोर्मध्ये कामरूपंनिगद्यते । आधाराख्ये गुदस्थाने पङ्कजं यच्चतुर्दलम्॥ ४४॥ तन्मध्येप्रोच्यते योनिः कामाख्या सिद्धवन्दिता । योनिमध्येस्थितंलिङ्गं पश्चिमाभिमुखं तथा ॥ ४५॥ मस्तके मणिवद्भिन्नं यो जानातिसयोगवित् । तप्तचामीकराकारं तडिल्लेखेव विस्फुरत् ॥ ४६॥चतुरस्रमु-पर्यग्नेरधो मेढ्रात्प्रतिष्ठितम् ।स्वशब्देन भवेत्प्राणः स्वाधिष्ठानं तदाश्रयम्॥ ४७॥स्वाधिष्ठानं ततश्चक्रं मेढ्रमेव निगद्यते । मणिवत्तन्तुनायत्र वायुनापूरितं वपुः ॥ ४८॥ तन्नाभिमण्डलं चक्रं प्रोच्यतेमणिपूरकम् । द्वादशा-रमहाचक्रे पुण्यपापनियन्त्रितः ॥ ४९॥तावज्जीवो भ्रमत्येवं यावत्तत्त्वं नविन्दति । ऊर्ध्वंमेढ्रादधो नाभेः कन्दो योऽस्ति खगाण्डवत् ॥ ५०॥तत्रनाड्यः समुत्पन्नाः सहस्राणि द्विसप्ततिः । तेषुनाडीसहस्रेषु द्विसप्ततिरुदा-हृताः ॥ ५१॥ प्रधानाः प्राणवाहिन्योभूयस्तत्र दश स्मृताः । इडा चपिङ्गला चैव सुषुम्ना च तृतीयका ॥५२॥ गान्धारी हस्तिजिह्वा च पूपा चैवयशस्विनी । अलम्बुसा कुहूरत्रशङ्खिनी दशमी स्मृता ॥ ५३॥ एवं नाडी-मयं चक्रं विज्ञेयं योगिनासदा । सततं प्राणवाहिन्यः सोमसूर्याग्निदेवताः॥ ५४॥इडापिङ्गलासुषुम्नास्तिस्रो नाड्यःप्रकीर्तिताः । इडा वामे स्थिताभागे पिङ्गला दक्षिणे स्थिता॥ ५५॥ सुषुम्ना मध्यदेशे तु प्राणमार्गा-स्त्रयः स्मृताः । प्राणोऽपानःसमानश्चोदानो व्यानस्तथैव च ॥ ५६॥नागः कूर्मः कृकरको देवदत्तो धनञ्जयः ।प्राणाद्याः पञ्च विख्याता ना-गाद्याः पञ्च वायवः ॥ ५७॥ एतेनाडीसहस्रेषु वर्तन्ते जीवरूपिणः ।प्राणापानवशोजीवो ह्यधश्चोर्ध्वं प्रधावति ॥ ५८",
+      "roman_transliteration": "|| 41|| āsanāni catāvanti yāvantyo jīvajātayaḥ | eteṣāmatulā-nbhedānvijānātimaheśvaraḥ || 42|| chidraṃ bhadraṃ tathā siṃhaṃ padmaṃ ceti catu-ṣṭayam | ādhāraṃprathamaṃ cakraṃ svādhiṣṭhānaṃ dvitīyakam || 43|| yonisthānantayormadhye kāmarūpaṃnigadyate | ādhārākhye gudasthāne paṅkajaṃ yaccaturdalam|| 44|| tanmadhyeprocyate yoniḥ kāmākhyā siddhavanditā | yonimadhyesthitaṃliṅgaṃ paścimābhimukhaṃ tathā || 45|| mastake maṇivadbhinnaṃ yo jānātisayogavit | taptacāmīkarākāraṃ taḍillekheva visphurat || 46||caturasramu-paryagneradho meḍhrātpratiṣṭhitam |svaśabdena bhavetprāṇaḥ svādhiṣṭhānaṃ tadāśrayam|| 47||svādhiṣṭhānaṃ tataścakraṃ meḍhrameva nigadyate | maṇivattantunāyatra vāyunāpūritaṃ vapuḥ || 48|| tannābhimaṇḍalaṃ cakraṃ procyatemaṇipūrakam | dvādaśā-ramahācakre puṇyapāpaniyantritaḥ || 49||tāvajjīvo bhramatyevaṃ yāvattattvaṃ navindati | ūrdhvaṃmeḍhrādadho nābheḥ kando yo’sti khagāṇḍavat || 50||tatranāḍyaḥ samutpannāḥ sahasrāṇi dvisaptatiḥ | teṣunāḍīsahasreṣu dvisaptatirudā-hṛtāḥ || 51|| pradhānāḥ prāṇavāhinyobhūyastatra daśa smṛtāḥ | iḍā capiṅgalā caiva suṣumnā ca tṛtīyakā ||52|| gāndhārī hastijihvā ca pūpā caivayaśasvinī | alambusā kuhūratraśaṅkhinī daśamī smṛtā || 53|| evaṃ nāḍī-mayaṃ cakraṃ vijñeyaṃ yogināsadā | satataṃ prāṇavāhinyaḥ somasūryāgnidevatāḥ|| 54||iḍāpiṅgalāsuṣumnāstisro nāḍyaḥprakīrtitāḥ | iḍā vāme sthitābhāge piṅgalā dakṣiṇe sthitā|| 55|| suṣumnā madhyadeśe tu prāṇamārgā-strayaḥ smṛtāḥ | prāṇo’pānaḥsamānaścodāno vyānastathaiva ca || 56||nāgaḥ kūrmaḥ kṛkarako devadatto dhanañjayaḥ |prāṇādyāḥ pañca vikhyātā nā-gādyāḥ pañca vāyavaḥ || 57|| etenāḍīsahasreṣu vartante jīvarūpiṇaḥ |prāṇāpānavaśojīvo hyadhaścordhvaṃ pradhāvati || 58",
+      "synonyms": [
+        {
+          "term": "nāḍī",
+          "meaning": "subtle channel through which vital breath is said to flow"
+        },
+        {
+          "term": "cakra",
+          "meaning": "a subtle bodily center or wheel"
+        },
+        {
+          "term": "Iḍā",
+          "meaning": "the left subtle channel"
+        },
+        {
+          "term": "Piṅgalā",
+          "meaning": "the right subtle channel"
+        },
+        {
+          "term": "Suṣumṇā",
+          "meaning": "the central subtle channel"
+        }
+      ],
+      "english_translation": "The six limbs of yoga are posture, restraint of the breath, withdrawal of the senses, concentration, meditation, and absorption. (41) There are as many postures as there are kinds of living beings; their innumerable distinctions are known to Maheśvara. (42) The four postures are Chidra, Bhadra, Siṃha, and Padma. The base is the first cakra, and Svādhiṣṭhāna is the second. (43) Between these two is said to be the place of the yoni, Kāmarūpa. At the anal region, called Ādhāra, is a four-petaled lotus. (44) In its center is the yoni, called Kāmyā and revered by adepts; within the yoni is the liṅga, facing west. (45) One who knows it, jewel-like and cleft at its top, knows the yogic principle; it flashes like a streak of lightning, resembling molten gold. (46) It is quadrangular, established above the fire and below the genitals. Through its own sound it becomes prāṇa; Svādhiṣṭhāna is its support. (47) The Svādhiṣṭhāna cakra is said to be at the genitals, where the body is filled by the breath as [a gem is filled] by a thread. (48) That cakra at the navel is called Maṇipūraka, the great twelve-spoked wheel governed by merit and demerit. (49) The embodied being wanders thus until it knows reality. Above the genitals and below the navel is a bulb shaped like a bird’s egg. (50) From it arise 72,000 nāḍīs; among those thousands of channels, seventy-two are especially described. (51) Among them ten are principal and carry the vital breaths. The first three are Iḍā, Piṅgalā, and Suṣumṇā. (52) The others are Gāndhārī, Hastijihvā, Pūṣā, Yaśasvinī, Alambuṣā, Kuhū, and Śaṅkhinī, the tenth. (53) The yogin should always know this wheel made of channels. They continuously carry the vital breaths and have the moon, sun, and fire as deities. (54) The three channels are declared to be Iḍā, Piṅgalā, and Suṣumṇā: Iḍā is on the left, Piṅgalā on the right. (55) Suṣumṇā is in the middle; these are remembered as the three paths of the vital breath. The breaths are prāṇa, apāna, samāna, udāna, and vyāna. (56) Nāga, Kūrma, Kṛkara, Devadatta, and Dhanañjaya are the five subsidiary winds, known after the five principal breaths. (57) These dwell in the thousands of channels as the living principle. The embodied being, governed by prāṇa and apāna, moves below and above. (58)",
+      "review_flags": [
+        "First-pass translation; some anatomical and subtle-body details are uncertain in the source wording and need specialist review."
+      ]
+    },
+    {
+      "id": "dhyanabindu-verses-59-80",
+      "kind": "verse",
+      "locator": "Verses 59–80: breath, kuṇḍalinī, and bandhas",
+      "original_sanskrit": "वामदक्षिणमा-र्गेण चञ्चलत्वान्नदृश्यते । आक्षिप्तो भुजदण्डेन यथोच्चलतिकन्दुकः॥ ५९॥प्राणापानसमाक्षिप्तस्तद्वज्जीवो न विश्रमेत् ।अपानात्कर्षतिप्राणोऽपानः प्राणाच्च कर्षति ॥ ६०॥खगरज्जुवदित्येतद्यो जानाति स योग-वित् ।हकारेण बहिर्याति सकारेण विशेत्पुनः ॥ ६१॥ हंसहंसेत्यमुंमन्त्रञ्जीवो जपति सर्वदा । शतानि षड्दिवारात्रंसहस्राण्येकविंशतिः ॥ ६२॥एतत्सङ्ख्यान्वितंमन्त्रं जीवो जपति सर्वदा । अजपा नाम गायत्री योगिनाम्मोक्षदा सदा॥ ६३॥ अस्याः सङ्कल्पमात्रेण नरः पापैः प्रमुच्यते । अनयासदृशी विद्या अनयासदृशो जपः ॥ ६४॥ अनया सदृशं पुण्यं न भूतं नभविष्यति । येन मार्गेणगन्तव्यं ब्रह्मस्थानं निरामयम् ॥ ६५॥ मुखेना-च्छाद्यतद्द्वारं प्रसुप्ता परमेश्वरी । प्रबुद्धा वह्नियोगेन मनसामरुता सह॥ ६६॥ सूचिवद्गुणमादाय व्रजत्यूर्ध्वं सुषुम्नया ।उद्घाटयेत्कपाटं तु यथाकुञ्चिकया हठात् ॥ ६७॥कुण्डलिन्या तया योगी मोक्षद्वारं विभेदयेत्॥ ६८॥कृत्वा सम्पुटितौ करौ दृढतरं बध्वाथ पद्मासनं गाढं वक्षसि सन्नि-धायचुबुकं ध्यानं च तच्चेतसि । वारंवारमपातमूर्ध्वमनिलंप्रोच्चारयन्पूरितम्मुञ्चन्प्राणमुपैतिबोधमतुलं शक्तिप्रभावान्नरः ॥ ६९॥ पद्मासनस्थितो योगीनाडीद्वारेषु पूरयन्। मारुतं कुम्भयन्यस्तु स मुक्तो नात्र संशयः ॥ ७०॥अङ्गानां मर्दनंकृत्वा श्रमजातेन वारिणा । कट्वम्ललवणत्यागी क्षीरपानरतःसुखी ॥७१॥ ब्रह्मचारी मिताहारी योगी योगपरायणः । अब्दादूर्ध्वं भवे-त्सिद्धोनात्र कार्या विचारणा ॥ ७२॥ कन्दोर्ध्वकुण्डली शक्तिः स योगीसिद्धिभाजनम्। अपानप्राणयोरैक्यं क्षयान्मूत्रपुरीषयोः ॥ ७३॥ युवा भवतिवृद्धोऽपिसततं मूलबन्धनात् । पार्ष्णिभागेन सम्पीड्य योनिमाकुञ्चयेद्गुदम्॥७४॥ अपानमूर्ध्वमुत्कृष्य मूलबन्धोऽयमुच्यते । उड्याणं कुरुतेयस्माद-विश्रान्तमहाखगः ॥ ७५॥ उड्डियाणं तदेव स्यात्तत्रबन्धो विधीयते । उदरेपश्चिमं ताणं नाभेरूर्ध्वं तु कारयेत् ॥ ७६॥उड्डियाणोऽप्ययं बन्धो मृत्यु-मातङ्गकेसरी । बध्नाति हिशिरोजातमधोगामिनभोजलम् ॥ ७७॥ ततोजालन्धरो बन्धःकर्मदुःखौघनाशनः । जालन्धरे कृते बन्धे कर्णसङ्कोचलक्षणे॥ ७८॥ न पीयूषंपतत्यग्नौ न च वायुः प्रधावति । कपालकुहरे जिह्वाप्रविष्टाविपरीतगा ॥ ७९॥ भ्रुवोरन्तर्गता दृष्टिर्मुद्रा भवतिखेचरी । नरोगो मरणं तस्य न निद्रा न क्षुधा तृषा ॥ ८०",
+      "roman_transliteration": "vāmadakṣiṇamā-rgeṇa cañcalatvānnadṛśyate | ākṣipto bhujadaṇḍena yathoccalatikandukaḥ|| 59||prāṇāpānasamākṣiptastadvajjīvo na viśramet |apānātkarṣatiprāṇo’pānaḥ prāṇācca karṣati || 60||khagarajjuvadityetadyo jānāti sa yoga-vit |hakāreṇa bahiryāti sakāreṇa viśetpunaḥ || 61|| haṃsahaṃsetyamuṃmantrañjīvo japati sarvadā | śatāni ṣaḍdivārātraṃsahasrāṇyekaviṃśatiḥ || 62||etatsaṅkhyānvitaṃmantraṃ jīvo japati sarvadā | ajapā nāma gāyatrī yogināmmokṣadā sadā|| 63|| asyāḥ saṅkalpamātreṇa naraḥ pāpaiḥ pramucyate | anayāsadṛśī vidyā anayāsadṛśo japaḥ || 64|| anayā sadṛśaṃ puṇyaṃ na bhūtaṃ nabhaviṣyati | yena mārgeṇagantavyaṃ brahmasthānaṃ nirāmayam || 65|| mukhenā-cchādyataddvāraṃ prasuptā parameśvarī | prabuddhā vahniyogena manasāmarutā saha|| 66|| sūcivadguṇamādāya vrajatyūrdhvaṃ suṣumnayā |udghāṭayetkapāṭaṃ tu yathākuñcikayā haṭhāt || 67||kuṇḍalinyā tayā yogī mokṣadvāraṃ vibhedayet|| 68||kṛtvā sampuṭitau karau dṛḍhataraṃ badhvātha padmāsanaṃ gāḍhaṃ vakṣasi sanni-dhāyacubukaṃ dhyānaṃ ca taccetasi | vāraṃvāramapātamūrdhvamanilaṃproccārayanpūritammuñcanprāṇamupaitibodhamatulaṃ śaktiprabhāvānnaraḥ || 69|| padmāsanasthito yogīnāḍīdvāreṣu pūrayan| mārutaṃ kumbhayanyastu sa mukto nātra saṃśayaḥ || 70||aṅgānāṃ mardanaṃkṛtvā śramajātena vāriṇā | kaṭvamlalavaṇatyāgī kṣīrapānarataḥsukhī ||71|| brahmacārī mitāhārī yogī yogaparāyaṇaḥ | abdādūrdhvaṃ bhave-tsiddhonātra kāryā vicāraṇā || 72|| kandordhvakuṇḍalī śaktiḥ sa yogīsiddhibhājanam| apānaprāṇayoraikyaṃ kṣayānmūtrapurīṣayoḥ || 73|| yuvā bhavativṛddho’pisatataṃ mūlabandhanāt | pārṣṇibhāgena sampīḍya yonimākuñcayedgudam||74|| apānamūrdhvamutkṛṣya mūlabandho’yamucyate | uḍyāṇaṃ kuruteyasmāda-viśrāntamahākhagaḥ || 75|| uḍḍiyāṇaṃ tadeva syāttatrabandho vidhīyate | udarepaścimaṃ tāṇaṃ nābherūrdhvaṃ tu kārayet || 76||uḍḍiyāṇo’pyayaṃ bandho mṛtyu-mātaṅgakesarī | badhnāti hiśirojātamadhogāminabhojalam || 77|| tatojālandharo bandhaḥkarmaduḥkhaughanāśanaḥ | jālandhare kṛte bandhe karṇasaṅkocalakṣaṇe|| 78|| na pīyūṣaṃpatatyagnau na ca vāyuḥ pradhāvati | kapālakuhare jihvāpraviṣṭāviparītagā || 79|| bhruvorantargatā dṛṣṭirmudrā bhavatikhecarī | narogo maraṇaṃ tasya na nidrā na kṣudhā tṛṣā || 80",
+      "synonyms": [
+        {
+          "term": "ajapā",
+          "meaning": "a mantra said to repeat spontaneously with the breath"
+        },
+        {
+          "term": "Kuṇḍalinī",
+          "meaning": "the latent yogic power, envisioned as coiled"
+        },
+        {
+          "term": "mūla-bandha",
+          "meaning": "the root lock, a bodily yogic restraint"
+        },
+        {
+          "term": "Uḍḍiyāna",
+          "meaning": "the upward-flying abdominal lock"
+        },
+        {
+          "term": "Jālandhara",
+          "meaning": "the throat lock"
+        },
+        {
+          "term": "Khecarī mudrā",
+          "meaning": "the yogic seal involving the gaze and tongue"
+        }
+      ],
+      "english_translation": "Because it moves restlessly through the left and right paths, it is not seen; it leaps about like a ball struck by an arm. (59) Thus the living being, driven by prāṇa and apāna, finds no rest. Apāna draws prāṇa downward, and prāṇa draws apāna upward. (60) Whoever knows this to be like a bird tethered by a cord is a yogin. With the sound “ha” it goes out, and with “sa” it enters again. (61) The living being continually repeats the mantra “haṃsa, haṃsa”—21,600 times in a day and night. (62) With this counted repetition, the living being always recites the mantra. This is called the ajapā Gāyatrī, which always grants liberation to yogins. (63) By the mere resolve to practice it, a person is freed from sins. No knowledge or recitation is equal to it. (64) No merit equal to it has existed or will exist. By this path one reaches the unharmed abode of Brahman. (65) The Supreme Goddess, while asleep, covers that doorway with her face. Awakened through the yoga of fire, together with mind and breath, (66) she takes the subtle thread and travels upward through Suṣumṇā. One should forcibly open the door, as with a key. (67) With that Kuṇḍalinī, the yogin breaks through the gate of liberation. (68) Joining the hands firmly, assuming the lotus posture, pressing the chin against the chest, and fixing the mind in meditation, a person repeatedly raises the filled breath upward and releases it; through the power of Śakti, incomparable awakening is attained. (69) The yogin seated in lotus posture who fills the channels with breath and retains it is surely liberated. (70) After rubbing the limbs with the water produced by exertion, one who avoids pungent, sour, and salty foods and delights in drinking milk is happy. (71) A celibate, moderate in food, and devoted to yoga becomes accomplished after a year; there is no doubt about this. (72) The power Kuṇḍalinī above the bulb makes the yogin a vessel for accomplishment. Through the union of apāna and prāṇa, urine and feces are reduced. (73) Even an old person becomes young through constant mūla-bandha. Pressing the yoni with the heel, one should contract the anus. (74) Drawing apāna upward is called mūla-bandha. Because it makes the great, tireless bird [of breath] fly upward, (75) that same bandha is Uḍḍiyāna. One should draw the abdomen backward and upward above the navel. (76) This Uḍḍiyāna bandha is a lion against the elephant of death; it binds the descending fluid produced in the head. (77) Then comes Jālandhara bandha, which destroys the flood of karmic suffering. When Jālandhara is performed with the characteristic constriction of the ears, (78) the nectar does not fall into the fire, nor does the breath rush out. The tongue enters the cranial cavity and turns back. (79) The gaze fixed between the eyebrows becomes the Khecarī mudrā. For one who knows it there is no disease or death, no sleep, hunger, or thirst. (80)",
+      "review_flags": [
+        "First-pass translation; subtle-body practices and several compressed technical statements require specialist review."
+      ]
+    },
+    {
+      "id": "dhyanabindu-verses-81-93",
+      "kind": "verse",
+      "locator": "Verses 81–93: Khecarī and Mahāmudrā",
+      "original_sanskrit": "मूर्च्छा भवेत्तस्य योमुद्रां वेत्ति खेचरीम् । पीड्यते न चरोगेण लिप्यते न च कर्मणा ॥ ८१॥बन्धते न च कालेन यस्य मुद्रास्ति खेचरी । चित्तं चरति खेयस्माज्जिह्वाभवति खे गता ॥ ८२॥ तेनैषा खेचरी नाम मुद्रासिद्धनमस्कृता । खेचर्यामुद्रया यस्य विवरं लम्बिकोर्ध्वतः ॥ ८३॥बिन्दुः क्षरति नो यस्य कामि-न्यालिङ्गितस्य च ।यावद्बिन्दुः स्थितो देहे तावन्मृत्युभयं कुतः ॥८४॥यावद्बद्धा नभोमुद्रा तावद्बिन्दुर्न गच्छति । गलितोऽपि यदाबिन्दुः सम्प्राप्तोयोनिमण्डले ॥ ८५॥ व्रजत्यूर्ध्वंहठाच्छक्त्या निबद्धो योनिमुद्रया । स एवद्विविधो बिन्दुःपाण्डरो लोहितस्तथा ॥ ८६॥ पाण्डरं शुक्रमित्याहर्लोहि-ताख्यं महारजः ।विद्रुमद्रुमसङ्काशं योनिस्थाने स्थितं रजः ॥ ८७॥शशिस्थानेवसेद्बिन्दुस्तयोरैक्यं सुदुर्लभम् । बिन्दुः शिवोरजः शक्तिर्बिन्दु-रिन्दू रजो रविः ॥ ८८॥ उभयोः सङ्गमादेव प्राप्यते परमंवपुः । वायुनाशक्तिचालेन प्रेरितं खे यथा रजः ॥ ८९॥ रविणैकत्वमायातिभवेद्दिव्यंवपुस्तदा । शुक्लं चन्द्रेण संयुक्तं रजः सूर्यसमन्वितम् ॥९०॥ द्वयोः समरसी-भावं यो जानाति स योगवित् । शोधनं मलजालानां घटनंचन्द्रसूर्ययोः ॥ ९१॥ रसानां शोषणं सम्यङ्महामुद्राभिधीयते ॥ ९२॥ वक्षोन्यस्तहनुर्नि-पीड्य सुषिरं योनेश्च वामाङ्घ्रिणाहस्ताभ्यामनुधारयन्प्रविततं पादंतथादक्षिणम् । आपूर्य श्वसनेन कुक्षियुगलं बध्वा शनै रेचयेदेषापातकनाशिनीननु महामुद्रा नृणां प्रोच्यते ॥ ९३",
+      "roman_transliteration": "mūrcchā bhavettasya yomudrāṃ vetti khecarīm | pīḍyate na carogeṇa lipyate na ca karmaṇā || 81||bandhate na ca kālena yasya mudrāsti khecarī | cittaṃ carati kheyasmājjihvābhavati khe gatā || 82|| tenaiṣā khecarī nāma mudrāsiddhanamaskṛtā | khecaryāmudrayā yasya vivaraṃ lambikordhvataḥ || 83||binduḥ kṣarati no yasya kāmi-nyāliṅgitasya ca |yāvadbinduḥ sthito dehe tāvanmṛtyubhayaṃ kutaḥ ||84||yāvadbaddhā nabhomudrā tāvadbindurna gacchati | galito’pi yadābinduḥ samprāptoyonimaṇḍale || 85|| vrajatyūrdhvaṃhaṭhācchaktyā nibaddho yonimudrayā | sa evadvividho binduḥpāṇḍaro lohitastathā || 86|| pāṇḍaraṃ śukramityāharlohi-tākhyaṃ mahārajaḥ |vidrumadrumasaṅkāśaṃ yonisthāne sthitaṃ rajaḥ || 87||śaśisthānevasedbindustayoraikyaṃ sudurlabham | binduḥ śivorajaḥ śaktirbindu-rindū rajo raviḥ || 88|| ubhayoḥ saṅgamādeva prāpyate paramaṃvapuḥ | vāyunāśakticālena preritaṃ khe yathā rajaḥ || 89|| raviṇaikatvamāyātibhaveddivyaṃvapustadā | śuklaṃ candreṇa saṃyuktaṃ rajaḥ sūryasamanvitam ||90|| dvayoḥ samarasī-bhāvaṃ yo jānāti sa yogavit | śodhanaṃ malajālānāṃ ghaṭanaṃcandrasūryayoḥ || 91|| rasānāṃ śoṣaṇaṃ samyaṅmahāmudrābhidhīyate || 92|| vakṣonyastahanurni-pīḍya suṣiraṃ yoneśca vāmāṅghriṇāhastābhyāmanudhārayanpravitataṃ pādaṃtathādakṣiṇam | āpūrya śvasanena kukṣiyugalaṃ badhvā śanai recayedeṣāpātakanāśinīnanu mahāmudrā nṛṇāṃ procyate || 93",
+      "synonyms": [
+        {
+          "term": "Khecarī mudrā",
+          "meaning": "a yogic seal using the tongue and gaze"
+        },
+        {
+          "term": "bindu",
+          "meaning": "the subtle seed or vital essence"
+        },
+        {
+          "term": "rajas",
+          "meaning": "here the red reproductive fluid"
+        },
+        {
+          "term": "Mahāmudrā",
+          "meaning": "the great yogic seal"
+        }
+      ],
+      "english_translation": "One who knows the Khecarī mudrā does not faint; one is not afflicted by disease or stained by action. (81) One who has this mudrā is not bound by time; the mind moves in space because the tongue has entered the space above. (82) Therefore this is called the Khecarī mudrā, honored by adepts. Through Khecarī, for one whose passage is above the uvula, (83) bindu does not fall, even when embraced by a woman. So long as bindu remains in the body, whence could there be fear of death? (84) So long as the sky-mudrā is held, bindu does not depart. Even if bindu has fallen and reached the region of the yoni, (85) by force, through the power of the yoni-mudrā, it is led upward and restrained. Bindu is of two kinds: white and red. (86) The white is called semen; the red is the great menstrual fluid. The red fluid, like coral, is situated in the yoni. (87) Bindu dwells in the lunar region; the union of the two is exceedingly difficult. Bindu is Śiva and rajas is Śakti; bindu is the moon and rajas the sun. (88) From the union of the two the supreme body is attained. As rajas is driven through space by the movement of breath and Śakti, (89) it becomes one with the sun, and then the body becomes divine. White is joined with the moon and rajas with the sun. (90) Whoever knows the equal blending of the two is a knower of yoga. The cleansing of the masses of impurities and the union of moon and sun (91) and the thorough drying of the vital essences are called Mahāmudrā. (92) With the chin placed on the chest, press the yoni with the left heel, holding with both hands the extended right foot as well. Fill both sides of the abdomen with breath, hold it, then slowly exhale. This is proclaimed as the great mudrā that destroys human sin. (93)",
+      "review_flags": [
+        "First-pass translation; bindu/rajas doctrine and Mahāmudrā instructions need specialist review."
+      ]
+    },
+    {
+      "id": "dhyanabindu-verses-94-105",
+      "kind": "verse",
+      "locator": "Verses 94–105 and closing invocation",
+      "original_sanskrit": "॥ ९४॥पूर्वोक्तत्रिकोणस्थानादुपरिपृथिव्यादिपञ्चवर्णकं ध्येयम् । प्राणादि-पञ्चवायुश्च बीजं वर्णं चस्थानकम् । यकारं प्राणबीजं च नीलजीमूतसन्नि-भम् ।रकारमग्निबीजं च अपानादित्यसन्निभम् ॥ ९५॥ लकारंपृथिवीरूपंव्यानं बन्धूकसन्निभम् । वकारं जीवबीजं चउदानं शङ्खवर्णकम् ॥ ९६॥हकारं वियत्स्वरूपं च समानं स्फटिकप्रभम्। हृन्नाभिनासाकर्णं च पादाङ्गु-ष्ठादिसन्थितम् ॥ ९७॥ द्विसप्ततिसहस्राणिनाडीवर्गेषु वर्तते । अष्टाविं-शतिकोटीषु रोमकूपेषु सन्थिताः ॥ ९८॥समानप्राण एकस्तु जीवः स एकएव हि । रेचकादि त्रयंकुर्याद्दृढचित्तः समाहितः ॥ ९९॥ शनैः समस्तमा-कृष्यहृत्सरोरुहकोटरे । प्राणापानौ च बध्वा तु प्रणवेन समच्चरेत् ॥ १००॥कर्णसङ्कोचनं कृत्वा लिङ्गसङ्कोचनं तथा । मूलाधारात्सुषुम्ना चपद्मतन्तुनिभाशुभा ॥ १०१॥ अमूर्तो वर्तते नादोवीणादण्डसमुत्थितः । शङ्खनादादि-भिश्चैव मध्यमेवध्वनिर्यथा ॥ १०२॥ व्योमरन्ध्रगतो नादो मायूरंनादमेवच । कपालकुहरे मध्येचतुर्द्वारस्य मध्यमे ॥ १०३॥ तदात्मा राजते तत्रयथाव्योम्नि दिवाकरः । कोदण्डद्वयमध्ये तु ब्रह्मरन्ध्रेषुशक्तितः ॥ १०४॥स्वात्मानं पुरुषं पश्येन्मनस्तत्र लयं गतम् ।रत्नानि ज्योत्स्निनादं तु बिन्दुमा-हेश्वरं पदम् । य एवंवेद पुरुषः स कैवल्यं समश्नुत इत्युपनिषत् ॥ १०५॥ॐ सह नाववत्वितिशान्तिः ॥इति ध्यानबिन्दूपनिषत्समाप्ता",
+      "roman_transliteration": "|| 94||pūrvoktatrikoṇasthānāduparipṛthivyādipañcavarṇakaṃ dhyeyam | prāṇādi-pañcavāyuśca bījaṃ varṇaṃ casthānakam | yakāraṃ prāṇabījaṃ ca nīlajīmūtasanni-bham |rakāramagnibījaṃ ca apānādityasannibham || 95|| lakāraṃpṛthivīrūpaṃvyānaṃ bandhūkasannibham | vakāraṃ jīvabījaṃ caudānaṃ śaṅkhavarṇakam || 96||hakāraṃ viyatsvarūpaṃ ca samānaṃ sphaṭikaprabham| hṛnnābhināsākarṇaṃ ca pādāṅgu-ṣṭhādisanthitam || 97|| dvisaptatisahasrāṇināḍīvargeṣu vartate | aṣṭāviṃ-śatikoṭīṣu romakūpeṣu santhitāḥ || 98||samānaprāṇa ekastu jīvaḥ sa ekaeva hi | recakādi trayaṃkuryāddṛḍhacittaḥ samāhitaḥ || 99|| śanaiḥ samastamā-kṛṣyahṛtsaroruhakoṭare | prāṇāpānau ca badhvā tu praṇavena samaccaret || 100||karṇasaṅkocanaṃ kṛtvā liṅgasaṅkocanaṃ tathā | mūlādhārātsuṣumnā capadmatantunibhāśubhā || 101|| amūrto vartate nādovīṇādaṇḍasamutthitaḥ | śaṅkhanādādi-bhiścaiva madhyamevadhvaniryathā || 102|| vyomarandhragato nādo māyūraṃnādamevaca | kapālakuhare madhyecaturdvārasya madhyame || 103|| tadātmā rājate tatrayathāvyomni divākaraḥ | kodaṇḍadvayamadhye tu brahmarandhreṣuśaktitaḥ || 104||svātmānaṃ puruṣaṃ paśyenmanastatra layaṃ gatam |ratnāni jyotsninādaṃ tu bindumā-heśvaraṃ padam | ya evaṃveda puruṣaḥ sa kaivalyaṃ samaśnuta ityupaniṣat || 105||oṃ saha nāvavatvitiśāntiḥ ||iti dhyānabindūpaniṣatsamāptā",
+      "synonyms": [
+        {
+          "term": "Acyuta",
+          "meaning": "the infallible one, a name of Viṣṇu"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "subtle channel of vital breath"
+        },
+        {
+          "term": "nāda",
+          "meaning": "inner resonant sound"
+        },
+        {
+          "term": "bindu",
+          "meaning": "the subtle point or seed of sound"
+        },
+        {
+          "term": "Brahmarandhra",
+          "meaning": "the subtle opening at the crown of the head"
+        },
+        {
+          "term": "Kaivalya",
+          "meaning": "liberation, spiritual isolation or absolute freedom"
+        }
+      ],
+      "english_translation": "At the great gate, with its four paths, one should travel by the vital wind through the half of the triangle that lies with it; there Acyuta is seen. (94) Above the triangular place described earlier, one should meditate on the five colors beginning with earth; the five vital winds beginning with prāṇa have their seed syllables, colors, and stations. “Ya” is the seed of prāṇa, resembling a dark-blue rain cloud; “Ra” is the seed of fire and apāna, like the sun. (95) “La” is earth in form and vyāna, resembling the bandhūka flower; “Va” is the seed of the living principle and udāna, conch-colored. (96) “Ha” has the nature of space and is samāna, shining like crystal. [The channels] are situated at the heart, navel, nose, ears, and big toes, among other places. (97) Seventy-two thousand [channels] are present in the groups of nāḍīs; they are situated in twenty-eight crore hair follicles. (98) The vital breath is one and the living being is indeed one. With a firm, concentrated mind, one should perform the three practices beginning with exhalation. (99) Gradually drawing everything in, into the hollow of the lotus of the heart, one should restrain prāṇa and apāna and concentrate with the praṇava. (100) Having contracted the ears and also the generative organ, [one should attend to] Suṣumṇā from the root, beautiful like a lotus fiber. (101) The formless nāda arises, like the sound produced from the neck of a vīṇā, and also like the middle tone among sounds such as the conch. (102) The nāda reaches the aperture of space and has the sound of a peacock. In the middle of the cranial cavity, at the center of the four doors, (103) the Self shines there like the sun in the sky, through its power in the Brahmarandhra between the two bows. (104) One should see one’s own Self as the Person, with the mind dissolved there. The jewel-like, moonlit sound is bindu, the state of Maheśvara. Whoever knows thus attains liberation, says the Upaniṣad. (105) Om. Peace invocation. Here ends the Dhyānabindu Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; verses 94–105 are compressed and some subtle-body imagery and technical readings require specialist review."
+      ]
+    }
+  ]
+}

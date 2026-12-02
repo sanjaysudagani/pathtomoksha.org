@@ -1,0 +1,115 @@
+{
+  "id": "atharvashikha",
+  "order": 23,
+  "name_iast": "Atharvaśikhā",
+  "name_devanagari": "अथर्वशिखा उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "antigravity-atharvashikha",
+    "edition": "Supplied Antigravity Sanskrit-only archive witness (edition unidentified)",
+    "scan_pages": [],
+    "verification": "The local witness contains the prefatory verse and peace marker, numbered sections 1–3, closing peace marker, and Atharvaveda colophon. Exact source edition and collation against the selected 1917 scan remain pending.",
+    "source_boundaries": "Prefatory invocation and peace marker; numbered prose sections 1–3; repeated peace marker and completion colophon.",
+    "witness_path": "content/sources/upanishads/antigravity/sanskrit-only/sanskrit_txt/mixed__ebhAratI-sampat__upaniShadaH__anyAH_upaniShadaH__atharvashikhopaniShat.txt",
+    "witness_sha256": "7c35a6a28faa17885bc8644834ab2a4381e8a20cfa23848a13f2a2dfce6b3a51"
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "first_pass_pending_source_collation",
+  "records": [
+    {
+      "id": "atharvashikha-invocation",
+      "kind": "invocation",
+      "locator": "Prefatory invocation and opening peace formula",
+      "original_sanskrit": "अथर्वशिखोपनिषत् ॥ २४ ॥\nओङ्कारार्थतया भातं तुर्योङ्काराग्रभासुरम्।\nतुर्यतुर्यं त्रिपाद्रामं स्वमात्रं कलयेऽन्वहम्॥\nॐ भद्रं कर्णेभिरिति शान्तिः॥",
+      "english_translation": "I contemplate each day the measure of my own Self: that which shines as the meaning of Oṃ, radiant at Oṃ’s summit, the fourth beyond the fourth, the three-footed Rāma. Om. “May we hear what is auspicious with our ears”—peace.",
+      "synonyms": [
+        {
+          "term": "oṅkāra",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "turya",
+          "meaning": "the fourth state beyond waking, dreaming, and deep sleep"
+        },
+        {
+          "term": "svamātra",
+          "meaning": "one’s own measure or essential nature"
+        }
+      ],
+      "review_flags": [
+        "The prefatory verse’s compound and the phrase तुर्यतुर्यं are obscure; this rendering is provisional. The witness edition is unidentified and scan collation remains pending."
+      ],
+      "roman_transliteration": "atharvaśikhopaniṣat || 24 ||\noṅkārārthatayā bhātaṃ turyoṅkārāgrabhāsuram|\nturyaturyaṃ tripādrāmaṃ svamātraṃ kalaye’nvaham||\noṃ bhadraṃ karṇebhiriti śāntiḥ||"
+    },
+    {
+      "id": "atharvashikha-verse-1",
+      "kind": "dialogue_and_instruction",
+      "locator": "Verse 1: the four measures and correspondences of Oṃ",
+      "original_sanskrit": "ॐ पिप्पलादोऽङ्गिराः सनत्कुमारश्चाथर्वाणं भगवन्तं पप्रच्छ भगवन्किमादौ प्रयुक्तं ध्यानं ध्यायितव्यं किं तद्ध्यानं को वा ध्याता कश्चिद्ध्येय इति। अथैभ्योऽथर्वा प्रत्युवाच। ओमित्येतदक्षरमादौ प्रयुक्तं ध्यानं ध्यायितव्यमोमित्येतदक्षरस्य पादाश्चत्वारो देवाश्चत्वारो वेदाश्चतुष्पादेतदक्षरं परं ब्रह्म। पूर्वाऽस्य मात्रा पृथिव्यकारः स ऋग्भिर्ऋग्वेदो ब्रह्मा वसवो गायत्री गार्हपत्यः। द्वितीयान्तरिक्षं स उकारः स यजुर्भिर्यजुर्वेदो रुद्रो रुद्रास्त्रिष्टुब् दक्षिणाग्निः। तृतीया द्यौः स मकारः स सामभिः सामवेदो विष्णुरादित्या जगत्याहवनीयः। यावसानेऽस्य चतुर्थ्यर्धमात्रा सा लुप्तमकारः सोऽथर्वणैर्मन्त्रैरथर्ववेदः संवर्तकोऽग्निर्मरुत एकऋषी रुचिरा भास्वती स्वभा। प्रथमा रक्ता ब्राह्मी ब्रह्मदैवत्या द्वितीया शुभा शुक्ला रौद्री रुद्रदैवत्या तृतीया कृष्णा विष्णुमती विष्णुदैवत्या चतुर्थी विद्युन्मती सर्ववर्णा पुरुषदैवत्या। स एष ह्योङ्कारश्चतुष्पादश्चतुःशिराश्चतुर्थ्यर्धमात्रा स्थूलह्रस्वदीर्घप्लुत इति॥ ॐ ॐ ॐ इति त्रिरुक्तश्चतुर्थः शान्तात्मा प्लुतप्रयोगे न सममित्यात्मज्योतिः सकृदावर्तव्य ॐ स एष सर्वान्प्राणान्सकृदुच्चारितमात्रः स एष ह्यूर्ध्वमुत्क्रामयतीत्योङ्कारः॥१॥",
+      "english_translation": "Pippalāda, Aṅgiras, and Sanatkumāra asked the venerable Atharvan: “Lord, what meditation is first to be practiced? What should be meditated upon? What is that meditation? Who is the meditator, and what is the object of meditation?” Atharvan replied:\n\n“The syllable Oṃ is to be meditated upon first. This syllable has four quarters, four deities, and four Vedas; this four-footed syllable is supreme Brahman. Its first measure is the earth, the sound A: the Ṛg verses, the Ṛgveda, Brahmā, the Vasus, Gāyatrī, and the Gārhapatya fire. Its second is the midregion, the sound U: the Yajus, the Yajurveda, Rudra, the Rudras, Triṣṭubh, and the southern fire. Its third is heaven, the sound M: the Sāmans, the Sāmaveda, Viṣṇu, the Ādityas, Jagatī, and the Āhavanīya fire.\n\n“The fourth, the half-measure at its end, is the vanished M. It is the Atharvan mantras, the Atharvaveda, the Saṃvartaka fire, the Maruts, the One Seer, beautiful, radiant, and self-luminous. The first is red, Brāhmī, with Brahmā as its deity; the second is auspicious and white, Raudrī, with Rudra as its deity; the third is dark, Vaiṣṇavī, with Viṣṇu as its deity; the fourth is lightning-like, of every color, with the Puruṣa as its deity.\n\n“This Oṃ is four-footed and four-headed; its fourth is the half-measure, and it is gross, short, long, and protracted. ‘Oṃ, Oṃ, Oṃ’—the fourth is the peaceful Self. In its protracted use it is unequal; it is the light of the Self and is to be revolved once. Oṃ, uttered just once, raises all the breaths upward. This is Oṃ.” (1)",
+      "synonyms": [
+        {
+          "term": "mātrā",
+          "meaning": "measure or temporal unit of a syllable"
+        },
+        {
+          "term": "ardhamātrā",
+          "meaning": "the half-measure beyond the three audible parts of Oṃ"
+        },
+        {
+          "term": "Gārhapatya",
+          "meaning": "the householder’s sacred fire"
+        },
+        {
+          "term": "Triṣṭubh, Jagatī, Gāyatrī",
+          "meaning": "Vedic metres"
+        },
+        {
+          "term": "Saṃvartaka",
+          "meaning": "the cosmic dissolving fire"
+        },
+        {
+          "term": "ātmajyotis",
+          "meaning": "the light of the Self"
+        }
+      ],
+      "review_flags": [
+        "The fourth measure, its sound, and the passage on triple/protracted recitation are textually compressed and difficult; retain as provisional pending recension collation."
+      ],
+      "roman_transliteration": "oṃ pippalādo’ṅgirāḥ sanatkumāraścātharvāṇaṃ bhagavantaṃ papraccha bhagavankimādau prayuktaṃ dhyānaṃ dhyāyitavyaṃ kiṃ taddhyānaṃ ko vā dhyātā kaściddhyeya iti| athaibhyo’tharvā pratyuvāca| omityetadakṣaramādau prayuktaṃ dhyānaṃ dhyāyitavyamomityetadakṣarasya pādāścatvāro devāścatvāro vedāścatuṣpādetadakṣaraṃ paraṃ brahma| pūrvā’sya mātrā pṛthivyakāraḥ sa ṛgbhirṛgvedo brahmā vasavo gāyatrī gārhapatyaḥ| dvitīyāntarikṣaṃ sa ukāraḥ sa yajurbhiryajurvedo rudro rudrāstriṣṭub dakṣiṇāgniḥ| tṛtīyā dyauḥ sa makāraḥ sa sāmabhiḥ sāmavedo viṣṇurādityā jagatyāhavanīyaḥ| yāvasāne’sya caturthyardhamātrā sā luptamakāraḥ so’tharvaṇairmantrairatharvavedaḥ saṃvartako’gnirmaruta ekaṛṣī rucirā bhāsvatī svabhā| prathamā raktā brāhmī brahmadaivatyā dvitīyā śubhā śuklā raudrī rudradaivatyā tṛtīyā kṛṣṇā viṣṇumatī viṣṇudaivatyā caturthī vidyunmatī sarvavarṇā puruṣadaivatyā| sa eṣa hyoṅkāraścatuṣpādaścatuḥśirāścaturthyardhamātrā sthūlahrasvadīrghapluta iti|| oṃ oṃ oṃ iti triruktaścaturthaḥ śāntātmā plutaprayoge na samamityātmajyotiḥ sakṛdāvartavya oṃ sa eṣa sarvānprāṇānsakṛduccāritamātraḥ sa eṣa hyūrdhvamutkrāmayatītyoṅkāraḥ||1||"
+    },
+    {
+      "id": "atharvashikha-verses-2-3",
+      "kind": "instruction_and_colophon",
+      "locator": "Verses 2–3: Oṃ, Śiva, and liberation",
+      "original_sanskrit": "प्रणवः सर्वान्प्राणान्प्रणामयति नामयति चैतस्मात्प्रणवश्चतुर्धाऽवस्थित इति वेददेवयोनिर्धैयाश्चेति सन्धर्ता सर्वेभ्यो दुःखभयेभ्यः सन्तारयति तारणात्तानि सर्वाणीति विष्णुः सर्वाञ्जयति ब्रह्माऽबृहत्सर्वकारणानि सम्प्रतिष्ठाप्य ध्यानाद्विष्णुर्मनसि नादान्ते परमात्मनि स्थाप्य ध्येयमीशानं प्रध्यायन्तीशा वा सर्वमिदं प्रयुक्तम्। ब्रह्मविष्णुरुद्रेन्द्राः सम्प्रसूयन्ते सर्वाणि चेन्द्रियाणि सहभूतानि करणं सर्वमैश्वर्यं सम्पन्नं शिवमाकाशं मध्येध्रुवस्थम्। ब्रह्मा विष्णुश्च रुद्रश्च ईश्वरः शिव एव च। पञ्चधा पञ्चदैवत्यः प्रणवः परिपठ्यते। तत्राधिकं क्षणमेकमास्थाय ऋतुशतस्यापि फलमवाप्नोति कृत्स्नमोङ्कारगतं च सर्वं ज्ञानेन योगध्यानानां शिव एको ध्येयः शिवङ्करः सर्वमन्यत्परित्यज्यैतामधीत्य द्विजो गर्भवासान्मुच्यते गर्भवासान्मुच्यत इति॥२॥ इत्योꣳसत्यमित्युपनिषत्॥३॥ ॐ भद्रं कर्णेभिरिति शान्तिः॥\nइत्यथर्ववेदेऽथर्वशिखोपनिषत्समाप्ता॥१॥",
+      "english_translation": "The Praṇava inclines and guides all the breaths; hence it is called Praṇava, and it is established in four parts. It is the source of the Vedas and the gods, the foundation and support; it carries one across every sorrow and fear. Because it carries all across, it is called Viṣṇu, the conqueror of all. Brahmā establishes all causes in the great reality. Through meditation, one places Viṣṇu in the mind, in the Supreme Self at the end of sound, and meditates on Īśāna as the object of meditation; by the Lord’s power all this is set in motion.\n\nBrahmā, Viṣṇu, Rudra, and Indra arise; so do all the senses together with the elements. The whole instrument of action and all sovereignty are perfected; auspicious space is fixed in the center. Brahmā, Viṣṇu, Rudra, Īśvara, and Śiva: the Praṇava is taught as fivefold, with five deities. By abiding in it even for a moment, one obtains the fruit of a hundred seasons. Through knowledge, everything is contained in Oṃ. In yoga and meditation, Śiva alone is the object of contemplation, the maker of auspiciousness. Giving up everything else, a twice-born person who studies this is freed from dwelling in the womb—freed from dwelling in the womb. (2)\n\nThus the Upaniṣad teaches Oṃ, the truth. Om. “May we hear what is auspicious with our ears”—peace.\n\nThus ends the Atharvaśikha Upaniṣad of the Atharvaveda. (3)",
+      "synonyms": [
+        {
+          "term": "praṇava",
+          "meaning": "Oṃ, the primordial sacred syllable"
+        },
+        {
+          "term": "nādānta",
+          "meaning": "the point at which sacred sound subsides"
+        },
+        {
+          "term": "Īśāna",
+          "meaning": "the sovereign Lord, a form of Śiva"
+        },
+        {
+          "term": "garbhavāsa",
+          "meaning": "dwelling in the womb; repeated birth"
+        },
+        {
+          "term": "dvija",
+          "meaning": "twice-born, traditionally an initiated person"
+        }
+      ],
+      "review_flags": [
+        "This prose unit contains several obscure or corrupt-looking constructions; especially the sequence around Veda-source, Viṣṇu, and Brahmā, and the fruit of one moment’s meditation should be checked against a reliable edition."
+      ],
+      "roman_transliteration": "praṇavaḥ sarvānprāṇānpraṇāmayati nāmayati caitasmātpraṇavaścaturdhā’vasthita iti vedadevayonirdhaiyāśceti sandhartā sarvebhyo duḥkhabhayebhyaḥ santārayati tāraṇāttāni sarvāṇīti viṣṇuḥ sarvāñjayati brahmā’bṛhatsarvakāraṇāni sampratiṣṭhāpya dhyānādviṣṇurmanasi nādānte paramātmani sthāpya dhyeyamīśānaṃ pradhyāyantīśā vā sarvamidaṃ prayuktam| brahmaviṣṇurudrendrāḥ samprasūyante sarvāṇi cendriyāṇi sahabhūtāni karaṇaṃ sarvamaiśvaryaṃ sampannaṃ śivamākāśaṃ madhyedhruvastham| brahmā viṣṇuśca rudraśca īśvaraḥ śiva eva ca| pañcadhā pañcadaivatyaḥ praṇavaḥ paripaṭhyate| tatrādhikaṃ kṣaṇamekamāsthāya ṛtuśatasyāpi phalamavāpnoti kṛtsnamoṅkāragataṃ ca sarvaṃ jñānena yogadhyānānāṃ śiva eko dhyeyaḥ śivaṅkaraḥ sarvamanyatparityajyaitāmadhītya dvijo garbhavāsānmucyate garbhavāsānmucyata iti||2|| ityoꣳsatyamityupaniṣat||3|| oṃ bhadraṃ karṇebhiriti śāntiḥ||\nityatharvavede’tharvaśikhopaniṣatsamāptā||1||"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "paramahamsaparivrajaka",
+  "order": 66,
+  "name_iast": "Paramahaṃsa-parivrājaka",
+  "name_devanagari": "परमहंसपरिव्राजक उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      454,
+      456
+    ],
+    "printed_pages": [
+      440,
+      442
+    ],
+    "verification": "Title and terminal colophon located in the local 1917 OCR; pages estimated from adjacent edition pagination. Verify exact scan pages and collate OCR before scholarly use.",
+    "source_boundaries": "Begins with the Paramahaṃsa-parivrājaka title immediately after the Sannyāsa colophon and ends with its explicit colophon immediately before Akṣamālikā."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "needs_collation",
+  "records": [
+    {
+      "id": "paramahamsa-parivrajaka-opening-and-renunciation",
+      "kind": "prose",
+      "locator": "Opening meditation, peace invocation, eligibility and renunciation procedure",
+      "original_sanskrit": "परमहंसपरिव्राजको पनिषत्‌ ॥ ६९ ॥\nपारिव्राज्यघमेवन्तो यज्जतानाद्रह्यतां ययुः ।\nतद्रद्य प्रणवेकाथं तुर्यतुर्यं हरिं भजे ॥\nॐ भद्र कर्णेभिरिति शान्तिः ॥\nहरिः ॐ अथ पितामहः स्वपितरमादिनारायणमुपसमेत्य भ्रणस्य पप्रच्छ\nभगवंस्त्वन्सुखाद्रणौश्रमधमक्रमं सर्वं श्चुत विदितमवगतम्‌ । इदानीं परम-\nहं सपरिघ्राजकलश्चणं वेदितुमिच्छामि कः परिचजनाधिकारी कीदशं परिघाज-\nकलक्षणं कः परमहंसः परिवाजकस्वं कथं तत्सवं मे ब्रूहीति । स होवाच भ-\n`, १ अन्नदानपरो. २ माजांडी.\nअ , ई:-0\\२41/८/81118 (0166100. 00112686 0४ 66810011\nगवानादिनारायणः । सद्ररसमीपे सकरबिद्यापरिश्रमन्ञो भूत्वा बिद्रान्सर्व-\nमेहिकासुष्मिकसुखश्चमं ज्तात्वैषणात्रयवासनात्रयममत्वाहंकारादिकं वमना-\nजनमिव देयमधिगम्य मोक्षमागेकसाधनो ब्रह्मचर्य समाप्य गृही भवेत्‌ ।\nगृहाद्वनी भूत्वा प्रनजेत्‌ । यदि वेतरथा ब्रह्मचयौदेव प्रनजेङ्ृहाद्वा वनाद्वा ।\nअथ पुनरव्रती वा चती वा सखातको वाऽखातको वोत्सन्नाभ्चिरनभ्चिको वा\nयदहरेव विरजेत्तदहरेव भ्रवजेदिति बुद्धा सवैससारेषु बिरक्तो ब्रद्यचारी गरही\nवानप्रस्थो वा पितरं मातरं कछत्रपुत्रमाक्चबन्धुवर्म तदभावे शिष्यं सहवासिनं\nवानुमोदयित्वा तदेके प्राजापद्यामेवेष्टिं ऊर्वैन्ति तदु तथा न ऊयौत्‌ ।\nआश्नेय्यामेव कुयात्‌ । अिर्हि भ्राणः प्राणमेवैतया करोति त्रैधातवीयामेव\nऊयात्‌ । एतयेव त्रयो धातवो यदुत सत्वं रजस्तम इति । अयं ते योनि्ैः-\nत्वियो यतो जातो आरोचथाः । तं जानन्नञ्न आरोहाथानो वधया रयिमि-\nलयनेन मन्रेणाधिमाजिघ्रेत्‌ । एष वा अभरर्योनिर्यः प्राणं गच्छ स्वां योनिं गच्छ\nस्वाहेयवमेवेतदाह । आम च्छरोत्रियागारादभ्निमाहतय स्व विध्युक्तक्रमेण पूर्व॑व-\nद्भिमाजिघ्रत्‌ । यद्यातुरो वाभि न विन्देदप्सु जहुयात्‌ । अपो वे सवौ देवताः\nसवोभ्यो देवताभ्यो जहोमि स्वाहेति इत्वोद्धृल्य प्राश्नीयात्‌ साञ्यं हबिरनाम-\nयम्‌ । एष बिधिर्वीराध्वाने वाऽनाश्नके वा संप्रचेरो वाभ्चिप्रवेरो वा महाप्र-\nस्थाने वा । यद्यातुरः स्यान्मनसा वाचा वा संन्यसेदेष पन्थाः । स्वस्थक्रमेणेव\nचेदात्मश्राद्धं विरजाहोमं छृत्वाभ्निमात्मन्यारोप्य रोकिकयैदिकसामथ्य सच -\nतदेराकरण्रदत्ति च पुत्रे समारोप्य तदभावे रिष्ये वा तद्भावे स्वास्मन्येव\nचा ब्रह्मा त्व यन्ञस्त्वमिल्यभिमध्य ब्रह्मभावनया ध्यात्वा साचिन्रीप्रवेशपू्वकम-\nप्ुसबेविच्याथैस्वरूपां ब्राह्ण्याधारां वेदमातरं क्रमा्याहतिषु तरिषु प्रविराप्य\nव्याहति्रयमकारोकारमकारेषु प्रनिराप्य तत्सावधनेनापः प्रादय प्रणवेन",
+      "english_translation": "The opening verse praises the supreme Brahman, whose nature is the fourth beyond the fourth, and the text invokes the peace formula “May auspiciousness be heard by our ears.” Brahmā approaches the primordial Nārāyaṇa and asks who is qualified for the life of the supreme wandering renunciant, what its marks are, and how it is practiced. Nārāyaṇa explains the stages of life and the disciplines of renunciation. Having completed study and discerning the limited nature of worldly and heavenly rewards, the seeker should relinquish desire, possessiveness, and ego. Renunciation may follow the ordered stages of life, or, when dispassion arises, may be undertaken on that very day from celibate studenthood, household life, or forest life. With the consent of dependents where applicable, the renouncer performs the prescribed inner offering, relinquishes the external signs of ritual status, and directs the vital powers inward. If too weak to perform the rite with fire, the text gives an alternative offering into water. The renouncer gives up attachment to possessions and social identity, meditates on the identity taught by the great sayings, and takes the staff, loincloth, and water vessel from the teacher when required. The teaching stresses restraint, non-harm, truthfulness, study, and inward contemplation.",
+      "roman_transliteration": "paramahaṃsaparivrājako paniṣat‌ || 69 ||\npārivrājyaghamevanto yajjatānādrahyatāṃ yayuḥ |\ntadradya praṇavekāthaṃ turyaturyaṃ hariṃ bhaje ||\noṃ bhadra karṇebhiriti śāntiḥ ||\nhariḥ oṃ atha pitāmahaḥ svapitaramādinārāyaṇamupasametya bhraṇasya papraccha\nbhagavaṃstvansukhādraṇauśramadhamakramaṃ sarvaṃ ścuta viditamavagatam‌ | idānīṃ parama-\nhaṃ saparighrājakalaścaṇaṃ veditumicchāmi kaḥ paricajanādhikārī kīdaśaṃ parighāja-\nkalakṣaṇaṃ kaḥ paramahaṃsaḥ parivājakasvaṃ kathaṃ tatsavaṃ me brūhīti | sa hovāca bha-\n`, 1 annadānaparo. 2 mājāṃḍī.\na , ī:-0\\241/8/81118 (0166100. 00112686 04 66810011\ngavānādinārāyaṇaḥ | sadrarasamīpe sakarabidyāpariśramanño bhūtvā bidrānsarva-\nmehikāsuṣmikasukhaścamaṃ jtātvaiṣaṇātrayavāsanātrayamamatvāhaṃkārādikaṃ vamanā-\njanamiva deyamadhigamya mokṣamāgekasādhano brahmacarya samāpya gṛhī bhavet‌ |\ngṛhādvanī bhūtvā pranajet‌ | yadi vetarathā brahmacayaudeva pranajeṅṛhādvā vanādvā |\natha punaravratī vā catī vā sakhātako vā’khātako votsannābhciranabhciko vā\nyadahareva virajettadahareva bhravajediti buddhā savaisasāreṣu birakto bradyacārī garahī\nvānaprastho vā pitaraṃ mātaraṃ kachatraputramākcabandhuvarma tadabhāve śiṣyaṃ sahavāsinaṃ\nvānumodayitvā tadeke prājāpadyāmeveṣṭiṃ ūrvainti tadu tathā na ūyaut‌ |\nāśneyyāmeva kuyāt‌ | airhi bhrāṇaḥ prāṇamevaitayā karoti traidhātavīyāmeva\nūyāt‌ | etayeva trayo dhātavo yaduta satvaṃ rajastama iti | ayaṃ te yoniaiḥ-\ntviyo yato jāto ārocathāḥ | taṃ jānannañna ārohāthāno vadhayā rayimi-\nlayanena manreṇādhimājighret‌ | eṣa vā abhararyoniryaḥ prāṇaṃ gaccha svāṃ yoniṃ gaccha\nsvāheyavamevetadāha | āma ccharotriyāgārādabhnimāhataya sva vidhyuktakrameṇa pūrva॑va-\ndbhimājighrat‌ | yadyāturo vābhi na vindedapsu jahuyāt‌ | apo ve savau devatāḥ\nsavobhyo devatābhyo jahomi svāheti itvoddhṛlya prāśnīyāt‌ sāñyaṃ habiranāma-\nyam‌ | eṣa bidhirvīrādhvāne vā’nāśnake vā saṃpracero vābhcipravero vā mahāpra-\nsthāne vā | yadyāturaḥ syānmanasā vācā vā saṃnyasedeṣa panthāḥ | svasthakrameṇeva\ncedātmaśrāddhaṃ virajāhomaṃ chṛtvābhnimātmanyāropya rokikayaidikasāmathya saca -\ntaderākaraṇradatti ca putre samāropya tadabhāve riṣye vā tadbhāve svāsmanyeva\ncā brahmā tva yanñastvamilyabhimadhya brahmabhāvanayā dhyātvā sācinrīpraveśapūvakama-\npusabevicyāthaisvarūpāṃ brāhṇyādhārāṃ vedamātaraṃ kramāyāhatiṣu tariṣu pravirāpya\nvyāhatirayamakārokāramakāreṣu pranirāpya tatsāvadhanenāpaḥ prādaya praṇavena",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "the supreme renunciant, established in nondual knowledge"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "jātarūpa",
+          "meaning": "the renunciant’s bare, possessionless state"
+        },
+        {
+          "term": "turīyātīta",
+          "meaning": "that which is beyond the fourth state"
+        }
+      ],
+      "review_flags": [
+        "OCR-derived Sanskrit has not been fully collated against scan images; text boundaries follow the title and colophon markers.",
+        "English is a structured first pass; confirm the detailed renunciation rites and sixteenfold Oṃ exposition against the scan."
+      ]
+    },
+    {
+      "id": "paramahamsa-parivrajaka-conduct",
+      "kind": "prose",
+      "locator": "Conduct, stages of renunciation, and the sixteenfold Praṇava",
+      "original_sanskrit": "शिखासुल्कृष्य यज्ोपवीतं छिर्वा वखमपि भूमो वाप्सु वा विखज्य ॐ रूः\nन ॐ सुवः स्वाहा ॐ सुवः स्वाहेयनेन जातरूपधरो भूत्वा स्वरूपं\nाअन्युनः दथ भ्रणवन्याहृतिपूवैकं मनसा वचसापि संन्यस्तं मया संन्यस्तं\n9 मयेति मन्द्रमभ्यमतारध्वनिभिखिवारं चरिगुणीकृतप्रेषोचारण\nकृत्वा णा कन्यतरावणाः सन्नभय सवे भूतेभ्यो मत्त स्वाहेत्यूध्वबाहु भूरव।\nब्रह्महमसीति तत्वमस्यादिवाक्या्थस्रूपानुसंधानं ऊर्वचदीचीं दिकं\nगच्छेत्‌ । जातरूपध्रश्वरत्‌ । एष संन्यासः । तदधिकारी न भवेद्यदि गृह-\nस्थप्राथनपूर्वकमभय सर्वभूतेभ्यो मत्तः सर्वं॑भ्रवते खखा मा गोपायौजः\nसखा योऽसीन्द्रस्य व्नोऽसि वाश्रैघ्नः शाम मे भव यत्पापं तन्निवारयेलनेन\nमन्नेण प्रणवपूर्वकं सलक्षणं वेणवं दण्डं कटिसूत्रं कोपीनं कमण्डलुं विवणैव-\nमेकं परिगृह्य सट्धरुमुपगस्य नत्वा गुरुसुखात्तस्वमसीति महावाक्यं प्रणव.\nपरमहंसपरिबाजक्छो पनिषत्‌ ॥\n१\nपूर्वकमुपलभ्याथ जीणैवल्ककाजिनं त्वाथ जलावतरणमूर््वगमनमेकमिक्षा\nपरिलयज्य त्रिकारुल्लानमा चरन्वेदान्तश्रवणपूर्वकं प्रणवानुष्ठानं ऊर्वन्ब्रह्ममागे\nसम्यक्‌ संपन्नः स्वाभिमतमात्मनि गोपयित्वा निममोऽध्यामनिष्टः कामक्रोध-\nखोभमोहमदमार्सयैदम्भदपौहकारासूयागववेच्छाद्वेषहषा मषेममत्वादींशच दहित्वा\nज्ञानवेराग्ययुक्तो चित्तखलीपराञ्ुखः छद्धमानसः सर्वोपनिषदथंमारोच्य\nब्रह्मच यी परिमहार्हिसासलयं यनेन रक्च्नितेन्द्रियो बहिरन्तःलेहवजितः शरी-\nरसंधारणार्थं॑वा त्रि व्णेष्वभिशस्तपतितव जितेषु पश्यरदोदी भेक्षमाणो\nब्रह्मभूयाय भवति । सर्वेषु काटेषु खाभालाभो समौ इत्वा करपात्रमाधृकरे-\nणान्नमश्नन्मेदोव्रद्धिमकुर्वन्कररी भूष्वा ब्रह्माहमसीति भावयन्गुर्व्थं अमसुपेत्य\nश्रवद्चीखोऽषटो माखयकाकी चरेद्रावेवाचरेत्‌ । यदार्बुद्धिभेवेत्तदा कुटीचको\nवा बह्दको वा हंसो वा परमहंसो वा तत्तन्मन्रपूर्वकं कटिसूत्र कोपीनं दण्ड\nकमण्डलं सर्वमप्सु विखज्याथ जातरूपधरश्वरेत्‌ । आम एकरात्र तीरथ त्रिरात्र\nपत्तने पञ्चराचरं क्षेत्रे सक्तरात्रमनिकेतः स्थिरमतिरन्चिसेवी निर्विकारो नियमा-\nनियमसुत्खज्य प्राणसंधारणा्थ॑मयमेव छाभाकाभौ समौ त्वा गोदृत्या भेश्ष-\nमाचरन्नदकस्थरुकमण्डलुरवबाधकरहस्यस्थल्वासो न पुनर भाराभरतः छमा-\nछभकर्मनिमखनपरः सर्वत्र भूतलशयनः क्षौरकर्मैपरिलयक्तो युक्तचातमोखत्र-\nतनियमः शुद्कध्यानपरायणोऽथखीपुरपराञ्युखोऽच॒न्मत्तोऽप्युन्मत्तवद्ा चरज्-\nव्यक्तलिङ्गोऽव्यक्ताचारो दिर्वानक्तसमत्वेनास्वमः ख रूपानुसंधानब्रह्मप्रणवध्या-\nनमार्गेणावहितः संन्यासेन देहलयागं करोति स परमहंसपरिव्राजको भवति ।\nभगवन्‌ ब्रह्मप्रणवः कीदश इति ब्रह्मा च्छति । स होवाच नारायणः ।",
+      "english_translation": "The renunciant is instructed to abandon attachment, anger, greed, delusion, pride, jealousy, and the sense of “mine,” and to cultivate knowledge and dispassion. He should protect living beings, restrain the senses, accept alms without hoarding, and take food only to sustain the body. The text describes the successive renunciant modes—kuṭīcaka, bahūdaka, haṃsa, and paramahaṃsa—and their decreasing dependence on external signs and possessions. When knowledge is firm, the renouncer gives up even the staff, water vessel, and remaining insignia, and wanders without a fixed dwelling, even-minded in gain and loss, heat and cold, honor and dishonor. In response to Brahmā’s question about the Brahman-praṇava, Nārāyaṇa teaches a sixteenfold Oṃ corresponding to four groups of four states: waking, dream, deep sleep, and the fourth, each contemplated through its progressively subtler modes. The sounds and measures of Oṃ serve as contemplative supports; the realization beyond them is the supreme, beyond the fourth, through which Brahman shines and liberation is attained.",
+      "roman_transliteration": "śikhāsulkṛṣya yajopavītaṃ chirvā vakhamapi bhūmo vāpsu vā vikhajya oṃ rūḥ\nna oṃ suvaḥ svāhā oṃ suvaḥ svāheyanena jātarūpadharo bhūtvā svarūpaṃ\nāanyunaḥ datha bhraṇavanyāhṛtipūvaikaṃ manasā vacasāpi saṃnyastaṃ mayā saṃnyastaṃ\n9 mayeti mandramabhyamatāradhvanibhikhivāraṃ cariguṇīkṛtapreṣocāraṇa\nkṛtvā ṇā kanyatarāvaṇāḥ sannabhaya save bhūtebhyo matta svāhetyūdhvabāhu bhūrava|\nbrahmahamasīti tatvamasyādivākyāthasrūpānusaṃdhānaṃ ūrvacadīcīṃ dikaṃ\ngacchet‌ | jātarūpadhraśvarat‌ | eṣa saṃnyāsaḥ | tadadhikārī na bhavedyadi gṛha-\nsthaprāthanapūrvakamabhaya sarvabhūtebhyo mattaḥ sarvaṃ॑bhravate khakhā mā gopāyaujaḥ\nsakhā yo’sīndrasya vno’si vāśraighnaḥ śāma me bhava yatpāpaṃ tannivārayelanena\nmanneṇa praṇavapūrvakaṃ salakṣaṇaṃ veṇavaṃ daṇḍaṃ kaṭisūtraṃ kopīnaṃ kamaṇḍaluṃ vivaṇaiva-\nmekaṃ parigṛhya saṭdharumupagasya natvā gurusukhāttasvamasīti mahāvākyaṃ praṇava.\nparamahaṃsaparibājakcho paniṣat‌ ||\n1\npūrvakamupalabhyātha jīṇaivalkakājinaṃ tvātha jalāvataraṇamūrvagamanamekamikṣā\nparilayajya trikārullānamā caranvedāntaśravaṇapūrvakaṃ praṇavānuṣṭhānaṃ ūrvanbrahmamāge\nsamyak‌ saṃpannaḥ svābhimatamātmani gopayitvā nimamo’dhyāmaniṣṭaḥ kāmakrodha-\nkhobhamohamadamārsayaidambhadapauhakārāsūyāgavavecchādveṣahaṣā maṣemamatvādīṃśaca dahitvā\njñānaverāgyayukto cittakhalīparāñukhaḥ chaddhamānasaḥ sarvopaniṣadathaṃmārocya\nbrahmaca yī parimahārhisāsalayaṃ yanena rakcnitendriyo bahirantaḥlehavajitaḥ śarī-\nrasaṃdhāraṇārthaṃ॑vā tri vṇeṣvabhiśastapatitava jiteṣu paśyaradodī bhekṣamāṇo\nbrahmabhūyāya bhavati | sarveṣu kāṭeṣu khābhālābho samau itvā karapātramādhṛkare-\nṇānnamaśnanmedovraddhimakurvankararī bhūṣvā brahmāhamasīti bhāvayangurvthaṃ amasupetya\nśravadcīkho’ṣaṭo mākhayakākī caredrāvevācaret‌ | yadārbuddhibhevettadā kuṭīcako\nvā bahdako vā haṃso vā paramahaṃso vā tattanmanrapūrvakaṃ kaṭisūtra kopīnaṃ daṇḍa\nkamaṇḍalaṃ sarvamapsu vikhajyātha jātarūpadharaśvaret‌ | āma ekarātra tīratha trirātra\npattane pañcarācaraṃ kṣetre saktarātramaniketaḥ sthiramatirancisevī nirvikāro niyamā-\nniyamasutkhajya prāṇasaṃdhāraṇātha॑mayameva chābhākābhau samau tvā godṛtyā bheśṣa-\nmācarannadakastharukamaṇḍaluravabādhakarahasyasthalvāso na punara bhārābharataḥ chamā-\nchabhakarmanimakhanaparaḥ sarvatra bhūtalaśayanaḥ kṣaurakarmaiparilayakto yuktacātamokhatra-\ntaniyamaḥ śudkadhyānaparāyaṇo’thakhīpuraparāñyukho’ca॒nmatto’pyunmattavadā caraj-\nvyaktaliṅgo’vyaktācāro dirvānaktasamatvenāsvamaḥ kha rūpānusaṃdhānabrahmapraṇavadhyā-\nnamārgeṇāvahitaḥ saṃnyāsena dehalayāgaṃ karoti sa paramahaṃsaparivrājako bhavati |\nbhagavan‌ brahmapraṇavaḥ kīdaśa iti brahmā cchati | sa hovāca nārāyaṇaḥ |",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "the supreme renunciant, established in nondual knowledge"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "jātarūpa",
+          "meaning": "the renunciant’s bare, possessionless state"
+        },
+        {
+          "term": "turīyātīta",
+          "meaning": "that which is beyond the fourth state"
+        }
+      ],
+      "review_flags": [
+        "OCR-derived Sanskrit has not been fully collated against scan images; text boundaries follow the title and colophon markers.",
+        "English is a structured first pass; confirm the detailed renunciation rites and sixteenfold Oṃ exposition against the scan."
+      ]
+    },
+    {
+      "id": "paramahamsa-parivrajaka-brahman-and-colophon",
+      "kind": "prose",
+      "locator": "The inner sacred thread, marks of the supreme renunciant, peace and colophon",
+      "original_sanskrit": "ब्रह्मप्रणवः षोडक्ामात्रात्मकः सोऽवस्था चतुष्टय चतुष्टयगोचरः । जाग्रदवस्थायां\nजाग्रदादि चरस्नो ऽवस्थाः खमे स्वसरादिचतखोऽवस्थाः सुपुस्षो सुषुश्यादिचत-\nखोऽवस्थास्तुरीये तरीयादिचतस्रोऽवस्था भवन्तीति । जाग्रदवस्थायां विश्वस्य\nचाठ्विध्यं विश्वविश्वो विश्वतजसो विश्वप्राज्ञो विश्वतुरीय इति । स्व्रावस्थायां\nतैजसस्य चातुर्विध्यं तेजसविश्वस्तजसतेजसस्तेजसप्रा्सतेजसतुरीय इति । सुषु-\nक्यवस्थायां प्राज्ञसखय चातुविध्यं प्राक्त विश्वः प्राक्ञतेजसः प्राज्तप्राज्ञः प्राक्ठरीय\nदृति। तुरीयावस्थायां तुरीयख चातुर्विध्यं तुरीयविश्वस्तुरीयतेजसस्त॒रीयप्राहतस्तु-\nरीयतुरीय इति । ते कमेण षोडशमात्रारूढाः अकारे जाभरद्विश्च उकारे जायत्त-\nजसो मकारे जाग्रस्राज्ञ अधैमात्रायां जा्रत्तुरीयो बिन्दौ स्वस्रविश्चो नादे स्वते-\nजसः कायां स्वभप्राज्तः करातीते स्वभ्रतुरीयः शान्तो सुषुक्ठविश्वः शान्ल्तीते\nसुषुक्ततेजस उन्मन्यां सुषुक्प्रा्ञो मनोन्मन्यां सुषुश्षतुरीयः पुयां तुरीयविश्े\nजा\nसाक ~ ---~-----~-~-~ ~\nमध्यमायां तुरीयतेजसः परयन्त्यां त॒रीयप्राज्ः परायां तुरीयतुरीयः । जाय\nन्मात्राचतुष्टयमकारां ख्षमात्राचतुष्टयञुकारां सुषसिमात्राचतुटयं सका-\nराशा तुरीयमान्नाचतुष्टयमधमात्रांशम्‌ । अयमेव ब्रह्मप्रणवः । स परमहंसत-\nरीयातीतावधृतरूपायः । तेनेव ब्रह्म प्रकाराते तेन विदेदसुक्तिः । भगवन्‌\nकथमयज्ञोपवीलयरिखी सर्वकर्मपरित्यक्तः कथं ब्रह्मनिष्टापरः कथं बाह्मण इति\nवद्या च्छति । स॒ होवाच विष्णुरभोभोऽ्मैक यस्यास्तयद्रेतमात्मज्ानं तदेव\nयज्ञोपवीतम्‌ । तस्य ध्याननिष्टेव रिखा । तत्कर्म स पवित्रम्‌ । स ॒सर्वकर्म-\nछत्‌ । स ब्राह्मणः । स ब्रह्यनिष्टापरः । स देवः । स चःषिः। स तपसी । ख\nभ्रष्टः । स एव सर्वज्येष्ठः । स एव जगद्धर: । स एवाहं विद्धि । रोके परम-\nहसपरिवाजको दुरुभतरो यथेकोऽस्ति । स एव निलयपूतः स एव वेदपुरूषो `\nमहापुरुषो यस्तचित्त मय्येवावतिष्ठते । अहं च तस्मिन्नेवावस्थितः । स एव\nनियवृक्तः स॒ रीतोष्णसुखदुःखमानावमानवजितः । स ॒निन्दामर्षसरिष्णुः ।\nस षड्ूमिवजितः । प्ड़भावविकार्युन्यः । स ग्येष्टाज्येष्टव्यवधानरहितः । स\nस्वव्यतिरेकेण नान्यद्र्टा । आदाम्बरो न नमस्कारो न खाहाकारो न स्वधा-\nकारश्च न बिसजनपरो निन्दास्तुतिव्यतिरिक्तो न मच्नतच्नोपासको देवान्तर-\nघ्यान्न्यो लक्ष्यारक्ष्यनिवतेकः सर्वांपरतः स सचिदानन्दाद्रयचिद्धनः संपू-\nणानन्दकबोधो व्रह्मैवाहमस्मीयनवरतं ब्रह्मप्रणवानुसंधानेन यः कत्ल\nभवतिस ह परमहसपरिवाडत्युपनिषत्‌ ॥ हरिः ॐ तत्सत्‌ । ॐ भदरं\nकणभिरिति दान्तिः ॥\nइति परमहंसपरिवाजकोपनिषत्समाप्ता ॥",
+      "english_translation": "Asked how one who has relinquished ritual signs can remain devoted to Brahman and be called a brahmin, Nārāyaṇa replies that knowledge of the Self is the true sacred thread and steadfast meditation the tuft. The one established in Brahman is the true renunciant, sage, and knower. Such a person is exceedingly rare, pure, free of distinctions and opposites, patient under blame, and without a separate object to see beyond the Self. He has no attachment to formal worship, recitation, or status; continually contemplating the Brahman-praṇava, he abides in the fullness of nondual consciousness and bliss, knowing “I am Brahman.” The text closes with the peace formula and colophon: thus ends the Paramahaṃsa-parivrājaka Upaniṣad.",
+      "roman_transliteration": "brahmapraṇavaḥ ṣoḍakāmātrātmakaḥ so’vasthā catuṣṭaya catuṣṭayagocaraḥ | jāgradavasthāyāṃ\njāgradādi carasno ’vasthāḥ khame svasarādicatakho’vasthāḥ supusṣo suṣuśyādicata-\nkho’vasthāsturīye tarīyādicatasro’vasthā bhavantīti | jāgradavasthāyāṃ viśvasya\ncāṭhvidhyaṃ viśvaviśvo viśvatajaso viśvaprājño viśvaturīya iti | svrāvasthāyāṃ\ntaijasasya cāturvidhyaṃ tejasaviśvastajasatejasastejasaprāsatejasaturīya iti | suṣu-\nkyavasthāyāṃ prājñasakhaya cātuvidhyaṃ prākta viśvaḥ prākñatejasaḥ prājtaprājñaḥ prākṭharīya\ndṛti| turīyāvasthāyāṃ turīyakha cāturvidhyaṃ turīyaviśvasturīyatejasasta॒rīyaprāhatastu-\nrīyaturīya iti | te kameṇa ṣoḍaśamātrārūḍhāḥ akāre jābharadviśca ukāre jāyatta-\njaso makāre jāgrasrājña adhaimātrāyāṃ jāratturīyo bindau svasraviśco nāde svate-\njasaḥ kāyāṃ svabhaprājtaḥ karātīte svabhraturīyaḥ śānto suṣukṭhaviśvaḥ śānltīte\nsuṣuktatejasa unmanyāṃ suṣukprāño manonmanyāṃ suṣuśṣaturīyaḥ puyāṃ turīyaviśe\njā\nsāka ~ ---~-----~-~-~ ~\nmadhyamāyāṃ turīyatejasaḥ parayantyāṃ ta॒rīyaprājḥ parāyāṃ turīyaturīyaḥ | jāya\nnmātrācatuṣṭayamakārāṃ khṣamātrācatuṣṭayañukārāṃ suṣasimātrācatuṭayaṃ sakā-\nrāśā turīyamānnācatuṣṭayamadhamātrāṃśam‌ | ayameva brahmapraṇavaḥ | sa paramahaṃsata-\nrīyātītāvadhṛtarūpāyaḥ | teneva brahma prakārāte tena videdasuktiḥ | bhagavan‌\nkathamayajñopavīlayarikhī sarvakarmaparityaktaḥ kathaṃ brahmaniṣṭāparaḥ kathaṃ bāhmaṇa iti\nvadyā cchati | sa॒ hovāca viṣṇurabhobho’maika yasyāstayadretamātmajānaṃ tadeva\nyajñopavītam‌ | tasya dhyānaniṣṭeva rikhā | tatkarma sa pavitram‌ | sa ॒sarvakarma-\nchat‌ | sa brāhmaṇaḥ | sa brahyaniṣṭāparaḥ | sa devaḥ | sa caḥṣiḥ| sa tapasī | kha\nbhraṣṭaḥ | sa eva sarvajyeṣṭhaḥ | sa eva jagaddhara: | sa evāhaṃ viddhi | roke parama-\nhasaparivājako durubhataro yatheko’sti | sa eva nilayapūtaḥ sa eva vedapurūṣo `\nmahāpuruṣo yastacitta mayyevāvatiṣṭhate | ahaṃ ca tasminnevāvasthitaḥ | sa eva\nniyavṛktaḥ sa॒ rītoṣṇasukhaduḥkhamānāvamānavajitaḥ | sa ॒nindāmarṣasariṣṇuḥ |\nsa ṣaḍūmivajitaḥ | pḍ̣abhāvavikāryunyaḥ | sa gyeṣṭājyeṣṭavyavadhānarahitaḥ | sa\nsvavyatirekeṇa nānyadrṭā | ādāmbaro na namaskāro na khāhākāro na svadhā-\nkāraśca na bisajanaparo nindāstutivyatirikto na macnatacnopāsako devāntara-\nghyānnyo lakṣyārakṣyanivatekaḥ sarvāṃparataḥ sa sacidānandādrayaciddhanaḥ saṃpū-\nṇānandakabodho vrahmaivāhamasmīyanavarataṃ brahmapraṇavānusaṃdhānena yaḥ katla\nbhavatisa ha paramahasaparivāḍatyupaniṣat‌ || hariḥ oṃ tatsat‌ | oṃ bhadaraṃ\nkaṇabhiriti dāntiḥ ||\niti paramahaṃsaparivājakopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "paramahaṃsa",
+          "meaning": "the supreme renunciant, established in nondual knowledge"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "jātarūpa",
+          "meaning": "the renunciant’s bare, possessionless state"
+        },
+        {
+          "term": "turīyātīta",
+          "meaning": "that which is beyond the fourth state"
+        }
+      ],
+      "review_flags": [
+        "OCR-derived Sanskrit has not been fully collated against scan images; text boundaries follow the title and colophon markers.",
+        "English is a structured first pass; confirm the detailed renunciation rites and sixteenfold Oṃ exposition against the scan."
+      ]
+    }
+  ]
+}

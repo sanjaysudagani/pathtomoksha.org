@@ -1,0 +1,67 @@
+{
+  "id": "savitri",
+  "order": 75,
+  "name_iast": "Sāvitrī",
+  "name_devanagari": "सावित्रि उपनिषद्",
+  "veda": "Sāmaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      464,
+      465
+    ],
+    "printed_pages": [
+      450,
+      451
+    ],
+    "verification": "Sāvitrī begins on scan page 464 after Kuṇḍikā and ends with its colophon on scan page 465, before Ātman. Both scan images were directly inspected. Antigravity Sanskrit witness used for transcription; exact orthographic collation remains pending.",
+    "source_boundaries": "Begins in the lower portion of scan page 464 (printed p. 450); ends on scan page 465 (printed p. 451), before Ātma Upaniṣad."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "savitri-complete",
+      "kind": "prose",
+      "locator": "Opening verses; Savitṛ–Sāvitrī correspondences 1–9; Gāyatrī exposition, Bala–Atibala mantra, peace invocations and colophon",
+      "original_sanskrit": "सावित्र्युपनिषत्॥७८॥\nसावित्र्युपनिषद्वेद्यचित्सावित्रपदोज्ज्वलम्।\nप्रतियोगिविनिर्मुक्तं रामचन्द्रपदं भजे॥१॥\nसावित्र्यात्मा पाशुपतं परं ब्रह्मावधूतकम्।\nत्रिपुरातपनं देवी त्रिपुरा कठभावना॥२॥\nॐमाप्यायन्त्विति शान्तिः॥\nहरिः ॐ॥ कः सविता का सावित्री अग्निरेव सविता पृथिवी सावित्री स यत्राग्निस्तत्पृथिवी यत्र वै पृथिवी तत्राग्निस्ते द्वे योनी तदेकं मिथुनम्॥१॥ कः सविता का सावित्री वरुण एव सवितापः सावित्री स यत्र वरुणस्तदापो यत्र वा आपस्तद्वरुणस्ते द्वे योनिस्तदेकं मिथुनम्॥२॥ कः सविता का सावित्री वायुरेव सविताकाशः सावित्री स यत्र वायुस्तदाकाशो यत्र वा आकाशस्तद्वायुस्ते द्वे योनिस्तदेकं मिथुनम्॥३॥ कः सविता का सावित्री यज्ञ एव सविता छन्दांसि सावित्री स यत्र यज्ञस्तत्र छन्दांसि यत्र वा छन्दांसि स यज्ञस्ते द्वे योनिस्तदेकं मिथुनम्॥४॥ कः सविता का सावित्री स्तनयित्नुरेव सविता विद्युत्सावित्री स यत्र स्तनयित्नुस्तद्विद्युत् यत्र वा विद्युत्तत्र स्तनयित्नुस्ते द्वे योनिस्तदेकं मिथुनम्॥५॥ कः सविता का सावित्री आदित्य एव सविता द्यौः सावित्री स यत्रादित्यस्तद्द्यौर्यत्र वा द्यौस्तदादित्यस्ते द्वे योनिस्तदेकं मिथुनम्॥६॥ कः सविता का सावित्री चन्द्र एव सविता नक्षत्राणि सावित्री स यत्र चन्द्रस्तन्नक्षत्राणि यत्र वा नक्षत्राणि स चन्द्रमास्ते द्वे योनिस्तदेकं मिथुनम्॥७॥ कः सविता का सावित्री मन एव सविता वाक् सावित्री स यत्र मनस्तद्वाक् यत्र वा वाक् तन्मनस्ते द्वे योनिस्तदेकं मिथुनम्॥८॥ कः सविता का सावित्री पुरुष एव सविता स्त्री सावित्री\nस यत्र पुरुषस्तत्स्त्री यत्र वा स्त्री स पुरुषस्ते द्वे योनिस्तदेकं मिथुनम्॥९॥ तस्या एव प्रथमः पादो भूस्तत्सवितुर्वरेण्यमित्यग्निर्वै वरेण्यमापो वरेण्यं चन्द्रमा वरेण्यम्। तस्या एव द्वितीयः पादो भर्गमयोऽपो भुवो भर्गो देवस्य धीमहीत्यग्निर्वै भर्ग आदित्यो वै भर्गश्चन्द्रमा वै भर्गः। तस्या एष तृतीयः पादः स्वर्धियो यो नः प्रचोदयादिति स्त्री चैव पुरुषश्च प्रजनयतो यो वा एतां सावित्रीमेवं वेद स पुनर्मृत्युं जयति बलातिबलयोर्विराट् पुरुष ऋषिः। गायत्री छन्दः। गायत्री देवता। अकारोकारमकारा बीजाद्याः। क्षुधादिनिरसने विनियोगः। क्लामित्यादिषडङ्गन्यासः। ध्यानम्। अमृतकरतलार्दौ सर्वसञ्जीवनाढ्यावघहरणसुदक्षौ वेदसारे मयूखे। प्रणवमयविकारौ भास्कराकारदेहौ सततमनुभवेऽहं तौ बलातिबलान्तौ॥ ॐ ह्रीं बले महादेवि ह्रीं महाबले क्लीं चतुर्विधपुरुषार्थसिद्धिप्रदे तत्सवितुर्वरदात्मके ह्रीं वरेण्यं भर्गो देवस्य वरदात्मिके अतिबले सर्वदयामूर्ते बले सर्वक्षुद्भ्रमोपनाशिनि धीमहि धियो यो नो जाते प्रचुर्यः या प्रचोदयादात्मिके प्रणवशिरस्कात्मिके हुं फट् स्वाहा। एवं विद्वान् कृतकृत्यो भवति सावित्र्या एव सलोकतां जयतीत्युपनिषत्॥ ॐमाप्यायन्त्विति शान्तिः॥ हरिः ॐ तत्सत्॥\n: # \"तलाग्रौ\"\n: # \"तिबलेशौ\"\n: # \"प्रचुर्या\"\nइति सावित्र्युपनिषत्समाप्ता॥",
+      "roman_transliteration": "sāvitryupaniṣat||78||\nsāvitryupaniṣadvedyacitsāvitrapadojjvalam|\npratiyogivinirmuktaṃ rāmacandrapadaṃ bhaje||1||\nsāvitryātmā pāśupataṃ paraṃ brahmāvadhūtakam|\ntripurātapanaṃ devī tripurā kaṭhabhāvanā||2||\noṃmāpyāyantviti śāntiḥ||\nhariḥ oṃ|| kaḥ savitā kā sāvitrī agnireva savitā pṛthivī sāvitrī sa yatrāgnistatpṛthivī yatra vai pṛthivī tatrāgniste dve yonī tadekaṃ mithunam||1|| kaḥ savitā kā sāvitrī varuṇa eva savitāpaḥ sāvitrī sa yatra varuṇastadāpo yatra vā āpastadvaruṇaste dve yonistadekaṃ mithunam||2|| kaḥ savitā kā sāvitrī vāyureva savitākāśaḥ sāvitrī sa yatra vāyustadākāśo yatra vā ākāśastadvāyuste dve yonistadekaṃ mithunam||3|| kaḥ savitā kā sāvitrī yajña eva savitā chandāṃsi sāvitrī sa yatra yajñastatra chandāṃsi yatra vā chandāṃsi sa yajñaste dve yonistadekaṃ mithunam||4|| kaḥ savitā kā sāvitrī stanayitnureva savitā vidyutsāvitrī sa yatra stanayitnustadvidyut yatra vā vidyuttatra stanayitnuste dve yonistadekaṃ mithunam||5|| kaḥ savitā kā sāvitrī āditya eva savitā dyauḥ sāvitrī sa yatrādityastaddyauryatra vā dyaustadādityaste dve yonistadekaṃ mithunam||6|| kaḥ savitā kā sāvitrī candra eva savitā nakṣatrāṇi sāvitrī sa yatra candrastannakṣatrāṇi yatra vā nakṣatrāṇi sa candramāste dve yonistadekaṃ mithunam||7|| kaḥ savitā kā sāvitrī mana eva savitā vāk sāvitrī sa yatra manastadvāk yatra vā vāk tanmanaste dve yonistadekaṃ mithunam||8|| kaḥ savitā kā sāvitrī puruṣa eva savitā strī sāvitrī\nsa yatra puruṣastatstrī yatra vā strī sa puruṣaste dve yonistadekaṃ mithunam||9|| tasyā eva prathamaḥ pādo bhūstatsaviturvareṇyamityagnirvai vareṇyamāpo vareṇyaṃ candramā vareṇyam| tasyā eva dvitīyaḥ pādo bhargamayo’po bhuvo bhargo devasya dhīmahītyagnirvai bharga ādityo vai bhargaścandramā vai bhargaḥ| tasyā eṣa tṛtīyaḥ pādaḥ svardhiyo yo naḥ pracodayāditi strī caiva puruṣaśca prajanayato yo vā etāṃ sāvitrīmevaṃ veda sa punarmṛtyuṃ jayati balātibalayorvirāṭ puruṣa ṛṣiḥ| gāyatrī chandaḥ| gāyatrī devatā| akārokāramakārā bījādyāḥ| kṣudhādinirasane viniyogaḥ| klāmityādiṣaḍaṅganyāsaḥ| dhyānam| amṛtakaratalārdau sarvasañjīvanāḍhyāvaghaharaṇasudakṣau vedasāre mayūkhe| praṇavamayavikārau bhāskarākāradehau satatamanubhave’haṃ tau balātibalāntau|| oṃ hrīṃ bale mahādevi hrīṃ mahābale klīṃ caturvidhapuruṣārthasiddhiprade tatsaviturvaradātmake hrīṃ vareṇyaṃ bhargo devasya varadātmike atibale sarvadayāmūrte bale sarvakṣudbhramopanāśini dhīmahi dhiyo yo no jāte pracuryaḥ yā pracodayādātmike praṇavaśiraskātmike huṃ phaṭ svāhā| evaṃ vidvān kṛtakṛtyo bhavati sāvitryā eva salokatāṃ jayatītyupaniṣat|| oṃmāpyāyantviti śāntiḥ|| hariḥ oṃ tatsat||\n: # \"talāgrau\"\n: # \"tibaleśau\"\n: # \"pracuryā\"\niti sāvitryupaniṣatsamāptā||",
+      "synonyms": [
+        {
+          "term": "Savitṛ",
+          "meaning": "the impelling solar deity; masculine member of the correspondences"
+        },
+        {
+          "term": "Sāvitrī",
+          "meaning": "feminine counterpart and the Gāyatrī formula"
+        },
+        {
+          "term": "mithuna",
+          "meaning": "pair or generative couple"
+        },
+        {
+          "term": "vareṇya",
+          "meaning": "adorable or worthy of choice"
+        },
+        {
+          "term": "bharga",
+          "meaning": "radiance or sacred brilliance"
+        },
+        {
+          "term": "Bala and Atibala",
+          "meaning": "personified powers or mantras associated with strength and removal of hunger"
+        },
+        {
+          "term": "salokatā",
+          "meaning": "attainment of the same world or divine realm"
+        }
+      ],
+      "english_translation": "Opening verse: “I worship Rāma’s radiant state, the Savitṛ known through the Upaniṣad, consciousness, free of opposites.” The second verse names Savitṛ as the Self, Paśupati, supreme Brahman, the renunciant, the burning of the triple city, Goddess Tripurā, and the contemplation taught in the Kaṭha. Peace invocation. Hariḥ Oṃ.\n\n1. Who is Savitṛ and who is Sāvitrī? Agni is Savitṛ; Earth is Sāvitrī. Wherever Agni is, there is Earth; wherever Earth is, there is Agni. They are two wombs, one pair. 2. Varuṇa is Savitṛ; the waters are Sāvitrī. Wherever Varuṇa is, there are the waters; wherever the waters are, there is Varuṇa. They are two wombs, one pair. 3. Wind is Savitṛ; space is Sāvitrī. Wherever wind is, there is space; wherever space is, there is wind. They are two wombs, one pair. 4. Sacrifice is Savitṛ; the meters are Sāvitrī. Wherever sacrifice is, there are the meters; wherever the meters are, there is sacrifice. They are two wombs, one pair. 5. Thunder is Savitṛ; lightning is Sāvitrī. Wherever thunder is, there is lightning; wherever lightning is, there is thunder. They are two wombs, one pair. 6. The Sun is Savitṛ; Heaven is Sāvitrī. Wherever the Sun is, there is Heaven; wherever Heaven is, there is the Sun. They are two wombs, one pair. 7. The Moon is Savitṛ; the stars are Sāvitrī. Wherever the Moon is, there are stars; wherever stars are, there is the Moon. They are two wombs, one pair. 8. Mind is Savitṛ; speech is Sāvitrī. Wherever mind is, there is speech; wherever speech is, there is mind. They are two wombs, one pair. 9. Man is Savitṛ; woman is Sāvitrī. Wherever man is, there is woman; wherever woman is, there is man. They are two wombs, one pair.\n\nThe first foot of that (Gāyatrī) is Earth: in “tat savitur vareṇyam,” Agni is the adorable, the waters are the adorable, and the Moon is the adorable. Its second foot is radiant: “bhargo devasya dhīmahi”; Agni is radiance, the Sun is radiance, and the Moon is radiance. This is its third foot: “svaḥ dhiyo yo naḥ pracodayāt.” Woman and man together beget offspring. Whoever knows this Sāvitrī thus overcomes death again.\n\nFor Bala and Atibala: the sage is the Virāṭ Puruṣa; the meter and deity are Gāyatrī. A, U, and M are the initial seed syllables; its application is the removal of hunger and the like; the six limbs are installed beginning with the klāṃ formula. Contemplation: “I continually experience Bala and Atibala, whose hands are like nectar-bearing rays, rich in reviving all, skilled in removing distress, in the rays that are the Veda’s essence; whose forms are made of praṇava and whose bodies resemble the Sun.”\n\n“Om hrīṃ, O mighty Goddess; hrīṃ, O great power; klīṃ, giver of the four human aims; ‘tat savitur vareṇyam,’ bestower of boons; hrīṃ, ‘bhargo devasya,’ boon-bestowing; O Atibala, embodiment of compassion; O Bala, destroyer of confusion born of hunger; ‘dhīmahi, dhiyo yo no,’ born from us; ‘pracodayāt,’ whose nature is to impel; whose crown is praṇava—huṃ phaṭ svāhā.” Knowing this, one accomplishes what must be done and attains the world of Sāvitrī. Thus ends the Upaniṣad. Peace invocation; Hariḥ Oṃ. That is Truth. Thus ends the Sāvitrī Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; exact orthographic collation against scan pages 464–465 remains pending.",
+        "The Gāyatrī exposition and Bala–Atibala ritual section contain interpretive uncertainties."
+      ]
+    }
+  ]
+}

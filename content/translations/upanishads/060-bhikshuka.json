@@ -1,0 +1,58 @@
+{
+  "id": "bhikshuka",
+  "order": 60,
+  "name_iast": "Bhikṣuka",
+  "name_devanagari": "भिक्षुक उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      382,
+      382
+    ],
+    "printed_pages": [
+      366,
+      366
+    ],
+    "verification": "Title, opening verse and peace invocation, complete text on the four renunciant orders, closing invocation, and colophon checked against scan page 382. Folio marker 427 excluded.",
+    "source_boundaries": "Begins and ends on scan page 382 (printed p. 366), before the Mahā Upaniṣad. Edition number 63; canonical Muktikā order 60."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "bhikshuka-complete",
+      "kind": "prose",
+      "locator": "Four orders of mendicants and the Paramahaṃsa way",
+      "original_sanskrit": "भिक्षुकोपनिषत् ॥ ६३॥भिक्षूणां पटलं यत्र विश्रान्तिमगमत्सदा।तन्त्रैपदं ब्रह्मतत्त्वं ब्रह्ममात्रं करोतु माम् ॥ॐपूर्णमद इति शान्तिः ॥ॐ अथ भिक्षूणां मोक्षार्थिनांकुटीचकबहूदकहंसपरमहंसाश्चेति चत्वारः ।कुटीचका नामगौतमभरद्वाजयाज्ञवल्क्यवसिष्ठप्रभृतयोऽष्टौ ग्रासांश्चरन्तोयोगमार्गेमोक्षमेव प्रार्थयन्ते । अथ बहूदका नामत्रिदण्डकमण्डलुशिखाय-ज्ञोपवीतकाषायवस्त्रधारिणोब्रह्मर्षिगृहे मधुमांसं वर्जयित्वाऽष्टौ ग्रासान्मैक्षा-चरणं कृत्वायोगमार्गे मोक्षमेव प्रार्थयन्ते । अथ हंसा नाम ग्रामएकरात्रन्नगरे पञ्चरात्रं क्षेत्रे सप्तरात्रं तदुपरि नवसेयुः । गोमूत्रगोमयाहारिणो नित्यञ्चान्द्रायणपरायणा योगमार्गेमोक्षमेव प्रार्थयन्ते । अथ परमहंसानामसंवर्तकारुणिश्वेतकेतुजडभरतदत्तात्रेयशुकवामदेवहारीतकप्रभृतयोऽष्टौग्रासां-श्चरन्तो योगमार्गे मोक्षमेव प्रार्थयन्ते । वृक्षमूले शून्यगृहेश्मशानवासिनोवा साम्बरा वा दिगम्बरा वा ।न तेषां धर्माधर्मौ लाभालाभौ शुद्धाशुद्धौद्वैतवर्जितासमलोष्टाश्मकाञ्चनाः सर्ववर्णेषुभैक्षाचरणं कृत्वा सर्वत्रात्मैवेतिपश्यन्ति । अथ जातरूपधरानिर्द्वन्द्वा निष्परिग्रहाः शुक्लध्यानपरायणा आत्म-निष्ठाःप्राणसन्धारणार्थं यथोक्तकाले भैक्षमाचरन्तःशून्यागारदेवगृहतृणकूट-वल्मीकवृक्षमूलकुलालशालाग्निहोत्रशालानदीपुलिनगिरिकन्दरकुहरकोटरनि-र्झरस्थण्डिलेतत्र ब्रह्ममार्गे सम्यक्सम्पन्नाः शुद्धमानसाः परमहंसाचरणेनसन्न्यासेनदेहत्यागं कुर्वन्ति ते परमहंसा नामेत्युपनिषत् ॥ १॥ॐ पूर्णमदइति शान्तिः ॥इति भिक्षुकोपनिषत्समाप्ता ॥ ६३",
+      "roman_transliteration": "bhikṣukopaniṣat || 63||bhikṣūṇāṃ paṭalaṃ yatra viśrāntimagamatsadā|tantraipadaṃ brahmatattvaṃ brahmamātraṃ karotu mām ||oṃpūrṇamada iti śāntiḥ ||oṃ atha bhikṣūṇāṃ mokṣārthināṃkuṭīcakabahūdakahaṃsaparamahaṃsāśceti catvāraḥ |kuṭīcakā nāmagautamabharadvājayājñavalkyavasiṣṭhaprabhṛtayo’ṣṭau grāsāṃścarantoyogamārgemokṣameva prārthayante | atha bahūdakā nāmatridaṇḍakamaṇḍaluśikhāya-jñopavītakāṣāyavastradhāriṇobrahmarṣigṛhe madhumāṃsaṃ varjayitvā’ṣṭau grāsānmaikṣā-caraṇaṃ kṛtvāyogamārge mokṣameva prārthayante | atha haṃsā nāma grāmaekarātrannagare pañcarātraṃ kṣetre saptarātraṃ tadupari navaseyuḥ | gomūtragomayāhāriṇo nityañcāndrāyaṇaparāyaṇā yogamārgemokṣameva prārthayante | atha paramahaṃsānāmasaṃvartakāruṇiśvetaketujaḍabharatadattātreyaśukavāmadevahārītakaprabhṛtayo’ṣṭaugrāsāṃ-ścaranto yogamārge mokṣameva prārthayante | vṛkṣamūle śūnyagṛheśmaśānavāsinovā sāmbarā vā digambarā vā |na teṣāṃ dharmādharmau lābhālābhau śuddhāśuddhaudvaitavarjitāsamaloṣṭāśmakāñcanāḥ sarvavarṇeṣubhaikṣācaraṇaṃ kṛtvā sarvatrātmaivetipaśyanti | atha jātarūpadharānirdvandvā niṣparigrahāḥ śukladhyānaparāyaṇā ātma-niṣṭhāḥprāṇasandhāraṇārthaṃ yathoktakāle bhaikṣamācarantaḥśūnyāgāradevagṛhatṛṇakūṭa-valmīkavṛkṣamūlakulālaśālāgnihotraśālānadīpulinagirikandarakuharakoṭarani-rjharasthaṇḍiletatra brahmamārge samyaksampannāḥ śuddhamānasāḥ paramahaṃsācaraṇenasannyāsenadehatyāgaṃ kurvanti te paramahaṃsā nāmetyupaniṣat || 1||oṃ pūrṇamadaiti śāntiḥ ||iti bhikṣukopaniṣatsamāptā || 63",
+      "synonyms": [
+        {
+          "term": "Kuṭīcaka",
+          "meaning": "a renunciant who lives in a hut"
+        },
+        {
+          "term": "Bahūdaka",
+          "meaning": "a renunciant who wanders and begs from many sources"
+        },
+        {
+          "term": "Haṃsa",
+          "meaning": "a wandering renunciant with disciplined stays"
+        },
+        {
+          "term": "Paramahaṃsa",
+          "meaning": "a supreme renunciant established in non-dual awareness"
+        },
+        {
+          "term": "tri-daṇḍa",
+          "meaning": "the threefold ascetic staff"
+        }
+      ],
+      "english_translation": "May the group of mendicants, who have come to rest in the Brahman that is the threefold path, make me Brahman alone. Om. Peace invocation. Now, for mendicants seeking liberation, there are four kinds: Kuṭīcaka, Bahūdaka, Haṃsa, and Paramahaṃsa. Kuṭīcakas are the eight, beginning with Gautama, Bharadvāja, Yājñavalkya, and Vasiṣṭha. They wander the path of yoga, taking eight mouthfuls, and seek liberation alone. Bahūdakas carry the tri-daṇḍa, water pot, tuft, sacred thread, and ochre garment. Avoiding honey and meat, they beg eight mouthfuls at the home of a Brahman sage and seek liberation alone through yoga. Haṃsas do not stay more than one night in a village, five nights in a town, or seven nights in a field. They subsist on cow’s urine and dung, constantly observe the lunar fast, and seek liberation alone through yoga. The eight Paramahaṃsas, beginning with Saṃvartaka, Āruṇi, Śvetaketu, Jaḍa Bharata, Dattātreya, Śuka, Vāmadeva, and Hāritaka, wander the path of yoga, taking eight mouthfuls, and seek liberation alone. They dwell at the foot of a tree, in an empty house, or in a cremation ground; they may wear clothes or be naked. For them there is no duality of right and wrong, gain and loss, purity and impurity. They regard a clod of earth, stone, and gold alike, beg among all social classes, and see the Self alone everywhere. Those bearing the natural-colored garment are free from opposites, without possessions, devoted to the white meditation, and established in the Self. At the proper times they beg only to sustain the breath. They may stay in an empty house, temple, haystack, anthill, at the foot of a tree, in a potter’s workshop, a hall for fire offerings, on a riverbank, in a mountain cave, a hollow, beside a waterfall, or on level ground. There, accomplished in the way of Brahman and with purified minds, they relinquish the body through the conduct of Paramahaṃsa renunciation. They are called Paramahaṃsas. Om. Peace invocation. Here ends the Bhikṣuka Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; ascetic classifications and the traditional terms describing food and lodging need specialist review."
+      ]
+    }
+  ]
+}

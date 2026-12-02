@@ -1,0 +1,63 @@
+{
+  "id": "shariraka",
+  "order": 62,
+  "name_iast": "Śārīraka",
+  "name_devanagari": "शारीरकोपनिषत्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      406,
+      407
+    ],
+    "printed_pages": [
+      392,
+      393
+    ],
+    "verification": "The standalone title at OCR line 18562 and closing colophon at line 18630 bound the text. The next title, Yogashikha, begins immediately after; page headers and furniture were excluded. Scan image not visually collated.",
+    "source_boundaries": "Complete Śārīraka Upaniṣad, edition number 65, begins on scan page 406 (printed p. 392), continues through scan page 407 (printed p. 393), and ends at its colophon before Yogaśikhā Upaniṣad. Canonical Muktikā order 62."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "shariraka-complete",
+      "kind": "text",
+      "locator": "Opening invocation, elemental and guṇa teaching, subtle body, verses 5–8, closing invocation and colophon",
+      "original_sanskrit": "शारीरकोपनिषत् ॥ ६५ ॥\nतत्त्वभ्रामोपायसिद्धं परतत्त्वस्वरूपकम् ।\nशारीरोपनिषद्वेयं श्रीरामब्रह्म मे गतिः ॥\nॐ सह नाववत्विति शान्तिः ॥\n\nॐ अथातः पृथिव्यादिमहाभूतानां समवायं शरीरम् । यत्कठिनं सा पृथिवी, यद्रवं तदापः, यदुष्णं तत्तेजः, यत्सञ्चरति स वायुः, यत्सुषिरं तदाकाशम् । श्रोत्रादीनि ज्ञानेन्द्रियाणि । श्रोत्रमाकाशे, त्वग्वायौ, चक्षुरग्नौ, जिह्वाप्सु, घ्राणं पृथिव्यामिति । एवमिन्द्रियाणां यथाक्रमेण शब्दरूपरसगन्धादय एते विषयाः पृथिव्यादिमहाभूतेषु क्रमेणोत्पन्नाः । वाक्पाणिपादपायूपस्थाख्यानि कर्मेन्द्रियाणि । तेषां क्रमेण वचनादानगमनविसर्गानन्दाः । एते पृथिव्यादिमहाभूतेषु क्रमेणोत्पन्नाः । मनोबुद्धिरहंकारश्चित्तमित्यन्तःकरणम् । तेषां क्रमेण सङ्कल्पविकल्पाध्यवसायाभिमानावधारणाः विषयाः । मनःस्थानं गलान्तं, बुद्धेर्वदनम्, अहंकारस्य हृदयं, चित्तस्य नाभिः । अस्थिचर्मनाडीरोममांसादयः पृथिव्यंशाः । मूत्रश्लेष्मरक्तादयः जलांशाः । उष्णता, क्षुत्पिपासादयः तेजोंऽशाः । सञ्चारादयः वाय्वंशाः । सुषिरता आकाशांशः । [अत्र शरीरधर्मविषये कतिपयाः OCR-पङ्क्तयः अस्पष्टाः।]\nपृथिव्याः पञ्च गुणाः—शब्दस्पर्शरूपरसगन्धाः । अपां चत्वारः—शब्दस्पर्शरूपरसाः । तेजसस्त्रयः—शब्दस्पर्शरूपाणि । वायोर्द्वौ—शब्दस्पर्शौ । आकाशस्यैकः शब्दः ।\nसात्त्विका गुणाः—अहिंसा, सत्यं, अस्तेयं, ब्रह्मचर्यम्, अपरिग्रहः, अक्रोधः, गुरुशुश्रूषा, शौचं, सन्तोषः, आर्जवम् । एते सर्वे गुणाः सत्त्वस्य । [रजस्तमोगुणानां कतिपया पङ्क्तयः OCR मध्ये क्षताः।] अमानित्वमदम्भित्वादयः, “कर्तास्म्यहम्, भोक्तास्म्यहम्, वक्तास्मि” इत्यभिमानः राजसगुणाः । निद्रा, आलस्य, मोह, मद, राग, मधु/मद्य, चौర్యादयः तामसगुणाः इति पाठः OCR-दोषयुक्तः ।\nऊर्ध्वं सात्त्विकं, मध्ये राजसं, अधस्तात्तामसम् । सत्यज्ञानं सात्त्विकम्, धर्मज्ञानं राजसम्, तिमिरान्धं ज्ञानं तामसम् । जाग्रत्स्वप्नसुषुप्तितुरीयमिति चतुर्विधा अवस्थाः । ज्ञानेन्द्रियकर्मेन्द्रियान्तःकरणचतुष्टयं चतुर्दशकरणयुक्तं जाग्रत्; मनःप्रधानं स्वप्नम्; चित्तैककरणा सुषुप्तिः; केवलजीवयुक्तं तुरीयमिति [अत्र OCR-पाठ सन्दिग्धः] ।\nउन्मीलितनिमीलितमध्यस्थजीवपरमात्मनोर्मध्ये जीवात्मा क्षेत्रज्ञ इति विज्ञायते ।\nबुद्धिकर्मेन्द्रियप्राणपञ्चकैर्मनसा धिया शरीरं सप्तदशभिः सूक्ष्मं लिङ्गमुच्यते ॥ ५ ॥\nमनो बुद्धिरहंकारः पञ्च तन्मात्राणि च । एताः प्रकृतयः अष्टौ, विकाराः षोडशापरे ॥ ६ ॥\nश्रोत्रं त्वक्चक्षुषी जिह्वा घ्राणं चैव तु पञ्चमम् । पायूपस्थौ करौ पादौ वाक् चैव दशमी मता ॥ ७ ॥\nशब्दः स्पर्शश्च रूपं च रसो गन्धस्तथैव च । त्रयोविंशतिरतानि तत्त्वानि प्रकृतानि तु ॥ ८ ॥\nचतुर्विंशतिरव्यक्तं प्रधानं पुरुषः परः ॥ इत्युपनिषत् ॥\nॐ सह नाववत्विति शान्तिः ॥ ॐ तत्सत् ॥\nइति शारीरकोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "śārīrakopaniṣat || 65 ||\ntattvabhrāmopāyasiddhaṃ paratattvasvarūpakam |\nśārīropaniṣadveyaṃ śrīrāmabrahma me gatiḥ ||\noṃ saha nāvavatviti śāntiḥ ||\n\noṃ athātaḥ pṛthivyādimahābhūtānāṃ samavāyaṃ śarīram | yatkaṭhinaṃ sā pṛthivī, yadravaṃ tadāpaḥ, yaduṣṇaṃ tattejaḥ, yatsañcarati sa vāyuḥ, yatsuṣiraṃ tadākāśam | śrotrādīni jñānendriyāṇi | śrotramākāśe, tvagvāyau, cakṣuragnau, jihvāpsu, ghrāṇaṃ pṛthivyāmiti | evamindriyāṇāṃ yathākrameṇa śabdarūparasagandhādaya ete viṣayāḥ pṛthivyādimahābhūteṣu krameṇotpannāḥ | vākpāṇipādapāyūpasthākhyāni karmendriyāṇi | teṣāṃ krameṇa vacanādānagamanavisargānandāḥ | ete pṛthivyādimahābhūteṣu krameṇotpannāḥ | manobuddhirahaṃkāraścittamityantaḥkaraṇam | teṣāṃ krameṇa saṅkalpavikalpādhyavasāyābhimānāvadhāraṇāḥ viṣayāḥ | manaḥsthānaṃ galāntaṃ, buddhervadanam, ahaṃkārasya hṛdayaṃ, cittasya nābhiḥ | asthicarmanāḍīromamāṃsādayaḥ pṛthivyaṃśāḥ | mūtraśleṣmaraktādayaḥ jalāṃśāḥ | uṣṇatā, kṣutpipāsādayaḥ tejoṃ’śāḥ | sañcārādayaḥ vāyvaṃśāḥ | suṣiratā ākāśāṃśaḥ | [atra śarīradharmaviṣaye katipayāḥ OCR-paṅktayaḥ aspaṣṭāḥ|]\npṛthivyāḥ pañca guṇāḥ—śabdasparśarūparasagandhāḥ | apāṃ catvāraḥ—śabdasparśarūparasāḥ | tejasastrayaḥ—śabdasparśarūpāṇi | vāyordvau—śabdasparśau | ākāśasyaikaḥ śabdaḥ |\nsāttvikā guṇāḥ—ahiṃsā, satyaṃ, asteyaṃ, brahmacaryam, aparigrahaḥ, akrodhaḥ, guruśuśrūṣā, śaucaṃ, santoṣaḥ, ārjavam | ete sarve guṇāḥ sattvasya | [rajastamoguṇānāṃ katipayā paṅktayaḥ OCR madhye kṣatāḥ|] amānitvamadambhitvādayaḥ, “kartāsmyaham, bhoktāsmyaham, vaktāsmi” ityabhimānaḥ rājasaguṇāḥ | nidrā, ālasya, moha, mada, rāga, madhu/madya, cauర్యādayaḥ tāmasaguṇāḥ iti pāṭhaḥ OCR-doṣayuktaḥ |\nūrdhvaṃ sāttvikaṃ, madhye rājasaṃ, adhastāttāmasam | satyajñānaṃ sāttvikam, dharmajñānaṃ rājasam, timirāndhaṃ jñānaṃ tāmasam | jāgratsvapnasuṣuptiturīyamiti caturvidhā avasthāḥ | jñānendriyakarmendriyāntaḥkaraṇacatuṣṭayaṃ caturdaśakaraṇayuktaṃ jāgrat; manaḥpradhānaṃ svapnam; cittaikakaraṇā suṣuptiḥ; kevalajīvayuktaṃ turīyamiti [atra OCR-pāṭha sandigdhaḥ] |\nunmīlitanimīlitamadhyasthajīvaparamātmanormadhye jīvātmā kṣetrajña iti vijñāyate |\nbuddhikarmendriyaprāṇapañcakairmanasā dhiyā śarīraṃ saptadaśabhiḥ sūkṣmaṃ liṅgamucyate || 5 ||\nmano buddhirahaṃkāraḥ pañca tanmātrāṇi ca | etāḥ prakṛtayaḥ aṣṭau, vikārāḥ ṣoḍaśāpare || 6 ||\nśrotraṃ tvakcakṣuṣī jihvā ghrāṇaṃ caiva tu pañcamam | pāyūpasthau karau pādau vāk caiva daśamī matā || 7 ||\nśabdaḥ sparśaśca rūpaṃ ca raso gandhastathaiva ca | trayoviṃśatiratāni tattvāni prakṛtāni tu || 8 ||\ncaturviṃśatiravyaktaṃ pradhānaṃ puruṣaḥ paraḥ || ityupaniṣat ||\noṃ saha nāvavatviti śāntiḥ || oṃ tatsat ||\niti śārīrakopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "mahābhūta",
+          "meaning": "great element: earth, water, fire, air, or space"
+        },
+        {
+          "term": "jñānendriya",
+          "meaning": "organ of perception or knowledge"
+        },
+        {
+          "term": "karmendriya",
+          "meaning": "organ of action"
+        },
+        {
+          "term": "antaḥkaraṇa",
+          "meaning": "the inner instrument: mind, intellect, ego, and consciousness"
+        },
+        {
+          "term": "liṅgaśarīra",
+          "meaning": "the subtle body"
+        },
+        {
+          "term": "Pradhāna",
+          "meaning": "the unmanifest primordial material principle"
+        }
+      ],
+      "english_translation": "The Śārīraka Upaniṣad. May this teaching, which points beyond delusion to the nature of the supreme reality, be my refuge in Rāma-Brahman. Om. May we be protected together: this is the peace invocation.\n\nThe body is a conjunction of the great elements beginning with earth. Whatever is solid is earth; whatever is fluid is water; whatever is hot is fire; whatever moves is air; whatever is hollow is space. The organs of knowledge are the ear, skin, eye, tongue, and nose: the ear is associated with space, the skin with air, the eye with fire, the tongue with water, and the nose with earth. Their corresponding objects—sound, form, taste, smell, and the other sense qualities—arise in order from the elements.\n\nSpeech, hands, feet, anus, and generative organ are the organs of action. Their functions are speaking, taking, moving, excretion, and pleasure. These too arise in sequence from the elements. Mind, intellect, ego, and the faculty of memory or consciousness form the inner instrument. Their operations are resolve and doubt, determination, self-identification, and ascertainment. The text assigns the mind to the throat, intellect to the face, ego to the heart, and consciousness to the navel. Bones, skin, veins, hair, and flesh are listed as earthly constituents; bodily fluids as watery constituents; heat and appetite as fiery constituents; movement as airy; and cavities as belonging to space. Several lines in this physiological enumeration are illegible in the OCR.\n\nEarth has five qualities: sound, touch, form, taste, and smell. Water has four—sound, touch, form, and taste; fire has three—sound, touch, and form; air has two—sound and touch; space has one, sound.\n\nThe text lists as qualities of sattva nonviolence, truthfulness, nonstealing, chastity, nonpossessiveness, freedom from anger, service to the teacher, purity, contentment, and straightforwardness. The OCR is damaged in the following catalogue of rajas and tamas. It includes conceit and self-assertion—“I am the doer, I am the enjoyer, I am the speaker”—among rajasic traits, and sleep, indolence, delusion, passion, intoxication, and theft among tamasic traits; the exact wording of this passage requires collation.\n\nSattva is above, rajas in the middle, and tamas below. Knowledge of truth is sattvic; knowledge directed to duty is rajasic; dark, deluded knowledge is tamasic. The states are four: waking, dream, deep sleep, and the fourth. The waking state is associated with the fourteen instruments—the five organs of knowledge, five organs of action, and fourfold inner instrument. The OCR next associates dream chiefly with mind, deep sleep with consciousness alone, and the fourth with the individual self alone; this passage is textually uncertain.\n\nBetween the individual self in its expanded and withdrawn conditions and the Supreme Self, the individual self is known as the knower of the field. The subtle body is said to consist of seventeen constituents: intellect, the organs of action, the five vital breaths, mind, and understanding.\n\nMind, intellect, ego, and the five subtle elements are the eight primary constituents of nature; the other sixteen are its modifications. The ear, skin, eyes, tongue, and nose are the five organs of knowledge. The anus, generative organ, hands, feet, and speech are reckoned as the five organs of action. Sound, touch, form, taste, and smell are the subtle elements. These are the twenty-three enumerated principles; the unmanifest Pradhāna is the twenty-fourth, while the supreme Puruṣa transcends them.\n\nThus ends the Upaniṣad. Om. May we be protected together. Om. That is the Real. Thus the Śārīraka Upaniṣad is complete.",
+      "review_flags": [
+        "The supplied 1917 OCR is substantially damaged in portions of the bodily-element catalogue, the rajas/tamas descriptions, and the four-state analysis; bracketed or qualified readings are provisional and need scan collation.",
+        "The verse numbering between the opening exposition and verse 5 is not fully recoverable from OCR; the translation preserves the textual sequence without inventing missing numbers."
+      ]
+    }
+  ]
+}

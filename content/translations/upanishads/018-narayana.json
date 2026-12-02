@@ -1,0 +1,150 @@
+{
+  "id": "narayana",
+  "order": 18,
+  "name_iast": "Nārāyaṇa",
+  "name_devanagari": "नारायण उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      149,
+      150
+    ],
+    "printed_pages": [
+      134,
+      135
+    ],
+    "verification": "Title, opening verse and peace invocation, five numbered sections, closing peace invocation and colophon checked against scan pages 149–150. Folio marker 152 excluded; Sanskrit archive used for transcription aid.",
+    "source_boundaries": "Begins on scan page 149 (printed p. 134) and ends on page 150 (printed p. 135), before the Mahānārāyaṇa Upaniṣad. Edition number 18; canonical Muktikā order 18."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "narayana-section-1",
+      "kind": "prose",
+      "locator": "Section 1",
+      "original_sanskrit": "नारायणाथर्वशिरौपनिषत् ॥ १८॥मायातत्कार्यमखिलंयद्बोधाद्यात्यपह्नवम् ।त्रिपान्नारायणाख्यं तत्कलये स्वात्ममात्रतः ॥ॐस ह नाववत्विति शान्तिः ॥ॐ अथ पुरुषो ह वै नारायणोऽकामयत प्रजाः सृजेयेति ॥नारायणात्प्राणोजायते मनः सर्वेन्द्रियाणि च ॥ खं वायुर्ज्योतिरापः पृथिवीविश्वस्य धारिणी ॥नारायणाद्ब्रह्मा जायते ॥ नारायणाद्रुद्रो जायते ॥नारायणादिन्द्रो जायते ॥नारायणात्प्रजापतिः प्रजायते ॥नारायणाद्द्वादशादित्या रुद्रा वसवः सर्वाणिच्छन्दांसि॥ नारायणादेव समुत्पद्यन्ते ॥ नारायणात्प्रवर्तन्ते ॥ नारायणे प्रली-यन्ते॥ एतदृग्वेदशिरोऽधीते ॥ १",
+      "roman_transliteration": "nārāyaṇātharvaśiraupaniṣat || 18||māyātatkāryamakhilaṃyadbodhādyātyapahnavam |tripānnārāyaṇākhyaṃ tatkalaye svātmamātrataḥ ||oṃsa ha nāvavatviti śāntiḥ ||oṃ atha puruṣo ha vai nārāyaṇo’kāmayata prajāḥ sṛjeyeti ||nārāyaṇātprāṇojāyate manaḥ sarvendriyāṇi ca || khaṃ vāyurjyotirāpaḥ pṛthivīviśvasya dhāriṇī ||nārāyaṇādbrahmā jāyate || nārāyaṇādrudro jāyate ||nārāyaṇādindro jāyate ||nārāyaṇātprajāpatiḥ prajāyate ||nārāyaṇāddvādaśādityā rudrā vasavaḥ sarvāṇicchandāṃsi|| nārāyaṇādeva samutpadyante || nārāyaṇātpravartante || nārāyaṇe pralī-yante|| etadṛgvedaśiro’dhīte || 1",
+      "synonyms": [
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Person identified with the ground and source of all"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "sayujya",
+          "meaning": "union or intimate communion with the deity"
+        }
+      ],
+      "english_translation": "“I meditate, as my own Self, upon the three-footed Nārāyaṇa, by whose realization the entire product of māyā is dispelled.” Om. Peace invocation. Om. The Person, indeed Nārāyaṇa, desired: “May I create beings.” From Nārāyaṇa arise prāṇa, mind, and all the senses; space, wind, light, waters, and earth, the bearer of all. From Nārāyaṇa Brahmā is born; from Nārāyaṇa Rudra is born; from Nārāyaṇa Indra is born; from Nārāyaṇa Prajāpati is born. The twelve Ādityas, Rudras, Vasus, and all the Vedic meters arise from Nārāyaṇa; they emerge from him, proceed from him, and dissolve in Nārāyaṇa. Whoever studies this studies the head of the Ṛgveda. (1)",
+      "review_flags": [
+        "First-pass translation; cosmological formulas and the eight-syllabled mantra require specialist review."
+      ]
+    },
+    {
+      "id": "narayana-section-2",
+      "kind": "prose",
+      "locator": "Section 2",
+      "original_sanskrit": "॥ अथ नित्यो नारायणः ॥ ब्रह्मा नारायणः ॥शिवश्चनारायणः ॥ शक्रश्च नारायणः ॥ कालश्च नारायणः ॥ दिशश्च नारा-यणः ॥ विदिशश्चनारायणः ॥ ऊर्ध्वं च नारायणः ॥ अधश्च नारायणः ॥अन्तर्बहिश्च नारायणः ॥नारायण एवेदं सर्वं यद्भूतं यञ्च भव्यम् ॥ निष्क-लङ्को निरञ्जनोनिर्बिकल्पो निराख्यातः शुद्धो देव एको नारायणो न द्वितीयोऽ-स्तिकश्चित् ॥ य एवं वेद स विष्णुरेव भवति स विष्णुरेव भवति ॥यएतद्यजुर्वेदशिरोऽधीते ॥ २",
+      "roman_transliteration": "|| atha nityo nārāyaṇaḥ || brahmā nārāyaṇaḥ ||śivaścanārāyaṇaḥ || śakraśca nārāyaṇaḥ || kālaśca nārāyaṇaḥ || diśaśca nārā-yaṇaḥ || vidiśaścanārāyaṇaḥ || ūrdhvaṃ ca nārāyaṇaḥ || adhaśca nārāyaṇaḥ ||antarbahiśca nārāyaṇaḥ ||nārāyaṇa evedaṃ sarvaṃ yadbhūtaṃ yañca bhavyam || niṣka-laṅko nirañjanonirbikalpo nirākhyātaḥ śuddho deva eko nārāyaṇo na dvitīyo’-stikaścit || ya evaṃ veda sa viṣṇureva bhavati sa viṣṇureva bhavati ||yaetadyajurvedaśiro’dhīte || 2",
+      "synonyms": [
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Person identified with the ground and source of all"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "sayujya",
+          "meaning": "union or intimate communion with the deity"
+        }
+      ],
+      "english_translation": "“Nārāyaṇa is eternal. Brahmā is Nārāyaṇa; Śiva is Nārāyaṇa; Śakra is Nārāyaṇa; Time is Nārāyaṇa; the directions and intermediate directions are Nārāyaṇa; above and below, within and without, is Nārāyaṇa. Whatever has been and whatever will be is all Nārāyaṇa. He is without parts, stainless, without alternatives, indescribable, pure, the one God Nārāyaṇa; there is no second whatsoever.” Whoever knows thus indeed becomes Viṣṇu, indeed becomes Viṣṇu. Whoever studies this studies the head of the Yajurveda. (2)",
+      "review_flags": [
+        "First-pass translation; cosmological formulas and the eight-syllabled mantra require specialist review."
+      ]
+    },
+    {
+      "id": "narayana-section-3",
+      "kind": "prose",
+      "locator": "Section 3",
+      "original_sanskrit": "॥ॐमित्यग्रे व्याहरेत् ॥ नम इति पश्चात्॥नारायणायेत्युपरिष्टात् ॥ ॐमित्येकाक्षरम्॥ नम इति द्वे अक्षरे ॥ नाराय-णायेति पञ्चाक्षराणि ॥ एतद्वैनारायणस्याष्टाक्षरं पदम् ॥ यो ह वैनारायण-स्याष्टाक्षरं पदमध्येति । अनपब्रुवःसर्वमायुरेति ॥ विन्दते प्राजापत्यं राय-स्पोषं गौपत्यंततोऽमृतत्वमश्नुते ततोऽमृतत्वमश्नुत इति ॥ एतत्सामवेदशिरो-ऽधीते ॥ ३",
+      "roman_transliteration": "||oṃmityagre vyāharet || nama iti paścāt||nārāyaṇāyetyupariṣṭāt || oṃmityekākṣaram|| nama iti dve akṣare || nārāya-ṇāyeti pañcākṣarāṇi || etadvainārāyaṇasyāṣṭākṣaraṃ padam || yo ha vainārāyaṇa-syāṣṭākṣaraṃ padamadhyeti | anapabruvaḥsarvamāyureti || vindate prājāpatyaṃ rāya-spoṣaṃ gaupatyaṃtato’mṛtatvamaśnute tato’mṛtatvamaśnuta iti || etatsāmavedaśiro-’dhīte || 3",
+      "synonyms": [
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Person identified with the ground and source of all"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "sayujya",
+          "meaning": "union or intimate communion with the deity"
+        }
+      ],
+      "english_translation": "One should utter “Om” first, “namaḥ” afterward, and “Nārāyaṇāya” thereafter. “Om” is one syllable, “namaḥ” two syllables, and “Nārāyaṇāya” five syllables. This is the eight-syllabled formula of Nārāyaṇa. Whoever recites the eight-syllabled formula of Nārāyaṇa without rejecting [its teaching] obtains the full span of life, obtains the prosperity of Prajāpati and wealth in cattle, and thereafter attains immortality—indeed, attains immortality. Whoever studies this studies the head of the Sāmaveda. (3)",
+      "review_flags": [
+        "First-pass translation; cosmological formulas and the eight-syllabled mantra require specialist review."
+      ]
+    },
+    {
+      "id": "narayana-section-4",
+      "kind": "prose",
+      "locator": "Section 4",
+      "original_sanskrit": "॥ प्रत्यगानन्दं ब्रह्मपुरुषं प्रणवस्वरूपम् ॥ अकार उकारो मकारैति ॥ ताअनेकधा समभवत्तदेतदोमिति यमुक्त्वा मुच्यते योगी जन्मसंसार-बन्धनात् ॥ॐ नमो नारायणायेति मन्त्रोपासको वैकुण्ठभुवनं गमिष्यति ॥तदिदं पुण्डरीकंविज्ञानघनं ॥ तस्मात्तडिदाभमात्रम् ॥ ब्रह्मण्योदेवकीपुत्रोब्रह्मण्योमधुसूदनः ॥ ब्रह्मण्यः पुण्डरीकाक्षो ब्रह्मण्यो विष्णुरच्युत इति ॥सर्वं-भूतस्थमेकं वै नारायणं कारणपुरुषमकारणं परं ब्रह्म ओम् ॥एतदथर्वशिरोयोऽधीते ॥ ४",
+      "roman_transliteration": "|| pratyagānandaṃ brahmapuruṣaṃ praṇavasvarūpam || akāra ukāro makāraiti || tāanekadhā samabhavattadetadomiti yamuktvā mucyate yogī janmasaṃsāra-bandhanāt ||oṃ namo nārāyaṇāyeti mantropāsako vaikuṇṭhabhuvanaṃ gamiṣyati ||tadidaṃ puṇḍarīkaṃvijñānaghanaṃ || tasmāttaḍidābhamātram || brahmaṇyodevakīputrobrahmaṇyomadhusūdanaḥ || brahmaṇyaḥ puṇḍarīkākṣo brahmaṇyo viṣṇuracyuta iti ||sarvaṃ-bhūtasthamekaṃ vai nārāyaṇaṃ kāraṇapuruṣamakāraṇaṃ paraṃ brahma om ||etadatharvaśiroyo’dhīte || 4",
+      "synonyms": [
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Person identified with the ground and source of all"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "sayujya",
+          "meaning": "union or intimate communion with the deity"
+        }
+      ],
+      "english_translation": "Brahman is the inwardly joyful Person, whose nature is the praṇava: A, U, and M. Becoming manifold, it became this Om. By uttering it, the yogin is released from the bondage of birth and saṃsāra. The worshiper of the mantra “Om namo Nārāyaṇāya” goes to the world of Vaikuṇṭha. This lotus is a mass of consciousness; it is like a flash of lightning. The divine son of Devakī is devoted to Brahman; Madhusūdana is devoted to Brahman; the lotus-eyed one is devoted to Brahman; Viṣṇu, Acyuta, is devoted to Brahman. The one Nārāyaṇa, present in all beings, is the causal Person, without a cause, the supreme Brahman, Om. Whoever studies this studies the head of the Atharvaveda. (4)",
+      "review_flags": [
+        "First-pass translation; cosmological formulas and the eight-syllabled mantra require specialist review."
+      ]
+    },
+    {
+      "id": "narayana-section-5",
+      "kind": "prose",
+      "locator": "Section 5",
+      "original_sanskrit": "॥ प्रातरधीयानो रात्रिकृतं पापं नाशयति ॥सायमधीयानोदिवसकृतं पापं नाशयति ॥ तत्सायम्प्रातरधीयानोऽपापोभवति ॥ मध्यन्दिन-मादित्याभिमुखोऽधीयानःपञ्चमहापातकोपपातकात्प्रमुच्यते॥ सर्ववेदपारा-यणपुण्यं लभते ॥ नारायणसायुज्यमवाप्नोति ॥श्रीमन्नारायणसायुज्यमवा-प्नोति य एवंवेद ॥ ५॥ॐ स ह नाववत्विति शान्तिः ॥॥ इति नारायणाथर्वशिरौपनिषत्समाप्ता ॥१८॥",
+      "roman_transliteration": "|| prātaradhīyāno rātrikṛtaṃ pāpaṃ nāśayati ||sāyamadhīyānodivasakṛtaṃ pāpaṃ nāśayati || tatsāyamprātaradhīyāno’pāpobhavati || madhyandina-mādityābhimukho’dhīyānaḥpañcamahāpātakopapātakātpramucyate|| sarvavedapārā-yaṇapuṇyaṃ labhate || nārāyaṇasāyujyamavāpnoti ||śrīmannārāyaṇasāyujyamavā-pnoti ya evaṃveda || 5||oṃ sa ha nāvavatviti śāntiḥ |||| iti nārāyaṇātharvaśiraupaniṣatsamāptā ||18||",
+      "synonyms": [
+        {
+          "term": "Nārāyaṇa",
+          "meaning": "the supreme divine Person identified with the ground and source of all"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "sayujya",
+          "meaning": "union or intimate communion with the deity"
+        }
+      ],
+      "english_translation": "One who recites this in the morning destroys the sin committed at night; one who recites it in the evening destroys the sin committed during the day. Reciting it both evening and morning, one becomes free of sin. Reciting at midday while facing the sun, one is released from the five great sins and their minor transgressions. One obtains the merit of reciting all the Vedas and attains union with Nārāyaṇa, indeed the glorious union with Nārāyaṇa, whoever knows thus. Om. Peace invocation. Here ends the Nārāyaṇa Atharvaśiras Upaniṣad. (5)",
+      "review_flags": [
+        "First-pass translation; cosmological formulas and the eight-syllabled mantra require specialist review."
+      ]
+    }
+  ]
+}

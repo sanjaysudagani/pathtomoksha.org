@@ -1,0 +1,57 @@
+{
+  "id": "kalagnirudra",
+  "order": 28,
+  "name_iast": "Kālāgnirudra",
+  "name_devanagari": "कालाग्निरुद्रोपनिषत्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Nirṇaya Sāgara 1917 edition; OCR checked against scan pages 214–215",
+    "scan_pages": [
+      214,
+      215
+    ],
+    "verification": "The complete short text from prefatory verse through colophon was identified in OCR and checked against the page images for opening, tripuṇḍra procedure, three line correspondences, fruit, peace formula, and closing boundary. Character-level transcription collation remains pending.",
+    "source_boundaries": "Printed pages 200–201, scan pages 214–215; follows Nṛsiṃhatāpanīya and precedes Maitreyī.",
+    "witness_path": "content/sources/upanishads/raw/isha-etc-108-nirnaysagar-1917_ocr.txt",
+    "witness_sha256": "2aa18e2a9ba43b55bc4123dacd2ad6b716855c5f88300ba4b1b9bca4038854ca"
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "first_pass_pending_orthographic_collation",
+  "records": [
+    {
+      "id": "kalagnirudra-complete",
+      "kind": "dialogue_and_ritual_instruction",
+      "locator": "Opening invocation, dialogue, complete tripuṇḍra procedure, three-line correspondences, fruits, closing peace, and colophon",
+      "original_sanskrit": "काला्िसद्रोपनिषत्‌ ॥ ३० ॥ \n\n\nबरह्य्तानो पायतया यद्विभूतिः प्रकीर्तिता । \nतमहं काराचिरुद्रं भजतां स््रात्मदं भने ॥ \nॐ सह नाववत्विति शान्तिः ॥ \n\n\nॐ अथ कारास्निरुद्रोपनिषदः संवतेकोऽच्चर्कपिरनुष्टप्ठन्दः श्रीकाङा- \nनिरो देवता श्रीकाराञचिर्द्प्रीयर्थ भसत्रिपुण्डधारणे विनियोगः ॥ अथ \n काराचिर्द्ं भगवन्तं सनत्कुमारः प्रच्छ अधीहि भगवंच्िपुण्डविधिं सतत्वं \nकिं द्रव्यं कियत्स्थानं कतिप्रमाण का रेखा के मच्नाः का शक्तिः किं देवतं \nकृ; कतौ किं फलमिति च । तं होवाच भगवान्कालाभ्निरुढः यद्वयं तदा- \nस्रेयं भस्म सथोजातादिपञ्चव्रद्ममन्नः परिग॒द्याभ्निरिति भप वायुरिति भस \nजलमिति भस्म स्थलमिति भस्मव्योमेति भस्मेनेनाभिमञय मानस्तोक \nइति समुद्धलय मानोमहान्तमिति जटेन संसृज्य त्रियायुषमिति रिरोरलाट- \n` चश्चःस्कन्येषु त्रियाञुवेखयम्बकैखिदाक्तिभिस्ियैक्तिखो रेखाः मकु्वीति वरत- \nसेतच्छाम्भवं सवेषु देवेषु वेदवादिभिरुक्तं भवति तस्मात्तव्समाचरेन्मुसुश्चने \n-युन भवाय ॥ अथ सनत्कुमारः पप्रच्छ प्रमाणमस्य त्रिपुण्ड्धारणस्य चरिधा रेखा \nअवलयारकाटादाचष्ुपो रामूर्धोराञ्ुवोर्मध्यतश्च यास्य प्रथमा रेखा सा गाहे- \n-पलयश्चाकारो रजोभूर्छोकः स्वात्मा क्रियाहाक्तिकरग्बेदः प्रातःसवनं महेश्वरो \n\n\n((-0 241\\/81118 (01661610. 01411260 0 6810011 \n\n\nमेत्रय्युपनिषत्‌ ॥ ३१ ॥ २०१ \n\n\nदेवतेति यास्य द्वितीया रेखा सा दक्षिणाथिर्कारः सत्वमन्तरिश्चमन्तरात्मा \nचेच्छादाक्तिर्यलर्वेदो माध्यंदिनं सवनं सदाशिवो देवतेति यास्य तृतीया रेखा \nसाहवनीयो मकारस्तमो चोरकः परमात्मा क्तानशक्तिः सामवेदस्तृतीयसवनं \nमहादेवो देवतेति एवं च्रिपुण्डूविधि भस्ना करोति यो विद्धान्ब्रह्मचारी गृही \nवानप्रस्थो यतिवी स महापातकोपपातकेभ्यः पूतो भवति स सवेषु तीर्थेषु \nज्ञातो भवति सख सर्वान्वेदानधीतो भवति स सर्वान्देवान्त्ातो भवति ख \nसततं सकररुद्रमच्रजापी भवति स सकलभोगान्मुङ् देहं ल्यक्त्वा शिवसा- \nयुज्यमेति न स पुनरावर्तते न स घुनरावतेत इल्याह भगवान्कालाभ्निरुदरः ॥ \nयस्त्वेतद्रा धीते सोऽप्येवमेव भवतीलयों सल्यमिव्युपनिषत्‌ ॥ ३० ॥ असह- \n\n\nनाववत्विति शान्तिः ॥ \n\n\nइति कारा्िरुद्रोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "kālāisadropaniṣat‌ || 30 || \n\n\nbarahytāno pāyatayā yadvibhūtiḥ prakīrtitā | \ntamahaṃ kārācirudraṃ bhajatāṃ srātmadaṃ bhane || \noṃ saha nāvavatviti śāntiḥ || \n\n\noṃ atha kārāsnirudropaniṣadaḥ saṃvateko’ccarkapiranuṣṭapṭhandaḥ śrīkāṅā- \nniro devatā śrīkārāñacirdprīyartha bhasatripuṇḍadhāraṇe viniyogaḥ || atha \n kārācirdṃ bhagavantaṃ sanatkumāraḥ praccha adhīhi bhagavaṃcipuṇḍavidhiṃ satatvaṃ \nkiṃ dravyaṃ kiyatsthānaṃ katipramāṇa kā rekhā ke macnāḥ kā śaktiḥ kiṃ devataṃ \nkṛ; katau kiṃ phalamiti ca | taṃ hovāca bhagavānkālābhniruḍhaḥ yadvayaṃ tadā- \nsreyaṃ bhasma sathojātādipañcavradmamannaḥ pariga॒dyābhniriti bhapa vāyuriti bhasa \njalamiti bhasma sthalamiti bhasmavyometi bhasmenenābhimañaya mānastoka \niti samuddhalaya mānomahāntamiti jaṭena saṃsṛjya triyāyuṣamiti riroralāṭa- \n` caścaḥskanyeṣu triyāñuvekhayambakaikhidāktibhisiyaiktikho rekhāḥ makuvīti varata- \nsetacchāmbhavaṃ saveṣu deveṣu vedavādibhiruktaṃ bhavati tasmāttavsamācarenmusuścane \n-yuna bhavāya || atha sanatkumāraḥ papraccha pramāṇamasya tripuṇḍdhāraṇasya caridhā rekhā \navalayārakāṭādācaṣupo rāmūrdhorāñuvormadhyataśca yāsya prathamā rekhā sā gāhe- \n-palayaścākāro rajobhūrchokaḥ svātmā kriyāhāktikaragbedaḥ prātaḥsavanaṃ maheśvaro \n\n\n((-0 241\\/81118 (01661610. 01411260 0 6810011 \n\n\nmetrayyupaniṣat‌ || 31 || 201 \n\n\ndevateti yāsya dvitīyā rekhā sā dakṣiṇāthirkāraḥ satvamantariścamantarātmā \ncecchādāktiryalarvedo mādhyaṃdinaṃ savanaṃ sadāśivo devateti yāsya tṛtīyā rekhā \nsāhavanīyo makārastamo corakaḥ paramātmā ktānaśaktiḥ sāmavedastṛtīyasavanaṃ \nmahādevo devateti evaṃ cripuṇḍūvidhi bhasnā karoti yo viddhānbrahmacārī gṛhī \nvānaprastho yativī sa mahāpātakopapātakebhyaḥ pūto bhavati sa saveṣu tīrtheṣu \njñāto bhavati sakha sarvānvedānadhīto bhavati sa sarvāndevāntāto bhavati kha \nsatataṃ sakararudramacrajāpī bhavati sa sakalabhogānmuṅ dehaṃ lyaktvā śivasā- \nyujyameti na sa punarāvartate na sa ghunarāvateta ilyāha bhagavānkālābhnirudaraḥ || \nyastvetadrā dhīte so’pyevameva bhavatīlayoṃ salyamivyupaniṣat‌ || 30 || asaha- \n\n\nnāvavatviti śāntiḥ || \n\n\niti kārāirudropaniṣatsamāptā ||",
+      "english_translation": "I worship Kālāgnirudra, who is praised as the sacred ash that serves as a means to knowledge of Brahman and bestows the Self upon those who worship him. Om. “May he protect us both”—peace.\n\nOm. The seer of the Kālāgnirudra Upaniṣad is Saṃvartaka Agni; its meter is Anuṣṭubh; the revered Kālāgnirudra is its deity. It is applied to the wearing of the ash tripuṇḍra for the pleasure of Kālāgnirudra.\n\nSanatkumāra asked the Blessed Kālāgnirudra: “Teach me truly the procedure for the tripuṇḍra. What is the substance? What is its location and measure? How many lines are there? What are the mantras, powers, and deities? Who performs it, and what is its fruit?”\n\nThe Blessed Lord replied: “The substance is fire-born ash. Having taken it up with the five Brahman mantras beginning with ‘Sadyojāta,’ consecrate it with ‘Fire is ash; air is ash; water is ash; earth is ash; space is ash.’ Lift it while reciting ‘Mā no stoke’ (‘Do not harm our children’); mix it with water while reciting ‘Mā no mahāntam’ (‘Do not harm our grown ones’). With ‘Tryāyuṣam’ and the three-eyed mantra, draw three horizontal lines upon the head, forehead, chest, and shoulders. This is the Śāmbhava observance, declared by the Veda-knowers among all the gods. Therefore the seeker of liberation should practice it, in order not to be born again.”\n\nSanatkumāra then asked about the measure of wearing the tripuṇḍra. The three lines extend from the forehead to the eyes, from the crown to the brows. The first line is the Gārhapatya fire and the syllable A; its quality is rajas, its world is Earth, its Self is the individual self, its power is action, its Veda is the Ṛgveda, its pressing is the morning pressing, and its deity is Maheśvara. The second line is the Dakṣiṇāgni and syllable U; its quality is sattva, its world is the atmosphere, its Self is the inner self, its power is will, its Veda is the Yajurveda, its pressing is midday, and its deity is Sadāśiva. The third line is the Āhavanīya fire and syllable M; its quality is tamas, its world is heaven, its Self is the supreme Self, its power is knowledge, its Veda is the Sāmaveda, its pressing is the third pressing, and its deity is Mahādeva.\n\nWhoever, whether a student, householder, forest-dweller, or renunciant, knowingly makes the tripuṇḍra with ash in this way is purified from great and lesser sins, has bathed in all sacred places, has studied all the Vedas, and has known all the gods. Such a person continually recites all the Rudra mantras, enjoys all enjoyments, and, upon leaving the body, attains union with Śiva; that person does not return again. Thus spoke the Blessed Kālāgnirudra. Whoever studies this becomes just so. Om, truth. Thus ends the Upaniṣad.\n\nOm. “May he protect us both, may he nourish us both; may we work together with great energy. May our study be radiant; may we not hate one another. Om, peace, peace, peace.” Thus ends the Kālāgnirudra Upaniṣad.",
+      "synonyms": [
+        {
+          "term": "bhasma",
+          "meaning": "consecrated ash"
+        },
+        {
+          "term": "tripuṇḍra",
+          "meaning": "three horizontal ash lines worn on the body"
+        },
+        {
+          "term": "pañcabrahman mantras",
+          "meaning": "five mantras associated with the five forms of Brahman"
+        },
+        {
+          "term": "savana",
+          "meaning": "one of the three daily Soma-pressing periods"
+        },
+        {
+          "term": "Śāmbhava vrata",
+          "meaning": "observance associated with Śiva"
+        }
+      ],
+      "review_flags": [
+        "Sanskrit original retains noisy OCR spelling from the 1917 scan transcription; visible scan boundaries and core readings were checked, but a full character-level transcription collation remains pending.",
+        "The cited short Vedic formulas are translated by sense; wording follows the 1917 reading where legible."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "garbha",
+  "order": 17,
+  "name_iast": "Garbha",
+  "name_devanagari": "गर्भ उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      148,
+      149
+    ],
+    "printed_pages": [
+      134,
+      135
+    ],
+    "verification": "The complete text, including its four numbered sections, opening and closing peace formulas, and colophon, was checked against scan images 148–149. OCR assisted transcription; variant and damaged readings are flagged.",
+    "source_boundaries": "Garbha begins on scan page 148 (printed p. 134) and concludes partway down scan page 149 (printed p. 135), immediately before the Nārāyaṇa Upaniṣad title. It contains four numbered sections, an opening benediction, a closing Śānti formula, and colophon."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "garbha-opening",
+      "kind": "invocation",
+      "locator": "Printed p. 134, title, benediction, and opening peace formula",
+      "original_sanskrit": "गर्भोपनिषत् ॥ १७ ॥\nयद्गर्भोपनिषद्वेद्यं गर्भस्वात्मबोधकम् ॥\nशरीरापह्नवात्सिद्धं स्वमात्रं कल्पये हरिम् ॥\nॐ सह नाववत्विति शान्तिः ॥",
+      "roman_transliteration": "garbhopaniṣat || 17 ||\nyadgarbhopaniṣadvedyaṃ garbhasvātmabodhakam ||\nśarīrāpahnavātsiddhaṃ svamātraṃ kalpaye harim ||\noṃ saha nāvavatviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "garbha",
+          "meaning": "womb; embryo"
+        },
+        {
+          "term": "ātman",
+          "meaning": "self"
+        },
+        {
+          "term": "Hari",
+          "meaning": "the divine; Viṣṇu"
+        }
+      ],
+      "english_translation": "Garbha Upaniṣad, number 17. I contemplate Hari as the self alone, realized by removing identification with the body, the one whose nature is known through this Upaniṣad on the embryo and the self within it. Om. Peace, with the formula “May he protect us both.”",
+      "review_flags": [
+        "The opening benediction is compressed and partly worn; its compound is rendered provisionally."
+      ]
+    },
+    {
+      "id": "garbha-section-1",
+      "kind": "prose",
+      "locator": "Printed p. 134, section 1: constitution and faculties of the body",
+      "original_sanskrit": "ॐ पञ्चात्मकं पञ्चसु वर्तमानं षडाश्रयं षड्गुणयोगयुक्तम् ॥ तत्सप्तधातुं त्रिमलं द्वियोनि चतुर्विधाहारमयं शरीरं भवति ॥ पञ्चात्मकमिति कस्मात् ॥ पृथिव्यापस्तेजोवायुराकाशमिति अस्मिन् पञ्चात्मके शरीरे का पृथिवी का आपः किं तेजः को वायुः किमाकाशमित्यस्मिन् पञ्चात्मके शरीरे तत्र यत्कठिनं सा पृथिवी यद्द्रवं ता आपः यदुष्णं तत्तेजः यत्संचरति स वायुः यत्सुषिरं तदाकाशमित्युच्यते ॥ तत्र पृथिवी धारणे आपः पिण्डीकरणे तेजः प्रकाशने वायुव्यूहने आकाशमवकाशप्रदाने ॥ श्रोत्रे शब्दो गृह्यते त्वचा स्पर्शे चक्षुषी रूपे जिह्वा रसने नासिका घ्राणे उपस्थ आनन्दने अपान उत्सर्गे उष्णा ऊर्ध्वयति मनसा संकल्पयति वाचा वदति ॥ षडाश्रयमिति कस्मात् ॥ मधुराम्ललवणतिक्तकटुकषायरसान्विन्दतीति ॥ षड्जऋषभगान्धारमध्यमपञ्चमधैवत निषादाश्चेतीष्टानिष्टशब्दसंज्ञाः प्रणिधानाद्दशविधा भवन्ति ॥ १ ॥",
+      "roman_transliteration": "oṃ pañcātmakaṃ pañcasu vartamānaṃ ṣaḍāśrayaṃ ṣaḍguṇayogayuktam || tatsaptadhātuṃ trimalaṃ dviyoni caturvidhāhāramayaṃ śarīraṃ bhavati || pañcātmakamiti kasmāt || pṛthivyāpastejovāyurākāśamiti asmin pañcātmake śarīre kā pṛthivī kā āpaḥ kiṃ tejaḥ ko vāyuḥ kimākāśamityasmin pañcātmake śarīre tatra yatkaṭhinaṃ sā pṛthivī yaddravaṃ tā āpaḥ yaduṣṇaṃ tattejaḥ yatsaṃcarati sa vāyuḥ yatsuṣiraṃ tadākāśamityucyate || tatra pṛthivī dhāraṇe āpaḥ piṇḍīkaraṇe tejaḥ prakāśane vāyuvyūhane ākāśamavakāśapradāne || śrotre śabdo gṛhyate tvacā sparśe cakṣuṣī rūpe jihvā rasane nāsikā ghrāṇe upastha ānandane apāna utsarge uṣṇā ūrdhvayati manasā saṃkalpayati vācā vadati || ṣaḍāśrayamiti kasmāt || madhurāmlalavaṇatiktakaṭukaṣāyarasānvindatīti || ṣaḍjaṛṣabhagāndhāramadhyamapañcamadhaivata niṣādāścetīṣṭāniṣṭaśabdasaṃjñāḥ praṇidhānāddaśavidhā bhavanti || 1 ||",
+      "synonyms": [
+        {
+          "term": "pañcātman",
+          "meaning": "fivefold; composed of five elements"
+        },
+        {
+          "term": "dhātu",
+          "meaning": "bodily constituent"
+        },
+        {
+          "term": "indriya",
+          "meaning": "sense or faculty"
+        },
+        {
+          "term": "rasa",
+          "meaning": "taste; flavor"
+        }
+      ],
+      "english_translation": "Om. The body is fivefold, operates in five domains, rests on six supports, and is joined to six qualities. It has seven constituents, three impurities, two origins, and four kinds of nourishment. Why is it fivefold? Because it is composed of earth, water, fire, air, and space. In this fivefold body, what is earth, water, fire, air, and space? That which is hard is earth; that which flows is water; that which is hot is fire; that which moves is air; and that which is hollow is space. Earth supports, water binds and consolidates, fire illuminates, air distributes, and space gives room. The ear apprehends sound, the skin touch, the eyes forms, the tongue tastes, and the nose smells. The generative organ gives pleasure; the out-breathing faculty expels; heat moves upward; the mind forms intentions; and speech speaks. Why is it supported by six? Because it experiences the six tastes: sweet, sour, salty, bitter, pungent, and astringent. The seven musical notes—ṣaḍja, ṛṣabha, gāndhāra, madhyama, pañcama, dhaivata, and niṣāda—together with desired and undesired sounds, are described in ten ways through attentive practice. This is section one.",
+      "review_flags": [
+        "The scan’s list of sensory and bodily functions is irregular and some words are worn; wording is normalized cautiously. The final phrase on sounds is obscure."
+      ]
+    },
+    {
+      "id": "garbha-section-2",
+      "kind": "prose",
+      "locator": "Printed p. 134, section 2: bodily colors, constituents, and fetal formation",
+      "original_sanskrit": "लो रक्तः कृष्णो धूम्रः पीतः कपिलः पाण्डर इति ॥ सप्तधातुकमिति कस्मात् ॥ यदा देवदत्तस्य द्रव्यादिविषया जायन्ते परस्परं सौम्यगुणत्वात् षड्विधो रसः रसाच्छोणितं शोणितान्मांसं मांसान्मेदो मेदसः स्नायवः स्नायुभ्योऽस्थीनि अस्थिभ्यो मज्जा मज्जातः शुक्रं शुक्रशोणितसंयोगादावर्ते गर्भो हृदि व्यवस्थां नयति हृदयेऽन्तराग्निः अग्निस्थाने पित्तं पित्तस्थाने वायुः वायुतो हृदयं प्राजापत्यक्रमात् ॥ २ ॥",
+      "roman_transliteration": "lo raktaḥ kṛṣṇo dhūmraḥ pītaḥ kapilaḥ pāṇḍara iti || saptadhātukamiti kasmāt || yadā devadattasya dravyādiviṣayā jāyante parasparaṃ saumyaguṇatvāt ṣaḍvidho rasaḥ rasācchoṇitaṃ śoṇitānmāṃsaṃ māṃsānmedo medasaḥ snāyavaḥ snāyubhyo’sthīni asthibhyo majjā majjātaḥ śukraṃ śukraśoṇitasaṃyogādāvarte garbho hṛdi vyavasthāṃ nayati hṛdaye’ntarāgniḥ agnisthāne pittaṃ pittasthāne vāyuḥ vāyuto hṛdayaṃ prājāpatyakramāt || 2 ||",
+      "synonyms": [
+        {
+          "term": "śoṇita",
+          "meaning": "blood"
+        },
+        {
+          "term": "medas",
+          "meaning": "fat"
+        },
+        {
+          "term": "majjā",
+          "meaning": "marrow"
+        },
+        {
+          "term": "śukra",
+          "meaning": "reproductive seed"
+        }
+      ],
+      "english_translation": "[The bodily colors are] red, dark, smoky, yellow, tawny, and pale. Why is it said to have seven constituents? When the sense objects arise for a person, the six tastes, through their mutually gentle qualities, produce blood from taste, flesh from blood, fat from flesh, sinews from fat, bones from sinews, marrow from bones, and reproductive seed from marrow. From the conjunction of seed and blood the embryo forms and is brought to establishment in the heart. Within the heart is the inner fire; at the seat of fire is bile, at the seat of bile is breath, and from breath comes the heart, in the order associated with Prajāpati. This is section two.",
+      "review_flags": [
+        "The opening color list and the account of the seven constituents contain corrupt OCR readings; the scan is worn and the English remains provisional."
+      ]
+    },
+    {
+      "id": "garbha-section-3",
+      "kind": "prose",
+      "locator": "Printed pp. 134–135, section 3: gestation, memory, and birth",
+      "original_sanskrit": "ऋतुकाले संभ्रयोगादेकरात्रोपितं कललं भवति सप्तरात्रोषितं बुद्बुदं भवति अर्धमासाभ्यन्तरे पिण्डो भवति मासाभ्यन्तरे कठिनो भवति मासद्वयेन शिरः संपद्यते मासत्रयेण पादप्रदेशो भवति अथ चतुर्थे मासे गुल्फजठरकटिप्रदेशा भवन्ति पञ्चमे मासे पृष्ठवंशो भवति षष्ठे मासे सुखनासिकाश्रोत्राणि भवन्ति सप्तमे मासे जीवेन संयुक्तो भवति अष्टमे मासे सर्वलक्षणसंपूर्णो भवति पितृरेतोऽतिरेकात्पुरुषो मातृरेतोऽतिरेकात्स्त्री उभयोर्बीजतुल्यत्वान्नपुंसको भवति व्याकुलितमनसोऽन्धाः खञ्जाः कुब्जा वामना भवन्ति अन्योन्यवायुपरिपीडितशुक्रद्विध्यात्तनुः स्यात्ततो युग्माः प्रजायन्ते ॥ पञ्चात्मकः समः पञ्चात्मिका चेतसा बुद्धिर्बुद्धेर्ज्ञानादिकान्क्षराक्षरमोकारं चिन्तयतीति तदेतदेकाक्षरं ज्ञात्वाष्टौ प्रकृतयः षोडश विकाराः शरीरे तस्यैव देहिनः अथ मात्राहितपीतनाडीसूत्रगतेन प्राण आप्यायते ॥ अथ नवमे मासि सर्वलक्षणान्तःकरणसंपूर्णो भवति पूर्वजातिं स्मरति शुभाशुभं च कर्म विन्दति ॥ ३ ॥",
+      "roman_transliteration": "ṛtukāle saṃbhrayogādekarātropitaṃ kalalaṃ bhavati saptarātroṣitaṃ budbudaṃ bhavati ardhamāsābhyantare piṇḍo bhavati māsābhyantare kaṭhino bhavati māsadvayena śiraḥ saṃpadyate māsatrayeṇa pādapradeśo bhavati atha caturthe māse gulphajaṭharakaṭipradeśā bhavanti pañcame māse pṛṣṭhavaṃśo bhavati ṣaṣṭhe māse sukhanāsikāśrotrāṇi bhavanti saptame māse jīvena saṃyukto bhavati aṣṭame māse sarvalakṣaṇasaṃpūrṇo bhavati pitṛreto’tirekātpuruṣo mātṛreto’tirekātstrī ubhayorbījatulyatvānnapuṃsako bhavati vyākulitamanaso’ndhāḥ khañjāḥ kubjā vāmanā bhavanti anyonyavāyuparipīḍitaśukradvidhyāttanuḥ syāttato yugmāḥ prajāyante || pañcātmakaḥ samaḥ pañcātmikā cetasā buddhirbuddherjñānādikānkṣarākṣaramokāraṃ cintayatīti tadetadekākṣaraṃ jñātvāṣṭau prakṛtayaḥ ṣoḍaśa vikārāḥ śarīre tasyaiva dehinaḥ atha mātrāhitapītanāḍīsūtragatena prāṇa āpyāyate || atha navame māsi sarvalakṣaṇāntaḥkaraṇasaṃpūrṇo bhavati pūrvajātiṃ smarati śubhāśubhaṃ ca karma vindati || 3 ||",
+      "synonyms": [
+        {
+          "term": "kalala",
+          "meaning": "early embryonic mass"
+        },
+        {
+          "term": "jīva",
+          "meaning": "living self"
+        },
+        {
+          "term": "prakṛti",
+          "meaning": "primordial nature"
+        },
+        {
+          "term": "kṣara-akṣara",
+          "meaning": "perishable and imperishable"
+        }
+      ],
+      "english_translation": "At the fertile time, after union, the first night produces the kalala, a nascent mass; after seven nights it becomes a bubble; within half a month it becomes a lump, and within a month it hardens. In two months the head forms; in three, the regions of the feet; in the fourth, the ankles, abdomen, and hips; in the fifth, the spine; in the sixth, the mouth, nose, and ears; in the seventh, it is joined with the living self; and in the eighth, it is complete with all its marks. The text associates predominance of the father’s seed with a male, the mother’s with a female, and equality of both with an intersex birth. It lists blindness, lameness, hunchback, and dwarfness among outcomes associated with disturbed mental states and the mutual pressure of the vital winds. The fivefold being, through awareness, considers the eight forms of nature, the sixteen transformations, and the perishable and imperishable. Sustained by breath moving through the subtle channels, in the ninth month it becomes complete in its marks and inner organ, remembers a former birth, and knows good and bad actions. This is section three.",
+      "review_flags": [
+        "The embryological account reflects the source’s historical doctrine, not modern medical knowledge. The passage on sex and disability is translated as text and requires careful editorial context. Several clauses are damaged or obscure."
+      ]
+    },
+    {
+      "id": "garbha-section-4-conclusion",
+      "kind": "prose",
+      "locator": "Printed p. 135, section 4, bodily-sacrifice analogy, anatomical inventory, peace formula and colophon",
+      "original_sanskrit": "शरीरमिति कस्मात् ॥ अश्नोति ह्यत्र भ्रियते ज्ञानाभिदंशेनाग्निः कोष्ठाग्निरिति ॥ तत्र कोष्ठाग्निर्नामाशितपीतलेह्यचोष्यं पचति ॥ दर्शनाग्निः रूपाणां दर्शनं करोति ॥ ज्ञानाग्निः शुभाशुभं च कर्म विन्दति ॥ त्रीणि स्थानानि भवन्ति मुखे आहवनीय उदरे गार्हपत्यो हृदि दक्षिणाग्निः आत्मा यजमानो मनो ब्रह्मा लोभादयः पशवः कृतिः दीक्षा संतोषश्च बुद्धीन्द्रियाणि यज्ञपात्राणि हवीषि कर्मेन्द्रियाणि शिरः कपालं केशा दर्भाः मुखमन्तर्वेदिः चतुष्कपालं शिरः षोडश पार्श्वदन्तपङ्क्तयः स्रोतोत्तरं मर्मशतं सादीतिकं संधिशतं स्नायुवकं स्नायुदातं सप्त शिराशतानि पञ्च मज्जाशतानि अस्थीनि च ह वै त्रीणि तानि षष्टीः साधचतस्रो रोमाणि कोट्यो हृदयं पलान्यष्टौ द्वादश पला जिह्वा पित्तप्रस्थं कफस्याढकं शुक्रकुडवं मेदः प्रस्थो द्वावनियतं मूत्रपुरीषमाहारपरिमाणात् ॥ पैप्पलादं मोक्षाख्यं पैप्पलादं मोक्षलक्षणमिति ॥ ॐ सह नाववत्विति शान्तिः ॥ इति गर्भोपनिषत्समाप्ता ॥ १७ ॥",
+      "roman_transliteration": "śarīramiti kasmāt || aśnoti hyatra bhriyate jñānābhidaṃśenāgniḥ koṣṭhāgniriti || tatra koṣṭhāgnirnāmāśitapītalehyacoṣyaṃ pacati || darśanāgniḥ rūpāṇāṃ darśanaṃ karoti || jñānāgniḥ śubhāśubhaṃ ca karma vindati || trīṇi sthānāni bhavanti mukhe āhavanīya udare gārhapatyo hṛdi dakṣiṇāgniḥ ātmā yajamāno mano brahmā lobhādayaḥ paśavaḥ kṛtiḥ dīkṣā saṃtoṣaśca buddhīndriyāṇi yajñapātrāṇi havīṣi karmendriyāṇi śiraḥ kapālaṃ keśā darbhāḥ mukhamantarvediḥ catuṣkapālaṃ śiraḥ ṣoḍaśa pārśvadantapaṅktayaḥ srotottaraṃ marmaśataṃ sādītikaṃ saṃdhiśataṃ snāyuvakaṃ snāyudātaṃ sapta śirāśatāni pañca majjāśatāni asthīni ca ha vai trīṇi tāni ṣaṣṭīḥ sādhacatasro romāṇi koṭyo hṛdayaṃ palānyaṣṭau dvādaśa palā jihvā pittaprasthaṃ kaphasyāḍhakaṃ śukrakuḍavaṃ medaḥ prastho dvāvaniyataṃ mūtrapurīṣamāhāraparimāṇāt || paippalādaṃ mokṣākhyaṃ paippalādaṃ mokṣalakṣaṇamiti || oṃ saha nāvavatviti śāntiḥ || iti garbhopaniṣatsamāptā || 17 ||",
+      "synonyms": [
+        {
+          "term": "koṣṭhāgni",
+          "meaning": "digestive fire"
+        },
+        {
+          "term": "āhavanīya",
+          "meaning": "the eastern sacrificial fire"
+        },
+        {
+          "term": "yajamāna",
+          "meaning": "sacrificer; ritual patron"
+        },
+        {
+          "term": "Pippalāda",
+          "meaning": "sage Pippalāda"
+        }
+      ],
+      "english_translation": "Why is it called a body? Because it eats and is consumed here; the fire that bites into knowledge is called the digestive fire. The digestive fire cooks what is eaten, drunk, licked, and sucked. The fire of sight sees forms; the fire of knowledge discerns good and bad action. There are three stations: in the mouth is the Āhavanīya fire, in the belly the Gārhapatya, and in the heart the Dakṣiṇāgni. The self is the sacrificer, the mind the officiant Brahmā, and greed and the other passions the sacrificial animals. Resolve is the initiation; contentment and the intellect and senses are the ritual vessels; the offerings are the organs of action. The head is the sacrificial bowl, the hair the sacred kuśa grass, and the mouth the altar enclosure. The text then gives an anatomical inventory: skull sections, rows of teeth, vital points, joints, sinews, veins, marrow, bones, body hair, weights of the heart and tongue, measures of bile, phlegm, reproductive seed, and fat, and the variable amount of urine and feces in relation to food. Pippalāda’s teaching is called liberation and its defining mark. Om. Peace, with the formula “May he protect us both.” Here ends the Garbha Upaniṣad, number 17.",
+      "review_flags": [
+        "The anatomical inventory contains several corrupt numerals and technical terms in the print; it is summarized in English while retaining every category. Exact quantities require collation."
+      ]
+    }
+  ]
+}

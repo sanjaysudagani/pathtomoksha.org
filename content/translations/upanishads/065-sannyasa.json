@@ -1,0 +1,400 @@
+{
+  "id": "sannyasa",
+  "order": 65,
+  "name_iast": "Sannyāsa",
+  "name_devanagari": "संन्यास उपनिषद्",
+  "veda": "Sāmaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      425,
+      431
+    ],
+    "printed_pages": [
+      411,
+      417
+    ],
+    "verification": "The full text boundaries and all seven scan pages were visually checked. Scan page 425 begins with the meditation and proceeds through the śānti invocation and first adhyāya; the second adhyāya runs through verse 104, closing invocation, and colophon on scan page 431. OCR is used only as a navigation aid; line-by-line transcription collation remains pending.",
+    "source_boundaries": "Begins on scan page 425 (printed p. 411), after the Turīyātīta colophon; ends on scan page 431 (printed p. 417), before the Paramahaṃsa-parivrājaka heading."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "needs_collation",
+  "records": [
+    {
+      "id": "opening-meditation",
+      "kind": "verse",
+      "locator": "Opening meditation, verse 1",
+      "original_sanskrit": "संन्यासोपनिषद्वेद्यं संन्यासिपटलाश्रयम् ।\nसत्तासामान्यविभवं स्वमात्रमिति भावये ॥ १॥",
+      "roman_transliteration": "saṃnyāsopaniṣadvedyaṃ saṃnyāsipaṭalāśrayam |\nsattāsāmānyavibhavaṃ svamātramiti bhāvaye || 1||",
+      "synonyms": [
+        {
+          "term": "saṃnyāsipaṭala",
+          "meaning": "the company or order of renunciants"
+        },
+        {
+          "term": "sattāsāmānya",
+          "meaning": "the common ground of being"
+        },
+        {
+          "term": "svamātra",
+          "meaning": "nothing other than its own nature"
+        }
+      ],
+      "english_translation": "I contemplate as its own nature alone the common ground and splendor of being, known through the Saṃnyāsa Upaniṣad and serving as the refuge of the company of renunciants.",
+      "review_flags": [
+        "Opening verse checked against the 1917 scan; continue exact collation of the rest of the text."
+      ]
+    },
+    {
+      "id": "first-adhyaya",
+      "kind": "prose",
+      "locator": "Śānti invocation and first adhyāya",
+      "original_sanskrit": "ॐ आप्यायन्त्विति शान्तिः ॥ \n\nहरिः ॐ अथातः संन्यासोपनिषदं व्याव्यास्यामो योऽनुक्रमेण संन्यसि \nस संन्यस्तो भवति । कोऽयं संन्यास उच्यते कथं संन्यस्तो भवति । यः \nआत्मानं क्रियाभिगुप्तं करोति मातरं पितरं भायां पुच्रान्बन्धूनजुमोदयित्वाः \nये चाखत्विजस्तान्सर्वाश्च पूर्ववस्पराणित्वा वैश्वानरेष्टि निर्वपेत्सर्वस्वं दद्याययज- \nभानस्य गा चरत्विजः सर्वेः पात्रैः समारोप्य यदाहवनीये गाहप बान्वाहा- \nयपचने सभ्यावसथ्योश्च प्राणापानव्यानोदानसमानान्सवीन्सर्वेषु समारोप- \nयेत्‌ । सरिखान्केश्ञान्विखज्य यक्ोपवीतं छित्वा पुत्रं दष्टा त्वं यज्ञस्त्वं सर्व- \nमिलजुमच्रयेत्‌ । यद्यपुत्रो भवलयात्मानमेवेमं ध्यात्वाऽनवेक्षमाणः प्राचीमु- \nदीचीं वा दिद प्रनजेच । चरिघु वर्णेषु भिक्षाचर्य॑चरेत्‌ । पाणिपात्रेणादानं \nकुर्यात्‌ । जओषधवद्शनमाचरेत्‌ ओषधवदशनं प्राश्नीयात्‌ । यथाराभमश्नी- \nयाव्प्राणसंधारणाथं यथा मेदोच्रद्धिने जायते । कृशो भूत्वा भ्राम एकरात्र \nनगरे पञ्चराघ्रं चतुरो मासान्वापिंकान्यामे वा नगरे वापि वसेत्‌ । पक्षा >ै \nमासो इति द्वौ मासो वा वसेत्‌ । विशीणैवखं वद्करं वा प्रतिगृह्णीयाज्ना- \nन्यत्परतिगूहीया्यचयशाक्तो भवति छेशतस्तप्यते तप इति । यो वा एवं करमेण \nसंन्यस्यति यो वा एव परयति किमस्य यज्ञोपवीतं कास रिखा कथं वास्यो- \nपस्परौनमिति । तं हवाचेदमेवास्य तद्य्ोपवीतं यदात्मध्यानं विधा शिखा \nनीरैः सर्व्रावस्थितेः काय -निवैतेयञ्चुद्रपात्रेण जरतीरे निकेतनम्‌ । ब्रह्मवा- \nदिनो वदन्लयस्तमित आष्दल कथं वास्योपस्पशनमिति । तान्होवाच यथाहनि \nतथा रात्रो नाख नक्तं न दिवा तद्प्येतदषिणोक्तम्‌ । सङ्ृदिवा हैवास्मै \nअवति य एवंविद्वानेतेनात्मानं संधत्ते ॥ इति प्रथमोऽध्यायः ॥ १ ॥",
+      "roman_transliteration": "oṃ āpyāyantviti śāntiḥ || \n\nhariḥ oṃ athātaḥ saṃnyāsopaniṣadaṃ vyāvyāsyāmo yo’nukrameṇa saṃnyasi \nsa saṃnyasto bhavati | ko’yaṃ saṃnyāsa ucyate kathaṃ saṃnyasto bhavati | yaḥ \nātmānaṃ kriyābhiguptaṃ karoti mātaraṃ pitaraṃ bhāyāṃ pucrānbandhūnajumodayitvāḥ \nye cākhatvijastānsarvāśca pūrvavasparāṇitvā vaiśvānareṣṭi nirvapetsarvasvaṃ dadyāyayaja- \nbhānasya gā caratvijaḥ sarveḥ pātraiḥ samāropya yadāhavanīye gāhapa bānvāhā- \nyapacane sabhyāvasathyośca prāṇāpānavyānodānasamānānsavīnsarveṣu samāropa- \nyet‌ | sarikhānkeśñānvikhajya yakopavītaṃ chitvā putraṃ daṣṭā tvaṃ yajñastvaṃ sarva- \nmilajumacrayet‌ | yadyaputro bhavalayātmānamevemaṃ dhyātvā’navekṣamāṇaḥ prācīmu- \ndīcīṃ vā dida pranajeca | carighu varṇeṣu bhikṣācarya॑caret‌ | pāṇipātreṇādānaṃ \nkuryāt‌ | jaoṣadhavadśanamācaret‌ oṣadhavadaśanaṃ prāśnīyāt‌ | yathārābhamaśnī- \nyāvprāṇasaṃdhāraṇāthaṃ yathā medocraddhine jāyate | kṛśo bhūtvā bhrāma ekarātra \nnagare pañcarāghraṃ caturo māsānvāpiṃkānyāme vā nagare vāpi vaset‌ | pakṣā >ai \nmāso iti dvau māso vā vaset‌ | viśīṇaivakhaṃ vadkaraṃ vā pratigṛhṇīyājnā- \nnyatparatigūhīyāyacayaśākto bhavati cheśatastapyate tapa iti | yo vā evaṃ karameṇa \nsaṃnyasyati yo vā eva parayati kimasya yajñopavītaṃ kāsa rikhā kathaṃ vāsyo- \npasparaunamiti | taṃ havācedamevāsya tadyopavītaṃ yadātmadhyānaṃ vidhā śikhā \nnīraiḥ sarvrāvasthiteḥ kāya -nivaiteyañcudrapātreṇa jaratīre niketanam‌ | brahmavā- \ndino vadanlayastamita āṣdala kathaṃ vāsyopaspaśanamiti | tānhovāca yathāhani \ntathā rātro nākha naktaṃ na divā tadpyetadaṣiṇoktam‌ | saṅṛdivā haivāsmai \navati ya evaṃvidvānetenātmānaṃ saṃdhatte || iti prathamo’dhyāyaḥ || 1 ||",
+      "synonyms": [
+        {
+          "term": "vaiśvānareṣṭi",
+          "meaning": "the Vaiśvānara offering made as part of the renunciation rite"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "the vital breath associated with inward or upward life-force"
+        },
+        {
+          "term": "apāna",
+          "meaning": "the vital breath associated with downward-moving functions"
+        },
+        {
+          "term": "vyāna",
+          "meaning": "the vital breath that circulates through the body"
+        },
+        {
+          "term": "udāna",
+          "meaning": "the vital breath associated with upward movement"
+        },
+        {
+          "term": "samāna",
+          "meaning": "the vital breath associated with equalizing and digestion"
+        },
+        {
+          "term": "pāṇipātra",
+          "meaning": "the cupped hand used as an alms bowl"
+        },
+        {
+          "term": "ātma-dhyāna",
+          "meaning": "meditation on the Self"
+        }
+      ],
+      "english_translation": "Oṃ. Peace. Hariḥ Oṃ. Now we shall set forth the Upaniṣad of renunciation. Whoever renounces in the proper sequence becomes a renouncer. What is called renunciation, and how does one renounce? With the assent of his mother, father, wife, sons, and relatives, he should gather the officiating priests known to him, perform the Vaiśvānara offering as prescribed, and give away all his possessions. He should transfer the five vital breaths—prāṇa, apāna, vyāna, udāna, and samāna—together with the vessels into the five fires: the Āhavanīya, Gārhapatya, Anvāhāryapacana, Sabhya, and Āvasathya. He then shaves his hair and topknot, casts off the sacred thread, looks upon his son, and says, “You are the sacrifice; you are everything.” If he has no son, he should contemplate himself as that whole and, without looking back, set out toward the east or north. He is to seek alms among the three social classes and receive them in his hand. He should treat food as medicine and eat only what sustains life, without seeking to increase the body’s bulk. Leaning down through an austere life, he may stay one night in a village, five nights in a town, and four months during the rainy season; the text also gives shorter or longer stays according to circumstance. He may accept worn clothing, bark, or a skin when needed, but should accept nothing else; enduring hardship in this way is austerity.\n\nOne who renounces in this order is asked: “What is his sacred thread? What is his topknot? How does he perform ritual purification?” The answer is: meditation on the Self is his sacred thread, and knowledge is his topknot. With his body turned away from the rites, he makes his dwelling in the waters of undivided awareness. When the knowers of Brahman ask how such a renouncer performs the customary act of purification, he replies that for one established in this knowledge night and day are alike; he is not bound by either. The text says that this realization comes at once to the one who knows, and through it he joins himself to the Self. Thus ends the first adhyāya. The printed witness gives the śānti invocation by its opening formula rather than writing out the complete mantra.",
+      "review_flags": [
+        "The 1917 scan establishes the section boundary, but the OCR transcription contains uncertain readings and must be collated line by line before publication.",
+        "Several clauses about priestly gifts, permitted clothing, and residence durations are provisionally rendered because the OCR is damaged.",
+        "The source abbreviates the śānti mantra as “oṃ āpyāyantviti śāntiḥ”; the complete expanded mantra is not printed in this witness."
+      ]
+    },
+    {
+      "id": "second-adhyaya-verses-1-12",
+      "kind": "verse",
+      "locator": "Second adhyāya, opening qualification and renunciation rite (verses 1–12)",
+      "original_sanskrit": "ॐ चत्वारिंशत्संस्कारसम्पन्नः सर्वतो विरक्तश्चित्तशुद्धिमेत्याशासूयेर्ष्याहंकारदग्ध्वा साधनचतुष्टयसम्पन्न एव संन्यस्तुमर्हति ।\n\nसंन्यासे निश्चयं कृत्वा पुनश्च न करोति यः ।\nस कुर्यात्कृच्छ्रमात्रं तु पुनः संन्यस्तुमर्हति ॥ १ ॥\n\nसंन्यासं पातयेद्यस्तु पतितं न्यासयेद्यः ।\nसंन्यासविघ्नकर्ता च त्रयोऽनेतान्पतितान्विदुः ॥ २ ॥\n\nअथ षण्डः पतितोऽङ्गविकलः खञ्जो बधिरोऽर्भको मूकः पाषण्डश्चक्री लिङ्गी कुष्ठी वैखानसहरद्विजौ भृतकाध्यापकः शिपिविष्टोऽनग्निको नास्तिको वैराग्यवन्तोऽप्येते न संन्यासार्हाः । संन्यस्ता अपि महावाक्योपदेशे नाधिकारिणः । आरूढपतितापत्यं क्लीबं द्वन्द्वक्लिष्टं शिखाविहीनं क्षीवं तथाङ्गविकलं नैव संन्यस्तुमर्हति ॥ ३ ॥\n\nसंप्रयवसितानां च महापातकिनां तथा ।\nबाल्यानामभिनीतानां संन्यासं नैव कारयेत् ॥ ४ ॥\n\nव्रतयज्ञतपोदानहोमस्वाध्यायवर्जितम् ।\nसदाचारपरिभ्रष्टं संन्यासं नैव कारयेत् ॥ ५ ॥\n\nएते नार्हन्ति संन्यासमातुरेण विना क्रमम् । ॐ भूः स्वाहेति शिखामुत्पाट्य यज्ञोपवीतं बहिर्निक्षिपेत् । यशो बलं ज्ञानं वैराग्यं मेधां प्रयच्छेति यज्ञोपवीतं छित्त्वा ॐ भूः स्वाहेत्यप्सु वस्त्रं कटिसूत्रं च विसृज्य संन्यस्तं मयेति त्रिवारमभिमन्त्रयेत् । संन्यासिनं द्विजं दृष्ट्वा स्थानाच्चलति भास्करः । एष मे मण्डलं भित्त्वा परं ब्रह्माधिगच्छति ॥ ६ ॥\n\nषष्टिं कुलान्यतीतानि षष्टिमागामिकानि च ।\nकुलान्युद्धरते प्राज्ञः संन्यस्तमिति यो वदेत् ॥ ७ ॥\n\nये च सन्तानजा दोषा ये दोषा देहसम्भवाः ।\nप्रैषाग्निर्निर्दहेत्सर्वांस्तुषारार्णिरिव काञ्चनम् ॥ ८ ॥\n\nसखा मां गोपायेति दण्डं परिग्रहेत् । दण्डं तु वैणवं सौम्यं सत्वचं समपर्वकम् । पुण्यस्थलसमुत्पन्नं नानाकल्मषशोधितम् ॥ ९ ॥\n\nअदग्धमहतं कीटैः पर्वग्रन्थिविराजितम् ।\nनासादघ्नं शिरस्तुल्यं भ्रुवोर्वा बिभृयाद्यतिः ॥ १० ॥\n\nदण्डात्मनोस्तु संयोगः सर्वथा तु विधीयते ।\nन दण्डेन विना गच्छेदिषुक्षेपत्रयं बुधः ॥ ११ ॥\n\nजगज्जीवनं जीवनाधारभूतं माते मामन्त्रयस्व सर्वसौम्येति कमण्डलुं परिगृह्य योगपट्टबद्धो भूत्वा यथासुखं विहरेत् ।\nत्यज धर्ममधर्मं च उभे सत्यानृते त्यज ।\nउभे सत्यानृते त्यक्त्वा येन त्यजसि तत्त्यज ॥ १२ ॥",
+      "roman_transliteration": "oṃ catvāriṃśatsaṃskārasampannaḥ sarvato viraktaścittaśuddhimetyāśāsūyerṣyāhaṃkāradagdhvā sādhanacatuṣṭayasampanna eva saṃnyastumarhati |\n\nsaṃnyāse niścayaṃ kṛtvā punaśca na karoti yaḥ |\nsa kuryātkṛcchramātraṃ tu punaḥ saṃnyastumarhati || 1 ||\n\nsaṃnyāsaṃ pātayedyastu patitaṃ nyāsayedyaḥ |\nsaṃnyāsavighnakartā ca trayo’netānpatitānviduḥ || 2 ||\n\natha ṣaṇḍaḥ patito’ṅgavikalaḥ khañjo badhiro’rbhako mūkaḥ pāṣaṇḍaścakrī liṅgī kuṣṭhī vaikhānasaharadvijau bhṛtakādhyāpakaḥ śipiviṣṭo’nagniko nāstiko vairāgyavanto’pyete na saṃnyāsārhāḥ | saṃnyastā api mahāvākyopadeśe nādhikāriṇaḥ | ārūḍhapatitāpatyaṃ klībaṃ dvandvakliṣṭaṃ śikhāvihīnaṃ kṣīvaṃ tathāṅgavikalaṃ naiva saṃnyastumarhati || 3 ||\n\nsaṃprayavasitānāṃ ca mahāpātakināṃ tathā |\nbālyānāmabhinītānāṃ saṃnyāsaṃ naiva kārayet || 4 ||\n\nvratayajñatapodānahomasvādhyāyavarjitam |\nsadācāraparibhraṣṭaṃ saṃnyāsaṃ naiva kārayet || 5 ||\n\nete nārhanti saṃnyāsamātureṇa vinā kramam | oṃ bhūḥ svāheti śikhāmutpāṭya yajñopavītaṃ bahirnikṣipet | yaśo balaṃ jñānaṃ vairāgyaṃ medhāṃ prayaccheti yajñopavītaṃ chittvā oṃ bhūḥ svāhetyapsu vastraṃ kaṭisūtraṃ ca visṛjya saṃnyastaṃ mayeti trivāramabhimantrayet | saṃnyāsinaṃ dvijaṃ dṛṣṭvā sthānāccalati bhāskaraḥ | eṣa me maṇḍalaṃ bhittvā paraṃ brahmādhigacchati || 6 ||\n\nṣaṣṭiṃ kulānyatītāni ṣaṣṭimāgāmikāni ca |\nkulānyuddharate prājñaḥ saṃnyastamiti yo vadet || 7 ||\n\nye ca santānajā doṣā ye doṣā dehasambhavāḥ |\npraiṣāgnirnirdahetsarvāṃstuṣārārṇiriva kāñcanam || 8 ||\n\nsakhā māṃ gopāyeti daṇḍaṃ parigrahet | daṇḍaṃ tu vaiṇavaṃ saumyaṃ satvacaṃ samaparvakam | puṇyasthalasamutpannaṃ nānākalmaṣaśodhitam || 9 ||\n\nadagdhamahataṃ kīṭaiḥ parvagranthivirājitam |\nnāsādaghnaṃ śirastulyaṃ bhruvorvā bibhṛyādyatiḥ || 10 ||\n\ndaṇḍātmanostu saṃyogaḥ sarvathā tu vidhīyate |\nna daṇḍena vinā gacchediṣukṣepatrayaṃ budhaḥ || 11 ||\n\njagajjīvanaṃ jīvanādhārabhūtaṃ māte māmantrayasva sarvasaumyeti kamaṇḍaluṃ parigṛhya yogapaṭṭabaddho bhūtvā yathāsukhaṃ viharet |\ntyaja dharmamadharmaṃ ca ubhe satyānṛte tyaja |\nubhe satyānṛte tyaktvā yena tyajasi tattyaja || 12 ||",
+      "synonyms": [
+        {
+          "term": "sādhana-catuṣṭaya",
+          "meaning": "the fourfold preparation for knowledge: discrimination, dispassion, discipline, and longing for liberation"
+        },
+        {
+          "term": "kṛcchra",
+          "meaning": "a prescribed expiatory austerity"
+        },
+        {
+          "term": "mahāvākya",
+          "meaning": "a great Upaniṣadic declaration about the Self and Brahman"
+        },
+        {
+          "term": "praiṣāgni",
+          "meaning": "the ritual fire or utterance associated with the renunciation rite"
+        },
+        {
+          "term": "daṇḍa",
+          "meaning": "the renouncer’s staff"
+        },
+        {
+          "term": "kamaṇḍalu",
+          "meaning": "a mendicant’s water-pot"
+        },
+        {
+          "term": "yogapaṭṭa",
+          "meaning": "a band used to support the body in meditation"
+        },
+        {
+          "term": "pāṇipātra",
+          "meaning": "the hand used as a vessel for alms"
+        }
+      ],
+      "english_translation": "One who has completed the forty sacraments, become dispassionate in every respect, purified the mind, burned away hope, envy, and egoism, and acquired the fourfold spiritual means is fit to renounce.\n\n1. Whoever resolves to renounce but then does not carry out that resolve should perform a kṛcchra penance; then he may renounce again.\n\n2. Three are called fallen: one who makes another abandon renunciation, one who reinstates a fallen renouncer, and one who obstructs renunciation.\n\n3. The text lists as unfit a eunuch, one fallen from the order, a physically impaired or lame person, a deaf person, a child, a mute, a heretic, one marked with the cakra or another sectarian sign, a leper, a Vaikhānasa, a Hara-dvija, a teacher for hire, a śipiviṣṭa, one without sacred fires, and an atheist. Even if such a person has dispassion, the text says, he is not eligible for renunciation or for instruction in the great sayings. Its further list of disqualifications contains damaged readings in this scan.\n\n4–5. One should not cause a great transgressor or a child to renounce, nor one who is deprived of vows, sacrifice, austerity, gifts, fire offerings, and sacred study, or who has fallen away from good conduct.\n\n6. Those persons are not fit for renunciation except in an emergency and in the prescribed order. Reciting “Oṃ, homage to the head,” he removes the topknot and casts the sacred thread away. He prays, “Grant me renown, strength, knowledge, dispassion, and discernment.” He then casts away the thread, clothing, and waist-cord with the prescribed “Oṃ, svāhā” formulas, and repeats three times, “I have renounced.” At the sight of a twice-born renouncer, the Sun leaves his station: “He pierces my sphere and reaches the supreme Brahman.”\n\n7. The wise person who declares, “He has renounced,” uplifts sixty ancestral lineages and sixty yet to come.\n\n8. The fire of the renunciation proclamation burns away faults born of one’s descendants and faults arising from the body, as fire dispels frost from gold.\n\n9–10. Saying, “Friend, protect me,” the renouncer takes a staff. It should be bamboo, gentle in appearance, retaining its bark, with evenly spaced joints, grown in a sacred place, and free of blemish. It should be unburned, undamaged by insects, and marked by its natural nodes. Its prescribed length is given by comparison with the nose, head, or brows.\n\n11. The union of the staff and the Self is enjoined in every way. The wise renouncer should not go even three arrow-shots without the staff.\n\nThe renouncer takes a water-pot with the invocation, “O life of the world, foundation of life, Mother, protect me, O gentle one,” and, consecrated with the yogic band, wanders at ease.\n\n12. “Abandon dharma and adharma; abandon both truth and untruth. Having abandoned both truth and untruth, abandon even that by which you abandon them.”",
+      "review_flags": [
+        "First-pass translation of second-adhyāya verses 1–12 and adjacent rite instructions; the rest of the Upaniṣad is not yet translated.",
+        "The transcription was corrected against scan page 426; the further eligibility list in verse 3 and selected technical readings still need exact line-by-line collation.",
+        "Several damaged readings in the eligibility list and staff measurements remain uncertain; the translation preserves a cautious sense rather than silently resolving them."
+      ]
+    },
+    {
+      "id": "second-adhyaya-types-and-verses-13-23",
+      "kind": "verse",
+      "locator": "Second adhyāya, four forms and six orders of renunciation; verses 13–23",
+      "original_sanskrit": "वैराग्यसंन्यासी ज्ञानसंन्यासी ज्ञानवैराग्यसंन्यासी कर्मसंन्यासीति चातुर्विध्यमुपागतः । तद्यथा दृष्टानुश्रविकविषयवैतृष्ण्यमेत्य प्राक्पुण्यकर्मविशेषात्संन्यस्तः स वैराग्यसंन्यासी । शास्त्रज्ञानात्पापपुण्यलोकानुभवश्रवणात्प्रपञ्चोपरतो देहवासनां शास्त्रवासनां लोकवासनां त्यक्त्वा वमनान्नमिव प्रवृत्तिं सर्वं हेयं मत्वा साधनचतुष्टयसम्पन्नो यः संन्यस्यति स एव ज्ञानसंन्यासी । क्रमेण सर्वमभ्यस्य सर्वमनुभूय ज्ञानवैराग्याभ्यां स्वरूपानुसन्धानेन देहमात्रावशिष्टः संन्यस्य जातरूपधरो भवति स ज्ञानवैराग्यसंन्यासी । ब्रह्मचर्यं समाप्य गृही भूत्वा वानप्रस्थाश्रममेत्य वैराग्याभावेऽप्याश्रमक्रमानुसारेण यः संन्यस्यति स कर्मसंन्यासी ।\n\nस संन्यासः षड्विधो भवति कुटीचकबहूदकहंसपरमहंसतुरीयातीतावधूताश्चेति । कुटीचकः शिखायज्ञोपवीती दण्डकमण्डलुधरः कौपीनशाटीकन्थाधरः पितृमातृगुर्वाराधनपरः पिठरखनित्रशिक्यादिमात्रसाधनपर एकत्रान्नादनपरः श्वेतोर्ध्वपुण्ड्रधारी त्रिदण्डः । बहूदकः शिखादिकन्थाधरस्त्रिपुण्ड्रधारी कुटीचकवत्सर्वसमो मधुकरवृत्त्याष्टकवलाशी । हंसो जटाधारी त्रिपुण्ड्रोर्ध्वपुण्ड्रधारी असंक्लृप्तमाधूकरान्नाशी कौपीनखण्डतुण्डधारी । परमहंसः शिखायज्ञोपवीतरहितः पञ्चगृहेषु करपात्री एककौपीनधारी शाटीमेकामेकं वैणवं दण्डमेकशाटीधरो वा भस्मोद्धूलनपरः सर्वत्यागी । तुरीयातीतो गोमुखवृत्त्या फलाहारी अन्नाहारी चेद्गृहत्रये देहमात्रावशिष्टो दिगम्बरः कुणपवच्छरीरवृत्तिकः । अवधूतस्त्वनियमः पतिताभिशस्तवर्जनपूर्वकं सर्ववर्णेष्वजगरवृत्त्याहारपरः स्वरूपानुसन्धानपरः ।\n\nजगत्तावदिदं नाहं सवृक्षतृणपर्वतम् । यद्बाह्यं जडमत्यन्तं तत्स्यां कथमहं विभुः ॥ १३ ॥\nकालेनाल्पेन विलयी देहो नाहमचेतनः । जडया कर्णशष्कुल्या कल्पमानक्षणस्थया ॥ १४ ॥\nशून्याकृतिः शून्यभवः शब्दो नाहमचेतनः । त्वचा क्षणविनाशिन्या प्राप्योऽप्राप्योऽयमन्यथा ॥ १५ ॥\nचित्प्रसादोपलब्धात्मा स्पर्शो नाहमचेतनः । लब्धात्मा जिह्वया तुच्छो लोलया लोलसत्तया ॥ १६ ॥\nस्वल्पस्यन्दो द्रव्यनिष्ठो रसो नाहमचेतनः । दृश्यदर्शनयोर्लीनं क्षयिक्षणविनाशिनोः ॥ १७ ॥\nकेवले द्रष्टरि क्षीणं रूपं नाहमचेतनम् । नासया गन्धजडया क्षयिण्या परिकल्पितः ॥ १८ ॥\nपेलवो नियताकारो गन्धो नाहमचेतनः । निर्ममोऽमननः शान्तो गतपञ्चेन्द्रियभ्रमः ॥ १९ ॥\nशुद्धचेतन एवाहं कलाकलनवर्जितः । चैत्यवर्जितचिन्मात्रमहमेवावभासकः ॥ २० ॥\nसबाह्याभ्यन्तरव्यापी निष्कलोऽहं निरञ्जनः । निर्विकल्पचिदाभास एक आत्मास्मि सर्वगः ॥ २१ ॥\nमयैव चेतनेनेमे सर्वे घटपटादयः । सूर्यान्ता अवभासन्ते दीपेनेवात्मतेजसा ॥ २२ ॥\nमयैवैताः स्फुरन्तीह विचित्रेन्द्रियवृत्तयः । तेजसान्तःप्रकाशेन यथाग्निकणपङ्क्तयः ॥ २३ ॥",
+      "roman_transliteration": "vairāgyasaṃnyāsī jñānasaṃnyāsī jñānavairāgyasaṃnyāsī karmasaṃnyāsīti cāturvidhyamupāgataḥ | tadyathā dṛṣṭānuśravikaviṣayavaitṛṣṇyametya prākpuṇyakarmaviśeṣātsaṃnyastaḥ sa vairāgyasaṃnyāsī | śāstrajñānātpāpapuṇyalokānubhavaśravaṇātprapañcoparato dehavāsanāṃ śāstravāsanāṃ lokavāsanāṃ tyaktvā vamanānnamiva pravṛttiṃ sarvaṃ heyaṃ matvā sādhanacatuṣṭayasampanno yaḥ saṃnyasyati sa eva jñānasaṃnyāsī | krameṇa sarvamabhyasya sarvamanubhūya jñānavairāgyābhyāṃ svarūpānusandhānena dehamātrāvaśiṣṭaḥ saṃnyasya jātarūpadharo bhavati sa jñānavairāgyasaṃnyāsī | brahmacaryaṃ samāpya gṛhī bhūtvā vānaprasthāśramametya vairāgyābhāve’pyāśramakramānusāreṇa yaḥ saṃnyasyati sa karmasaṃnyāsī |\n\nsa saṃnyāsaḥ ṣaḍvidho bhavati kuṭīcakabahūdakahaṃsaparamahaṃsaturīyātītāvadhūtāśceti | kuṭīcakaḥ śikhāyajñopavītī daṇḍakamaṇḍaludharaḥ kaupīnaśāṭīkanthādharaḥ pitṛmātṛgurvārādhanaparaḥ piṭharakhanitraśikyādimātrasādhanapara ekatrānnādanaparaḥ śvetordhvapuṇḍradhārī tridaṇḍaḥ | bahūdakaḥ śikhādikanthādharastripuṇḍradhārī kuṭīcakavatsarvasamo madhukaravṛttyāṣṭakavalāśī | haṃso jaṭādhārī tripuṇḍrordhvapuṇḍradhārī asaṃklṛptamādhūkarānnāśī kaupīnakhaṇḍatuṇḍadhārī | paramahaṃsaḥ śikhāyajñopavītarahitaḥ pañcagṛheṣu karapātrī ekakaupīnadhārī śāṭīmekāmekaṃ vaiṇavaṃ daṇḍamekaśāṭīdharo vā bhasmoddhūlanaparaḥ sarvatyāgī | turīyātīto gomukhavṛttyā phalāhārī annāhārī cedgṛhatraye dehamātrāvaśiṣṭo digambaraḥ kuṇapavaccharīravṛttikaḥ | avadhūtastvaniyamaḥ patitābhiśastavarjanapūrvakaṃ sarvavarṇeṣvajagaravṛttyāhāraparaḥ svarūpānusandhānaparaḥ |\n\njagattāvadidaṃ nāhaṃ savṛkṣatṛṇaparvatam | yadbāhyaṃ jaḍamatyantaṃ tatsyāṃ kathamahaṃ vibhuḥ || 13 ||\nkālenālpena vilayī deho nāhamacetanaḥ | jaḍayā karṇaśaṣkulyā kalpamānakṣaṇasthayā || 14 ||\nśūnyākṛtiḥ śūnyabhavaḥ śabdo nāhamacetanaḥ | tvacā kṣaṇavināśinyā prāpyo’prāpyo’yamanyathā || 15 ||\ncitprasādopalabdhātmā sparśo nāhamacetanaḥ | labdhātmā jihvayā tuccho lolayā lolasattayā || 16 ||\nsvalpasyando dravyaniṣṭho raso nāhamacetanaḥ | dṛśyadarśanayorlīnaṃ kṣayikṣaṇavināśinoḥ || 17 ||\nkevale draṣṭari kṣīṇaṃ rūpaṃ nāhamacetanam | nāsayā gandhajaḍayā kṣayiṇyā parikalpitaḥ || 18 ||\npelavo niyatākāro gandho nāhamacetanaḥ | nirmamo’mananaḥ śānto gatapañcendriyabhramaḥ || 19 ||\nśuddhacetana evāhaṃ kalākalanavarjitaḥ | caityavarjitacinmātramahamevāvabhāsakaḥ || 20 ||\nsabāhyābhyantaravyāpī niṣkalo’haṃ nirañjanaḥ | nirvikalpacidābhāsa eka ātmāsmi sarvagaḥ || 21 ||\nmayaiva cetaneneme sarve ghaṭapaṭādayaḥ | sūryāntā avabhāsante dīpenevātmatejasā || 22 ||\nmayaivaitāḥ sphurantīha vicitrendriyavṛttayaḥ | tejasāntaḥprakāśena yathāgnikaṇapaṅktayaḥ || 23 ||",
+      "synonyms": [
+        {
+          "term": "vairāgya-saṃnyāsa",
+          "meaning": "renunciation grounded in dispassion"
+        },
+        {
+          "term": "jñāna-saṃnyāsa",
+          "meaning": "renunciation grounded in knowledge"
+        },
+        {
+          "term": "jātarūpa",
+          "meaning": "the “golden” or bare renouncer’s form; interpretation is provisional"
+        },
+        {
+          "term": "kuṭīcaka",
+          "meaning": "a renunciant order associated with a hut and a limited set of ritual implements"
+        },
+        {
+          "term": "bahūdaka",
+          "meaning": "a renunciant order sustained by alms from many places"
+        },
+        {
+          "term": "paramahaṃsa",
+          "meaning": "the highest renunciant order"
+        },
+        {
+          "term": "turīyātīta",
+          "meaning": "one who has gone beyond the fourth state"
+        },
+        {
+          "term": "avadhūta",
+          "meaning": "a renouncer beyond ordinary rules"
+        },
+        {
+          "term": "ajagara-vṛtti",
+          "meaning": "the python-like way of accepting whatever comes without seeking"
+        },
+        {
+          "term": "vāsanā",
+          "meaning": "a latent tendency or impression"
+        }
+      ],
+      "english_translation": "Renunciation is fourfold: renunciation through dispassion, through knowledge, through knowledge and dispassion together, and through the prescribed sequence of action. One who renounces after becoming free of craving for objects seen in this world and those promised in scripture, through the particular merit of past deeds, is a renouncer through dispassion. One who, through scriptural knowledge and hearing about the results of merit and wrongdoing, withdraws from the manifold world; gives up the latent tendencies tied to the body, scripture, and society; regards activity as something to be discarded like vomited food; and renounces with the fourfold preparation is a renouncer through knowledge. One who has successively practiced and experienced all things, inquired into his true nature through knowledge and dispassion, and, with only the body remaining, renounces and takes the “jātarūpa” form is a renouncer through knowledge and dispassion. One who completes studenthood, becomes a householder, enters the forest-dweller stage, and renounces according to the life-stage sequence, even without dispassion, is a renouncer through prescribed action.\n\nRenunciation is of six kinds: kuṭīcaka, bahūdaka, haṃsa, paramahaṃsa, turīyātīta, and avadhūta. The kuṭīcaka wears a topknot and sacred thread, carries a staff and water-pot, wears a loincloth, wrapper, and patched garment, serves his parents and teacher, keeps only a few implements such as a vessel, spade, and sling-bag, takes food in one place, wears a white vertical mark, and carries a triple staff. The bahūdaka wears the topknot and patched garment, bears three horizontal ash marks, is even-minded like the kuṭīcaka, and eats eight mouthfuls obtained in the bee-like manner. The haṃsa wears matted hair and the sectarian marks, eats alms not arranged in advance, gathered like a bee, and wears a small torn loincloth. The paramahaṃsa has neither topknot nor sacred thread, begs at five houses using his hand as a bowl, wears one loincloth, carries at most one garment or bamboo staff, smears himself with ash, and has renounced everything. The turīyātīta follows the “cow-mouth” way of eating, lives on fruit or, if taking cooked food, begs at three houses; only the body remains, he is sky-clad, and he treats the body as a corpse. The avadhūta has no fixed rule; avoiding the fallen and accused, he accepts food among all social classes in the python-like manner and remains intent on inquiry into his true nature.\n\n13. “This whole world—with its trees, grass, and mountains—is not I. That which is external and wholly inert: how could that be I, the all-pervading one?”\n\n14–15. “The body, which dissolves in a short time, is insentient and is not I. Sound, empty in form and origin, is not my conscious Self. This [object of touch] may or may not be reached through skin that perishes in an instant.”\n\n16–18. “Touch, known through the favor of consciousness, is insentient and is not I. Taste is obtained through the tongue, fickle and petty. Taste, slight in its flow and lodged in a material thing, is not I; it dissolves into what is seen and the seeing, both perishable and momentary. Form, which fades in the solitary witness, is not the insentient Self; the perishable nose, dull with respect to smell, projects its object.”\n\n19. “Odor, subtle and of determinate form, is not I. I am without possessiveness and discursive thought, peaceful, and free from the delusion of the five senses.”\n\n20–21. “I alone am pure consciousness, free from division into parts, the illuminator that is consciousness alone, free of objects of thought. Pervading within and without, partless and stainless, I am the one all-pervading Self, the appearance of consciousness free from conceptual distinctions.”\n\n22–23. “By me, consciousness itself, all these things—from pots and cloths to the sun—are illumined, as by the lamp of the Self’s own light. These varied activities of the senses shine forth here through me alone, through inner radiance, like rows of sparks from a fire.”",
+      "review_flags": [
+        "First-pass translation of the renunciation typology and second-adhyāya verses 13–23; later verses and the colophon remain untranslated.",
+        "The transcription follows the selected 1917 scan with the aid of an alternate IAST witness; line-by-line orthographic collation against scan pages 426–427 remains pending.",
+        "The technical expression jātarūpa and several sensory-object clauses are provisional."
+      ]
+    },
+    {
+      "id": "second-adhyaya-verses-24-39",
+      "kind": "verse",
+      "locator": "Second adhyāya, verses 24–39",
+      "original_sanskrit": "अनन्तानन्दसंभोगा परोपशमशालिनी ।\nशुद्धेयं चिन्मयी दृष्टिर्जयत्यखिलदृष्टिषु ॥ २४॥\nसर्वभावान्तरस्थाय चैत्यमुक्तचिदात्मने ।\nप्रत्यक्चैतन्यरूपाय मह्यमेव नमो नमः ॥ २५॥\nविचित्राः शक्तयः स्वच्छाः समा या निर्विकारया ।\nचिता क्रियन्ते समया कलाकलनमुक्तया ॥ २६॥\nकालत्रयमुपेक्षित्र्या हीनायाश्चैत्यबन्धनैः ।\nचितश्चैत्यमुपेक्षित्र्याः समतैवावशिष्यते ॥ २७॥\nसा हि वाचामगम्यत्वादसत्तामिव शाश्वतीम् ।\nनैरात्मसिद्धात्मदशामुपयातैव शिष्यते ॥ २८॥\nईहानीहामयैरन्तर्या चिदावलिता मलैः ।\nसा चिन्नोत्पादितुं शक्ता पाशबद्धेव पक्षिणी ॥ २९॥\nइच्छाद्वेषसमुत्थेन द्वन्द्वमोहेन जन्तवः ।\nधराविवरमग्नानां कीटानां समतां गताः ॥ ३०॥\nआत्मनेऽस्तु नमो मह्यमविच्छिन्नचिदात्मने ।\nपरामृष्टोऽस्मि लब्धोऽस्मि प्रोदितोऽस्म्यचिरादहम् ।\nउद्धृतोऽस्मि विकल्पेभ्यो योऽस्मि सोऽस्मि नमोऽस्तु ते ॥ ३१॥\nतुभ्यं मह्यमनन्ताय मह्यं तुभ्यं चिदात्मने ।\nनमस्तुभ्यं परेशाय नमो मह्यं शिवाय च ॥ ३२॥\nतिष्ठन्नपि हि नासीनो गच्छन्नपि न गच्छति ।\nशान्तोऽपि व्यवहारस्थः कुर्वन्नपि न लिप्यते ॥ ३३॥\nसुलभाश्रममत्यन्तं सुलेशाश्रमवर्जितः ।\nशरीरपङ्ककुहरे सर्वभोगेषु बद्धः ॥ ३४॥\nन मे भोगस्थितौ वाञ्छा न मे भोगविसर्जने ।\nयदायाति तदायातु यत्रयाति प्रयातु तत् ॥ ३५॥\nमनसा मनसि छिन्ने निरहंकारं गते ।\nभावेन गलिते भावे स्वस्वस्थितस्थामि केवलः ॥ ३६॥\nनिर्ममं निरहंकारं निर्मनस्कमनाहितम् ।\nकेवलास्पन्दशुद्धात्मन्येव तिष्ठति मे रिपुः ॥ ३७॥\nतृणाग्रसुगुणं छित्वा मच्छरीरकपञ्जरात् ।\nन जाने क गतौऽस्मि निरहंकारलक्षणी ॥ ३८॥\nयस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते ।\nयः समः सर्वभूतेषु जीवितं तस्य शोभते ॥ ३९॥",
+      "roman_transliteration": "anantānandasaṃbhogā paropaśamaśālinī |\nśuddheyaṃ cinmayī dṛṣṭirjayatyakhiladṛṣṭiṣu || 24||\nsarvabhāvāntarasthāya caityamuktacidātmane |\npratyakcaitanyarūpāya mahyameva namo namaḥ || 25||\nvicitrāḥ śaktayaḥ svacchāḥ samā yā nirvikārayā |\ncitā kriyante samayā kalākalanamuktayā || 26||\nkālatrayamupekṣitryā hīnāyāścaityabandhanaiḥ |\ncitaścaityamupekṣitryāḥ samataivāvaśiṣyate || 27||\nsā hi vācāmagamyatvādasattāmiva śāśvatīm |\nnairātmasiddhātmadaśāmupayātaiva śiṣyate || 28||\nīhānīhāmayairantaryā cidāvalitā malaiḥ |\nsā cinnotpādituṃ śaktā pāśabaddheva pakṣiṇī || 29||\nicchādveṣasamutthena dvandvamohena jantavaḥ |\ndharāvivaramagnānāṃ kīṭānāṃ samatāṃ gatāḥ || 30||\nātmane’stu namo mahyamavicchinnacidātmane |\nparāmṛṣṭo’smi labdho’smi prodito’smyacirādaham |\nuddhṛto’smi vikalpebhyo yo’smi so’smi namo’stu te || 31||\ntubhyaṃ mahyamanantāya mahyaṃ tubhyaṃ cidātmane |\nnamastubhyaṃ pareśāya namo mahyaṃ śivāya ca || 32||\ntiṣṭhannapi hi nāsīno gacchannapi na gacchati |\nśānto’pi vyavahārasthaḥ kurvannapi na lipyate || 33||\nsulabhāśramamatyantaṃ suleśāśramavarjitaḥ |\nśarīrapaṅkakuhare sarvabhogeṣu baddhaḥ || 34||\nna me bhogasthitau vāñchā na me bhogavisarjane |\nyadāyāti tadāyātu yatrayāti prayātu tat || 35||\nmanasā manasi chinne nirahaṃkāraṃ gate |\nbhāvena galite bhāve svasvasthitasthāmi kevalaḥ || 36||\nnirmamaṃ nirahaṃkāraṃ nirmanaskamanāhitam |\nkevalāspandaśuddhātmanyeva tiṣṭhati me ripuḥ || 37||\ntṛṇāgrasuguṇaṃ chitvā maccharīrakapañjarāt |\nna jāne ka gatau’smi nirahaṃkāralakṣaṇī || 38||\nyasya nāhaṃkṛto bhāvo buddhiryasya na lipyate |\nyaḥ samaḥ sarvabhūteṣu jīvitaṃ tasya śobhate || 39||",
+      "synonyms": [
+        {
+          "term": "paropaśama",
+          "meaning": "supreme stillness or cessation"
+        },
+        {
+          "term": "pratyakcaitanya",
+          "meaning": "inward or interior consciousness"
+        },
+        {
+          "term": "nairātmya",
+          "meaning": "selflessness; absence of a separate ego-self"
+        },
+        {
+          "term": "dvandvamोहa",
+          "meaning": "delusion caused by pairs of opposites"
+        },
+        {
+          "term": "ṣaṭpada",
+          "meaning": "a six-footed creature, especially a bee"
+        },
+        {
+          "term": "tṛṣṇā",
+          "meaning": "thirst, craving"
+        }
+      ],
+      "english_translation": "24. This vision, made of pure consciousness, is filled with limitless bliss and steeped in supreme tranquility; it triumphs over every other vision.\n\n25. Again and again I bow to myself, the conscious Self dwelling within all states of being, whose nature is inward consciousness, released from objects of awareness.\n\n26–27. The varied, clear powers arise through consciousness, even and free from change, free from divisions and conceptual construction. When the three times and the bonds of objects of awareness are set aside, only the evenness of consciousness remains.\n\n28. Inaccessible to speech, it remains like an eternal non-being, as though it had attained the state of the Self established in freedom from separate selfhood.\n\n29–30. Consciousness, veiled by the impurities of desire and its absence, is unable to manifest, like a bird bound in a snare. Through the delusion of opposites born of desire and aversion, beings become like insects submerged in a hole in the earth.\n\n31. Homage to myself, the uninterrupted conscious Self. I have been touched; I have been found; I have arisen before long; I have been lifted beyond distinctions. I am what I am—homage to you.\n\n32. Homage to you, to me, the endless one; to me, to you, the Self of consciousness. Homage to you, Supreme Lord; homage also to me, the auspicious Self.\n\n33. Though standing, he is not seated; though walking, he does not go. Though peaceful, he engages in ordinary affairs; though acting, he is not stained.\n\n34. The supreme state of life is readily attained, free from even the least of life’s stages; yet [the embodied being] is bound amid all enjoyments in the muddy hollow of the body.\n\n35. I have no longing for the condition of enjoyment, nor for its relinquishment. Let whatever comes come; let it go wherever it goes.\n\n36. When the mind is severed from the mind, and [the sense of] “I” has gone; when feeling has dissolved through insight into feeling, I abide alone in my own state.\n\n37. My adversary [the mind or ego] abides only in the pure Self, free of vibration, possessiveness, ego, mental activity, and desire.\n\n38. Having cut the excellent cord at the tip of the grass [a difficult reading] from this body-cage, I do not know where I have gone, marked as I am by egolessness.\n\n39. He whose sense of “I” is absent, whose intellect is unstained, and who is even toward all beings—his life is well lived.",
+      "review_flags": [
+        "First-pass English follows a collated independent Sanskrit witness (Sanskrit Documents) for verses 24–39; readings must still be checked against the selected 1917 scan on pages 427–428.",
+        "Verses 34–38 contain difficult, possibly corrupt readings in the witness; provisional translations are flagged."
+      ]
+    },
+    {
+      "id": "second-adhyaya-verses-40-58",
+      "kind": "verse",
+      "locator": "Second adhyāya, verses 40–58",
+      "original_sanskrit": "योऽन्तःशीतलया बुद्ध्या रागद्वेषविमुक्तया ।\nसाक्षिवत्पश्यतीदं हि जीवितं तस्य शोभते ॥ ४०॥\nयेन सम्यक्परिज्ञाय हेयोपादेयमुज्झता ।\nचित्तस्यान्तेऽर्पितं चित्तं जीवितं तस्य शोभते ॥ ४१॥\nग्राह्यग्राहकसंबन्धे क्षीणे शान्तिरुदेत्यलम् ।\nस्थितिमभ्यागता शान्तिर्मोक्षनामाभिधीयते ॥ ४२॥\nभ्रष्टबीजोपमा भूयो जन्माङ्कुरविवर्जिता ।\nहृदि जीवन्मुक्तानां शुद्धा भवति वासना ॥ ४३॥\nपावनी परमोदारा शुद्धसत्त्वानुपातिनी ।\nआत्मध्यानमयी नित्या सुषुप्तिस्थेव तिष्ठति ॥ ४४॥\nचेतनं चित्तरिक्तं हि प्रत्यक्चेतनमुच्यते ।\nनिर्मनस्कस्वभावत्वान्न तत्र कलनामलम् ॥ ४५॥\nसा सत्यता सा शिवता सावस्था पारमात्मिकी ।\nसर्वज्ञता सा संतृप्तिर्न तु यत्र मनः क्षतम् ॥ ४६॥\nप्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।\nनिरस्तमननानन्दः संविन्मात्रपरोऽस्म्यहम् ॥ ४७॥\nमलं संवेद्यमुत्सृज्य मनो निर्मूलयन्परम् ।\nआशापाशानलं छित्त्वा संविन्मात्रपरोऽस्म्यहम् ॥ ४८॥\nअशुभाशुभसंकल्पः संशान्तोऽस्मि निरामयः ।\nनष्टेष्टानिष्टकलनः संविन्मात्रपरोऽस्म्यहम् ॥ ४९॥\nआत्मतापरते त्यक्त्वा निर्विभागो जगत्स्थितौ ।\nवज्रस्तम्भवदात्मानमवलम्ब्य स्थिरोऽस्म्यहम् ॥ ५०॥\nनिर्मलायां निराशायां स्वसंवित्तौ स्थितोऽस्म्यहम् ।\nईहितानीहितैर्मुक्तो हेयोपादेयवर्जितः ॥ ५१॥\nकदान्तस्तोषमेष्यामि स्वप्रकाशपदे स्थितः ।\nकदोपशान्तमननो धरणीधरकन्दरे ॥ ५२॥\nसमेष्यामि शिलासाम्यं निर्विकल्पसमाधिना ।\nनिरंशध्यानविश्रान्तिमूकस्य मम मस्तके ॥ ५३॥\nकदा तृणं करिष्यन्ति कुलायं वनपक्षिणः ।\nसंकल्पपादपं तृष्णालतं छित्त्वा मनोवनम् ॥ ५४॥\nविततां भुवमासाद्य विहरामि यथासुखम् ।\nपदं तदनु यातोऽस्मि केवलोऽस्मि जयाम्यहम् ॥ ५५॥\nनिर्वाणोऽस्मि निरीहोऽस्मि निरंशोऽस्मि निरीप्सितः ।\nस्वच्छतोर्जितता सत्ता हृद्यता सत्यता ज्ञता ॥ ५६॥\nआनन्दितोपशमता सदा प्रमुदितोदिता ।\nपूर्णतोदारता सत्या कान्तिसत्ता सदैकता ॥ ५७॥\nइत्येवं चिन्तयन्भिक्षुः स्वरूपस्थितिमञ्जसा ।\nनिर्विकल्पस्वरूपज्ञो निर्विकल्पो बभूव ह ॥ ५८॥",
+      "roman_transliteration": "yo’ntaḥśītalayā buddhyā rāgadveṣavimuktayā |\nsākṣivatpaśyatīdaṃ hi jīvitaṃ tasya śobhate || 40||\nyena samyakparijñāya heyopādeyamujjhatā |\ncittasyānte’rpitaṃ cittaṃ jīvitaṃ tasya śobhate || 41||\ngrāhyagrāhakasaṃbandhe kṣīṇe śāntirudetyalam |\nsthitimabhyāgatā śāntirmokṣanāmābhidhīyate || 42||\nbhraṣṭabījopamā bhūyo janmāṅkuravivarjitā |\nhṛdi jīvanmuktānāṃ śuddhā bhavati vāsanā || 43||\npāvanī paramodārā śuddhasattvānupātinī |\nātmadhyānamayī nityā suṣuptistheva tiṣṭhati || 44||\ncetanaṃ cittariktaṃ hi pratyakcetanamucyate |\nnirmanaskasvabhāvatvānna tatra kalanāmalam || 45||\nsā satyatā sā śivatā sāvasthā pāramātmikī |\nsarvajñatā sā saṃtṛptirna tu yatra manaḥ kṣatam || 46||\npralapanvisṛjangṛhṇannunmiṣannimiṣannapi |\nnirastamananānandaḥ saṃvinmātraparo’smyaham || 47||\nmalaṃ saṃvedyamutsṛjya mano nirmūlayanparam |\nāśāpāśānalaṃ chittvā saṃvinmātraparo’smyaham || 48||\naśubhāśubhasaṃkalpaḥ saṃśānto’smi nirāmayaḥ |\nnaṣṭeṣṭāniṣṭakalanaḥ saṃvinmātraparo’smyaham || 49||\nātmatāparate tyaktvā nirvibhāgo jagatsthitau |\nvajrastambhavadātmānamavalambya sthiro’smyaham || 50||\nnirmalāyāṃ nirāśāyāṃ svasaṃvittau sthito’smyaham |\nīhitānīhitairmukto heyopādeyavarjitaḥ || 51||\nkadāntastoṣameṣyāmi svaprakāśapade sthitaḥ |\nkadopaśāntamanano dharaṇīdharakandare || 52||\nsameṣyāmi śilāsāmyaṃ nirvikalpasamādhinā |\nniraṃśadhyānaviśrāntimūkasya mama mastake || 53||\nkadā tṛṇaṃ kariṣyanti kulāyaṃ vanapakṣiṇaḥ |\nsaṃkalpapādapaṃ tṛṣṇālataṃ chittvā manovanam || 54||\nvitatāṃ bhuvamāsādya viharāmi yathāsukham |\npadaṃ tadanu yāto’smi kevalo’smi jayāmyaham || 55||\nnirvāṇo’smi nirīho’smi niraṃśo’smi nirīpsitaḥ |\nsvacchatorjitatā sattā hṛdyatā satyatā jñatā || 56||\nānanditopaśamatā sadā pramuditoditā |\npūrṇatodāratā satyā kāntisattā sadaikatā || 57||\nityevaṃ cintayanbhikṣuḥ svarūpasthitimañjasā |\nnirvikalpasvarūpajño nirvikalpo babhūva ha || 58||",
+      "synonyms": [
+        {
+          "term": "sākṣivat",
+          "meaning": "as a witness"
+        },
+        {
+          "term": "grāhya-grāhaka",
+          "meaning": "the grasped and the grasper"
+        },
+        {
+          "term": "vāsanā",
+          "meaning": "latent impression or tendency"
+        },
+        {
+          "term": "saṃvid",
+          "meaning": "consciousness, awareness"
+        },
+        {
+          "term": "nirvikalpa-samādhi",
+          "meaning": "absorption free of conceptual distinctions"
+        }
+      ],
+      "english_translation": "40. He whose inward understanding is cool and free from attachment and aversion, and who sees this as a witness, lives well.\n\n41. He who has rightly discerned, relinquished what is to be rejected and accepted, and placed the mind at the mind’s end lives well.\n\n42. When the relation between grasped object and grasper has ceased, profound peace arises. That peace, established as abiding stillness, is called liberation.\n\n43–44. In those liberated while living, the pure latent tendency in the heart is like a seed whose germ has been destroyed, incapable of sprouting into birth again. It is purifying, supremely generous, aligned with pure goodness, ever formed of meditation on the Self, and remains as if in deep sleep.\n\n45–46. Consciousness free from mind is called inward consciousness; because its nature is free of mind, no stain of conceptual construction is there. That is truth, auspiciousness, and the supreme state; it is omniscience and fulfillment, where the mind is no longer impaired.\n\n47–51. Whether speaking, releasing, grasping, opening or closing the eyes, I am intent on awareness alone, bliss beyond thought. Abandoning what is perceived as impurity, uprooting the mind, and cutting the blaze of hope’s bonds, I am intent on awareness alone. I am pacified, free of affliction and of harmful or beneficial constructs; distinctions of the desired and undesired have ended. I have relinquished fixation on Self and other; undivided amid the world, I stand firm, relying on myself like a pillar of diamond. Established in stainless, desireless self-awareness, I am free of wishes and their absence, and of what should be rejected or accepted.\n\n52–54. When will I attain inward contentment, established in the self-luminous state? When will my thought grow quiet in a mountain cave? Through undivided absorption, when will I become like a stone, resting in wordless meditation without parts? When will forest birds make their nests in my hair, after I have cut down the mind-forest’s tree of thought and creeper of craving?\n\n55. Reaching the vast earth, I shall roam at ease. I have arrived at that state; I am alone; I am victorious.\n\n56–57. I am extinguished, desireless, without parts, free from longing: clarity, strength, being, tenderness, truth, and knowing. I am bliss, tranquility, constant gladness and awakening, fullness, generosity, reality, radiance, being, and unity.\n\n58. Thus contemplating, the mendicant readily became established in his own nature: knowing the nonconceptual state, he became free of conceptual distinctions.",
+      "review_flags": [
+        "First-pass translation follows a Sanskrit Documents witness for verses 40–58; selected 1917 scan collation remains pending.",
+        "Several lines in verses 41, 46, and 52–56 appear difficult or corrupt; English preserves a cautious provisional sense."
+      ]
+    },
+    {
+      "id": "second-adhyaya-prose-and-verse-59",
+      "kind": "prose",
+      "locator": "Second adhyāya, instruction on the stages and conduct of renunciants; concluding with verse 59",
+      "original_sanskrit": "आतुरो जीवति चेत्क्रमसंन्यासः कर्तव्यः । न शूद्रस्त्रीपतितोदक्या संभाषणम् । न यतेर्देवपूजनोत्सवदर्शनम् । तस्मान्न संन्यासिन एष लोकः । आतुरकुटीचकयोर्भूलोकभुवर्लोकौ । बहूदकस्य स्वर्गलोकः । हंसस्य तपोलोकः । परमहंसस्य सत्यलोकः । तुरीयातीतावधूतयोः स्वात्मन्येव कैवल्यं स्वरूपानुसन्धानेन भ्रमरकीटन्यायवत् । स्वरूपानुसन्धानव्यतिरिक्तान्यशास्त्राभ्यास उष्ट्रकुङ्कुमभारवद्व्यर्थः । न योगशास्त्रप्रवृत्तिः । न साङ्ख्यशास्त्राभ्यासः । न मन्त्रतन्त्रव्यापारः । नेतरशास्त्रप्रवृत्तिर्यतेरस्ति । अस्ति चेच्छवालङ्कारवत्कर्माचर विद्यादूरः । न परिव्राण्नामसङ्कीर्तनपरो यद्यत्कर्म करोति तत्तत्फलमनुभवति । एरण्डतैलफेनवत्सर्वं परित्यजेत् । न देवताप्रसादग्रहणम् । न बाह्यदेवाभ्यर्चनं कुर्यात् । स्वव्यतिरिक्तं सर्वं त्यक्त्वा मधुकरवृत्त्याहारमाहरन्कृशीभूत्वा मेदोवृद्धिमकुर्वन्विहरेत् । माधूकरेण करपात्रेणास्यपात्रेण वा कालं नयेत् । आत्मसंमितमाहारमाहरेदात्मवान्यतिः । आहारस्य च भागौ द्वौ तृतीयमुदकस्य च । वायोः सञ्चरणार्थाय चतुर्थमवशेषयेत् ॥ ५९॥",
+      "roman_transliteration": "āturo jīvati cetkramasaṃnyāsaḥ kartavyaḥ | na śūdrastrīpatitodakyā saṃbhāṣaṇam | na yaterdevapūjanotsavadarśanam | tasmānna saṃnyāsina eṣa lokaḥ | āturakuṭīcakayorbhūlokabhuvarlokau | bahūdakasya svargalokaḥ | haṃsasya tapolokaḥ | paramahaṃsasya satyalokaḥ | turīyātītāvadhūtayoḥ svātmanyeva kaivalyaṃ svarūpānusandhānena bhramarakīṭanyāyavat | svarūpānusandhānavyatiriktānyaśāstrābhyāsa uṣṭrakuṅkumabhāravadvyarthaḥ | na yogaśāstrapravṛttiḥ | na sāṅkhyaśāstrābhyāsaḥ | na mantratantravyāpāraḥ | netaraśāstrapravṛttiryaterasti | asti cecchavālaṅkāravatkarmācara vidyādūraḥ | na parivrāṇnāmasaṅkīrtanaparo yadyatkarma karoti tattatphalamanubhavati | eraṇḍatailaphenavatsarvaṃ parityajet | na devatāprasādagrahaṇam | na bāhyadevābhyarcanaṃ kuryāt | svavyatiriktaṃ sarvaṃ tyaktvā madhukaravṛttyāhāramāharankṛśībhūtvā medovṛddhimakurvanviharet | mādhūkareṇa karapātreṇāsyapātreṇa vā kālaṃ nayet | ātmasaṃmitamāhāramāharedātmavānyatiḥ | āhārasya ca bhāgau dvau tṛtīyamudakasya ca | vāyoḥ sañcaraṇārthāya caturthamavaśeṣayet || 59||",
+      "synonyms": [
+        {
+          "term": "ātura",
+          "meaning": "one who is gravely ill or at the point of death"
+        },
+        {
+          "term": "mādhūkāra",
+          "meaning": "alms gathered like a bee"
+        },
+        {
+          "term": "svarūpānusandhāna",
+          "meaning": "inquiry into one’s own true nature"
+        }
+      ],
+      "english_translation": "If one who is gravely ill remains alive, renunciation is to be undertaken in due order. A renouncer should not converse with a Śūdra woman, a fallen person, or a menstruating woman, nor attend temple festivals. Therefore this world is not for the renouncer. The renouncer of the kuṭīcaka order attains the earthly and atmospheric worlds; the bahūdaka, heaven; the haṃsa, the world of austerity; and the paramahaṃsa, the world of truth. For the turīyātīta and avadhūta, liberation is in their own Self through inquiry into their true nature, as in the analogy of the bee and the worm. Study of other scriptures apart from this inquiry is fruitless, like a camel carrying saffron. The renouncer should not pursue Yoga treatises, Sāṃkhya study, mantra or tantra practices, or other scriptural occupations; if he does, he acts like a dog wearing ornaments and is far from knowledge. A wandering renouncer who busies himself with chanting names experiences the fruits of whatever actions he performs. He should give all this up like foam on castor oil, neither accepting offerings to deities nor worshipping external deities. Giving up everything apart from the Self, he should wander, lean, taking food in the bee-like manner without increasing bodily fat. He should pass his time with alms gathered like a bee, using his hand or mouth as a bowl. The self-controlled renouncer should take food measured to himself: two portions of food, a third of water, and leave the fourth for the movement of breath. Thus ends verse 59.",
+      "review_flags": [
+        "Provisional translation from the Sanskrit Documents witness; verify these prose prescriptions and verse 59 against the selected 1917 scan, particularly wording and sectarian variants."
+      ]
+    },
+    {
+      "id": "second-adhyaya-verses-60-78",
+      "kind": "verse",
+      "locator": "Second adhyāya, alms and food discipline (verses 60–78)",
+      "original_sanskrit": "भैक्षेण वर्तयेन्नित्यं नैकान्नाशी भवेत्क्वचित् ।\nनिरीक्षन्ते त्वनुद्विग्नास्तद्गृहं यत्नतो व्रजेत् ॥ ६०॥\nपञ्चसप्तगृहाणां तु भिक्षामिच्छेत्क्रियावताम् ।\nगोदोहमात्रमाकाङ्क्षेन्निष्क्रान्तो न पुनर्व्रजेत् ॥ ६१॥\nनक्ताद्वरश्चोपवास उपवासादयाचितः ।\nअयाचिताद्वरं भैक्ष्यं तस्माद्भैक्षेण वर्धयेत् ॥ ६२॥\nनैव सव्यापसव्येन भिक्षाकाले विशेद्गृहान् ।\nनातिक्रामेद्गृहं मोहाद्यत्र दोषो न विद्यते ॥ ६३॥\nश्रोत्रियान्नं न भिक्षेत श्रद्धाभक्तिबहिष्कृतम् ।\nव्रात्यस्यापि गृहे भिक्षेच्छ्रद्धाभक्तिपुरस्कृते ॥ ६४॥\nमाधूकरमसङ्क्लृप्तं प्राक्प्रणीतमयाचितम् ।\nतात्कालिकं चोपपन्नं भैक्षं पञ्चविधं स्मृतम् ॥ ६५॥\nमनःसङ्कल्परहितांस्त्रीन्गृहान्पञ्च सप्त वा ।\nमधुमक्षिकवत्कृत्वा माधूकरमिति स्मृतम् ॥ ६६॥\nप्रातःकाले च पूर्वेद्युर्यद्भक्तैः प्राथितं मुहुः ।\nतद्भैक्षं प्राक्प्रणीतं स्यात्स्थितिं कुर्यात्तथापि वा ॥ ६७॥\nभिक्षाटनसमुद्योगाद्येन केन निमन्त्रितम् ।\nअयाचितं तु तद्भैक्षं भोक्तव्यं च मुमुक्षुभिः ॥ ६८॥\nउपस्थानेन यत्प्रोक्तं भिक्षार्थं ब्राह्मणेन तत् ।\nतात्कालिकमिति ख्यातं भोक्तव्यं यतिभिस्तदा ॥ ६९॥\nसिद्धमन्नं यदानीतं ब्राह्मणेन मठं प्रति ।\nउपपन्नमिति प्राहुर्मुनयो मोक्षकाङ्क्षिणः ॥ ७०॥\nचरेन्माधूकरं भैक्षं यतिर्म्लेच्छकुलादपि ।\nएकान्नं नतु भुञ्जीत बृहस्पतिसमादपि ।\nयाचितायाचिताभ्यां च भिक्षाभ्यां कल्पयेत्स्थितिम् ॥ ७१॥\nन वायुः स्पर्शदोषेण नाग्निर्दहनकर्मणा ।\nनापो मूत्रपुरीषाभ्यां नान्नदोषेण मस्करी ॥ ७२॥\nविधूमे सन्नमुसले व्यङ्गारे भुक्तवज्जने ।\nकालेऽपराह्णे भूयिष्ठे भिक्षाचरणमाचरेत् ॥ ७३॥\nअभिशस्तं च पतितं पाषण्डं देवपूजकम् ।\nवर्जयित्वा चरेद्भैक्षं सर्ववर्णेषु चापदि ॥ ७४॥\nघृतं स्वमूत्रसदृशं मधु स्यात्सुरया समम् ।\nतैलं सूकरमूत्रं स्यात्सूपं लशुनसंमितम् ॥ ७५॥\nमाषापूपादि गोमांसं क्षीरं मूत्रसमं भवेत् ।\nतस्मात्सर्वप्रयत्नेन घृतादीन्वर्जयेद्यतिः ।\nघृतसूपादिसंयुक्तमन्नं नाद्यात्कदाचन ॥ ७६॥\nपात्रमस्य भवेत्पाणिस्तेन नित्यं स्थितिं नयेत् ।\nपाणिपात्रश्चरन्योगी नासकृद्भैक्षमाचरेत् ॥ ७७॥\nआस्येन तु यदाहारं गोवन्मृगयते मुनिः ।\nतदा समः स्यात्सर्वेषु सोऽमृतत्वाय कल्पते ॥ ७८॥",
+      "roman_transliteration": "bhaikṣeṇa vartayennityaṃ naikānnāśī bhavetkvacit |\nnirīkṣante tvanudvignāstadgṛhaṃ yatnato vrajet || 60||\npañcasaptagṛhāṇāṃ tu bhikṣāmicchetkriyāvatām |\ngodohamātramākāṅkṣenniṣkrānto na punarvrajet || 61||\nnaktādvaraścopavāsa upavāsādayācitaḥ |\nayācitādvaraṃ bhaikṣyaṃ tasmādbhaikṣeṇa vardhayet || 62||\nnaiva savyāpasavyena bhikṣākāle viśedgṛhān |\nnātikrāmedgṛhaṃ mohādyatra doṣo na vidyate || 63||\nśrotriyānnaṃ na bhikṣeta śraddhābhaktibahiṣkṛtam |\nvrātyasyāpi gṛhe bhikṣecchraddhābhaktipuraskṛte || 64||\nmādhūkaramasaṅklṛptaṃ prākpraṇītamayācitam |\ntātkālikaṃ copapannaṃ bhaikṣaṃ pañcavidhaṃ smṛtam || 65||\nmanaḥsaṅkalparahitāṃstrīngṛhānpañca sapta vā |\nmadhumakṣikavatkṛtvā mādhūkaramiti smṛtam || 66||\nprātaḥkāle ca pūrvedyuryadbhaktaiḥ prāthitaṃ muhuḥ |\ntadbhaikṣaṃ prākpraṇītaṃ syātsthitiṃ kuryāttathāpi vā || 67||\nbhikṣāṭanasamudyogādyena kena nimantritam |\nayācitaṃ tu tadbhaikṣaṃ bhoktavyaṃ ca mumukṣubhiḥ || 68||\nupasthānena yatproktaṃ bhikṣārthaṃ brāhmaṇena tat |\ntātkālikamiti khyātaṃ bhoktavyaṃ yatibhistadā || 69||\nsiddhamannaṃ yadānītaṃ brāhmaṇena maṭhaṃ prati |\nupapannamiti prāhurmunayo mokṣakāṅkṣiṇaḥ || 70||\ncarenmādhūkaraṃ bhaikṣaṃ yatirmlecchakulādapi |\nekānnaṃ natu bhuñjīta bṛhaspatisamādapi |\nyācitāyācitābhyāṃ ca bhikṣābhyāṃ kalpayetsthitim || 71||\nna vāyuḥ sparśadoṣeṇa nāgnirdahanakarmaṇā |\nnāpo mūtrapurīṣābhyāṃ nānnadoṣeṇa maskarī || 72||\nvidhūme sannamusale vyaṅgāre bhuktavajjane |\nkāle’parāhṇe bhūyiṣṭhe bhikṣācaraṇamācaret || 73||\nabhiśastaṃ ca patitaṃ pāṣaṇḍaṃ devapūjakam |\nvarjayitvā caredbhaikṣaṃ sarvavarṇeṣu cāpadi || 74||\nghṛtaṃ svamūtrasadṛśaṃ madhu syātsurayā samam |\ntailaṃ sūkaramūtraṃ syātsūpaṃ laśunasaṃmitam || 75||\nmāṣāpūpādi gomāṃsaṃ kṣīraṃ mūtrasamaṃ bhavet |\ntasmātsarvaprayatnena ghṛtādīnvarjayedyatiḥ |\nghṛtasūpādisaṃyuktamannaṃ nādyātkadācana || 76||\npātramasya bhavetpāṇistena nityaṃ sthitiṃ nayet |\npāṇipātraścaranyogī nāsakṛdbhaikṣamācaret || 77||\nāsyena tu yadāhāraṃ govanmṛgayate muniḥ |\ntadā samaḥ syātsarveṣu so’mṛtatvāya kalpate || 78||",
+      "synonyms": [
+        {
+          "term": "mādhūkāra",
+          "meaning": "bee-like alms gathering"
+        },
+        {
+          "term": "mūṣala",
+          "meaning": "pestle; a sign that cooking has ended"
+        },
+        {
+          "term": "maskaṛin",
+          "meaning": "mendicant renouncer"
+        }
+      ],
+      "english_translation": "60. He should live on alms and never become one who eats only from a single household. He should carefully approach a house where the people look on without agitation.\n\n61. He should seek alms from five or seven households of observant people, asking for no longer than the time needed to milk a cow; once he has left, he should not return.\n\n62. Fasting is better than eating at night; unasked-for food is better than fasting; alms are better than unasked-for food. Therefore he should sustain himself on alms.\n\n63. At alms time he should not enter houses by alternating sides or paths, nor pass over a house through delusion when no fault is present there.\n\n64. He should not beg for a learned Vedic household’s food if it is offered without faith and devotion; he may beg even at an outcaste’s house when faith and devotion are present.\n\n65–70. Alms are remembered as fivefold: gathered in the bee-like manner without prior arrangement, previously prepared, unasked-for, offered at that moment, and duly presented. Bee-like alms are collected from three, five, or seven houses without the mind’s choosing. Food repeatedly requested by devotees on the previous day or in the morning is “previously prepared.” Food offered by anyone when the mendicant has set out to beg is “unasked-for.” What a brahmin requests him to accept is “offered at that moment.” Food already prepared and brought by a brahmin to a monastery is called “duly presented” by sages seeking liberation.\n\n71. The renouncer may gather bee-like alms even from a non-Vedic household; he should not eat a single household’s food, even if offered by one as eminent as Bṛhaspati. He should make his subsistence from requested and unrequested alms.\n\n72. Wind is not tainted by contact, fire by burning, water by urine or feces, nor is the mendicant tainted by food.\n\n73–74. He should beg when the hearth is smokeless, the grinding stone is put away, the fire has gone out, and the household has eaten—generally in the afternoon. In times of need he may beg among all social classes, avoiding the accused, the fallen, sectarians, and those devoted to external deity worship.\n\n75–76. He should regard clarified butter as like urine, honey as like liquor, oil as like pig’s urine, and soup as mixed with garlic. Beans and cakes are like beef, and milk like urine. Therefore he should carefully avoid such foods and never eat food combined with clarified butter, soup, and the like.\n\n77–78. His hand should serve as his bowl; he should sustain himself with it, and the mendicant practicing yoga should not beg repeatedly. When the sage seeks food with his mouth like a cow, he becomes equal toward all and is fit for immortality.",
+      "review_flags": [
+        "First-pass translation from an independent Sanskrit witness; verify wording, variant readings, and the demanding food prohibitions against 1917 scan pages 429–430."
+      ]
+    },
+    {
+      "id": "second-adhyaya-verses-79-88",
+      "kind": "verse",
+      "locator": "Second adhyāya, six impediments and prohibited attachments (verses 79–88)",
+      "original_sanskrit": "आसनं पात्रलोपश्च सञ्चयः शिष्यसञ्चयः ।\nदिवास्वापो वृथालापो यतेर्बन्धकराणि षट् ॥ ७९॥\nवर्षाभ्योऽन्यत्र यत्स्थानमासनं तदुदाहृतम् ।\nउत्कालाब्वादिपात्राणामेकस्यापीह सङ्ग्रहः ॥ ८०॥\nयतेः संव्यवहराय पात्रलोपः स उच्यते ।\nगृहीतस्य तु दण्डादेर्द्वितीयस्य परिग्रहः ॥ ८१॥\nकालान्तरोपभोगार्थं सञ्चयः परिकीर्तितः ।\nशुश्रूषालाभपूजार्थं यशोर्थं वा परिग्रहः ॥ ८२॥\nशिष्याणां न तु कारुण्याच्छिष्यसङ्ग्रह ईरितः ।\nविद्या दिवा प्रकाशत्वादविद्या रात्रिरुच्यते ॥ ८३॥\nविद्याभ्यासे प्रमादो यः स दिवास्वाप उच्यते ।\nआध्यात्मिकीं कथां मुक्त्वा भिक्षावार्तां विना तथा ॥ ८४॥\nअनुग्रहं परिप्रश्नं वृथाजल्पोऽन्य उच्यते ।\nएकान्नं मदमात्सर्यं गन्धपुष्पविभूषणम् ॥ ८५॥\nताम्बूलाभ्यञ्जने क्रीडा भोगाकाङ्क्षा रसायनम् ।\nकत्थनं कुत्सनं स्वस्ति ज्योतिश्च क्रयविक्रयम् ॥ ८६॥\nक्रियाकर्मविवादश्च गुरुवाक्यविलङ्घनम् ।\nसन्धिश्च विग्रहो यानं मञ्चकं शुक्लवस्त्रकम् ॥ ८७॥\nशुक्लोत्सर्गो दिवास्वापो भिक्षाधारस्तु तैजसम् ।\nविषं चैवायुधं बीजं हिंसां तैक्ष्ण्यं च मैथुनम् ॥ ८८॥",
+      "roman_transliteration": "āsanaṃ pātralopaśca sañcayaḥ śiṣyasañcayaḥ |\ndivāsvāpo vṛthālāpo yaterbandhakarāṇi ṣaṭ || 79||\nvarṣābhyo’nyatra yatsthānamāsanaṃ tadudāhṛtam |\nutkālābvādipātrāṇāmekasyāpīha saṅgrahaḥ || 80||\nyateḥ saṃvyavaharāya pātralopaḥ sa ucyate |\ngṛhītasya tu daṇḍāderdvitīyasya parigrahaḥ || 81||\nkālāntaropabhogārthaṃ sañcayaḥ parikīrtitaḥ |\nśuśrūṣālābhapūjārthaṃ yaśorthaṃ vā parigrahaḥ || 82||\nśiṣyāṇāṃ na tu kāruṇyācchiṣyasaṅgraha īritaḥ |\nvidyā divā prakāśatvādavidyā rātrirucyate || 83||\nvidyābhyāse pramādo yaḥ sa divāsvāpa ucyate |\nādhyātmikīṃ kathāṃ muktvā bhikṣāvārtāṃ vinā tathā || 84||\nanugrahaṃ paripraśnaṃ vṛthājalpo’nya ucyate |\nekānnaṃ madamātsaryaṃ gandhapuṣpavibhūṣaṇam || 85||\ntāmbūlābhyañjane krīḍā bhogākāṅkṣā rasāyanam |\nkatthanaṃ kutsanaṃ svasti jyotiśca krayavikrayam || 86||\nkriyākarmavivādaśca guruvākyavilaṅghanam |\nsandhiśca vigraho yānaṃ mañcakaṃ śuklavastrakam || 87||\nśuklotsargo divāsvāpo bhikṣādhārastu taijasam |\nviṣaṃ caivāyudhaṃ bījaṃ hiṃsāṃ taikṣṇyaṃ ca maithunam || 88||",
+      "synonyms": [
+        {
+          "term": "sañcaya",
+          "meaning": "accumulation or hoarding"
+        },
+        {
+          "term": "śiṣya-saṅgraha",
+          "meaning": "gathering or collecting disciples"
+        },
+        {
+          "term": "vṛthālāpa",
+          "meaning": "idle talk"
+        },
+        {
+          "term": "bhikṣādhāra",
+          "meaning": "dependence on or storage of alms"
+        }
+      ],
+      "english_translation": "79. A fixed seat, keeping extra vessels, hoarding, collecting disciples, sleeping by day, and idle talk are the six things that bind a renouncer.\n\n80. A place to stay outside the rainy-season retreat is called a seat. Keeping even one additional vessel, such as a bowl or water pot, is accumulation.\n\n81. Keeping vessels for a renouncer’s practical use is called “loss of the vessel” [a difficult expression in the source]; taking a second item such as a staff after one has already been accepted is also attachment.\n\n82–83. Hoarding is collecting for later enjoyment. Possessions kept to gain service, gifts, honor, or fame are forms of attachment. Gathering disciples is not said to be for compassion. Knowledge is called day because it gives light; ignorance is called night.\n\n84–85. Neglecting the practice of knowledge is called sleeping by day. Apart from spiritual discussion and necessary talk about alms, other talk—including consoling, questioning, and idle chatter—is so called. Eating from one household, pride, envy, perfumes, flowers, and ornaments [are also listed].\n\n86–88. Betel, unguents, games, desire for enjoyment, tonics, boasting, disparagement, auspicious rites, astrology, buying and selling, disputes about ritual actions, disobeying the teacher, alliances and quarrels, travel, a cot, white clothing, bodily excretion, daytime sleep, dependence on alms, intoxicants, poison, weapons, seeds, violence, harshness, and sexual intercourse are attachments or prohibited acts for a renouncer.",
+      "review_flags": [
+        "First-pass translation from an independent Sanskrit witness. Several compound readings in verses 80–88 are difficult or corrupt and require comparison with the selected 1917 scan pages 430–431."
+      ]
+    },
+    {
+      "id": "second-adhyaya-verses-89-104",
+      "kind": "verse",
+      "locator": "Second adhyāya, concluding renunciant discipline and Om practice (verses 89–104)",
+      "original_sanskrit": "त्यक्तं संन्यासयोगेन गृहधर्मादिकं व्रतम् ।\nगोत्रादिचरणं सर्वं पितृमातृकुलं धनम् ।\nप्रतिषिद्धानि चैतानि सेवमानो व्रजेदधः ॥ ८९॥\nसुजीर्णोऽपि सुजीर्णासु विद्वांस्त्रीषु न विश्वसेत् ।\nसुजीर्णास्वपि कन्थासु सज्जते जीर्णमम्बरम् ॥ ९०॥\nस्थावरं जङ्गमं बीजं तैजसं विषमायुधम् ।\nषडेतानि न गृह्णीयाद्यतिर्मूत्रपुरीषवत् ॥ ९१॥\nनैवाददीत पाथेयं यतिः किञ्चिदनापदि ।\nपक्वमापत्सु गृण्हीयाद्यावदन्नं न लभ्यते ॥ ९२॥\nनीरुजश्च युवा चैव भिक्षुर्नावसथे वसेत् ।\nपरार्थं न प्रतिग्राह्यं न दद्याच्च कथञ्चन ॥ ९३॥\nदैन्यभावात्तु भूतानां सौभगाय यतिश्चरेत् ।\nपक्वं वा यदि वाऽपक्वं याचमानो व्रजेदधः ॥ ९४॥\nअन्नपानपरो भिक्षुर्वस्त्रादीनां प्रतिग्रही ।\nआविकं वानाविकं वा तथा पट्टपटानपि ॥ ९५॥\nप्रतिगृह्य यतिश्चैतान्पतत्येव न संशयः ।\nअद्वैतं नावमाश्रित्य जीवन्मुक्तत्वमाप्नुयात् ॥ ९६॥\nवाग्दण्डे मौनमातिष्टेत्कायदण्डे त्वभोजनम् ।\nमानसे तु कृते दण्डे प्राणायामो विधीयते ॥ ९७॥\nकर्मणा बध्यते जन्तुर्विद्यया च विमुच्यते ।\nतस्मात्कर्म न कुर्वन्ति यतयः पारदर्शिनः ॥ ९८॥\nरथ्यायां बहुवस्त्राणि भिक्षा सर्वत्र लभ्यते ।\nभूमिः शय्यास्ति विस्तीर्णा यतयः केन दुःखिताः ॥ ९९॥\nप्रपञ्चमखिलं यस्तु ज्ञानाग्नौ जुहुयाद्यतिः ।\nआत्मन्यग्नीन्समारोप्य सोऽग्निहोत्री महायतिः ॥ १००॥\nप्रवृत्तिर्द्विविधा प्रोक्ता मार्जारी चैव वानरी ।\nज्ञानाभ्यासवतामोतुर्वानरीभाक्त्वमेव च ॥ १०१॥\nनापृष्टः कस्यचिद्ब्रूयान्न चान्यायेन पृच्छतः ।\nजानन्नपि हि मेधावी जडवल्लोकमाचरेत् ॥ १०२॥\nसर्वेषामेव पापानां सङ्घाते समुपस्थिते ।\nतारं द्वादशसाहस्रमभ्यसेच्छेदनं हि तत् ॥ १०३॥\nयस्तु द्वादशसाहस्रं प्रणवं जपतेऽन्वहम् ।\nतस्य द्वादशभिर्मासैः परं ब्रह्म प्रकाशते ॥ १०४॥",
+      "roman_transliteration": "tyaktaṃ saṃnyāsayogena gṛhadharmādikaṃ vratam |\ngotrādicaraṇaṃ sarvaṃ pitṛmātṛkulaṃ dhanam |\npratiṣiddhāni caitāni sevamāno vrajedadhaḥ || 89||\nsujīrṇo’pi sujīrṇāsu vidvāṃstrīṣu na viśvaset |\nsujīrṇāsvapi kanthāsu sajjate jīrṇamambaram || 90||\nsthāvaraṃ jaṅgamaṃ bījaṃ taijasaṃ viṣamāyudham |\nṣaḍetāni na gṛhṇīyādyatirmūtrapurīṣavat || 91||\nnaivādadīta pātheyaṃ yatiḥ kiñcidanāpadi |\npakvamāpatsu gṛṇhīyādyāvadannaṃ na labhyate || 92||\nnīrujaśca yuvā caiva bhikṣurnāvasathe vaset |\nparārthaṃ na pratigrāhyaṃ na dadyācca kathañcana || 93||\ndainyabhāvāttu bhūtānāṃ saubhagāya yatiścaret |\npakvaṃ vā yadi vā’pakvaṃ yācamāno vrajedadhaḥ || 94||\nannapānaparo bhikṣurvastrādīnāṃ pratigrahī |\nāvikaṃ vānāvikaṃ vā tathā paṭṭapaṭānapi || 95||\npratigṛhya yatiścaitānpatatyeva na saṃśayaḥ |\nadvaitaṃ nāvamāśritya jīvanmuktatvamāpnuyāt || 96||\nvāgdaṇḍe maunamātiṣṭetkāyadaṇḍe tvabhojanam |\nmānase tu kṛte daṇḍe prāṇāyāmo vidhīyate || 97||\nkarmaṇā badhyate janturvidyayā ca vimucyate |\ntasmātkarma na kurvanti yatayaḥ pāradarśinaḥ || 98||\nrathyāyāṃ bahuvastrāṇi bhikṣā sarvatra labhyate |\nbhūmiḥ śayyāsti vistīrṇā yatayaḥ kena duḥkhitāḥ || 99||\nprapañcamakhilaṃ yastu jñānāgnau juhuyādyatiḥ |\nātmanyagnīnsamāropya so’gnihotrī mahāyatiḥ || 100||\npravṛttirdvividhā proktā mārjārī caiva vānarī |\njñānābhyāsavatāmoturvānarībhāktvameva ca || 101||\nnāpṛṣṭaḥ kasyacidbrūyānna cānyāyena pṛcchataḥ |\njānannapi hi medhāvī jaḍavallokamācaret || 102||\nsarveṣāmeva pāpānāṃ saṅghāte samupasthite |\ntāraṃ dvādaśasāhasramabhyasecchedanaṃ hi tat || 103||\nyastu dvādaśasāhasraṃ praṇavaṃ japate’nvaham |\ntasya dvādaśabhirmāsaiḥ paraṃ brahma prakāśate || 104||",
+      "synonyms": [
+        {
+          "term": "pātheya",
+          "meaning": "provisions for a journey"
+        },
+        {
+          "term": "vāgdanda",
+          "meaning": "discipline of speech"
+        },
+        {
+          "term": "prāṇāyāma",
+          "meaning": "regulation of the breath"
+        },
+        {
+          "term": "tāra",
+          "meaning": "the saving syllable Om"
+        }
+      ],
+      "english_translation": "89. The duties of household life and the other vows, lineage and social observances, the whole family of parents and kin, and wealth have been relinquished through renunciation. Whoever follows these forbidden attachments falls from the path.\n\n90. Even when very old, a learned renouncer should not trust women who are very old; even a worn garment clings to another worn garment.\n\n91. A renouncer should accept none of these six—plants, animals, seeds, fiery substances, poison, or weapons—regarding them like urine and feces.\n\n92. A renouncer should take no provisions for a journey except in danger; in an emergency he may accept cooked food until food becomes available.\n\n93–94. A healthy young mendicant should not reside in a shelter. He should neither accept nor give anything for another’s sake. He should wander for the welfare of beings, without displaying destitution; if he begs for cooked or uncooked food, he declines spiritually.\n\n95–96. A mendicant devoted to food and drink, accepting garments and such things—woolen or other cloth, and fine fabrics—falls without doubt. Relying on nonduality, he should attain liberation while living.\n\n97. For the discipline of speech, he should observe silence; for bodily discipline, abstain from food; for discipline of mind, breath regulation is prescribed.\n\n98–100. A being is bound by action and released through knowledge; therefore sages who see the truth do not perform action [for its fruits]. Alms are found everywhere in the streets, many garments are available, and the broad earth is a bed—what could trouble renouncers? The great renouncer who offers the entire phenomenal world into the fire of knowledge, placing the fires within the Self, is truly an agnihotrin.\n\n101. Two approaches to practice are declared: the cat’s and the monkey’s; for those practicing knowledge, this is the monkey approach [the line is textually difficult].\n\n102. He should not speak unless asked, nor answer one who asks improperly. Though wise, he should behave among people as if dull.\n\n103–104. When the mass of all sins has gathered, one should repeat the saving syllable twelve thousand times; that practice cuts them away. Whoever repeats Om twelve thousand times each day has the Supreme Brahman revealed to him within twelve months.",
+      "review_flags": [
+        "First-pass translation from an independent Sanskrit witness; scan collation remains pending for pages 430–431. Several readings are corrupt or semantically difficult, especially verses 90–91, 93–96 and 101."
+      ]
+    },
+    {
+      "id": "closing-shanti-and-colophon",
+      "kind": "prose",
+      "locator": "Second adhyāya ending, closing Śānti invocation, and colophon",
+      "original_sanskrit": "इत्युपनिषत् । हरिः ॐ तत्सत् ॥ इति द्वितीयोऽध्यायः ॥ २॥\nॐ आप्यायन्तु मामाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च । सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु । ॐ शान्तिः शान्तिः शान्तिः ॥\nइति संन्यासोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "ityupaniṣat | hariḥ oṃ tatsat || iti dvitīyo’dhyāyaḥ || 2||\noṃ āpyāyantu māmāṅgāni vākprāṇaścakṣuḥ śrotramatho balamindriyāṇi ca | sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarodanirākaraṇamastvanirākaraṇaṃ me’stu tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu | oṃ śāntiḥ śāntiḥ śāntiḥ ||\niti saṃnyāsopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "tat sat",
+          "meaning": "That is the Real"
+        },
+        {
+          "term": "śānti",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Thus ends the Upaniṣad. Hariḥ Oṃ. That is the Real. Thus ends the second adhyāya.\n\nOṃ. May my limbs, speech, breath, eyes, ears, strength, and all the senses flourish. All is Brahman, the teaching of the Upaniṣads. May I never reject Brahman; may Brahman never reject me. May there be no rejection; may there be no rejection of me. May the teachings of the Upaniṣads that are in the Self, devoted to the Self, abide in me; may they abide in me. Oṃ. Peace, peace, peace.\n\nThus the Saṃnyāsa Upaniṣad is complete.",
+      "review_flags": [
+        "The closing peace formula is expanded from the complete form printed in the selected witness transcription; the selected 1917 scan appears to abbreviate it by its opening phrase, so collate before publication."
+      ]
+    }
+  ]
+}

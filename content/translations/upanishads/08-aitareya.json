@@ -1,0 +1,2192 @@
+{
+  "id": "aitareya",
+  "order": 8,
+  "name_iast": "Aitareya Upaniṣad",
+  "name_devanagari": "ऐतरेयोपनिषद्",
+  "veda": "Ṛgveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      42,
+      43,
+      44
+    ],
+    "printed_pages": [
+      28,
+      29,
+      30
+    ],
+    "verification": "The opening, mantras, section boundaries, and end markers were transcribed against the scan images; OCR was used only to locate material.",
+    "source_boundaries": "This source spans five numbered khaṇḍas over three traditional Upaniṣadic adhyāyas. It labels the first group as Aitareya Āraṇyaka chapter 4 / Upaniṣad chapter 1 and the second as Āraṇyaka chapter 5 / Upaniṣad chapter 2; the final khaṇḍa is the third Upaniṣadic adhyāya in the traditional division. The source has an opening vāṅ-me śānti invocation, a printed Om-tat-sat divider, and a final iti-om / khaṇḍa marker. No separate closing śānti recitation appears in these pages. The selection contains no commentary.",
+    "title_as_printed": "ऐतरेयोपनिषत् ॥ ८॥"
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "aitareya-edition-formula",
+      "kind": "editorial_formula",
+      "locator": "Printed divider before the text",
+      "original_sanskrit": "ॐ तत्सत् ॥",
+      "roman_transliteration": "oṃ tatsat ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "sacred syllable"
+        },
+        {
+          "term": "tat",
+          "meaning": "That, ultimate Reality"
+        },
+        {
+          "term": "sat",
+          "meaning": "being, the Real"
+        }
+      ],
+      "english_translation": "Om. That is the Real.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-edition-title",
+      "kind": "editorial_title",
+      "locator": "Printed title and Muktikā sequence number",
+      "original_sanskrit": "ऐतरेयोपनिषत् ॥ ८॥",
+      "roman_transliteration": "aitareyopaniṣat || 8||",
+      "synonyms": [
+        {
+          "term": "Aitareya-upaniṣat",
+          "meaning": "Aitareya Upaniṣad"
+        },
+        {
+          "term": "8",
+          "meaning": "eighth in the Muktikā sequence"
+        }
+      ],
+      "english_translation": "Aitareya Upaniṣad, the eighth in the Muktikā sequence.",
+      "review_flags": [],
+      "editorial_note": "Title and collection number as printed in the selected edition."
+    },
+    {
+      "id": "aitareya-opening-shanti",
+      "kind": "invocation",
+      "locator": "Opening śānti mantra",
+      "original_sanskrit": "वाङ् मे मनसि प्रतिष्ठिता मनो मे वाचि प्रतिष्ठितमाविरावीर्म एधि । वेदस्य म आणीस्थः श्रुतं मे मा प्रहासीः । अनेनाधीतेनाहोरात्रान् संदधामि । ऋतं वदिष्यामि सत्यं वदिष्यामि । तन्मामवतु तद्वक्तारमवतु अवतु मामवतु वक्तारम् । ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "vāṅ me manasi pratiṣṭhitā mano me vāci pratiṣṭhitamāvirāvīrma edhi | vedasya ma āṇīsthaḥ śrutaṃ me mā prahāsīḥ | anenādhītenāhorātrān saṃdadhāmi | ṛtaṃ vadiṣyāmi satyaṃ vadiṣyāmi | tanmāmavatu tadvaktāramavatu avatu māmavatu vaktāram | oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "vāṅ me",
+          "meaning": "my speech"
+        },
+        {
+          "term": "manasi pratiṣṭhitā",
+          "meaning": "established in the mind"
+        },
+        {
+          "term": "mano me",
+          "meaning": "my mind"
+        },
+        {
+          "term": "vāci pratiṣṭhitam",
+          "meaning": "established in speech"
+        },
+        {
+          "term": "āvir āvīr ma edhi",
+          "meaning": "be manifest, be manifest to me"
+        },
+        {
+          "term": "vedasya",
+          "meaning": "of the Veda"
+        },
+        {
+          "term": "ma āṇīsthāḥ",
+          "meaning": "bring me to, make me attain"
+        },
+        {
+          "term": "śrutam",
+          "meaning": "what has been heard"
+        },
+        {
+          "term": "mā prahāsīḥ",
+          "meaning": "may it not abandon me"
+        },
+        {
+          "term": "anena adhītena",
+          "meaning": "through what I have studied"
+        },
+        {
+          "term": "ahorātrān saṃdadhāmi",
+          "meaning": "I join day and night, sustain my study through them"
+        },
+        {
+          "term": "ṛtam",
+          "meaning": "the true, right order"
+        },
+        {
+          "term": "vadiṣyāmi",
+          "meaning": "I shall speak"
+        },
+        {
+          "term": "satyam",
+          "meaning": "truth"
+        },
+        {
+          "term": "tat mām avatu",
+          "meaning": "may That protect me"
+        },
+        {
+          "term": "tad vaktāram avatu",
+          "meaning": "may That protect the speaker"
+        },
+        {
+          "term": "avatu mām",
+          "meaning": "protect me"
+        },
+        {
+          "term": "avatu vaktāram",
+          "meaning": "protect the speaker"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "May my speech be established in my mind, and my mind in my speech. Be manifest to me; be manifest. May you, O Veda, bring me to understanding. May what I have heard not leave me. Through what I have studied, may I sustain my study through the days and nights. I shall speak what is right; I shall speak the truth. May That protect me; may That protect the teacher. Protect me; protect the teacher. Om. Peace, peace, peace.",
+      "review_flags": [
+        "Āṇīsthāḥ and āvir āvīr are rendered in their prayer context; their precise Vedic force is not certain."
+      ]
+    },
+    {
+      "id": "aitareya-1-1-1",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 1, mantra 1",
+      "original_sanskrit": "आत्मा वा इदमेक एवाग्र आसीन्नान्यत्किञ्चन मिषत् । स ईक्षत लोकान्नु सृजा इति ॥ १॥",
+      "roman_transliteration": "ātmā vā idameka evāgra āsīnnānyatkiñcana miṣat | sa īkṣata lokānnu sṛjā iti || 1||",
+      "synonyms": [
+        {
+          "term": "ātmā",
+          "meaning": "the Self"
+        },
+        {
+          "term": "vā",
+          "meaning": "indeed"
+        },
+        {
+          "term": "idam",
+          "meaning": "this"
+        },
+        {
+          "term": "ekaḥ eva agre",
+          "meaning": "one alone in the beginning"
+        },
+        {
+          "term": "āsīt",
+          "meaning": "was"
+        },
+        {
+          "term": "na anyat kiñcana",
+          "meaning": "nothing else whatsoever"
+        },
+        {
+          "term": "miṣat",
+          "meaning": "moving, blinking"
+        },
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "īkṣata",
+          "meaning": "saw, thought"
+        },
+        {
+          "term": "lokān",
+          "meaning": "worlds"
+        },
+        {
+          "term": "nu",
+          "meaning": "indeed"
+        },
+        {
+          "term": "sṛjā iti",
+          "meaning": "let me create"
+        }
+      ],
+      "english_translation": "In the beginning, all this was the Self alone, one only. Nothing else whatsoever was active. He thought: “Let me create the worlds.”",
+      "review_flags": [
+        "Miṣat literally refers to blinking or moving; “active” is used in the cosmological context."
+      ]
+    },
+    {
+      "id": "aitareya-1-1-2",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 1, mantra 2",
+      "original_sanskrit": "स इमाँल्लोकानसृजत । अम्भो मरीचीर्मरमापोऽदोऽम्भः परेण दिवं द्यौः प्रतिष्ठा अन्तरिक्षं मरीचयः पृथिवी मरो या अधस्तात्ता आपः ॥ २॥",
+      "roman_transliteration": "sa imām̐llokānasṛjata | ambho marīcīrmaramāpo’do’mbhaḥ pareṇa divaṃ dyauḥ pratiṣṭhā antarikṣaṃ marīcayaḥ pṛthivī maro yā adhastāttā āpaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "imān lokān",
+          "meaning": "these worlds"
+        },
+        {
+          "term": "asṛjata",
+          "meaning": "created"
+        },
+        {
+          "term": "ambhaḥ",
+          "meaning": "the upper waters"
+        },
+        {
+          "term": "marīcīḥ",
+          "meaning": "the rays, mid-region"
+        },
+        {
+          "term": "maram",
+          "meaning": "death, the earth"
+        },
+        {
+          "term": "āpaḥ",
+          "meaning": "waters"
+        },
+        {
+          "term": "adaḥ ambhaḥ",
+          "meaning": "that is the upper water-world"
+        },
+        {
+          "term": "pareṇa divam",
+          "meaning": "beyond heaven"
+        },
+        {
+          "term": "dyauḥ pratiṣṭhā",
+          "meaning": "heaven is its support"
+        },
+        {
+          "term": "antarikṣam",
+          "meaning": "midspace"
+        },
+        {
+          "term": "marīcayaḥ",
+          "meaning": "the rays, mid-region"
+        },
+        {
+          "term": "pṛthivī",
+          "meaning": "earth"
+        },
+        {
+          "term": "maraḥ",
+          "meaning": "death"
+        },
+        {
+          "term": "yāḥ adhas tāt",
+          "meaning": "those that are below"
+        },
+        {
+          "term": "tāḥ āpaḥ",
+          "meaning": "those are the waters"
+        }
+      ],
+      "english_translation": "He created these worlds: the upper waters, the rays, the earth, and the waters below. The upper waters are beyond heaven; heaven is their support. The midspace is the realm of rays, and the earth is the realm of death. The waters below are those beneath it.",
+      "review_flags": [
+        "The old cosmological terms ambhas, marīci, and maram are translated according to the text’s own gloss; their exact cosmic geography is traditional and interpretive."
+      ]
+    },
+    {
+      "id": "aitareya-1-1-3",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 1, mantra 3",
+      "original_sanskrit": "स ईक्षतेमे नु लोकाश्च लोकपालांश्च सृजा इति । सोऽद्भ्य एव पुरुषं समुद्धृत्यामूर्छयत् ॥ ३॥",
+      "roman_transliteration": "sa īkṣateme nu lokāśca lokapālāṃśca sṛjā iti | so’dbhya eva puruṣaṃ samuddhṛtyāmūrchayat || 3||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "īkṣata",
+          "meaning": "thought"
+        },
+        {
+          "term": "ime nu lokāḥ",
+          "meaning": "here are these worlds"
+        },
+        {
+          "term": "ca lokapālān",
+          "meaning": "and their guardians"
+        },
+        {
+          "term": "sṛjā iti",
+          "meaning": "let me create"
+        },
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "adbhyas eva",
+          "meaning": "from the waters alone"
+        },
+        {
+          "term": "puruṣam",
+          "meaning": "a person, cosmic being"
+        },
+        {
+          "term": "samuddhṛtya",
+          "meaning": "drawing forth"
+        },
+        {
+          "term": "amūrchayat",
+          "meaning": "shaped, brought together"
+        }
+      ],
+      "english_translation": "He thought: “Here indeed are these worlds and their guardians; let me create them.” From the waters He drew forth a Person and shaped him.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-1-4",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 1, mantra 4",
+      "original_sanskrit": "तमभ्यतपत्तस्याभितप्तस्य मुखं निरभिद्यत यथा अण्डमुखाद्वाग्वाचोऽग्निः । नासिके निरभिद्येतां नासिकाभ्यां प्राणः प्राणाद्वायुः । अक्षिणी निरभिद्येतामक्षिभ्यां चक्षुश्चक्षुष आदित्यः । कर्णौ निरभिद्येतां कर्णाभ्यां श्रोत्रं श्रोत्राद्दिशः । त्वङ्निरभिद्यत त्वचो लोमानि लोमभ्य ओषधिवनस्पतयः । हृदयं निरभिद्यत हृदयान्मनो मनसश्चन्द्रमा । नाभिर्निरभिद्यत नाभ्या अपानोऽपानान्मृत्युः । शिश्नं निरभिद्यत शिश्नाद्रेतो रेतस आपः ॥ ४॥",
+      "roman_transliteration": "tamabhyatapattasyābhitaptasya mukhaṃ nirabhidyata yathā aṇḍamukhādvāgvāco’gniḥ | nāsike nirabhidyetāṃ nāsikābhyāṃ prāṇaḥ prāṇādvāyuḥ | akṣiṇī nirabhidyetāmakṣibhyāṃ cakṣuścakṣuṣa ādityaḥ | karṇau nirabhidyetāṃ karṇābhyāṃ śrotraṃ śrotrāddiśaḥ | tvaṅnirabhidyata tvaco lomāni lomabhya oṣadhivanaspatayaḥ | hṛdayaṃ nirabhidyata hṛdayānmano manasaścandramā | nābhirnirabhidyata nābhyā apāno’pānānmṛtyuḥ | śiśnaṃ nirabhidyata śiśnādreto retasa āpaḥ || 4||",
+      "synonyms": [
+        {
+          "term": "tam",
+          "meaning": "him"
+        },
+        {
+          "term": "abhyatapat",
+          "meaning": "He heated, brooded over"
+        },
+        {
+          "term": "tasya abhitatpasya",
+          "meaning": "when he had been heated"
+        },
+        {
+          "term": "mukham",
+          "meaning": "mouth"
+        },
+        {
+          "term": "nirabhidyata",
+          "meaning": "split open"
+        },
+        {
+          "term": "yathā aṇḍamukhāt",
+          "meaning": "as from an egg-opening"
+        },
+        {
+          "term": "vāk",
+          "meaning": "speech"
+        },
+        {
+          "term": "vācaḥ agniḥ",
+          "meaning": "from speech, fire"
+        },
+        {
+          "term": "nāsike",
+          "meaning": "nostrils"
+        },
+        {
+          "term": "prāṇaḥ",
+          "meaning": "breath"
+        },
+        {
+          "term": "vāyuḥ",
+          "meaning": "wind"
+        },
+        {
+          "term": "akṣiṇī",
+          "meaning": "eyes"
+        },
+        {
+          "term": "cakṣuḥ",
+          "meaning": "sight"
+        },
+        {
+          "term": "ādityaḥ",
+          "meaning": "the Sun"
+        },
+        {
+          "term": "karṇau",
+          "meaning": "ears"
+        },
+        {
+          "term": "śrotram",
+          "meaning": "hearing"
+        },
+        {
+          "term": "diśaḥ",
+          "meaning": "directions"
+        },
+        {
+          "term": "tvak",
+          "meaning": "skin"
+        },
+        {
+          "term": "lomāni",
+          "meaning": "hairs"
+        },
+        {
+          "term": "oṣadhivanaspatayaḥ",
+          "meaning": "herbs and trees"
+        },
+        {
+          "term": "hṛdayam",
+          "meaning": "heart"
+        },
+        {
+          "term": "manaḥ",
+          "meaning": "mind"
+        },
+        {
+          "term": "candramāḥ",
+          "meaning": "the Moon"
+        },
+        {
+          "term": "nābhiḥ",
+          "meaning": "navel"
+        },
+        {
+          "term": "apānaḥ",
+          "meaning": "downward breath"
+        },
+        {
+          "term": "mṛtyuḥ",
+          "meaning": "death"
+        },
+        {
+          "term": "śiśnam",
+          "meaning": "generative organ"
+        },
+        {
+          "term": "retaḥ",
+          "meaning": "seed"
+        },
+        {
+          "term": "āpaḥ",
+          "meaning": "waters"
+        }
+      ],
+      "english_translation": "He brooded over him. When he had been heated, his mouth split open, as an egg opens: from the mouth came speech, and from speech, fire. The nostrils split open: from them came breath, and from breath, wind. The eyes split open: from them came sight, and from sight, the Sun. The ears split open: from them came hearing, and from hearing, the directions. The skin split open: from it came hairs, and from the hairs, herbs and trees. The heart split open: from it came mind, and from mind, the Moon. The navel split open: from it came the downward breath, and from that, death. The generative organ split open: from it came seed, and from seed, the waters.",
+      "review_flags": [
+        "The body-to-cosmos correspondences are retained as stated; the verse’s physiology is Vedic cosmology, not a modern anatomical account."
+      ]
+    },
+    {
+      "id": "aitareya-colophon-khanda-1",
+      "kind": "colophon",
+      "locator": "End of Khaṇḍa 1",
+      "original_sanskrit": "इति प्रथमः खण्डः ॥ १॥",
+      "roman_transliteration": "iti prathamaḥ khaṇḍaḥ || 1||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "prathamaḥ",
+          "meaning": "first"
+        },
+        {
+          "term": "khaṇḍaḥ",
+          "meaning": "section"
+        }
+      ],
+      "english_translation": "Thus ends the first section.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-2-1",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 2, mantra 1",
+      "original_sanskrit": "ता एता देवताः सृष्टा अस्मिन्महत्यर्णवे प्रापतन् तमशनापिपासाभ्यामन्ववार्जत् । ता एनमब्रुवन्नायतनं नः प्रजानीहि यस्मिन्प्रतिष्ठिता अन्नमदामेति ॥ १॥",
+      "roman_transliteration": "tā etā devatāḥ sṛṣṭā asminmahatyarṇave prāpatan tamaśanāpipāsābhyāmanvavārjat | tā enamabruvannāyatanaṃ naḥ prajānīhi yasminpratiṣṭhitā annamadāmeti || 1||",
+      "synonyms": [
+        {
+          "term": "tāḥ etāḥ devatāḥ",
+          "meaning": "those deities"
+        },
+        {
+          "term": "sṛṣṭāḥ",
+          "meaning": "created"
+        },
+        {
+          "term": "asmin mahati arṇave",
+          "meaning": "in this great ocean"
+        },
+        {
+          "term": "prāpatann",
+          "meaning": "fell"
+        },
+        {
+          "term": "tam",
+          "meaning": "them"
+        },
+        {
+          "term": "aśanā-pipāsābhyām",
+          "meaning": "with hunger and thirst"
+        },
+        {
+          "term": "anvavārjat",
+          "meaning": "He afflicted, pursued"
+        },
+        {
+          "term": "tāḥ",
+          "meaning": "they"
+        },
+        {
+          "term": "enam",
+          "meaning": "him"
+        },
+        {
+          "term": "abruvan",
+          "meaning": "said"
+        },
+        {
+          "term": "āyatanam naḥ prajānīhi",
+          "meaning": "provide us a dwelling"
+        },
+        {
+          "term": "yasmin pratiṣṭhitāḥ",
+          "meaning": "established in which"
+        },
+        {
+          "term": "annam adāma iti",
+          "meaning": "we may eat food"
+        }
+      ],
+      "english_translation": "The deities, having been created, fell into this great ocean. He afflicted them with hunger and thirst. They said to him: “Provide us a dwelling in which we may be established and eat food.”",
+      "review_flags": [
+        "The verb anvavārjat is rare; rendered “afflicted” in its relation to hunger and thirst."
+      ]
+    },
+    {
+      "id": "aitareya-1-2-2",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 2, mantra 2",
+      "original_sanskrit": "ताभ्यो गामानयत् । ता अब्रुवन्न वै नोऽयमलमिति । ताभ्योऽश्वमानयत् । ता अब्रुवन्न वै नोऽयमलमिति ॥ २॥",
+      "roman_transliteration": "tābhyo gāmānayat | tā abruvanna vai no’yamalamiti | tābhyo’śvamānayat | tā abruvanna vai no’yamalamiti || 2||",
+      "synonyms": [
+        {
+          "term": "tābhyaḥ",
+          "meaning": "for them"
+        },
+        {
+          "term": "gām",
+          "meaning": "a cow"
+        },
+        {
+          "term": "ānayat",
+          "meaning": "He brought"
+        },
+        {
+          "term": "tāḥ abruvan",
+          "meaning": "they said"
+        },
+        {
+          "term": "na vai naḥ ayam alam iti",
+          "meaning": "this is surely not enough for us"
+        },
+        {
+          "term": "aśvam",
+          "meaning": "a horse"
+        }
+      ],
+      "english_translation": "He brought them a cow. They said: “This is surely not enough for us.” He brought them a horse. They said: “This is surely not enough for us.”",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-2-3",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 2, mantra 3",
+      "original_sanskrit": "ताभ्यः पुरुषमानयत् । ता अब्रुवन्सुकृतं बत इति पुरुषो वाव सुकृतम् । ता अब्रवीद्यथायतनं प्रविशतेति ॥ ३॥",
+      "roman_transliteration": "tābhyaḥ puruṣamānayat | tā abruvansukṛtaṃ bata iti puruṣo vāva sukṛtam | tā abravīdyathāyatanaṃ praviśateti || 3||",
+      "synonyms": [
+        {
+          "term": "tābhyaḥ",
+          "meaning": "for them"
+        },
+        {
+          "term": "puruṣam",
+          "meaning": "a person"
+        },
+        {
+          "term": "ānayat",
+          "meaning": "He brought"
+        },
+        {
+          "term": "abruvan",
+          "meaning": "they said"
+        },
+        {
+          "term": "sukṛtam bata",
+          "meaning": "well made indeed"
+        },
+        {
+          "term": "puruṣaḥ vāva sukṛtam",
+          "meaning": "the person is indeed well made"
+        },
+        {
+          "term": "tāḥ",
+          "meaning": "them"
+        },
+        {
+          "term": "abravīt",
+          "meaning": "He said"
+        },
+        {
+          "term": "yathā-āyatanam",
+          "meaning": "each to your proper dwelling"
+        },
+        {
+          "term": "praviśata iti",
+          "meaning": "enter"
+        }
+      ],
+      "english_translation": "He brought them a person. They said: “Well made indeed; the person is truly well made.” He said to them: “Enter your proper dwelling places.”",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-2-4",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 2, mantra 4",
+      "original_sanskrit": "अग्निर्वाग्भूत्वा मुखं प्राविशत् । वायुः प्राणो भूत्वा नासिके प्राविशत् । आदित्यश्चक्षुर्भूत्वाक्षिणी प्राविशत् । दिशः श्रोत्रं भूत्वा कर्णौ प्राविशन् । ओषधिवनस्पतयो लोमानि भूत्वा त्वचं प्राविशन् । चन्द्रमा मनो भूत्वा हृदयं प्राविशत् । मृत्युरपानो भूत्वा नाभिं प्राविशत् । आपो रेतो भूत्वा शिश्नं प्राविशन् ॥ ४॥",
+      "roman_transliteration": "agnirvāgbhūtvā mukhaṃ prāviśat | vāyuḥ prāṇo bhūtvā nāsike prāviśat | ādityaścakṣurbhūtvākṣiṇī prāviśat | diśaḥ śrotraṃ bhūtvā karṇau prāviśan | oṣadhivanaspatayo lomāni bhūtvā tvacaṃ prāviśan | candramā mano bhūtvā hṛdayaṃ prāviśat | mṛtyurapāno bhūtvā nābhiṃ prāviśat | āpo reto bhūtvā śiśnaṃ prāviśan || 4||",
+      "synonyms": [
+        {
+          "term": "agniḥ",
+          "meaning": "Fire"
+        },
+        {
+          "term": "vāk bhūtvā",
+          "meaning": "becoming speech"
+        },
+        {
+          "term": "mukham",
+          "meaning": "mouth"
+        },
+        {
+          "term": "prāviśat",
+          "meaning": "entered"
+        },
+        {
+          "term": "vāyuḥ prāṇaḥ bhūtvā",
+          "meaning": "Wind, becoming breath"
+        },
+        {
+          "term": "nāsike",
+          "meaning": "nostrils"
+        },
+        {
+          "term": "ādityaḥ cakṣuḥ bhūtvā",
+          "meaning": "the Sun, becoming sight"
+        },
+        {
+          "term": "akṣiṇī",
+          "meaning": "eyes"
+        },
+        {
+          "term": "diśaḥ śrotram bhūtvā",
+          "meaning": "the directions, becoming hearing"
+        },
+        {
+          "term": "karṇau",
+          "meaning": "ears"
+        },
+        {
+          "term": "oṣadhivanaspatayaḥ lomāni bhūtvā",
+          "meaning": "herbs and trees, becoming hairs"
+        },
+        {
+          "term": "tvacam",
+          "meaning": "skin"
+        },
+        {
+          "term": "candramā manaḥ bhūtvā",
+          "meaning": "the Moon, becoming mind"
+        },
+        {
+          "term": "hṛdayam",
+          "meaning": "heart"
+        },
+        {
+          "term": "mṛtyuḥ apānaḥ bhūtvā",
+          "meaning": "Death, becoming downward breath"
+        },
+        {
+          "term": "nābhim",
+          "meaning": "navel"
+        },
+        {
+          "term": "āpaḥ retaḥ bhūtvā",
+          "meaning": "waters, becoming seed"
+        },
+        {
+          "term": "śiśnam",
+          "meaning": "generative organ"
+        }
+      ],
+      "english_translation": "Fire, becoming speech, entered the mouth. Wind, becoming breath, entered the nostrils. The Sun, becoming sight, entered the eyes. The directions, becoming hearing, entered the ears. Herbs and trees, becoming hairs, entered the skin. The Moon, becoming mind, entered the heart. Death, becoming the downward breath, entered the navel. The waters, becoming seed, entered the generative organ.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-2-5",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 2, mantra 5",
+      "original_sanskrit": "तमशनापिपासे अब्रूतामावाभ्यामभिप्रजानीहीति । ते अब्रवीदेतास्वेव वां देवतास्वाभजाम्येतासु भागिन्यौ करोमीति । तस्माद्यस्यै कस्यै च देवतायै हविर्गृह्यते भागिन्यावेवास्यामशनापिपासे भवतः ॥ ५॥",
+      "roman_transliteration": "tamaśanāpipāse abrūtāmāvābhyāmabhiprajānīhīti | te abravīdetāsveva vāṃ devatāsvābhajāmyetāsu bhāginyau karomīti | tasmādyasyai kasyai ca devatāyai havirgṛhyate bhāginyāvevāsyāmaśanāpipāse bhavataḥ || 5||",
+      "synonyms": [
+        {
+          "term": "aśanā-pipāse",
+          "meaning": "Hunger and Thirst"
+        },
+        {
+          "term": "abrūtām",
+          "meaning": "said"
+        },
+        {
+          "term": "āvābhyām",
+          "meaning": "for us two"
+        },
+        {
+          "term": "abhiprajānīhi",
+          "meaning": "assign a place"
+        },
+        {
+          "term": "te",
+          "meaning": "to them"
+        },
+        {
+          "term": "abravīt",
+          "meaning": "He said"
+        },
+        {
+          "term": "etāsu eva",
+          "meaning": "among these very"
+        },
+        {
+          "term": "devatāsu",
+          "meaning": "deities"
+        },
+        {
+          "term": "vām abhajāmi",
+          "meaning": "I assign you a share"
+        },
+        {
+          "term": "bhāginyau karomi",
+          "meaning": "I make you partners"
+        },
+        {
+          "term": "tasmāt",
+          "meaning": "therefore"
+        },
+        {
+          "term": "yasyai kasyai ca devatāyai",
+          "meaning": "whichever deity"
+        },
+        {
+          "term": "haviḥ gṛhyate",
+          "meaning": "an oblation is taken"
+        },
+        {
+          "term": "bhāginyau eva",
+          "meaning": "the two are partners"
+        },
+        {
+          "term": "aśanā-pipāse",
+          "meaning": "hunger and thirst"
+        }
+      ],
+      "english_translation": "Hunger and Thirst said: “Assign a place for us two.” He said to them: “I assign you a share among these very deities; I make you partners with them.” Therefore, whenever an oblation is offered to any deity, Hunger and Thirst are partners in it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-colophon-khanda-2",
+      "kind": "colophon",
+      "locator": "End of Khaṇḍa 2",
+      "original_sanskrit": "इति द्वितीयः खण्डः ॥ २॥",
+      "roman_transliteration": "iti dvitīyaḥ khaṇḍaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "dvitīyaḥ",
+          "meaning": "second"
+        },
+        {
+          "term": "khaṇḍaḥ",
+          "meaning": "section"
+        }
+      ],
+      "english_translation": "Thus ends the second section.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-1",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 1",
+      "original_sanskrit": "स ईक्षतेमे नु लोकाश्च लोकपालाश्चान्नमेभ्यः सृजा इति ॥ १॥",
+      "roman_transliteration": "sa īkṣateme nu lokāśca lokapālāścānnamebhyaḥ sṛjā iti || 1||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "īkṣata",
+          "meaning": "thought"
+        },
+        {
+          "term": "ime nu lokāḥ",
+          "meaning": "these worlds indeed"
+        },
+        {
+          "term": "lokapālāḥ",
+          "meaning": "guardians of the worlds"
+        },
+        {
+          "term": "annam",
+          "meaning": "food"
+        },
+        {
+          "term": "ebhyaḥ",
+          "meaning": "for them"
+        },
+        {
+          "term": "sṛjā iti",
+          "meaning": "let me create"
+        }
+      ],
+      "english_translation": "He thought: “These are indeed the worlds and their guardians; let me create food for them.”",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-2",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 2",
+      "original_sanskrit": "सोऽपोऽभ्यतपत् । ताभ्योऽभितप्ताभ्यो मूर्तिरजायत । या वै सा मूर्तिरजायतान्नं वै तत् ॥ २॥",
+      "roman_transliteration": "so’po’bhyatapat | tābhyo’bhitaptābhyo mūrtirajāyata | yā vai sā mūrtirajāyatānnaṃ vai tat || 2||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "apaḥ",
+          "meaning": "the waters"
+        },
+        {
+          "term": "abhyatapat",
+          "meaning": "heated, brooded over"
+        },
+        {
+          "term": "tābhyaḥ abhitatpābhyaḥ",
+          "meaning": "from them when heated"
+        },
+        {
+          "term": "mūrtiḥ",
+          "meaning": "a form"
+        },
+        {
+          "term": "ajāyata",
+          "meaning": "arose"
+        },
+        {
+          "term": "yā vai sā",
+          "meaning": "that which indeed"
+        },
+        {
+          "term": "annam vai tat",
+          "meaning": "that was food"
+        }
+      ],
+      "english_translation": "He heated the waters. From them, when heated, a form arose. Whatever form arose there was food.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-3",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 3",
+      "original_sanskrit": "तदेतत्सृष्टं पराङ्जिघांसत् । तद्वाचा जिघृक्षत् । तन्नाशक्नोद्वाचा ग्रहीतुम् । स यद्धैनद्वाचा अग्रैष्यदभिव्याहृत्य हैवान्नमत्रप्स्यत् ॥ ३॥",
+      "roman_transliteration": "tadetatsṛṣṭaṃ parāṅjighāṃsat | tadvācā jighṛkṣat | tannāśaknodvācā grahītum | sa yaddhainadvācā agraiṣyadabhivyāhṛtya haivānnamatrapsyat || 3||",
+      "synonyms": [
+        {
+          "term": "tat etat sṛṣṭam",
+          "meaning": "that food, once created"
+        },
+        {
+          "term": "parāṅ",
+          "meaning": "fled away"
+        },
+        {
+          "term": "jighāṃsat",
+          "meaning": "He sought to seize"
+        },
+        {
+          "term": "vācā",
+          "meaning": "with speech"
+        },
+        {
+          "term": "jighṛkṣat",
+          "meaning": "tried to grasp"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "grahītum",
+          "meaning": "seize"
+        },
+        {
+          "term": "yadi",
+          "meaning": "if"
+        },
+        {
+          "term": "abhivyāhṛtya",
+          "meaning": "by uttering"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "he would have been satisfied with food"
+        }
+      ],
+      "english_translation": "The food He had created fled away. He tried to seize it with speech, but could not seize it with speech. If he had seized it with speech, one would be satisfied with food merely by uttering it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-4",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 4",
+      "original_sanskrit": "तत्प्राणेनाजिघृक्षत् । तन्नाशक्नोत्प्राणेन ग्रहीतुम् । स यद्धैनत्प्राणेनाग्रैष्यदभिप्राण्य हैवान्नमत्रप्स्यत् ॥ ४॥",
+      "roman_transliteration": "tatprāṇenājighṛkṣat | tannāśaknotprāṇena grahītum | sa yaddhainatprāṇenāgraiṣyadabhiprāṇya haivānnamatrapsyat || 4||",
+      "synonyms": [
+        {
+          "term": "prāṇena",
+          "meaning": "with breath, smell"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "grahītum",
+          "meaning": "seize"
+        },
+        {
+          "term": "abhiprāṇya",
+          "meaning": "by breathing in, smelling"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "one would be satisfied with food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the breath, but could not seize it with the breath. If he had seized it by smelling, one would be satisfied with food merely by breathing it in.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-5",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 5",
+      "original_sanskrit": "तच्चक्षुषाजिघृक्षत् । तन्नाशक्नोच्चक्षुषा ग्रहीतुम् । स यद्धैनच्चक्षुषाग्रैष्यद्दृष्ट्वा हैवान्नमत्रप्स्यत् ॥ ५॥",
+      "roman_transliteration": "taccakṣuṣājighṛkṣat | tannāśaknoccakṣuṣā grahītum | sa yaddhainaccakṣuṣāgraiṣyaddṛṣṭvā haivānnamatrapsyat || 5||",
+      "synonyms": [
+        {
+          "term": "cakṣuṣā",
+          "meaning": "with the eye"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "dṛṣṭvā",
+          "meaning": "by seeing"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "one would be satisfied with food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the eye, but could not seize it with the eye. If he had seized it by seeing, one would be satisfied with food merely by looking at it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-6",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 6",
+      "original_sanskrit": "तच्छ्रोत्रेणाजिघृक्षत् । तन्नाशक्नोच्छ्रोत्रेण ग्रहीतुम् । स यद्धैनच्छ्रोत्रेणाग्रैष्यच्छ्रुत्वा हैवान्नमत्रप्स्यत् ॥ ६॥",
+      "roman_transliteration": "tacchrotreṇājighṛkṣat | tannāśaknocchrotreṇa grahītum | sa yaddhainacchrotreṇāgraiṣyacchrutvā haivānnamatrapsyat || 6||",
+      "synonyms": [
+        {
+          "term": "śrotreṇa",
+          "meaning": "with the ear"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "śrutvā",
+          "meaning": "by hearing"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "one would be satisfied with food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the ear, but could not seize it with the ear. If he had seized it by hearing, one would be satisfied with food merely by hearing about it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-7",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 7",
+      "original_sanskrit": "तत्त्वचाजिघृक्षत् । तन्नाशक्नोत्त्वचा ग्रहीतुम् । स यद्धैनत्त्वचाग्रैष्यत्स्पृष्ट्वा हैवान्नमत्रप्स्यत् ॥ ७॥",
+      "roman_transliteration": "tattvacājighṛkṣat | tannāśaknottvacā grahītum | sa yaddhainattvacāgraiṣyatspṛṣṭvā haivānnamatrapsyat || 7||",
+      "synonyms": [
+        {
+          "term": "tvacā",
+          "meaning": "with the skin"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "spṛṣṭvā",
+          "meaning": "by touching"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "one would be satisfied with food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the skin, but could not seize it with the skin. If he had seized it by touch, one would be satisfied with food merely by touching it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-8",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 8",
+      "original_sanskrit": "तन्मनसाजिघृक्षत् । तन्नाशक्नोन्मनसा ग्रहीतुम् । स यद्धैनन्मनसाग्रैष्यद्ध्यात्वा हैवान्नमत्रप्स्यत् ॥ ८॥",
+      "roman_transliteration": "tanmanasājighṛkṣat | tannāśaknonmanasā grahītum | sa yaddhainanmanasāgraiṣyaddhyātvā haivānnamatrapsyat || 8||",
+      "synonyms": [
+        {
+          "term": "manasā",
+          "meaning": "with the mind"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "dhyātvā",
+          "meaning": "by thinking"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "one would be satisfied with food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the mind, but could not seize it with the mind. If he had seized it by thought, one would be satisfied with food merely by thinking of it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-9",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 9",
+      "original_sanskrit": "तच्छिश्नेनाजिघृक्षत् । तन्नाशक्नोच्छिश्नेन ग्रहीतुम् । स यद्धैनच्छिश्नेनाग्रैष्यद्विसृज्य हैवान्नमत्रप्स्यत् ॥ ९॥",
+      "roman_transliteration": "tacchiśnenājighṛkṣat | tannāśaknocchiśnena grahītum | sa yaddhainacchiśnenāgraiṣyadvisṛjya haivānnamatrapsyat || 9||",
+      "synonyms": [
+        {
+          "term": "śiśnena",
+          "meaning": "with the generative organ"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "na aśaknot",
+          "meaning": "He could not"
+        },
+        {
+          "term": "visṛjya",
+          "meaning": "by emitting"
+        },
+        {
+          "term": "annam atrapsyat",
+          "meaning": "one would be satisfied with food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the generative organ, but could not seize it with that organ. If he had seized it by emission, one would be satisfied with food merely by emitting it.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-1-3-10",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 10",
+      "original_sanskrit": "तदपानेनाजिघृक्षत् । तदावयत् । सैषोऽन्नस्य ग्रहो यद्वायुरन्नायुरेष यद्वायुः ॥ १०॥",
+      "roman_transliteration": "tadapānenājighṛkṣat | tadāvayat | saiṣo’nnasya graho yadvāyurannāyureṣa yadvāyuḥ || 10||",
+      "synonyms": [
+        {
+          "term": "apānena",
+          "meaning": "with the downward breath"
+        },
+        {
+          "term": "ajighṛkṣat",
+          "meaning": "He tried to seize"
+        },
+        {
+          "term": "tat āvayat",
+          "meaning": "he took it in, captured it"
+        },
+        {
+          "term": "eṣaḥ",
+          "meaning": "this"
+        },
+        {
+          "term": "annasya grahaḥ",
+          "meaning": "the seizer of food"
+        },
+        {
+          "term": "vāyuḥ",
+          "meaning": "air, breath"
+        },
+        {
+          "term": "annāyuḥ",
+          "meaning": "the life of food"
+        }
+      ],
+      "english_translation": "He tried to seize it with the downward breath, and he took it in. This is the seizer of food: the breath is the life of food, for breath is indeed life.",
+      "review_flags": [
+        "The source reading for āvayat and annāyuḥ is unusual; the rendering follows the context of the food being seized and the breath sustaining life."
+      ]
+    },
+    {
+      "id": "aitareya-1-3-11",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 11",
+      "original_sanskrit": "स ईक्षत कथं न्विदं मदृते स्यादिति । स ईक्षत कतरेण प्रपद्येति । स ईक्षत यदि वाचा अभिव्याहृतं यदि प्राणेनाभिप्राणितं यदि चक्षुषा दृष्टं यदि श्रोत्रेण श्रुतं यदि त्वचा स्पृष्टं यदि मनसा ध्यातं यद्यपानेनाभ्यपानितं यदि शिश्नेन विसृष्टमथ कोऽहमिति ॥ ११॥",
+      "roman_transliteration": "sa īkṣata kathaṃ nvidaṃ madṛte syāditi | sa īkṣata katareṇa prapadyeti | sa īkṣata yadi vācā abhivyāhṛtaṃ yadi prāṇenābhiprāṇitaṃ yadi cakṣuṣā dṛṣṭaṃ yadi śrotreṇa śrutaṃ yadi tvacā spṛṣṭaṃ yadi manasā dhyātaṃ yadyapānenābhyapānitaṃ yadi śiśnena visṛṣṭamatha ko’hamiti || 11||",
+      "synonyms": [
+        {
+          "term": "saḥ īkṣata",
+          "meaning": "He thought"
+        },
+        {
+          "term": "katham nu",
+          "meaning": "how indeed"
+        },
+        {
+          "term": "idam mat-ṛte syāt",
+          "meaning": "could this exist without me"
+        },
+        {
+          "term": "katareṇa prapadya",
+          "meaning": "by which way shall I enter"
+        },
+        {
+          "term": "yadi vācā abhivyāhṛtam",
+          "meaning": "if speech is spoken"
+        },
+        {
+          "term": "yadi prāṇena abhiprāṇitam",
+          "meaning": "if breath is breathed"
+        },
+        {
+          "term": "yadi cakṣuṣā dṛṣṭam",
+          "meaning": "if it is seen by the eye"
+        },
+        {
+          "term": "yadi śrotreṇa śrutam",
+          "meaning": "if it is heard by the ear"
+        },
+        {
+          "term": "yadi tvacā spṛṣṭam",
+          "meaning": "if it is touched by the skin"
+        },
+        {
+          "term": "yadi manasā dhyātam",
+          "meaning": "if it is thought by the mind"
+        },
+        {
+          "term": "yadi apānena abhyapānitam",
+          "meaning": "if it is exhaled by the downward breath"
+        },
+        {
+          "term": "yadi śiśnena visṛṣṭam",
+          "meaning": "if it is emitted by the generative organ"
+        },
+        {
+          "term": "atha kaḥ aham iti",
+          "meaning": "then who am I?"
+        }
+      ],
+      "english_translation": "He thought: “How could this exist without me?” He thought: “By which way shall I enter?” He then considered: “If speech is spoken, if breath breathes, if the eye sees, if the ear hears, if the skin touches, if the mind thinks, if the downward breath exhales, or if the generative organ emits—then who am I?”",
+      "review_flags": [
+        "The middle passage uses passive participles without an explicit object; the translation preserves that open construction."
+      ]
+    },
+    {
+      "id": "aitareya-1-3-12",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 12",
+      "original_sanskrit": "स एतमेव सीमन्तं विदार्यैतया द्वारा प्रापद्यत । सैषा विदृतिर्नाम द्वारस्तदेतन्नान्दनं तस्य त्रय आवसथास्त्रयः स्वप्ना अयमावसथोऽयमावसथोऽयमावसथ इति ॥ १२॥",
+      "roman_transliteration": "sa etameva sīmantaṃ vidāryaitayā dvārā prāpadyata | saiṣā vidṛtirnāma dvārastadetannāndanaṃ tasya traya āvasathāstrayaḥ svapnā ayamāvasatho’yamāvasatho’yamāvasatha iti || 12||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "He"
+        },
+        {
+          "term": "etam eva sīmantam",
+          "meaning": "this very cranial seam"
+        },
+        {
+          "term": "vidārya",
+          "meaning": "splitting"
+        },
+        {
+          "term": "etayā dvārā",
+          "meaning": "through this doorway"
+        },
+        {
+          "term": "prāpadya",
+          "meaning": "entered"
+        },
+        {
+          "term": "eṣā vidṛtiḥ nāma",
+          "meaning": "this is called the cleft"
+        },
+        {
+          "term": "dvāraḥ",
+          "meaning": "doorway"
+        },
+        {
+          "term": "tat etat ānandanam",
+          "meaning": "that is the place of delight"
+        },
+        {
+          "term": "tasya trayaḥ āvasathāḥ",
+          "meaning": "he has three dwellings"
+        },
+        {
+          "term": "trayaḥ svapnāḥ",
+          "meaning": "three states of dream"
+        },
+        {
+          "term": "ayam āvasathaḥ",
+          "meaning": "this is one dwelling"
+        },
+        {
+          "term": "ayam āvasathaḥ",
+          "meaning": "this is another dwelling"
+        },
+        {
+          "term": "ayam āvasathaḥ",
+          "meaning": "this is a third dwelling"
+        }
+      ],
+      "english_translation": "He split this very cranial seam and entered through that doorway. This is the doorway called the cleft; that is the place of delight. He has three dwellings and three states of dream: “This is one dwelling, this is another dwelling, this is a third dwelling.”",
+      "review_flags": [
+        "Āvasatha and svapna are interpreted through the three states and abodes named in the passage; later traditions explain their correspondences differently."
+      ]
+    },
+    {
+      "id": "aitareya-1-3-13",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 13",
+      "original_sanskrit": "स जातो भूतान्यभिव्यैख्यत् किमिहान्यं वावदिषदिति । स एतमेव पुरुषं ब्रह्मततममपश्यदिदमदर्शमिति ॥ १३॥",
+      "roman_transliteration": "sa jāto bhūtānyabhivyaikhyat kimihānyaṃ vāvadiṣaditi | sa etameva puruṣaṃ brahmatatamamapaśyadidamadarśamiti || 13||",
+      "synonyms": [
+        {
+          "term": "saḥ jātaḥ",
+          "meaning": "He, having been born"
+        },
+        {
+          "term": "bhūtāni",
+          "meaning": "beings"
+        },
+        {
+          "term": "abhivyaikhyat",
+          "meaning": "looked over, perceived"
+        },
+        {
+          "term": "kim iha anyam",
+          "meaning": "what else here"
+        },
+        {
+          "term": "vāvadisat",
+          "meaning": "would one wish to speak of"
+        },
+        {
+          "term": "etam eva puruṣam",
+          "meaning": "this very Person"
+        },
+        {
+          "term": "brahma-tatamam",
+          "meaning": "most fully Brahman"
+        },
+        {
+          "term": "apaśyat",
+          "meaning": "saw"
+        },
+        {
+          "term": "idam adarśam iti",
+          "meaning": "I have seen this"
+        }
+      ],
+      "english_translation": "Born, He looked over the beings and thought: “What else here could one speak of?” He saw this very Person as fully Brahman and said: “I have seen this.”",
+      "review_flags": [
+        "Brahmatatama is an emphatic comparative; rendered “fully Brahman” without imposing a metaphysical school."
+      ]
+    },
+    {
+      "id": "aitareya-1-3-14",
+      "kind": "mantra",
+      "locator": "Adhyāya 1, Khaṇḍa 3, mantra 14",
+      "original_sanskrit": "तस्मादिदन्द्रो नामेदन्द्रो ह वै नाम तमिदन्द्रं सन्तमिन्द्र इत्याचक्षते परोक्षेण परोक्षप्रिया इव हि देवाः परोक्षप्रिया इव हि देवाः ॥ १४॥",
+      "roman_transliteration": "tasmādidandro nāmedandro ha vai nāma tamidandraṃ santamindra ityācakṣate parokṣeṇa parokṣapriyā iva hi devāḥ parokṣapriyā iva hi devāḥ || 14||",
+      "synonyms": [
+        {
+          "term": "tasmāt",
+          "meaning": "therefore"
+        },
+        {
+          "term": "idandraḥ nāma",
+          "meaning": "named Idandra"
+        },
+        {
+          "term": "tam",
+          "meaning": "him"
+        },
+        {
+          "term": "indraṃ santam",
+          "meaning": "being Idandra"
+        },
+        {
+          "term": "indra iti",
+          "meaning": "Indra"
+        },
+        {
+          "term": "ācakṣate",
+          "meaning": "they call"
+        },
+        {
+          "term": "parokṣeṇa",
+          "meaning": "indirectly, by a concealed name"
+        },
+        {
+          "term": "parokṣa-priyāḥ",
+          "meaning": "fond of what is indirect"
+        },
+        {
+          "term": "devāḥ",
+          "meaning": "the gods"
+        }
+      ],
+      "english_translation": "Therefore he is named Idandra. They call him Indra indirectly, for the gods are fond of indirect names; indeed, the gods are fond of indirect names.",
+      "review_flags": [
+        "The wordplay Idandra/Indra is preserved as a traditional etymological explanation."
+      ]
+    },
+    {
+      "id": "aitareya-colophon-khanda-3",
+      "kind": "colophon",
+      "locator": "End of Khaṇḍa 3 and Adhyāya 1",
+      "original_sanskrit": "इति तृतीयः खण्डः ॥ ३॥ इत्यैतरेयारण्यके चतुर्थोऽध्यायः ॥ ४॥ उपनिषत्सु प्रथमोऽध्यायः ॥ १॥",
+      "roman_transliteration": "iti tṛtīyaḥ khaṇḍaḥ || 3|| ityaitareyāraṇyake caturtho’dhyāyaḥ || 4|| upaniṣatsu prathamo’dhyāyaḥ || 1||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "tṛtīyaḥ khaṇḍaḥ",
+          "meaning": "third section"
+        },
+        {
+          "term": "Aitareya-āraṇyake",
+          "meaning": "in the Aitareya Āraṇyaka"
+        },
+        {
+          "term": "caturthaḥ adhyāyaḥ",
+          "meaning": "fourth chapter"
+        },
+        {
+          "term": "upaniṣatsu",
+          "meaning": "among the Upaniṣads"
+        },
+        {
+          "term": "prathamaḥ adhyāyaḥ",
+          "meaning": "first chapter"
+        }
+      ],
+      "english_translation": "Thus ends the third section. In the Aitareya Āraṇyaka, this is the fourth chapter; in the Upaniṣad, the first chapter.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-2-4-1",
+      "kind": "mantra",
+      "locator": "Adhyāya 2, Khaṇḍa 4, mantra 1",
+      "original_sanskrit": "पुरुषे ह वा अयमादितो गर्भो भवति । यदेतद्रेतस्तदेतत्सर्वेभ्योऽङ्गेभ्यस्तेजःसंभूतमात्मन्येवात्मानं बिभर्ति । तद्यदास्त्रियांसिञ्चति अथैनज्जनयति तदस्य प्रथमं जन्म ॥ १॥",
+      "roman_transliteration": "puruṣe ha vā ayamādito garbho bhavati | yadetadretastadetatsarvebhyo’ṅgebhyastejaḥsaṃbhūtamātmanyevātmānaṃ bibharti | tadyadāstriyāṃsiñcati athainajjanayati tadasya prathamaṃ janma || 1||",
+      "synonyms": [
+        {
+          "term": "puruṣe",
+          "meaning": "in a person"
+        },
+        {
+          "term": "ha vā",
+          "meaning": "indeed"
+        },
+        {
+          "term": "ayam",
+          "meaning": "this"
+        },
+        {
+          "term": "āditaḥ",
+          "meaning": "from the beginning"
+        },
+        {
+          "term": "garbhaḥ",
+          "meaning": "embryo"
+        },
+        {
+          "term": "bhavati",
+          "meaning": "becomes"
+        },
+        {
+          "term": "retas",
+          "meaning": "seed"
+        },
+        {
+          "term": "sarvebhyaḥ aṅgebhyaḥ",
+          "meaning": "from all the limbs"
+        },
+        {
+          "term": "tejaḥ-sambhūtam",
+          "meaning": "essence, vigor brought together"
+        },
+        {
+          "term": "ātmani eva",
+          "meaning": "within himself"
+        },
+        {
+          "term": "ātmānam bibharti",
+          "meaning": "he bears himself"
+        },
+        {
+          "term": "striyām siñcati",
+          "meaning": "deposits in a woman"
+        },
+        {
+          "term": "atha enam janayati",
+          "meaning": "then begets it"
+        },
+        {
+          "term": "prathamam janma",
+          "meaning": "first birth"
+        }
+      ],
+      "english_translation": "At first, this becomes an embryo in a person. The seed, drawn from all the limbs as their essence, bears the self within itself. When a man deposits it in a woman, he begets it. This is its first birth.",
+      "review_flags": [
+        "The line’s phrase about seed as bodily essence is translated in its ancient physiological sense."
+      ]
+    },
+    {
+      "id": "aitareya-2-4-2",
+      "kind": "mantra",
+      "locator": "Adhyāya 2, Khaṇḍa 4, mantra 2",
+      "original_sanskrit": "तत्स्त्रिया आत्मभूयं गच्छति यथा स्वमङ्गं तथा । तस्मादेनां न हिनस्ति । सास्यैतमात्मानमत्रगतं भावयति ॥ २॥",
+      "roman_transliteration": "tatstriyā ātmabhūyaṃ gacchati yathā svamaṅgaṃ tathā | tasmādenāṃ na hinasti | sāsyaitamātmānamatragataṃ bhāvayati || 2||",
+      "synonyms": [
+        {
+          "term": "tat",
+          "meaning": "that embryo"
+        },
+        {
+          "term": "striyāḥ",
+          "meaning": "of the woman"
+        },
+        {
+          "term": "ātma-bhūyam gacchati",
+          "meaning": "becomes one with her self"
+        },
+        {
+          "term": "yathā svam aṅgam",
+          "meaning": "as her own limb"
+        },
+        {
+          "term": "tasmāt",
+          "meaning": "therefore"
+        },
+        {
+          "term": "enām na hinasti",
+          "meaning": "he does not harm her"
+        },
+        {
+          "term": "sā",
+          "meaning": "she"
+        },
+        {
+          "term": "asya etam ātmānam",
+          "meaning": "this self of his"
+        },
+        {
+          "term": "atra-gatam",
+          "meaning": "come here"
+        },
+        {
+          "term": "bhāvayati",
+          "meaning": "nourishes, cares for"
+        }
+      ],
+      "english_translation": "The embryo becomes one with the woman, as her own limb. Therefore he does not harm her. She nourishes this self of his that has come to her.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-2-4-3",
+      "kind": "mantra",
+      "locator": "Adhyāya 2, Khaṇḍa 4, mantra 3",
+      "original_sanskrit": "सा भावयित्री भावयितव्याभवति तं स्त्रीगर्भं बिभर्ति । सोऽग्र एव कुमारं जन्मनोऽग्रेऽधिभावयति । स यत्कुमारं जन्मनोऽग्रेऽधिभावयत्यात्मानमेव तद्भावयत्येषां लोकानां सन्तत्या एवं सन्तता हीमे लोकास्तदस्य द्वितीयं जन्म ॥ ३॥",
+      "roman_transliteration": "sā bhāvayitrī bhāvayitavyābhavati taṃ strīgarbhaṃ bibharti | so’gra eva kumāraṃ janmano’gre’dhibhāvayati | sa yatkumāraṃ janmano’gre’dhibhāvayatyātmānameva tadbhāvayatyeṣāṃ lokānāṃ santatyā evaṃ santatā hīme lokāstadasya dvitīyaṃ janma || 3||",
+      "synonyms": [
+        {
+          "term": "sā",
+          "meaning": "she"
+        },
+        {
+          "term": "bhāvayitrī",
+          "meaning": "the nurturer"
+        },
+        {
+          "term": "bhāvayitavyā",
+          "meaning": "one to be nurtured"
+        },
+        {
+          "term": "bhavati",
+          "meaning": "becomes"
+        },
+        {
+          "term": "strī-garbham",
+          "meaning": "the child in the womb"
+        },
+        {
+          "term": "bibharti",
+          "meaning": "carries"
+        },
+        {
+          "term": "saḥ",
+          "meaning": "he"
+        },
+        {
+          "term": "agre",
+          "meaning": "from the beginning"
+        },
+        {
+          "term": "kumāram",
+          "meaning": "the boy"
+        },
+        {
+          "term": "adhibhāvayati",
+          "meaning": "nurtures"
+        },
+        {
+          "term": "ātmānam eva",
+          "meaning": "himself indeed"
+        },
+        {
+          "term": "lokānām santatyā",
+          "meaning": "through the continuation of the worlds"
+        },
+        {
+          "term": "dvitīyam janma",
+          "meaning": "second birth"
+        }
+      ],
+      "english_translation": "She becomes a nurturer, one who is herself to be nurtured, and carries the child in her womb. From the beginning, he nurtures the boy after birth. In nurturing the boy, he nurtures himself, for the worlds continue through this succession. This is its second birth.",
+      "review_flags": [
+        "The compounds around bhāvayati have overlapping senses of nourishing and sustaining; the translation follows the passage’s parent-child continuity."
+      ]
+    },
+    {
+      "id": "aitareya-2-4-4",
+      "kind": "mantra",
+      "locator": "Adhyāya 2, Khaṇḍa 4, mantra 4",
+      "original_sanskrit": "सोऽस्यायमात्मा पुण्येभ्यः कर्मभ्यः प्रतिधीयतेऽथास्यायमितर आत्मा कृतकृत्यो वयोगतः प्रैति स इतः प्रयन्नेव पुनर्जायते तदस्य तृतीयं जन्म ॥ ४॥",
+      "roman_transliteration": "so’syāyamātmā puṇyebhyaḥ karmabhyaḥ pratidhīyate’thāsyāyamitara ātmā kṛtakṛtyo vayogataḥ praiti sa itaḥ prayanneva punarjāyate tadasya tṛtīyaṃ janma || 4||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "he"
+        },
+        {
+          "term": "asya ayam ātmā",
+          "meaning": "this self of his"
+        },
+        {
+          "term": "puṇyebhyaḥ karmabhyaḥ",
+          "meaning": "for meritorious deeds"
+        },
+        {
+          "term": "pratidhīyate",
+          "meaning": "is set in place, entrusted"
+        },
+        {
+          "term": "atha",
+          "meaning": "then"
+        },
+        {
+          "term": "asya itaraḥ ātmā",
+          "meaning": "his other self"
+        },
+        {
+          "term": "kṛta-kṛtyaḥ",
+          "meaning": "having done what is to be done"
+        },
+        {
+          "term": "vayaḥ-gataḥ",
+          "meaning": "having reached old age"
+        },
+        {
+          "term": "praiti",
+          "meaning": "departs"
+        },
+        {
+          "term": "itaḥ prayann",
+          "meaning": "departing from here"
+        },
+        {
+          "term": "punaḥ jāyate",
+          "meaning": "is born again"
+        },
+        {
+          "term": "tṛtīyam janma",
+          "meaning": "third birth"
+        }
+      ],
+      "english_translation": "This self of his is entrusted to him for meritorious deeds. Then his other self, having done what is to be done and reached old age, departs. Departing from here, he is born again. This is its third birth.",
+      "review_flags": [
+        "The referent of “this self” and “the other self” shifts between father and son in the passage; the wording remains close to the Sanskrit."
+      ]
+    },
+    {
+      "id": "aitareya-2-4-5",
+      "kind": "mantra",
+      "locator": "Adhyāya 2, Khaṇḍa 4, mantra 5",
+      "original_sanskrit": "तदुक्तमृषिणा । गर्भे नु सन्नन्वेषामवेदमहं देवानां जनिमानि विश्वा । शतं मा पुर आयसीररक्षन्नधः श्येनो जवसा निरदीयमिति । गर्भ एवैतच्छयानो वामदेव एवमुवाच ॥ ५॥",
+      "roman_transliteration": "taduktamṛṣiṇā | garbhe nu sannanveṣāmavedamahaṃ devānāṃ janimāni viśvā | śataṃ mā pura āyasīrarakṣannadhaḥ śyeno javasā niradīyamiti | garbha evaitacchayāno vāmadeva evamuvāca || 5||",
+      "synonyms": [
+        {
+          "term": "tat uktam ṛṣiṇā",
+          "meaning": "that was said by the seer"
+        },
+        {
+          "term": "garbhe",
+          "meaning": "in the womb"
+        },
+        {
+          "term": "nu san",
+          "meaning": "while still"
+        },
+        {
+          "term": "anv eṣām",
+          "meaning": "among these"
+        },
+        {
+          "term": "avedam",
+          "meaning": "I knew"
+        },
+        {
+          "term": "aham",
+          "meaning": "I"
+        },
+        {
+          "term": "devānām",
+          "meaning": "of the gods"
+        },
+        {
+          "term": "janimāni viśvā",
+          "meaning": "all the births"
+        },
+        {
+          "term": "śatam purāḥ āyasīḥ",
+          "meaning": "a hundred iron fortresses"
+        },
+        {
+          "term": "mā arakṣan",
+          "meaning": "held me back"
+        },
+        {
+          "term": "adhaḥ",
+          "meaning": "below"
+        },
+        {
+          "term": "śyenaḥ",
+          "meaning": "a falcon"
+        },
+        {
+          "term": "javasa",
+          "meaning": "swiftly"
+        },
+        {
+          "term": "niradīyam",
+          "meaning": "I flew out"
+        },
+        {
+          "term": "garbhe śayānaḥ",
+          "meaning": "lying in the womb"
+        },
+        {
+          "term": "Vāmadevaḥ",
+          "meaning": "Vāmadeva"
+        },
+        {
+          "term": "uvāca",
+          "meaning": "said"
+        }
+      ],
+      "english_translation": "This was said by the seer: “While still in the womb, I knew all the births of these gods. A hundred iron fortresses held me back; like a falcon, I flew out swiftly.” Lying in the womb, Vāmadeva spoke thus.",
+      "review_flags": [
+        "This is a Vedic quotation attributed to Vāmadeva; “iron fortresses” is kept literal."
+      ]
+    },
+    {
+      "id": "aitareya-2-4-6",
+      "kind": "mantra",
+      "locator": "Adhyāya 2, Khaṇḍa 4, mantra 6",
+      "original_sanskrit": "स एवं विद्वानस्माच्छरीरभेदादूर्ध्व उत्क्रम्यामुष्मिन् स्वर्गे लोके सर्वान्कामानाप्त्वामृतः समभवत् समभवत् ॥ ६॥",
+      "roman_transliteration": "sa evaṃ vidvānasmāccharīrabhedādūrdhva utkramyāmuṣmin svarge loke sarvānkāmānāptvāmṛtaḥ samabhavat samabhavat || 6||",
+      "synonyms": [
+        {
+          "term": "saḥ evam vidvān",
+          "meaning": "he, knowing thus"
+        },
+        {
+          "term": "asmāt śarīra-bhedāt",
+          "meaning": "at the dissolution of this body"
+        },
+        {
+          "term": "ūrdhvaḥ",
+          "meaning": "upward"
+        },
+        {
+          "term": "utkramya",
+          "meaning": "departing"
+        },
+        {
+          "term": "amuṣmin svarge loke",
+          "meaning": "in that heavenly world"
+        },
+        {
+          "term": "sarvān kāmān",
+          "meaning": "all desires"
+        },
+        {
+          "term": "āptvā",
+          "meaning": "attaining"
+        },
+        {
+          "term": "amṛtaḥ",
+          "meaning": "immortal"
+        },
+        {
+          "term": "samabhavat",
+          "meaning": "became"
+        }
+      ],
+      "english_translation": "Knowing thus, at the dissolution of this body he departed upward. In that heavenly world, attaining all desires, he became immortal—he became immortal.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-colophon-khanda-4",
+      "kind": "colophon",
+      "locator": "End of Khaṇḍa 4 and Adhyāya 2",
+      "original_sanskrit": "इति चतुर्थः खण्डः ॥ ४॥ इत्यैतरेयारण्यके पञ्चमोऽध्यायः ॥ ५॥ उपनिषत्सु द्वितीयोऽध्यायः ॥ २॥",
+      "roman_transliteration": "iti caturthaḥ khaṇḍaḥ || 4|| ityaitareyāraṇyake pañcamo’dhyāyaḥ || 5|| upaniṣatsu dvitīyo’dhyāyaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "caturthaḥ khaṇḍaḥ",
+          "meaning": "fourth section"
+        },
+        {
+          "term": "Aitareya-āraṇyake",
+          "meaning": "in the Aitareya Āraṇyaka"
+        },
+        {
+          "term": "pañcamaḥ adhyāyaḥ",
+          "meaning": "fifth chapter"
+        },
+        {
+          "term": "upaniṣatsu",
+          "meaning": "among the Upaniṣads"
+        },
+        {
+          "term": "dvitīyaḥ adhyāyaḥ",
+          "meaning": "second chapter"
+        }
+      ],
+      "english_translation": "Thus ends the fourth section. In the Aitareya Āraṇyaka, this is the fifth chapter; in the Upaniṣad, the second chapter.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-3-5-1",
+      "kind": "mantra",
+      "locator": "Adhyāya 3, Khaṇḍa 5, mantra 1",
+      "original_sanskrit": "कोऽयमात्मेति वयमुपास्महे कतरः स आत्मा येन वा पश्यति येन वा शृणोति येन वा गन्धानाजिघ्रति येन वा वाचं व्याकरोति येन वा स्वादु चास्वादु च विजानाति ॥ १॥",
+      "roman_transliteration": "ko’yamātmeti vayamupāsmahe kataraḥ sa ātmā yena vā paśyati yena vā śṛṇoti yena vā gandhānājighrati yena vā vācaṃ vyākaroti yena vā svādu cāsvādu ca vijānāti || 1||",
+      "synonyms": [
+        {
+          "term": "kaḥ ayam ātmā",
+          "meaning": "who is this Self"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "vayam upāsmahe",
+          "meaning": "we meditate upon"
+        },
+        {
+          "term": "kataraḥ saḥ ātmā",
+          "meaning": "which is that Self"
+        },
+        {
+          "term": "yena",
+          "meaning": "by which"
+        },
+        {
+          "term": "paśyati",
+          "meaning": "one sees"
+        },
+        {
+          "term": "śṛṇoti",
+          "meaning": "hears"
+        },
+        {
+          "term": "gandhān ājighrati",
+          "meaning": "smells odors"
+        },
+        {
+          "term": "vācam vyākaroti",
+          "meaning": "articulates speech"
+        },
+        {
+          "term": "svādu ca asvādu ca",
+          "meaning": "the pleasant and unpleasant"
+        },
+        {
+          "term": "vijānāti",
+          "meaning": "distinguishes"
+        }
+      ],
+      "english_translation": "“Who is this Self that we meditate upon? Which is the Self?” It is that by which one sees, hears, smells odors, articulates speech, and distinguishes what is pleasant from what is not.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-3-5-2",
+      "kind": "mantra",
+      "locator": "Adhyāya 3, Khaṇḍa 5, mantra 2",
+      "original_sanskrit": "यदेतद्धृदयं मनश्चैतत् । संज्ञानमाज्ञानं विज्ञानं प्रज्ञानं मेधा दृष्टिर्धृतिर्मतिर्मनीषा जूतिः स्मृतिः संकल्पः क्रतुरसुः कामो वश इति सर्वाण्येवैतानि प्रज्ञानस्य नामधेयानि भवन्ति ॥ २॥",
+      "roman_transliteration": "yadetaddhṛdayaṃ manaścaitat | saṃjñānamājñānaṃ vijñānaṃ prajñānaṃ medhā dṛṣṭirdhṛtirmatirmanīṣā jūtiḥ smṛtiḥ saṃkalpaḥ kraturasuḥ kāmo vaśa iti sarvāṇyevaitāni prajñānasya nāmadheyāni bhavanti || 2||",
+      "synonyms": [
+        {
+          "term": "yat etat hṛdayam",
+          "meaning": "what is this heart"
+        },
+        {
+          "term": "manaḥ ca etat",
+          "meaning": "and this mind"
+        },
+        {
+          "term": "saṃjñānam",
+          "meaning": "recognition"
+        },
+        {
+          "term": "ājñānam",
+          "meaning": "comprehension"
+        },
+        {
+          "term": "vijñānam",
+          "meaning": "discernment"
+        },
+        {
+          "term": "prajñānam",
+          "meaning": "awareness"
+        },
+        {
+          "term": "medhā",
+          "meaning": "intelligence"
+        },
+        {
+          "term": "dṛṣṭiḥ",
+          "meaning": "insight"
+        },
+        {
+          "term": "dhṛtiḥ",
+          "meaning": "steadfastness"
+        },
+        {
+          "term": "matiḥ",
+          "meaning": "thought"
+        },
+        {
+          "term": "manīṣā",
+          "meaning": "understanding"
+        },
+        {
+          "term": "jūtiḥ",
+          "meaning": "impulse"
+        },
+        {
+          "term": "smṛtiḥ",
+          "meaning": "memory"
+        },
+        {
+          "term": "saṃkalpaḥ",
+          "meaning": "resolve"
+        },
+        {
+          "term": "kratuḥ",
+          "meaning": "intention"
+        },
+        {
+          "term": "asuḥ",
+          "meaning": "life-breath"
+        },
+        {
+          "term": "kāmaḥ",
+          "meaning": "desire"
+        },
+        {
+          "term": "vaśaḥ",
+          "meaning": "control, will"
+        },
+        {
+          "term": "prajñānasya nāmadheyāni",
+          "meaning": "names of consciousness"
+        }
+      ],
+      "english_translation": "What is called the heart and the mind is recognition, comprehension, discernment, awareness, intelligence, insight, steadfastness, thought, understanding, impulse, memory, resolve, intention, life, desire, and will. All these are names for consciousness.",
+      "review_flags": [
+        "Several items in the list have overlapping senses; the translation retains each as a distinct contextual name."
+      ]
+    },
+    {
+      "id": "aitareya-3-5-3",
+      "kind": "mantra",
+      "locator": "Adhyāya 3, Khaṇḍa 5, mantra 3",
+      "original_sanskrit": "एष ब्रह्मैष इन्द्र एष प्रजापतिरेते सर्वे देवाः इमानि च पञ्चमहाभूतानि पृथिवी वायुराकाश आपो ज्योतींषीत्येतानीमानि च क्षुद्रमिश्राणीव बीजानि चेतराणि चाण्डजानि च जरायुजानि च स्वेदजानि चोद्भिज्जानि चाश्वा गावः पुरुषा हस्तिनो यत्किञ्चेदं प्राणि जङ्गमं च पतत्रि च यच्च स्थावरं सर्वं तत्प्रज्ञानेत्रं प्रज्ञाने प्रतिष्ठितं प्रज्ञाननेत्रो लोकः प्रज्ञा प्रतिष्ठा प्रज्ञानं ब्रह्म ॥ ३॥",
+      "roman_transliteration": "eṣa brahmaiṣa indra eṣa prajāpatirete sarve devāḥ imāni ca pañcamahābhūtāni pṛthivī vāyurākāśa āpo jyotīṃṣītyetānīmāni ca kṣudramiśrāṇīva bījāni cetarāṇi cāṇḍajāni ca jarāyujāni ca svedajāni codbhijjāni cāśvā gāvaḥ puruṣā hastino yatkiñcedaṃ prāṇi jaṅgamaṃ ca patatri ca yacca sthāvaraṃ sarvaṃ tatprajñānetraṃ prajñāne pratiṣṭhitaṃ prajñānanetro lokaḥ prajñā pratiṣṭhā prajñānaṃ brahma || 3||",
+      "synonyms": [
+        {
+          "term": "eṣaḥ",
+          "meaning": "this"
+        },
+        {
+          "term": "brahma",
+          "meaning": "Brahman"
+        },
+        {
+          "term": "indraḥ",
+          "meaning": "Indra"
+        },
+        {
+          "term": "prajāpatiḥ",
+          "meaning": "Prajāpati"
+        },
+        {
+          "term": "sarve devāḥ",
+          "meaning": "all the gods"
+        },
+        {
+          "term": "pañca mahābhūtāni",
+          "meaning": "five great elements"
+        },
+        {
+          "term": "pṛthivī",
+          "meaning": "earth"
+        },
+        {
+          "term": "vāyuḥ",
+          "meaning": "wind"
+        },
+        {
+          "term": "ākāśaḥ",
+          "meaning": "space"
+        },
+        {
+          "term": "āpaḥ",
+          "meaning": "waters"
+        },
+        {
+          "term": "jyotīṃṣi",
+          "meaning": "lights"
+        },
+        {
+          "term": "kṣudra-miśrāṇi",
+          "meaning": "mixed with minute elements"
+        },
+        {
+          "term": "bījāni",
+          "meaning": "seeds"
+        },
+        {
+          "term": "aṇḍajāni",
+          "meaning": "egg-born"
+        },
+        {
+          "term": "jarāyujāni",
+          "meaning": "womb-born"
+        },
+        {
+          "term": "svedajāni",
+          "meaning": "moisture-born"
+        },
+        {
+          "term": "udbhijjāni",
+          "meaning": "sprouting"
+        },
+        {
+          "term": "aśvāḥ",
+          "meaning": "horses"
+        },
+        {
+          "term": "gāvaḥ",
+          "meaning": "cattle"
+        },
+        {
+          "term": "puruṣāḥ",
+          "meaning": "humans"
+        },
+        {
+          "term": "hastinaḥ",
+          "meaning": "elephants"
+        },
+        {
+          "term": "jaṅgamam",
+          "meaning": "moving"
+        },
+        {
+          "term": "patatri",
+          "meaning": "flying"
+        },
+        {
+          "term": "sthāvaram",
+          "meaning": "stationary"
+        },
+        {
+          "term": "tat prajñā-netram",
+          "meaning": "all guided by consciousness"
+        },
+        {
+          "term": "prajñāne pratiṣṭhitam",
+          "meaning": "established in consciousness"
+        },
+        {
+          "term": "prajñānaṃ brahma",
+          "meaning": "consciousness is Brahman"
+        }
+      ],
+      "english_translation": "This is Brahman; this is Indra; this is Prajāpati; these are all the gods and the five great elements—earth, wind, space, waters, and lights—and all the minute mixed elements; all the seeds; those born from eggs, wombs, moisture, and sprouts; horses, cattle, humans, elephants, whatever moves, whatever flies, and whatever is stationary. All this is guided by consciousness and established in consciousness. Consciousness is the guide of the world; consciousness is its foundation. Consciousness is Brahman.",
+      "review_flags": [
+        "The long catalogue is preserved from the source; “minute mixed elements” translates kṣudramiśrāṇi broadly."
+      ]
+    },
+    {
+      "id": "aitareya-3-5-4",
+      "kind": "mantra",
+      "locator": "Adhyāya 3, Khaṇḍa 5, mantra 4",
+      "original_sanskrit": "स एतेन प्रज्ञेनात्मनास्माल्लोकादुत्क्रम्यासुष्मिन् स्वर्गे लोके सर्वान्कामानाप्त्वामृतः समभवत् समभवत् । इत्योम् ॥ ४॥",
+      "roman_transliteration": "sa etena prajñenātmanāsmāllokādutkramyāsuṣmin svarge loke sarvānkāmānāptvāmṛtaḥ samabhavat samabhavat | ityom || 4||",
+      "synonyms": [
+        {
+          "term": "saḥ",
+          "meaning": "he"
+        },
+        {
+          "term": "etena prajñena ātmanā",
+          "meaning": "with this conscious Self"
+        },
+        {
+          "term": "asmāt lokāt",
+          "meaning": "from this world"
+        },
+        {
+          "term": "utkramya",
+          "meaning": "departing"
+        },
+        {
+          "term": "amuṣmin svarge loke",
+          "meaning": "in that heavenly world"
+        },
+        {
+          "term": "sarvān kāmān āptvā",
+          "meaning": "attaining all desires"
+        },
+        {
+          "term": "amṛtaḥ samabhavat",
+          "meaning": "became immortal"
+        }
+      ],
+      "english_translation": "With this conscious Self, he departed from this world. In that heavenly world, attaining all desires, he became immortal—he became immortal. Thus, Om.",
+      "review_flags": []
+    },
+    {
+      "id": "aitareya-colophon-khanda-5",
+      "kind": "colophon",
+      "locator": "End of Khaṇḍa 5 and Aitareya text",
+      "original_sanskrit": "इति पञ्चमः खण्डः ॥ ५॥",
+      "roman_transliteration": "iti pañcamaḥ khaṇḍaḥ || 5||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "pañcamaḥ",
+          "meaning": "fifth"
+        },
+        {
+          "term": "khaṇḍaḥ",
+          "meaning": "section"
+        }
+      ],
+      "english_translation": "Thus ends the fifth section, completing the Aitareya text in this edition.",
+      "review_flags": []
+    }
+  ]
+}

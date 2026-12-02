@@ -1,0 +1,175 @@
+{
+  "id": "adhyatma",
+  "order": 73,
+  "name_iast": "Adhyātma",
+  "name_devanagari": "अध्यात्मोपनिषत्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      459,
+      461
+    ],
+    "printed_pages": [
+      445,
+      447
+    ],
+    "verification": "Opening prose and verses 1–10 transcribed from the Antigravity Sanskrit witness. OCR locates the opening at printed p. 445; source boundaries and readings still require visual verification against scan pages 459–461. Archive editorial Marathi preface was excluded from the Upaniṣadic text.",
+    "source_boundaries": "The text begins with an opening verse and peace invocation, followed by the prose teaching, verses 1–70, transmission lineage, and closing invocations/colophon. OCR places it at printed pages 445–447 (scan pages 459–461); visual page-by-page collation remains pending."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "adhyatma-opening-10",
+      "kind": "prose_and_verse",
+      "locator": "Opening prose and verses 1–10",
+      "original_sanskrit": "हरिः ॐ ॥ अन्तःशरीरे निहितो गुहायामज एको नित्यमस्य पृथिवी शरीरं यः पृथिवीमन्तरे सञ्चरन् यं पृथिवी न वेद ।\nयस्यापःशरीरं यो अपोऽन्तरे सञ्चरन्यमापो न विदुः । यस्य तेजः शरीरं यस्तेजोऽन्तरे सञ्चरन् यं तेजो न वेद ।\nयस्य वायुः शरीरं यो वायुमन्तरे सञ्चरन् यं वायुर्न वेद । यस्याकाशः शरीरं य आकाशमन्तरे सञ्चरन्यमाकाशो न वेद ।\nयस्य मनः शरीरं यो मनोऽन्तरे सञ्चरन् यं मनो न वेद । यस्य बुद्धिः शरीरं यो बुद्धिमन्तरे सञ्चरन् यं बुद्धिर्न वेद ।\nयस्याहङ्कारः शरीरं योऽहङ्कारमन्तरे सञ्चरन् यं अहङ्कारो न वेद । यस्य चित्तं शरीरं यश्चित्तमन्तरे सञ्चरन् यं चित्तं न वेद ।\nयस्याव्यक्तं शरीरं योऽव्यक्तमन्तरे सञ्चरन्यमव्यक्तं न वेद । यस्याक्षरं शरीरं योऽक्षरमन्तरे सञ्चरन् यं अक्षरं न वेद ।\nयस्य मृयुः शरीरं यो मृत्युमन्तरे सञ्चरन् यं मृत्युर्न वेद । स एष सर्वभूतान्तरात्मा अपहतपाप्मा दिव्यो देव एको नारायणः ।\nअहं ममेति यो भावो देहाक्षादावनात्मनि । अध्यासोऽयं निरस्तव्यो विदुषा ब्रह्मनिष्ठया ॥ १ ॥\nज्ञात्वा स्वं प्रत्यगात्मानं बुद्धि तद्‌वृत्तिसाक्षिणम् ।\nसोऽहमित्येव तद्‌वृत्त्या स्वान्यत्रात् आत्ममतिं त्यजेत् ॥ २ ॥\nलोकानुवर्तनं त्यक्त्वा त्यक्त्वा देहानुवर्तनम् ।\nशास्त्रानुवर्तनं त्यक्त्वा स्वाध्यासापनयं कुरु ॥ ३ ॥\nस्वात्मन्येव सदा स्थित्या मनो नश्यति योगिनः ।\nयुक्त्या श्रुत्या स्वानुभूत्या ज्ञात्वा सार्वात्म्यमात्मनः ॥ ४ ॥\nनिद्राया लोकवार्तायाः शब्दादेः आत्मविस्मृतेः ।\nक्वचित् न अवसरं दत्त्वा चिन्तयात्मानमात्मनि ॥ ५ ॥\nमातापित्रोर्मलोद्‌भूतं मलमांसमयं वपुः ।\nत्यक्त्वा चण्डालवत् दूरं ब्रह्मीभूय कृती भव ॥ ६ ॥\nघटाकाशं महाकाश इवात्मानं परात्मनि ।\nविलाप्याखण्डभावेन तूष्णीं भव सदा मुने ॥ ७ ॥\nस्वप्रकाशमधिष्ठानं स्वयम्भूय सदात्मना ।\nब्रह्माण्डमपि पिण्डाण्डं त्यज्यतां मलभाण्डवत् ॥ ८ ॥\nचिदात्मनि सदानन्दे देहरूढामहन्धियम् ।\nनिवेश्य लिङ्गमुत्सृज्य केवलो भव सर्वदा ॥ ९ ॥\nयत्रैष जगदाभासो दर्पणान्तःपुरं यथा ।\nतद्ब्रह्माहमिति ज्ञात्वा कृतकृत्यो भवानघ ॥ १० ॥",
+      "roman_transliteration": "hariḥ oṃ || antaḥśarīre nihito guhāyāmaja eko nityamasya pṛthivī śarīraṃ yaḥ pṛthivīmantare sañcaran yaṃ pṛthivī na veda |\nyasyāpaḥśarīraṃ yo apo’ntare sañcaranyamāpo na viduḥ | yasya tejaḥ śarīraṃ yastejo’ntare sañcaran yaṃ tejo na veda |\nyasya vāyuḥ śarīraṃ yo vāyumantare sañcaran yaṃ vāyurna veda | yasyākāśaḥ śarīraṃ ya ākāśamantare sañcaranyamākāśo na veda |\nyasya manaḥ śarīraṃ yo mano’ntare sañcaran yaṃ mano na veda | yasya buddhiḥ śarīraṃ yo buddhimantare sañcaran yaṃ buddhirna veda |\nyasyāhaṅkāraḥ śarīraṃ yo’haṅkāramantare sañcaran yaṃ ahaṅkāro na veda | yasya cittaṃ śarīraṃ yaścittamantare sañcaran yaṃ cittaṃ na veda |\nyasyāvyaktaṃ śarīraṃ yo’vyaktamantare sañcaranyamavyaktaṃ na veda | yasyākṣaraṃ śarīraṃ yo’kṣaramantare sañcaran yaṃ akṣaraṃ na veda |\nyasya mṛyuḥ śarīraṃ yo mṛtyumantare sañcaran yaṃ mṛtyurna veda | sa eṣa sarvabhūtāntarātmā apahatapāpmā divyo deva eko nārāyaṇaḥ |\nahaṃ mameti yo bhāvo dehākṣādāvanātmani | adhyāso’yaṃ nirastavyo viduṣā brahmaniṣṭhayā || 1 ||\njñātvā svaṃ pratyagātmānaṃ buddhi tad‌vṛttisākṣiṇam |\nso’hamityeva tad‌vṛttyā svānyatrāt ātmamatiṃ tyajet || 2 ||\nlokānuvartanaṃ tyaktvā tyaktvā dehānuvartanam |\nśāstrānuvartanaṃ tyaktvā svādhyāsāpanayaṃ kuru || 3 ||\nsvātmanyeva sadā sthityā mano naśyati yoginaḥ |\nyuktyā śrutyā svānubhūtyā jñātvā sārvātmyamātmanaḥ || 4 ||\nnidrāyā lokavārtāyāḥ śabdādeḥ ātmavismṛteḥ |\nkvacit na avasaraṃ dattvā cintayātmānamātmani || 5 ||\nmātāpitrormalod‌bhūtaṃ malamāṃsamayaṃ vapuḥ |\ntyaktvā caṇḍālavat dūraṃ brahmībhūya kṛtī bhava || 6 ||\nghaṭākāśaṃ mahākāśa ivātmānaṃ parātmani |\nvilāpyākhaṇḍabhāvena tūṣṇīṃ bhava sadā mune || 7 ||\nsvaprakāśamadhiṣṭhānaṃ svayambhūya sadātmanā |\nbrahmāṇḍamapi piṇḍāṇḍaṃ tyajyatāṃ malabhāṇḍavat || 8 ||\ncidātmani sadānande deharūḍhāmahandhiyam |\nniveśya liṅgamutsṛjya kevalo bhava sarvadā || 9 ||\nyatraiṣa jagadābhāso darpaṇāntaḥpuraṃ yathā |\ntadbrahmāhamiti jñātvā kṛtakṛtyo bhavānagha || 10 ||",
+      "synonyms": [
+        {
+          "term": "adhyāsa",
+          "meaning": "superimposition or mistaken identification of the Self with the non-Self"
+        },
+        {
+          "term": "pratyagātman",
+          "meaning": "the inward or innermost Self"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness-consciousness"
+        },
+        {
+          "term": "liṅgaśarīra",
+          "meaning": "the subtle body"
+        },
+        {
+          "term": "Brahman",
+          "meaning": "the absolute reality"
+        }
+      ],
+      "english_translation": "Hariḥ Oṃ. Within the body, hidden in the cave of the heart, is the one unborn and eternal. The earth is his body; he moves within the earth, yet the earth does not know him. Water is his body; he moves within the waters, yet the waters do not know him. Fire, air, and space are his body; he moves within each, yet each does not know him. Mind, intellect, ego, and consciousness are his body; he moves within each, yet each does not know him. The unmanifest, the imperishable, and death are his body; he moves within each, yet each does not know him. He is the inner Self of all beings, untouched by evil, the one divine Lord, Nārāyaṇa.\n\n1. The notion “I” and “mine” applied to the body, senses, and other non-Self things is superimposition. The wise must remove this through steadfastness in Brahman.\n\n2. Having known one’s own inward Self as the witness of the intellect and its modifications, one should abandon, through the thought “I am That,” the identification of the Self with what is other than it.\n\n3. Give up following the ways of the world; give up fixation on the body; give up mere dependence on scriptural observance. Remove your own superimposition.\n\n4. Through constant abiding in one’s own Self, the yogin’s mind comes to rest. By reasoning, scripture, and direct experience, know the all-pervasiveness of the Self.\n\n5. Do not give room, even briefly, to sleep, worldly talk, sound and other sense-objects, or forgetfulness of the Self. Contemplate the Self within yourself.\n\n6. Regard this body, made of filth and flesh and arising from the parents, as something to be cast away like refuse. Become Brahman and attain your purpose.\n\n7. Merge the individual self into the supreme Self, as the space within a pot merges into the great space. Abide always in silence, with the understanding of indivisible reality.\n\n8. Becoming the ever-present Self, the self-luminous ground, abandon both the cosmic and bodily eggs as one would discard a vessel of refuse.\n\n9. Establish the “I”-thought, which has mounted the body, in the conscious Self, ever-blissful; relinquish the subtle body and remain forever alone as the Self.\n\n10. Know, O sinless one, “I am that Brahman in which this appearance of the world is seen, as a palace is reflected within a mirror.” Thus you have fulfilled your purpose.",
+      "review_flags": [
+        "Partial translation only: continues after verse 10.",
+        "Collate mūla and boundaries against scan pages 459–461; the opening OCR page reference gives printed p. 445."
+      ]
+    },
+    {
+      "id": "adhyatma-verses-11-30",
+      "kind": "verse",
+      "locator": "Verses 11–30",
+      "original_sanskrit": "अहङ्कारग्रहान्मुक्तः स्वरूपं उपपद्यते ।\nचन्द्रवत् विमलः पूर्णः सदानन्दः स्वयम्प्रभः ॥ ११ ॥\nक्रियानाशात् भवेत् चिन्ता नाशोऽस्मात् वासनाक्षयः ।\nवासनाप्रक्षयो मोक्षः सा जीवन्मुक्तिरिष्यते ॥ १२ ॥\nसर्वत्र सर्वतः सर्व ब्रह्ममात्रावलोकनम् ।\nसद्‌भावभावानादाढ्याद् वासनालयमश्नुते ॥ १३ ॥\nप्रमादो ब्रह्मनिष्ठायां न कर्तव्यः कदाचन ।\nप्रमादो मृत्युरित्याहुः विद्यायां ब्रह्मवादिनः ॥ १४ ॥\nयथापकृष्टं शैवालं क्षणमात्रं न तिष्ठति ।\nआवृणोति तथा माया प्राज्ञं वापि पराङ्‌मुखम् ॥ १५ ॥\nजीवतो यस्य कैवल्यं विदेहोऽपि स केवलः ।\nसमाधिनिष्ठतामेत्य निर्विकल्पो भवानघ ॥ १६ ॥\nअज्ञानहृदयग्रन्थेः निःशेषविलयस्तदा ।\nसमाधिना अविकल्पेन यदाऽद्वैतात्मदर्शनम् ॥ १७ ॥\nअत्रात्मत्वं दृढीकुर्वन् अहमादिषु सन्त्यजन् ।\nउदासीनतया तेषु तिष्ठेत् घटपटादिवत् ॥ १८ ॥\nब्रह्मादिस्तम्बपर्यन्तं मृषामात्रा उपाधयः ।\nततः पूर्णं स्वमात्मानं पश्येत् एकात्मना स्थितम् ॥ १९ ॥\nस्वयं ब्रह्मा स्वयं विष्णुः स्वयमिन्द्रः स्वयं शिवः ।\nस्वयं विश्वं इदं सर्वं स्वस्मात् अन्यत् न किञ्चन ॥ २० ॥\nस्वात्मन्यारोपिता शेष आभासवस्तुनिरासतः ।\nस्वयमेव परम्ब्रह्म पूर्णं अद्वयं अक्रियम् ॥ २१ ॥\nअसत्कल्पो विकल्पोऽयं विश्वं इत्येकवस्तुनि ।\nनिर्विकारे निराकारे निर्विशेषे भिदा कुतः ॥ २२ ॥\nद्रष्टृदर्शनदृश्यादि भावशून्ये निरामये ।\nकल्पार्णव इवात्यन्तं परिपूर्णे चिदात्मनि ॥ २३ ॥\nतेजसीव तमो यत्र विलीनं भ्रान्तिकारणम् ।\nअद्वितीये परे तत्त्वे निर्विशेषे भिदा कुतः ॥ २४ ॥\nएकात्मके परे तत्त्वे भेदकर्ता कथं वसेत् ।\nसुषुप्तौ सुखमात्रायां भेदः केन अवलोकितः ॥ २५ ॥\nचित्तमूलो विकल्पोऽयं चित्ताभावे न कश्चन ।\nअतश्चित्तं समाधेयि प्रत्यग् रूपे परात्मनि ॥ २६ ॥\nअखण्डानन्दमात्मानं विज्ञाय स्वस्वरूपतः ।\nबहिरन्तः सदानन्द रसास्वादनमात्मनि ॥ २७ ॥\nवैराग्यस्य फलं बोधो बोधस्योपरतिः फलम् ।\nस्वानन्दानुभवच्छान्तिः एष एव उपरतेः फलम् ॥ २८ ॥\nयदि उत्तरोत्तराभावे पूर्वपूर्वं तु निष्फलम् ।\nनिवृत्तिः परमा तृप्तिः आन्दोऽनुपमः स्वतः ॥ २९ ॥\nमायोपाधिर्जगत् योनिः सर्वज्ञत्वादिलक्षणः ।\nपारोक्ष्यशबलः सत्यादि आत्मकस्तत्पदाभिधः ॥ ३० ॥",
+      "roman_transliteration": "ahaṅkāragrahānmuktaḥ svarūpaṃ upapadyate |\ncandravat vimalaḥ pūrṇaḥ sadānandaḥ svayamprabhaḥ || 11 ||\nkriyānāśāt bhavet cintā nāśo’smāt vāsanākṣayaḥ |\nvāsanāprakṣayo mokṣaḥ sā jīvanmuktiriṣyate || 12 ||\nsarvatra sarvataḥ sarva brahmamātrāvalokanam |\nsad‌bhāvabhāvānādāḍhyād vāsanālayamaśnute || 13 ||\npramādo brahmaniṣṭhāyāṃ na kartavyaḥ kadācana |\npramādo mṛtyurityāhuḥ vidyāyāṃ brahmavādinaḥ || 14 ||\nyathāpakṛṣṭaṃ śaivālaṃ kṣaṇamātraṃ na tiṣṭhati |\nāvṛṇoti tathā māyā prājñaṃ vāpi parāṅ‌mukham || 15 ||\njīvato yasya kaivalyaṃ videho’pi sa kevalaḥ |\nsamādhiniṣṭhatāmetya nirvikalpo bhavānagha || 16 ||\najñānahṛdayagrantheḥ niḥśeṣavilayastadā |\nsamādhinā avikalpena yadā’dvaitātmadarśanam || 17 ||\natrātmatvaṃ dṛḍhīkurvan ahamādiṣu santyajan |\nudāsīnatayā teṣu tiṣṭhet ghaṭapaṭādivat || 18 ||\nbrahmādistambaparyantaṃ mṛṣāmātrā upādhayaḥ |\ntataḥ pūrṇaṃ svamātmānaṃ paśyet ekātmanā sthitam || 19 ||\nsvayaṃ brahmā svayaṃ viṣṇuḥ svayamindraḥ svayaṃ śivaḥ |\nsvayaṃ viśvaṃ idaṃ sarvaṃ svasmāt anyat na kiñcana || 20 ||\nsvātmanyāropitā śeṣa ābhāsavastunirāsataḥ |\nsvayameva parambrahma pūrṇaṃ advayaṃ akriyam || 21 ||\nasatkalpo vikalpo’yaṃ viśvaṃ ityekavastuni |\nnirvikāre nirākāre nirviśeṣe bhidā kutaḥ || 22 ||\ndraṣṭṛdarśanadṛśyādi bhāvaśūnye nirāmaye |\nkalpārṇava ivātyantaṃ paripūrṇe cidātmani || 23 ||\ntejasīva tamo yatra vilīnaṃ bhrāntikāraṇam |\nadvitīye pare tattve nirviśeṣe bhidā kutaḥ || 24 ||\nekātmake pare tattve bhedakartā kathaṃ vaset |\nsuṣuptau sukhamātrāyāṃ bhedaḥ kena avalokitaḥ || 25 ||\ncittamūlo vikalpo’yaṃ cittābhāve na kaścana |\nataścittaṃ samādheyi pratyag rūpe parātmani || 26 ||\nakhaṇḍānandamātmānaṃ vijñāya svasvarūpataḥ |\nbahirantaḥ sadānanda rasāsvādanamātmani || 27 ||\nvairāgyasya phalaṃ bodho bodhasyoparatiḥ phalam |\nsvānandānubhavacchāntiḥ eṣa eva uparateḥ phalam || 28 ||\nyadi uttarottarābhāve pūrvapūrvaṃ tu niṣphalam |\nnivṛttiḥ paramā tṛptiḥ āndo’nupamaḥ svataḥ || 29 ||\nmāyopādhirjagat yoniḥ sarvajñatvādilakṣaṇaḥ |\npārokṣyaśabalaḥ satyādi ātmakastatpadābhidhaḥ || 30 ||",
+      "synonyms": [
+        {
+          "term": "vāsanā",
+          "meaning": "latent tendency or conditioning"
+        },
+        {
+          "term": "jīvanmukti",
+          "meaning": "liberation while living"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "deep contemplative absorption"
+        },
+        {
+          "term": "upādhi",
+          "meaning": "limiting adjunct that conditions how reality appears"
+        },
+        {
+          "term": "Māyā",
+          "meaning": "the power of appearance that projects and veils the world"
+        }
+      ],
+      "english_translation": "11. Freed from the grasp of ego, one attains one’s own nature: stainless and full like the moon, ever-blissful and self-luminous.\n\n12. When action ceases, thought ceases; from the cessation of thought comes the exhaustion of latent tendencies. The exhaustion of tendencies is liberation, and is called liberation while living.\n\n13. Seeing everywhere and in all things only Brahman, and strengthening the disposition toward reality, one reaches the dissolution of latent tendencies.\n\n14. One must never be heedless in steadfastness in Brahman. The knowers of Brahman declare heedlessness to be death in spiritual knowledge.\n\n15. As duckweed that has been pushed aside does not remain away even for a moment, so Māyā covers even the discerning person who turns outward.\n\n16. One who is free while living remains free even after the body falls. Abide in samādhi, O sinless one, and become free of conceptual distinctions.\n\n17. Then the knot of ignorance in the heart is wholly dissolved, when through nonconceptual samādhi one sees the nondual Self.\n\n18. Firmly establish the Self in what is truly the Self, relinquish identification with “I” and the rest, and remain indifferent to them, as to a pot or a cloth.\n\n19. From Brahmā down to a blade of grass, all limiting adjuncts are mere appearance. Therefore behold your own full Self as the one reality.\n\n20. I myself am Brahmā; I myself am Viṣṇu, Indra, and Śiva. I myself am this entire universe; nothing whatever is other than myself.\n\n21. By dismissing all that is merely an appearance superimposed on one’s own Self, one is oneself the supreme Brahman: full, nondual, and actionless.\n\n22. This imagined universe is like the unreal, appearing in the one reality. In the changeless, formless, undifferentiated, where could difference be?\n\n23. In the flawless, all-pervading conscious Self, wholly full like the ocean at the end of a cosmic age, there are no notions of seer, seeing, or seen.\n\n24. Where the cause of delusion, darkness, dissolves in light, how could there be difference in the supreme, nondual, undifferentiated reality?\n\n25. In the one supreme reality, how could an agent of division remain? In dreamless sleep, which is sheer peace, by whom is difference perceived?\n\n26. This differentiation is rooted in the mind; when the mind is absent, there is none. Therefore steady the mind in samādhi upon the inward Self, the supreme reality.\n\n27. Having known the Self as indivisible bliss in its own nature, one savors the taste of ever-present bliss within and without, in the Self.\n\n28. The fruit of dispassion is knowledge; the fruit of knowledge is quietude. The peace born of experiencing one’s own bliss is itself the fruit of quietude.\n\n29. If the later stages are absent, the earlier ones are fruitless. Cessation is supreme contentment; its joy is incomparable and innate.\n\n30. Māyā, characterized by omniscience and the like, is the limiting adjunct of the Lord and the source of the world. The “That” indicated by the word “That” is veiled by indirectness and is of the nature of truth and the rest.",
+      "review_flags": [
+        "First-pass translation; verify against scan and consult variant readings."
+      ]
+    },
+    {
+      "id": "adhyatma-verses-31-50",
+      "kind": "verse",
+      "locator": "Verses 31–50",
+      "original_sanskrit": "आलम्बनतया भाति योऽस्मत् प्रत्ययशब्दयोः ।\nअन्तःकरणसम्भिन्न बोधः स त्वं पदाभिधः ॥ ३१ ॥\nमायाविद्ये विहायैव उपाधी परजीवयोः ।\nअखण्डं सच्चिदानन्दं परं ब्रह्म विलक्ष्यते ॥ ३२ ॥\nइत्थं वाक्यैस्तथार्थानु सन्धानं श्रवणं भवेत् ।\nयुक्त्या सम्भावितत्वानु सन्धानं मननं तु तत् ॥ ३३ ॥\nताभ्यां निर्विचिकित्सेऽर्थे चेतसः स्थापितस्य यत् ।\nएकतानत्वमेतद्धि निदिध्यासनमुच्यते ॥ ३४ ॥\nध्यातृध्याने परित्यज्य क्रमात् ध्येयैकगोचरम् ।\nनिवातदीपवत् चित्तं समाधिरभिधीयते ॥ ३५ ॥\nवृत्तयस्तु तदानीमपि अज्ञाता आत्मगोचराः ।\nस्मरणाद् अनुमीयन्ते व्युत्थितस्य समुत्थिताः ॥ ३६ ॥\nअनादौ इह संसारे सञ्चिताः कर्मकोटयः ।\nअनेन विलयं यान्ति शुद्धो धर्मो विवर्धते ॥ ३७ ॥\nधर्ममेघं इमं प्राहुः समाधिं योगवित्तमाः ।\nवर्षत्येष यथा धर्मामृतधाराः सहस्रशः ॥ ३८ ॥\nअमुना वासनाजाले निःशेषं प्रविलापिते ।\nसमूल उन्मूलिते पुण्य पापाख्ये कर्मसञ्चये ॥ ३९ ॥\nवाक्यं अप्रतिबद्धं सत् प्राक्परोक्ष अवभासिते ।\nकरामलकमवद् बोधं अपरोक्षं प्रसूयते ॥ ४० ॥\nवासनानुदयो भोग्ये वैराग्यस्य तदावधिः ।\nअहम्भाव उदयाभावो बोधस्य परमावधिः ॥ ४१ ॥\nलीनवृत्तेः अनुत्पत्तिः मर्यादोपरतेस्तु सा ।\nस्थितप्रज्ञो यतिरयं यः सदानन्दमश्नुते ॥ ४२ ॥\nब्रह्मण्येव विलीनात्मा निर्विकारो विनिष्क्रियः ।\nब्रह्मात्मनोः शोधितयोः एकभावावगाहिनि ॥ ४३ ॥\nनिर्विकल्पा च चिन्मात्रा वृत्तिः प्रज्ञेति कथ्यते ।\nसा सर्वदा भवेद्यस्य स जीवन्मुक्त इष्यते ॥ ४४ ॥\nदेहेन्द्रियेषु अहम्भाव इदम्भावः तदन्यके ।\nयस्य नो भवतः क्वापि स जीवन्मुक्त इष्यते ॥ ४५ ॥\nन प्रत्यग्ब्रह्मणोर्भेदं कदापि ब्रह्मसर्गयोः ।\nप्रज्ञया यो विजानाति स जीवन्मुक्त इष्यते ॥ ४६ ॥\nसाधुभिः पूज्यमानेऽस्मिन् पीड्यमानेऽपि दुर्जनैः ।\nसमभावो भवेद्यस्य स जीवन्मुक्त इष्यते ॥ ४७ ॥\nविज्ञातब्रह्मतत्त्वस्य यथापूर्वं न संसृतिः ।\nअस्ति चेन्न स विज्ञात ब्रह्मभावो बहिर्मुखः ॥ ४८ ॥\nसुखादि अनुभवो यावत् तावत् प्रारब्धमिष्यते ।\nफलोदयः क्रियापूर्वो निष्क्रियो नहि कुत्रचित् ॥ ४९ ॥\nअहं ब्रह्मेति विज्ञानात् कल्पकोटिशतार्जितम् ।\nसञ्चितं विलयं याति प्रबोधात् स्वप्नकर्मवत् ॥ ५० ॥",
+      "roman_transliteration": "ālambanatayā bhāti yo’smat pratyayaśabdayoḥ |\nantaḥkaraṇasambhinna bodhaḥ sa tvaṃ padābhidhaḥ || 31 ||\nmāyāvidye vihāyaiva upādhī parajīvayoḥ |\nakhaṇḍaṃ saccidānandaṃ paraṃ brahma vilakṣyate || 32 ||\nitthaṃ vākyaistathārthānu sandhānaṃ śravaṇaṃ bhavet |\nyuktyā sambhāvitatvānu sandhānaṃ mananaṃ tu tat || 33 ||\ntābhyāṃ nirvicikitse’rthe cetasaḥ sthāpitasya yat |\nekatānatvametaddhi nididhyāsanamucyate || 34 ||\ndhyātṛdhyāne parityajya kramāt dhyeyaikagocaram |\nnivātadīpavat cittaṃ samādhirabhidhīyate || 35 ||\nvṛttayastu tadānīmapi ajñātā ātmagocarāḥ |\nsmaraṇād anumīyante vyutthitasya samutthitāḥ || 36 ||\nanādau iha saṃsāre sañcitāḥ karmakoṭayaḥ |\nanena vilayaṃ yānti śuddho dharmo vivardhate || 37 ||\ndharmameghaṃ imaṃ prāhuḥ samādhiṃ yogavittamāḥ |\nvarṣatyeṣa yathā dharmāmṛtadhārāḥ sahasraśaḥ || 38 ||\namunā vāsanājāle niḥśeṣaṃ pravilāpite |\nsamūla unmūlite puṇya pāpākhye karmasañcaye || 39 ||\nvākyaṃ apratibaddhaṃ sat prākparokṣa avabhāsite |\nkarāmalakamavad bodhaṃ aparokṣaṃ prasūyate || 40 ||\nvāsanānudayo bhogye vairāgyasya tadāvadhiḥ |\nahambhāva udayābhāvo bodhasya paramāvadhiḥ || 41 ||\nlīnavṛtteḥ anutpattiḥ maryādoparatestu sā |\nsthitaprajño yatirayaṃ yaḥ sadānandamaśnute || 42 ||\nbrahmaṇyeva vilīnātmā nirvikāro viniṣkriyaḥ |\nbrahmātmanoḥ śodhitayoḥ ekabhāvāvagāhini || 43 ||\nnirvikalpā ca cinmātrā vṛttiḥ prajñeti kathyate |\nsā sarvadā bhavedyasya sa jīvanmukta iṣyate || 44 ||\ndehendriyeṣu ahambhāva idambhāvaḥ tadanyake |\nyasya no bhavataḥ kvāpi sa jīvanmukta iṣyate || 45 ||\nna pratyagbrahmaṇorbhedaṃ kadāpi brahmasargayoḥ |\nprajñayā yo vijānāti sa jīvanmukta iṣyate || 46 ||\nsādhubhiḥ pūjyamāne’smin pīḍyamāne’pi durjanaiḥ |\nsamabhāvo bhavedyasya sa jīvanmukta iṣyate || 47 ||\nvijñātabrahmatattvasya yathāpūrvaṃ na saṃsṛtiḥ |\nasti cenna sa vijñāta brahmabhāvo bahirmukhaḥ || 48 ||\nsukhādi anubhavo yāvat tāvat prārabdhamiṣyate |\nphalodayaḥ kriyāpūrvo niṣkriyo nahi kutracit || 49 ||\nahaṃ brahmeti vijñānāt kalpakoṭiśatārjitam |\nsañcitaṃ vilayaṃ yāti prabodhāt svapnakarmavat || 50 ||",
+      "synonyms": [
+        {
+          "term": "śravaṇa",
+          "meaning": "listening to the teaching"
+        },
+        {
+          "term": "manana",
+          "meaning": "reflecting on the teaching through reasoning"
+        },
+        {
+          "term": "nididhyāsana",
+          "meaning": "deep, sustained contemplation"
+        },
+        {
+          "term": "dharmamegha samādhi",
+          "meaning": "“cloud of virtue” absorption, said to shower spiritual merit"
+        },
+        {
+          "term": "prārabdha karma",
+          "meaning": "action already begun to bear fruit"
+        },
+        {
+          "term": "jīvanmukta",
+          "meaning": "one liberated while living"
+        }
+      ],
+      "english_translation": "31. The awareness that appears as the support of the notions and words “I” and “you,” differentiated by the inner instrument, is what the word “you” indicates.\n\n32. When the limiting adjuncts of the supreme Self and the individual self—Māyā and ignorance—are set aside, the undivided supreme Brahman, existence-consciousness-bliss, is discerned.\n\n33. Listening is the inquiry into the meaning of the teaching in this way. Reflection is the consideration of that meaning as reasonable through argument.\n\n34. When the mind has been established in the meaning, free from doubt through listening and reflection, its uninterrupted one-pointedness is called deep contemplation.\n\n35. Gradually leaving behind meditator and meditation, when the mind rests solely on the object of meditation, steady like a lamp in a windless place, it is called samādhi.\n\n36. Even then, the mental modifications directed toward the Self may not be noticed. They are inferred when they arise again in the person who emerges from absorption, through recollection.\n\n37. The millions of actions accumulated through beginningless saṃsāra are dissolved by this; pure merit increases.\n\n38. The knowers of yoga call this samādhi the “cloud of virtue,” for it pours down streams of the nectar of virtue by the thousand.\n\n39. When this network of latent tendencies has been completely dissolved, the accumulated actions called merit and demerit are uprooted from their very root.\n\n40. When the teaching, previously understood only indirectly, is unobstructed and clear, it gives rise to direct knowledge, like an āmalaka fruit resting in the palm.\n\n41. The limit of dispassion is reached when latent tendencies no longer arise toward objects of experience; the highest limit of knowledge is reached when the sense of “I” no longer arises.\n\n42. The non-arising of mental modifications that have subsided is the boundary of quietude. That renunciant is steady in understanding who enjoys perpetual bliss.\n\n43. With the self dissolved in Brahman alone, changeless and inactive, one abides in the realization of the oneness of the purified Brahman and Self.\n\n44. The modification that is pure consciousness, free of distinctions, is called wisdom. Whoever has it continually is regarded as liberated while living.\n\n45. One in whom the notions “I” and “this” never arise in relation to body, senses, or anything else is regarded as liberated while living.\n\n46. Whoever knows through wisdom that there is never any difference between the inward Self and Brahman, or between Brahman and the creation, is regarded as liberated while living.\n\n47. Whoever remains even-minded when honored by the good and even when afflicted by the wicked is regarded as liberated while living.\n\n48. For one who has known the truth of Brahman, saṃsāra does not continue as before. If it does, that person has not truly known the nature of Brahman and remains outward-turned.\n\n49. So long as experiences such as pleasure continue, the remaining momentum of past action is said to persist; no result arises without prior action.\n\n50. Through the knowledge “I am Brahman,” accumulated action gathered over hundreds of millions of aeons dissolves at awakening, like actions performed in a dream.",
+      "review_flags": [
+        "First-pass translation; verify against scan and consult variant readings."
+      ]
+    },
+    {
+      "id": "adhyatma-opening-invocations",
+      "kind": "verse_and_invocation",
+      "locator": "Opening nondual verse and Pūrṇam invocation",
+      "original_sanskrit": "यत्रान्तर्याम्यादिभेदस्तत्त्वतो न हि युज्यते ।\nनिर्भेदं परमाद्वैतं स्वमात्रमवशिष्यते ॥\nॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "yatrāntaryāmyādibhedastattvato na hi yujyate |\nnirbhedaṃ paramādvaitaṃ svamātramavaśiṣyate ||\noṃ pūrṇamadaḥ pūrṇamidaṃ pūrṇātpūrṇamudacyate |\npūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "advaita",
+          "meaning": "nonduality"
+        },
+        {
+          "term": "pūrṇa",
+          "meaning": "whole or complete"
+        }
+      ],
+      "english_translation": "Adhyātma Upaniṣad. Where distinctions such as “inner controller” do not truly apply, the distinctionless supreme nonduality remains as the Self alone. Oṃ. That is whole; this is whole. From wholeness, wholeness arises. When wholeness is taken from wholeness, wholeness alone remains. Oṃ. Peace, peace, peace.",
+      "review_flags": [
+        "Opening matter collated against Sanskrit archive; verify readings against the 1917 scan."
+      ]
+    },
+    {
+      "id": "adhyatma-verses-51-70-and-colophon",
+      "kind": "verse_and_prose",
+      "locator": "Verses 51–70; transmission lineage; closing Pūrṇam invocation, peace invocation, and colophon",
+      "original_sanskrit": "स्वं असङ्गं उदासीनं परिज्ञाय नभो यथा ।\nन श्लिष्यते यतिः किञ्चित् कदाचित् भाविकर्मभिः ॥ ५१ ॥\nन नभो घटयोगेन सुरागन्धेन लिप्यते ।\nतथात्मोपाधि योगेन तद्‌धर्मैः नैव लिप्यते ॥ ५२ ॥\nज्ञानोदयात्पुराऽऽरब्धं कर्म ज्ञानान्न नश्यति ।\nअदत्त्वा स्वफलं लक्ष्यं उद्दिश्योत्सृष्टबाणवत् ॥ ५३ ॥\nव्याघ्रबुद्ध्या विनिर्मुक्तो बाणः पश्चात्तु गोमतौ ।\nन तिष्ठति भिनत्त्येव लक्ष्यं वेगेन निर्भरम् ॥ ५४ ॥\nअजरोऽस्मि अमरोऽस्मीति य आत्मानं प्रपद्यते ।\nतदात्मना तिष्ठतोऽस्य कुतः प्रारब्धकल्पना ॥ ५५ ॥\nप्रारब्धं सिद्ध्यति तदा यदा देहात्मना स्थितिः ।\nदेहात्मभावो नैवेष्टः प्रारब्धं त्यज्यतामतः ॥ ५६ ॥\nप्रारब्धकल्पनाप्यस्य देहस्य भ्रान्तिरेव हि ॥ ५७ ॥\nअध्यस्तस्य कुतस्तत्त्वं असत्यस्य कुतो जनिः ।\nअजातस्य कुतो नाशः प्रारब्धं असतः कुतः ॥ ५८॥\nज्ञानेनाज्ञानकार्यस्य समूलस्य लयो यदि ।\nतिष्ठत्ययं कथं देह इति शङ्कावतो जडान् ॥ ५९ ॥\nसमाधातुं बाह्यदृष्ट्या प्रारब्धं वदति श्रुतिः ।\nन तु देहादिसत्यत्व बोधनाय विपश्चिताम् ॥ ६० ॥\nपरिपूर्णमनाद्यन्तं अप्रमेयं अविक्रियम् ।\nसद्‌घनं चिद्‌घनं नित्यं आनन्दघनमव्ययम् ॥ ६१ ॥\nप्रत्यक् एकरसं पूर्णं अनन्तं सर्वतोमुखम् ।\nअहेयं अनुपादेयं अनाधेयं अनाश्रयम् ॥ ६२ ॥\nनिर्गुणं निष्क्रियं सूक्ष्मं निर्विकल्पं निरञ्जनम् ।\nअनिरूप्यस्वरूपं यत् मनोवाचामगोचरम् ॥ ६३ ॥\nसत्समृद्धं स्वतःसिद्धं शुद्धं बुद्धमनोदृशम् ।\nएकमेवाद्वयं ब्रह्म नेह नानास्ति किञ्चन ॥ ६४ ॥\nस्वानुभूत्या स्वयं ज्ञात्वा स्वं आत्मानं अखण्डितम् ।\nस सिद्धः सुसुखं तिष्ठ निर्विकल्पात्मनात्मनि ॥ ६५ ॥\nक्व गतं केन वा नीतं कुत्र लीनमिदं जगत् ।\nअधुनैव मया दृष्टं नास्ति किं महदद्‌भुतम् ॥ ६६ ॥\nकिं हेयं किमुपादेयं किं अन्यत् किं विलक्षणम् ।\nअखण्डानन्दपीयूष पूर्णब्रह्ममहार्णवे ॥ ६७ ॥\nन किञ्चिदत्र पश्यामि न शृणोमि न वेद्‌म्यहम् ।\nस्वात्मनैव सदानन्द रूपेणास्मि स्वलक्षणः ॥ ६८ ॥\nअसङ्गोऽहं अनङ्गोऽहं अलिङ्गोऽहं अहं हरिः ।\nप्रशान्तोऽहं अनन्तोऽहं परिपूर्णश्चिरन्तनः ॥ ६९ ॥\nअकर्ताहं अभोक्ताहं अविकारोऽहमव्ययः ।\nशुद्ध बोधस्वरूपोऽहं केवलोऽहं सदाशिवः ॥ ७० ॥\nएतां विद्यां अपान्तरतमाय ददौ । अपान्तरतमो ब्रह्मणे ददौ ।\nब्रह्मा घोराङ्‌गिरसे ददौ । घोराङ्‌गिरा रैक्वाय ददौ । रैक्वो रामाय ददौ ।\nरामः सर्वेभ्यो भूतेभ्यो ददौ इति एतन्निर्वाणानुशासनं\nवेदानुशासनं वेदानुशासनमित्युपनिषत् ॥\nॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\nॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥\nइति अध्यात्मोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "svaṃ asaṅgaṃ udāsīnaṃ parijñāya nabho yathā |\nna śliṣyate yatiḥ kiñcit kadācit bhāvikarmabhiḥ || 51 ||\nna nabho ghaṭayogena surāgandhena lipyate |\ntathātmopādhi yogena tad‌dharmaiḥ naiva lipyate || 52 ||\njñānodayātpurā’’rabdhaṃ karma jñānānna naśyati |\nadattvā svaphalaṃ lakṣyaṃ uddiśyotsṛṣṭabāṇavat || 53 ||\nvyāghrabuddhyā vinirmukto bāṇaḥ paścāttu gomatau |\nna tiṣṭhati bhinattyeva lakṣyaṃ vegena nirbharam || 54 ||\najaro’smi amaro’smīti ya ātmānaṃ prapadyate |\ntadātmanā tiṣṭhato’sya kutaḥ prārabdhakalpanā || 55 ||\nprārabdhaṃ siddhyati tadā yadā dehātmanā sthitiḥ |\ndehātmabhāvo naiveṣṭaḥ prārabdhaṃ tyajyatāmataḥ || 56 ||\nprārabdhakalpanāpyasya dehasya bhrāntireva hi || 57 ||\nadhyastasya kutastattvaṃ asatyasya kuto janiḥ |\najātasya kuto nāśaḥ prārabdhaṃ asataḥ kutaḥ || 58||\njñānenājñānakāryasya samūlasya layo yadi |\ntiṣṭhatyayaṃ kathaṃ deha iti śaṅkāvato jaḍān || 59 ||\nsamādhātuṃ bāhyadṛṣṭyā prārabdhaṃ vadati śrutiḥ |\nna tu dehādisatyatva bodhanāya vipaścitām || 60 ||\nparipūrṇamanādyantaṃ aprameyaṃ avikriyam |\nsad‌ghanaṃ cid‌ghanaṃ nityaṃ ānandaghanamavyayam || 61 ||\npratyak ekarasaṃ pūrṇaṃ anantaṃ sarvatomukham |\naheyaṃ anupādeyaṃ anādheyaṃ anāśrayam || 62 ||\nnirguṇaṃ niṣkriyaṃ sūkṣmaṃ nirvikalpaṃ nirañjanam |\nanirūpyasvarūpaṃ yat manovācāmagocaram || 63 ||\nsatsamṛddhaṃ svataḥsiddhaṃ śuddhaṃ buddhamanodṛśam |\nekamevādvayaṃ brahma neha nānāsti kiñcana || 64 ||\nsvānubhūtyā svayaṃ jñātvā svaṃ ātmānaṃ akhaṇḍitam |\nsa siddhaḥ susukhaṃ tiṣṭha nirvikalpātmanātmani || 65 ||\nkva gataṃ kena vā nītaṃ kutra līnamidaṃ jagat |\nadhunaiva mayā dṛṣṭaṃ nāsti kiṃ mahadad‌bhutam || 66 ||\nkiṃ heyaṃ kimupādeyaṃ kiṃ anyat kiṃ vilakṣaṇam |\nakhaṇḍānandapīyūṣa pūrṇabrahmamahārṇave || 67 ||\nna kiñcidatra paśyāmi na śṛṇomi na ved‌myaham |\nsvātmanaiva sadānanda rūpeṇāsmi svalakṣaṇaḥ || 68 ||\nasaṅgo’haṃ anaṅgo’haṃ aliṅgo’haṃ ahaṃ hariḥ |\npraśānto’haṃ ananto’haṃ paripūrṇaścirantanaḥ || 69 ||\nakartāhaṃ abhoktāhaṃ avikāro’hamavyayaḥ |\nśuddha bodhasvarūpo’haṃ kevalo’haṃ sadāśivaḥ || 70 ||\netāṃ vidyāṃ apāntaratamāya dadau | apāntaratamo brahmaṇe dadau |\nbrahmā ghorāṅ‌girase dadau | ghorāṅ‌girā raikvāya dadau | raikvo rāmāya dadau |\nrāmaḥ sarvebhyo bhūtebhyo dadau iti etannirvāṇānuśāsanaṃ\nvedānuśāsanaṃ vedānuśāsanamityupaniṣat ||\noṃ pūrṇamadaḥ pūrṇamidaṃ pūrṇātpūrṇamudacyate |\npūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate ||\noṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||\niti adhyātmopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "prārabdha karma",
+          "meaning": "action already begun to bear fruit"
+        },
+        {
+          "term": "Apāntaratamas",
+          "meaning": "sage identified in the transmission lineage with Vyāsa"
+        },
+        {
+          "term": "Sadāśiva",
+          "meaning": "the eternally auspicious one"
+        }
+      ],
+      "english_translation": "51. Knowing oneself to be unattached and indifferent, like space, the renunciant is never tainted by actions that may yet arise.\n\n52. Just as space is not stained by the odor of liquor merely because it is associated with a pot, so the Self is never stained by the properties of its limiting adjuncts.\n\n53. Action that had already begun before the arising of knowledge is not destroyed by knowledge before it gives its result, just as an arrow already released continues toward its target.\n\n54. An arrow released under the mistaken belief that its target was a tiger does not stop when the target is later recognized as a cow; carried by its force, it strikes the target.\n\n55. For one who has realized the Self as saying, “I am ageless; I am deathless,” and abides as that Self, how can the idea of past action apply?\n\n56. Past action is said to operate only while one remains identified with the body. Since identification with the body is not accepted, let the notion of past action be relinquished.\n\n57. Even the supposition of past action belongs only to the body, which itself is a delusion.\n\n58. What reality can belong to what is superimposed? How can the unreal be born? How can what was never born perish? How can past action belong to the unreal?\n\n59. Some dull-minded people ask: “If knowledge wholly dissolves ignorance and its effects at the root, how does this body remain?”\n\n60. To resolve that question from the ordinary standpoint, scripture speaks of past action; it does not teach the wise that the body and the rest are ultimately real.\n\n61. [Brahman is] utterly full, without beginning or end, immeasurable, changeless, solid reality, pure consciousness, eternal, imperishable fullness of bliss.\n\n62. It is inward, of one essence, full, infinite, present everywhere; it cannot be rejected, acquired, supported, or made dependent on anything.\n\n63. It is without qualities or action, subtle, free of alternatives and stain, of a nature that cannot be described, beyond the reach of mind and speech.\n\n64. It is the fullness of being, self-established, pure, awakened, and known through the purified mind. Brahman alone is one and nondual; here there is no plurality whatsoever.\n\n65. Knowing one’s own undivided Self directly through one’s own experience, the accomplished one abides in ease, with the nondual Self resting in the Self.\n\n66. “Where has this world gone? Who carried it away? Where has it dissolved? I saw it just now—what a great wonder that it is no longer here!”\n\n67. “What is to be rejected, what accepted? What is other or distinct, in the great ocean of full Brahman, the nectar of indivisible bliss?”\n\n68. “I see nothing here, hear nothing, and know nothing [as other]. By my own Self I abide as the distinctive form of everlasting bliss.”\n\n69. “I am unattached, bodiless, without subtle marks; I am Hari. I am utterly peaceful, endless, complete, and eternal.”\n\n70. “I am neither agent nor enjoyer; I am changeless and imperishable, pure in the nature of awareness, alone, Sadāśiva.”\n\nThis teaching was given to Apāntaratamas; Apāntaratamas gave it to Brahmā; Brahmā gave it to Ghora Āṅgirasa; Ghora Āṅgirasa gave it to Raikva; Raikva gave it to Rāma; and Rāma gave it to all beings. This is the instruction on liberation, the instruction of the Veda, the instruction of the Veda. Thus ends the Upaniṣad.\n\nOṃ. That is whole; this is whole. From wholeness, wholeness arises. When wholeness is taken from wholeness, wholeness alone remains. Oṃ. Peace, peace, peace. Hariḥ Oṃ. That is the Real. Thus ends the Adhyātma Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; check against scan pages 459–461 and compare variant readings."
+      ]
+    }
+  ]
+}

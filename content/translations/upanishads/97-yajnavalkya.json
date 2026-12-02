@@ -1,0 +1,113 @@
+{
+  "id": "yajnavalkya",
+  "order": 97,
+  "name_iast": "Yājñavalkya",
+  "name_devanagari": "याज्ञवल्क्योपनिषत्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      537,
+      539
+    ],
+    "printed_pages": [
+      523,
+      525
+    ],
+    "verification": "Opening, renunciation procedure, Paramahaṃsa passage, concluding verses, and boundary before Varāha checked against scan images 537–539. Archive Sanskrit witness assisted transcription; folio markers removed.",
+    "source_boundaries": "Begins on scan page 537 (printed p. 523) and ends on page 539 (printed p. 525), before Varāha Upaniṣad. Edition number 101; canonical Muktikā order 97."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "yajnavalkya-opening",
+      "kind": "invocation",
+      "locator": "Title, peace formula, and Janaka–Yājñavalkya dialogue on renunciation",
+      "original_sanskrit": "॥याज्ञवल्क्योपनिषत् ॥ १०१\n॥सन्न्यासज्ञानसम्पन्ना यान्ति यद्वैष्णवं पदम् ।तद्वै पदं\nब्रह्मतत्त्वं रामचन्द्रपदं भजे ॥ १ ॥ॐ पूर्णमद इति\nशान्तिः ॥हरिः ॐ ॥ अथ जनको ह वैदेहो याज्ञवल्क्यमुपसमेत्योवाच\nभगवन्सन्न्यास-मनुब्रूहीति कथं सन्न्यासलक्षणम् । स होवाच\nयाज्ञवल्क्यो ब्रह्मचर्यं समाप्यगृही भवेत् । गृहाद्वनी भूत्वा\nप्रव्रजेत् । यदि वेतरथा ब्रह्मचर्यादेव प्रव्र-जेद्गृहाद्वा वनाद्वा ।\nअथ पुनर्व्रती वाऽव्रती वा स्नातको वाऽस्नातको वाउत्सन्नाग्निरनग्निको वा\nयदहरेव विरजेत्तदहरेव प्रव्रजेत् । तदेके प्राजाप-त्यामेवेष्टिं\nकुर्वन्ति । अथवा न कुर्यादाग्नेय्यामेव कुर्यात् ।\nअग्निर्हिप्राणः । प्राणमेवैतया करोति । त्रैधातवीयामेव\nकुर्यात् । एतयैव त्रयोधातवो यदुत सत्त्वं रजस्तम इति । अयं ते\nयोनिरृत्विजो यतो जातोअरोचथाः । तं जानन्नग्न\nआरोहाथानो वर्धया रयिमित्यनेन मन्त्रेणा-ग्निमाजिघ्रेत्\n। एष वा अग्नेर्योनिर्यः प्राणं गच्छ स्वां योनिं गच्छ\nस्वाहे-त्येवमेवैतदाग्रामादग्निमाहृत्य\nपूर्ववदग्निमाजिघ्रेत् । यदग्निं न विन्देदप्सुजुहुयादापो वै सर्वा\nदेवताः सर्वाभ्यो देवताभ्यो जुहोमि स्वाहेति साज्यंहविरनामयम्\n। मोक्षमन्त्रस्त्रय्येवं वेद तद्ब्रह्म तदुपासितव्यम् । शिखां\nयज्ञो-पवीतं छित्वा सन्न्यस्तं मयेति त्रिवारमुच्चरेत् ।\nएवमेवैतद्भगवन्निति वै याज्ञ-वल्क्यः ॥ १ ॥ अथ हैनमत्रिः पप्रच्छ\nयाज्ञवल्क्यं यज्ञोपोवीती कथं ब्राह्मण इति ।स होवाच\nयाज्ञवल्क्य इदं प्रणवमेवास्य तद्यज्ञोपवीतं य आत्मा ।\nप्राश्याच-म्यायं विधिरथ वा परिव्राड्विवर्णवासा\nमुण्डोऽपरिग्रहः शुचिरद्रोही भैक्षमाणोब्रह्मभूयाय\nभवति । एष पन्थाः परिव्राजकानां वीराध्वनि वाऽनाशके वापाम्प्रवेशे\nवाग्निप्रवेशे वा महाप्रस्थाने वा । एष पन्था ब्रह्मणा\nहानुवित्तस्तेनेतिस सन्न्यासी ब्रह्मविदिति । एवमेवैष भगवन्निति वै याज्ञवल्क्य ।",
+      "roman_transliteration": "||yājñavalkyopaniṣat || 101\n||sannyāsajñānasampannā yānti yadvaiṣṇavaṃ padam |tadvai padaṃ\nbrahmatattvaṃ rāmacandrapadaṃ bhaje || 1 ||oṃ pūrṇamada iti\nśāntiḥ ||hariḥ oṃ || atha janako ha vaideho yājñavalkyamupasametyovāca\nbhagavansannyāsa-manubrūhīti kathaṃ sannyāsalakṣaṇam | sa hovāca\nyājñavalkyo brahmacaryaṃ samāpyagṛhī bhavet | gṛhādvanī bhūtvā\npravrajet | yadi vetarathā brahmacaryādeva pravra-jedgṛhādvā vanādvā |\natha punarvratī vā’vratī vā snātako vā’snātako vāutsannāgniranagniko vā\nyadahareva virajettadahareva pravrajet | tadeke prājāpa-tyāmeveṣṭiṃ\nkurvanti | athavā na kuryādāgneyyāmeva kuryāt |\nagnirhiprāṇaḥ | prāṇamevaitayā karoti | traidhātavīyāmeva\nkuryāt | etayaiva trayodhātavo yaduta sattvaṃ rajastama iti | ayaṃ te\nyonirṛtvijo yato jātoarocathāḥ | taṃ jānannagna\nārohāthāno vardhayā rayimityanena mantreṇā-gnimājighret\n| eṣa vā agneryoniryaḥ prāṇaṃ gaccha svāṃ yoniṃ gaccha\nsvāhe-tyevamevaitadāgrāmādagnimāhṛtya\npūrvavadagnimājighret | yadagniṃ na vindedapsujuhuyādāpo vai sarvā\ndevatāḥ sarvābhyo devatābhyo juhomi svāheti sājyaṃhaviranāmayam\n| mokṣamantrastrayyevaṃ veda tadbrahma tadupāsitavyam | śikhāṃ\nyajño-pavītaṃ chitvā sannyastaṃ mayeti trivāramuccaret |\nevamevaitadbhagavanniti vai yājña-valkyaḥ || 1 || atha hainamatriḥ papraccha\nyājñavalkyaṃ yajñopovītī kathaṃ brāhmaṇa iti |sa hovāca\nyājñavalkya idaṃ praṇavamevāsya tadyajñopavītaṃ ya ātmā |\nprāśyāca-myāyaṃ vidhiratha vā parivrāḍvivarṇavāsā\nmuṇḍo’parigrahaḥ śuciradrohī bhaikṣamāṇobrahmabhūyāya\nbhavati | eṣa panthāḥ parivrājakānāṃ vīrādhvani vā’nāśake vāpāmpraveśe\nvāgnipraveśe vā mahāprasthāne vā | eṣa panthā brahmaṇā\nhānuvittastenetisa sannyāsī brahmaviditi | evamevaiṣa bhagavanniti vai yājñavalkya |",
+      "synonyms": [
+        {
+          "term": "saṃnyāsa",
+          "meaning": "renunciation, especially formal relinquishment of ritual and household identity"
+        },
+        {
+          "term": "Prajāpati rite",
+          "meaning": "a sacrificial rite prescribed in some renunciation procedures"
+        },
+        {
+          "term": "tri-dhātu",
+          "meaning": "the three qualities: sattva, rajas, and tamas"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Om, identified with the renunciant’s inner thread"
+        }
+      ],
+      "english_translation": "Yājñavalkya Upaniṣad. I adore the state of Rāmacandra, the reality of Brahman, the Vaiṣṇava abode attained by those endowed with the knowledge of renunciation. Om. This is the peace invocation. Hariḥ Om. Janaka, king of Videha, approached Yājñavalkya and said: “Revered sir, teach me renunciation. What is its defining mark?” Yājñavalkya replied: “After completing the student life, one may become a householder; from household life one may become a forest-dweller and then renounce. Or one may renounce directly from student life, from the household, or from the forest. Whether one has observed vows or not, completed Vedic study or not, maintained the fires or not, on the very day one becomes dispassionate, on that very day one should renounce. Some perform the Prajāpati sacrifice; alternatively, one may omit it and perform the Āgneya rite, for fire is breath and by this one establishes breath. One may instead perform the Traidhātavīya rite, for its three constituents are sattva, rajas, and tamas. With the mantra ‘This is your source, O ritual fire, from which you arose and shone; knowing it, O Agni, ascend to your source and increase our wealth,’ one should inhale the fire. This indeed is the source of fire: ‘Go to breath; go to your own source; svāhā.’ Bringing fire from the village, one should inhale it as before. If one cannot obtain fire, one should offer into water, saying: ‘Waters are all the deities; I offer to all the deities; svāhā,’ with an untroubled oblation mixed with ghee. The mantra of liberation is the threefold Veda; that is Brahman, and that is to be contemplated. Cutting off the crown-lock and sacred thread, one should say three times, ‘I have renounced.’ ‘Indeed so, revered sir,’ said Yājñavalkya. Then Atri asked Yājñavalkya: “How is one a Brahmin without the sacred thread?” Yājñavalkya replied: “The praṇava itself is his sacred thread; the Self is his thread. Having sipped water and performed the cleansing, the mendicant—wearing a garment of any color or no garment, shaven, without possessions, pure, harmless, and begging alms—becomes fit for the state of Brahman. This is the path of renunciants, whether they die on a heroic road, through fasting, by entering water or fire, or on the great journey. This is the path known to Brahman.” Thus the renunciant is a knower of Brahman.",
+      "review_flags": [
+        "First-pass translation; source idiom and renunciant practices require specialist review."
+      ]
+    },
+    {
+      "id": "yajnavalkya-paramahamsa",
+      "kind": "prose",
+      "locator": "Paramahaṃsa conduct and relinquishment",
+      "original_sanskrit": "तत्र परमहंस नाम\nसंवर्तकारुणिश्वेतकेतुदूर्वासऋभुनिदाघदत्तात्रेयशुकवामदेवहारीतकप्रभृतयोऽव्यक्तलिङ्गाऽव्यक्ताचारा\nअनुन्मत्ता उन्मत्तवदाचरन्तः परस्त्रीपुर-पराङ्मुखास्त्रिदण्डं कमण्डलुं\nभुक्तपात्रं जलपवित्रं शिखां यज्ञोपवीतं बहिरन्त-श्चेत्येतत्सर्वं\nभूः स्वाहेत्यप्सु परित्यज्यात्मानमन्विच्छेत् । यथा\nजातरूपधरानिर्द्वन्द्वा\nनिष्परिग्रहास्तत्त्वब्रह्ममार्गे\nसम्यक्सम्पन्नाः शुद्धमानसाः प्राणसन्धार-णार्थं यथोक्तकाले विमुक्तो\nभैक्षमाचरन्नुदरपात्रेण लाभालाभौ समौ भूत्वाकरपात्रेण वा कमण्डलूदकपो\nभैक्षमाचरन्नुदरमात्रसङ्ग्रहः\nपात्रान्तरशून्योजलस्थलकमण्डलुरबाधकरहःस्थलनिकेतनो\nलाभालाभौ समौ भूत्वा\nशून्यागारदेवगृहतृणकूटवल्मीकवृक्षमूलकुलालशालाग्निहोत्रशालानदीपुलिनगिरिकुहरकोटरकन्दरनिर्झरस्थण्डिलेष्वनिकेतनिवास्यप्रयत्नः\nशुभाशुभकर्मनिर्मूलनपरःसन्न्यासेन देहत्यागं करोति स परमहंसो नामेति ।\nआशाम्बरो ननमस्कारो न दारपुत्राभिलाषी लक्ष्यालक्ष्यनिर्वर्तकः\nपरिव्राट् परमेश्वरो भवति ।",
+      "roman_transliteration": "tatra paramahaṃsa nāma\nsaṃvartakāruṇiśvetaketudūrvāsaṛbhunidāghadattātreyaśukavāmadevahārītakaprabhṛtayo’vyaktaliṅgā’vyaktācārā\nanunmattā unmattavadācarantaḥ parastrīpura-parāṅmukhāstridaṇḍaṃ kamaṇḍaluṃ\nbhuktapātraṃ jalapavitraṃ śikhāṃ yajñopavītaṃ bahiranta-ścetyetatsarvaṃ\nbhūḥ svāhetyapsu parityajyātmānamanvicchet | yathā\njātarūpadharānirdvandvā\nniṣparigrahāstattvabrahmamārge\nsamyaksampannāḥ śuddhamānasāḥ prāṇasandhāra-ṇārthaṃ yathoktakāle vimukto\nbhaikṣamācarannudarapātreṇa lābhālābhau samau bhūtvākarapātreṇa vā kamaṇḍalūdakapo\nbhaikṣamācarannudaramātrasaṅgrahaḥ\npātrāntaraśūnyojalasthalakamaṇḍalurabādhakarahaḥsthalaniketano\nlābhālābhau samau bhūtvā\nśūnyāgāradevagṛhatṛṇakūṭavalmīkavṛkṣamūlakulālaśālāgnihotraśālānadīpulinagirikuharakoṭarakandaranirjharasthaṇḍileṣvaniketanivāsyaprayatnaḥ\nśubhāśubhakarmanirmūlanaparaḥsannyāsena dehatyāgaṃ karoti sa paramahaṃso nāmeti |\nāśāmbaro nanamaskāro na dāraputrābhilāṣī lakṣyālakṣyanirvartakaḥ\nparivrāṭ parameśvaro bhavati |",
+      "synonyms": [
+        {
+          "term": "Paramahaṃsa",
+          "meaning": "the highest class of renunciant, living without outward marks"
+        },
+        {
+          "term": "bhikṣā",
+          "meaning": "alms received for sustaining the body"
+        },
+        {
+          "term": "aparigraha",
+          "meaning": "freedom from possessions"
+        },
+        {
+          "term": "bhūḥ svāhā",
+          "meaning": "the offering formula used here when relinquishing external insignia"
+        }
+      ],
+      "english_translation": "Yājñavalkya answered: “The Paramahaṃsas are Saṃvarta, Āruṇi, Śvetaketu, Durvāsas, Ṛbhu, Nidāgha, Dattātreya, Śuka, Vāmadeva, Hāritaka, and others. Their marks are unmanifest and their conduct unmanifest; they are not mad, though they act like madmen, and they turn away from other men’s households and from women. They should relinquish the triple staff, water pot, alms bowl, water strainer, crown-lock, and sacred thread—both outwardly and inwardly—into the waters with the formula ‘Bhūḥ svāhā,’ and seek the Self. Wearing the form of one born from the golden womb, free from the pairs of opposites and from possessions, firmly established on the path of reality and Brahman, with purified minds, they beg at the prescribed time only to sustain the breath. They may beg using the stomach as their vessel, regarding gain and loss equally; or use the hand as a vessel, or a water pot, collecting only enough to fill the belly and using no other bowl. They dwell without harm in secluded places, carrying water in a pot, treating gain and loss alike. They strive to live without a fixed home: in empty houses, temples, huts of grass, anthills, beneath trees, in potters’ sheds, fire-sacrifice halls, on riverbanks, in mountain caves, hollows, caverns, near waterfalls, or on bare ground. They seek to uproot both good and bad action and abandon the body through renunciation. Such a one is called a Paramahaṃsa. The wandering renunciant, clothed in the directions, offering no formal salutation and desiring neither wife nor children, who brings about the unmanifest and the manifest, becomes the Supreme Lord.”",
+      "review_flags": [
+        "First-pass translation; source idiom and renunciant practices require specialist review."
+      ]
+    },
+    {
+      "id": "yajnavalkya-verses",
+      "kind": "verse",
+      "locator": "Verses 1–24, conclusion, and closing peace formula",
+      "original_sanskrit": "अत्रैतेश्लोका भवन्ति--यो\nभवेत्पूर्वसन्न्यासी तुल्यो वै धर्मतो\nयदि । तस्मै प्रणामःकर्तव्यो नेतराय कदाचन ॥ १ ॥ प्रमादिनो\nबहिश्चित्ताः पिशुनाः कलहो-त्सुकाः । सन्न्यासिनोऽपि\nदृश्यन्ते देवसन्दूषिताशयाः ॥ २ ॥ नामादिभ्यःपरे भूम्नि स्वाराज्ये\nचेत्स्थितोऽद्वये । प्रणमेत्कं तदात्मज्ञो न कार्यं कर्मणातदा ॥ ३ ॥\nईश्वरो जीवकलया प्रविष्टो भगवानिति ।\nप्रणमेद्दण्डवद्भूमावा-श्वचण्डालगोखरम्\n॥ ४ ॥ मांसपाञ्चालिकायास्तु यन्त्रलोकेऽङ्गपञ्जरे ।\nस्नाय्व-स्थिग्रन्थिशालिन्यः\nस्त्रियः किमिव शोभनम् ॥ ५ ॥ त्वङ्मांसरक्तबाष्पाम्बु पृथक्कृ-त्वा\nविलोचने । समालोकय रम्यं चेत्किं मुधा परिमुह्यसि ॥ ६ ॥\nमेरुशृङ्गतटो-ल्लासिगङ्गाजलरयोपमा । दृष्टा यस्मिन्मुने\nमुक्ताहारस्योल्लासशालिता ॥ ७ ॥श्मशानेषु दिगन्तेषु स एव\nललनास्तनः । श्वभिरास्वाद्यते काले लघुपिण्डैवान्धसः ॥ ८ ॥\nकेशकज्जलधारिण्यो दुःस्पर्शा लोचनप्रियाः । दुष्कृता-ग्निशिखा नार्यो\nदहन्ति तृणवन्नरम् ॥ ९ ॥ ज्वलना अतिदूरेऽपि सरसा अपिनीरसाः ।\nस्त्रियो हि नरकाग्नीनामिन्धनं चारु दारुणम् ॥ १० ॥ कामनाम्नाकिरातेन\nविकीर्णा मुग्धचेतसः । नार्यो नरविहङ्गानामङ्गबन्धनवागुराः ॥ ११\n॥जन्मपल्वलमत्यानां चित्तकर्दमचारिणाम् । पुंसां\nदुर्वासनारज्जुर्नारीबडिशपिण्डिका ॥ १२ ॥ सर्वेषां दोषरत्नानां सुसमुद्गिकयानया ।\nदुःखशृङ्खलयानित्यमलमस्तु मम स्त्रिया ॥\n१३ ॥ यस्य स्त्री तस्य भोगेच्छा निःस्त्रीकस्य क्वभोगभूः । स्त्रियं\nत्यक्त्वा जगत्त्यक्तं जगत्त्यक्त्वा सुखी भवेत् ॥ १४ ॥\nअल-भ्यमानस्तनयः पितरौ क्लेशयेच्चिरम् । लब्धो हे गर्भपातेन\nप्रसवेन च बाधते॥ १५ ॥ जातस्य ग्रहरोगादि कुमारस्य च धूर्तता\n। उपनीतेऽप्यविद्यत्वमनु-द्वाहश्च पण्डिते ॥ १६ ॥ यूनश्च परदारादि\nदारिद्र्यं च कुटुम्बिनः । पुत्रदुःखस्यनास्त्यन्तो धनी\nचेन्म्रियते तदा ॥ १७ ॥ न पाणिपादचपलो न नेत्रचपलोयतिः । न च\nवाक्चपलश्चैव ब्रह्मभूतो जितेन्द्रियः ॥ १८ ॥ रिपौ\nबद्धे स्वदेहेच समैकात्म्यं प्रपश्यतः । विवेकिनः कुतः कोपः\nस्वदेहावयवेष्विव ॥ १९ ॥अपकारिणि\nकोपश्चेत्कोपे कोपः कथं न ते । धर्मार्थकाममोक्षाणां\nप्रसह्यपरिपन्थिनि ॥ २० ॥ नमोऽस्तु मम कोपाय स्वाश्रयज्वालिने भृशम्\n।कोपस्य मम वैराग्यदायिने दोषबोधिने ॥ २१ ॥ यत्र सुप्ता जना\nनित्यम्प्रबुद्धस्तत्र संयमी । प्रबुद्धा यत्र ते विद्वान्सुषुप्तिं याति\nयोगिराट् ॥ २२ ॥चिदिहास्तीति चिन्मात्रमिदं चिन्मयमेव च । चित्त्वं\nचिदहमेते च लोका-श्चिदिति भावय ॥ २३ ॥ यतीनां तदुपादेयं\nपारहंस्यं परं पदम् । नातःपरतरं किञ्चिद्विद्यते मुनिपुङ्गव ॥\n२४ ॥ इत्युपनिषत् ॥ हरिः ॐ तत्सत् ॥ॐ पूर्णमद इति शान्तिः ॥इति\nयाज्ञवल्क्योपनिषत्समाप्ता ॥ १०१",
+      "roman_transliteration": "atraiteślokā bhavanti--yo\nbhavetpūrvasannyāsī tulyo vai dharmato\nyadi | tasmai praṇāmaḥkartavyo netarāya kadācana || 1 || pramādino\nbahiścittāḥ piśunāḥ kalaho-tsukāḥ | sannyāsino’pi\ndṛśyante devasandūṣitāśayāḥ || 2 || nāmādibhyaḥpare bhūmni svārājye\ncetsthito’dvaye | praṇametkaṃ tadātmajño na kāryaṃ karmaṇātadā || 3 ||\nīśvaro jīvakalayā praviṣṭo bhagavāniti |\npraṇameddaṇḍavadbhūmāvā-śvacaṇḍālagokharam\n|| 4 || māṃsapāñcālikāyāstu yantraloke’ṅgapañjare |\nsnāyva-sthigranthiśālinyaḥ\nstriyaḥ kimiva śobhanam || 5 || tvaṅmāṃsaraktabāṣpāmbu pṛthakkṛ-tvā\nvilocane | samālokaya ramyaṃ cetkiṃ mudhā parimuhyasi || 6 ||\nmeruśṛṅgataṭo-llāsigaṅgājalarayopamā | dṛṣṭā yasminmune\nmuktāhārasyollāsaśālitā || 7 ||śmaśāneṣu diganteṣu sa eva\nlalanāstanaḥ | śvabhirāsvādyate kāle laghupiṇḍaivāndhasaḥ || 8 ||\nkeśakajjaladhāriṇyo duḥsparśā locanapriyāḥ | duṣkṛtā-gniśikhā nāryo\ndahanti tṛṇavannaram || 9 || jvalanā atidūre’pi sarasā apinīrasāḥ |\nstriyo hi narakāgnīnāmindhanaṃ cāru dāruṇam || 10 || kāmanāmnākirātena\nvikīrṇā mugdhacetasaḥ | nāryo naravihaṅgānāmaṅgabandhanavāgurāḥ || 11\n||janmapalvalamatyānāṃ cittakardamacāriṇām | puṃsāṃ\ndurvāsanārajjurnārībaḍiśapiṇḍikā || 12 || sarveṣāṃ doṣaratnānāṃ susamudgikayānayā |\nduḥkhaśṛṅkhalayānityamalamastu mama striyā ||\n13 || yasya strī tasya bhogecchā niḥstrīkasya kvabhogabhūḥ | striyaṃ\ntyaktvā jagattyaktaṃ jagattyaktvā sukhī bhavet || 14 ||\nala-bhyamānastanayaḥ pitarau kleśayecciram | labdho he garbhapātena\nprasavena ca bādhate|| 15 || jātasya graharogādi kumārasya ca dhūrtatā\n| upanīte’pyavidyatvamanu-dvāhaśca paṇḍite || 16 || yūnaśca paradārādi\ndāridryaṃ ca kuṭumbinaḥ | putraduḥkhasyanāstyanto dhanī\ncenmriyate tadā || 17 || na pāṇipādacapalo na netracapaloyatiḥ | na ca\nvākcapalaścaiva brahmabhūto jitendriyaḥ || 18 || ripau\nbaddhe svadeheca samaikātmyaṃ prapaśyataḥ | vivekinaḥ kutaḥ kopaḥ\nsvadehāvayaveṣviva || 19 ||apakāriṇi\nkopaścetkope kopaḥ kathaṃ na te | dharmārthakāmamokṣāṇāṃ\nprasahyaparipanthini || 20 || namo’stu mama kopāya svāśrayajvāline bhṛśam\n|kopasya mama vairāgyadāyine doṣabodhine || 21 || yatra suptā janā\nnityamprabuddhastatra saṃyamī | prabuddhā yatra te vidvānsuṣuptiṃ yāti\nyogirāṭ || 22 ||cidihāstīti cinmātramidaṃ cinmayameva ca | cittvaṃ\ncidahamete ca lokā-ściditi bhāvaya || 23 || yatīnāṃ tadupādeyaṃ\npārahaṃsyaṃ paraṃ padam | nātaḥparataraṃ kiñcidvidyate munipuṅgava ||\n24 || ityupaniṣat || hariḥ oṃ tatsat ||oṃ pūrṇamada iti śāntiḥ ||iti\nyājñavalkyopaniṣatsamāptā || 101",
+      "synonyms": [
+        {
+          "term": "ātmajñāna",
+          "meaning": "knowledge of the Self"
+        },
+        {
+          "term": "samadarśana",
+          "meaning": "seeing the same Self in all beings"
+        },
+        {
+          "term": "pārahaṃsya",
+          "meaning": "the supreme state of the Paramahaṃsa"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth state beyond ordinary waking, dream, and deep sleep"
+        }
+      ],
+      "english_translation": "Here are the verses: One should bow to a renunciant who is equal in dharma to the earliest renunciants, and never to another. Even renunciants may be seen heedless, outwardly distracted, malicious, eager for quarrels, and with minds corrupted by the gods. If the knower of the Self is established in the nondual fullness beyond names and other distinctions, in sovereign independence, to whom should he bow? Then no ritual action is required. The Lord has entered as the individual life; therefore one should bow down to all, from a dog and an outcast to a cow and a donkey. What is beautiful in women, who are puppets of flesh, a cage of bodily parts in the world’s machine, full of sinews, bones, and knots? Separate the skin, flesh, blood, and tears from the eyes: if they then appear lovely, why are you deluded in vain? O sage, the shining strings of a pearl necklace resemble the flow of Gaṅgā water falling from the slopes of Mount Meru. The same woman’s breast, in distant cremation grounds, is later tasted by dogs as a small lump of food. Women, bearing dark collyrium and pleasing to the eye yet difficult to touch, are flames of wrongdoing that burn men like grass. Though distant, they seem enticing but are without essence; women are the beautiful yet terrible fuel of the fires of hell. Bewildered minds are scattered by the hunter called desire; women are snares that bind the limbs of human birds. For beings swimming in the mire of the mind, women are the bait on the hook and the cord of bad dispositions. Let this woman, a box containing all jewels of fault and a constant chain of sorrow, be enough for me. Where there is a wife, there is desire for enjoyment; for one without a wife, where is the realm of enjoyment? Abandoning a wife, one has abandoned the world; abandoning the world, one becomes happy. A child not conceived troubles the parents for a long time; when conceived, it harms them through miscarriage and birth. After birth come planetary afflictions and illness; the child may be deceitful. After initiation, there may still be ignorance; even a learned son may not marry. Youth brings attachment to another’s wife; householders face poverty. The sorrow of a son has no end; even a wealthy son dies. A renunciant should not be restless in hands and feet, eyes, or speech; one who has become Brahman is self-controlled. For the discerning person who sees the same Self in an enemy and in one’s own body, where is anger, just as there is none toward one’s own limbs? If one is angry with a wrongdoer, why is there no anger toward anger itself, which forcibly obstructs righteousness, wealth, desire, and liberation? Homage to my anger, whose flames burn in its own abode, for my anger gives me dispassion and awareness of faults. Where ordinary people are asleep, the disciplined sage is awake; where they are awake, the wise sovereign of yogins enters sleep. Contemplate: “Consciousness alone exists here; this is made of consciousness. I am consciousness; these worlds are consciousness.” The supreme state of the Paramahaṃsa is to be attained by renunciants; nothing higher than this exists, O foremost sage. Thus ends the Upaniṣad. Hariḥ Om. That is Truth. Om. This is the peace invocation. Here ends the Yājñavalkya Upaniṣad, numbered 101 in this edition.",
+      "review_flags": [
+        "First-pass translation; source idiom and renunciant practices require specialist review.",
+        "The closing verses contain severe polemical statements about women, sexuality, and family life. They are translated as part of the source text, not endorsed as general claims."
+      ]
+    }
+  ]
+}

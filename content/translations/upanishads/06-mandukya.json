@@ -1,0 +1,922 @@
+{
+  "id": "mandukya",
+  "order": 6,
+  "name_iast": "Māṇḍūkya Upaniṣad",
+  "name_devanagari": "माण्डूक्योपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      32,
+      33
+    ],
+    "printed_pages": [
+      18,
+      19
+    ],
+    "verification": "Mantras and both śānti recitations transcribed against the page images; OCR was used only to locate pages.",
+    "source_boundaries": "The root Upaniṣad ends with its colophon on printed page 19. Gauḍapāda's Kārikā is not part of this source span. The printed Om-tat-sat divider is retained separately as editorial matter."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "mandukya-edition-formula",
+      "kind": "editorial_formula",
+      "locator": "Printed divider before the text",
+      "original_sanskrit": "ॐ तत्सत् ॥",
+      "roman_transliteration": "oṃ tat sat ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "tat",
+          "meaning": "That, the ultimate Reality"
+        },
+        {
+          "term": "sat",
+          "meaning": "being, the Real"
+        }
+      ],
+      "english_translation": "Om. That is the Real.",
+      "review_flags": [],
+      "editorial_note": "A formula printed as a separator in this edition; not counted among the twelve root mantras."
+    },
+    {
+      "id": "mandukya-opening-shanti",
+      "kind": "invocation",
+      "locator": "Opening śānti mantra",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः । व्यशेम देवहितं यदायुः । स्वस्ति न इन्द्रो वृद्धश्रवाः । स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः । स्वस्ति नो बृहस्पतिर्दधातु । ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ | bhadraṃ paśyemākṣabhir yajatrāḥ | sthirair aṅgais tuṣṭuvāṃsas tanūbhiḥ | vyaśema devahitaṃ yad āyuḥ | svasti na indro vṛddhaśravāḥ | svasti naḥ pūṣā viśvavedāḥ | svasti nas tārkṣyo ariṣṭanemiḥ | svasti no bṛhaspatir dadhātu | oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "bhadram",
+          "meaning": "auspicious, good"
+        },
+        {
+          "term": "karṇebhiḥ",
+          "meaning": "with the ears"
+        },
+        {
+          "term": "śṛṇuyāma",
+          "meaning": "may we hear"
+        },
+        {
+          "term": "devāḥ",
+          "meaning": "O gods"
+        },
+        {
+          "term": "paśyema",
+          "meaning": "may we see"
+        },
+        {
+          "term": "akṣabhiḥ",
+          "meaning": "with the eyes"
+        },
+        {
+          "term": "yajatrāḥ",
+          "meaning": "O worthy of worship"
+        },
+        {
+          "term": "sthiraiḥ aṅgaiḥ",
+          "meaning": "with firm limbs"
+        },
+        {
+          "term": "tuṣṭuvāṃsaḥ",
+          "meaning": "praising, giving praise"
+        },
+        {
+          "term": "tanūbhiḥ",
+          "meaning": "with our bodies"
+        },
+        {
+          "term": "vyaśema",
+          "meaning": "may we live out"
+        },
+        {
+          "term": "devahitam āyuḥ",
+          "meaning": "the lifespan allotted by the gods"
+        },
+        {
+          "term": "svasti",
+          "meaning": "well-being, blessing"
+        },
+        {
+          "term": "naḥ",
+          "meaning": "for us, to us"
+        },
+        {
+          "term": "indraḥ vṛddhaśravāḥ",
+          "meaning": "Indra of great renown"
+        },
+        {
+          "term": "pūṣā viśvavedāḥ",
+          "meaning": "Pūṣan, knower of all"
+        },
+        {
+          "term": "tārkṣyaḥ ariṣṭanemiḥ",
+          "meaning": "Tārkṣya of the uninjured wheel"
+        },
+        {
+          "term": "bṛhaspatiḥ",
+          "meaning": "Bṛhaspati"
+        },
+        {
+          "term": "dadhātu",
+          "meaning": "may he bestow"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Om. May we hear what is auspicious with our ears, O gods; may we see what is auspicious with our eyes, O worshipful ones. With firm limbs and bodies praising you, may we live out the lifespan allotted by the gods. May Indra of great renown grant us well-being; may Pūṣan, knower of all, grant us well-being; may Tārkṣya of uninjured wheel grant us well-being; may Bṛhaspati bestow well-being. Om. Peace, peace, peace.",
+      "review_flags": [
+        "The exact identity of Tārkṣya is uncertain; the epithet ariṣṭanemi is rendered literally."
+      ]
+    },
+    {
+      "id": "mandukya-1",
+      "kind": "mantra",
+      "locator": "1",
+      "original_sanskrit": "ओमित्येतदक्षरमिदं सर्वं तस्योपव्याख्यानं भूतं भवद्भविष्यदिति सर्वमोङ्कार एव । यच्चान्यत् त्रिकालातीतं तदप्योङ्कार एव ॥ १॥",
+      "roman_transliteration": "om ity etad akṣaram idaṃ sarvaṃ tasyopavyākhyānaṃ bhūtaṃ bhavad bhaviṣyad iti sarvam oṅkāra eva | yac cānyat trikālātītaṃ tad apy oṅkāra eva || 1 ||",
+      "synonyms": [
+        {
+          "term": "oṃ iti",
+          "meaning": "‘Om’"
+        },
+        {
+          "term": "etat akṣaram",
+          "meaning": "this syllable"
+        },
+        {
+          "term": "idam sarvam",
+          "meaning": "all this"
+        },
+        {
+          "term": "tasya upavyākhyānam",
+          "meaning": "its explanation, exposition"
+        },
+        {
+          "term": "bhūtam",
+          "meaning": "the past"
+        },
+        {
+          "term": "bhavat",
+          "meaning": "the present"
+        },
+        {
+          "term": "bhaviṣyat",
+          "meaning": "the future"
+        },
+        {
+          "term": "sarvam",
+          "meaning": "all"
+        },
+        {
+          "term": "oṃkāraḥ eva",
+          "meaning": "indeed Om"
+        },
+        {
+          "term": "yat ca anyat",
+          "meaning": "and whatever else"
+        },
+        {
+          "term": "trikāla-atītam",
+          "meaning": "beyond the three times"
+        },
+        {
+          "term": "tat api",
+          "meaning": "that too"
+        }
+      ],
+      "english_translation": "The syllable Om is all this. Its explanation is as follows: all that is past, present, and future is indeed Om. Whatever else is beyond the three times is also Om.",
+      "review_flags": []
+    },
+    {
+      "id": "mandukya-2",
+      "kind": "mantra",
+      "locator": "2",
+      "original_sanskrit": "सर्वं ह्येतद्ब्रह्मायमात्मा ब्रह्म सोऽयमात्मा चतुष्पात् ॥ २॥",
+      "roman_transliteration": "sarvaṃ hy etad brahmāyam ātmā brahma so'yam ātmā catuṣpāt || 2 ||",
+      "synonyms": [
+        {
+          "term": "sarvam hi etat",
+          "meaning": "all this indeed"
+        },
+        {
+          "term": "brahma",
+          "meaning": "Brahman, ultimate Reality"
+        },
+        {
+          "term": "ayam ātmā",
+          "meaning": "this Self"
+        },
+        {
+          "term": "saḥ ayam ātmā",
+          "meaning": "this very Self"
+        },
+        {
+          "term": "catuṣpāt",
+          "meaning": "having four quarters or aspects"
+        }
+      ],
+      "english_translation": "All this is indeed Brahman. This Self is Brahman. This very Self has four quarters.",
+      "review_flags": []
+    },
+    {
+      "id": "mandukya-3",
+      "kind": "mantra",
+      "locator": "3",
+      "original_sanskrit": "जागरितस्थानो वैश्वानरो बहिःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः स्थूलभुग्वैश्वानरः प्रथमः पादः ॥ ३॥",
+      "roman_transliteration": "jāgaritasthāno vaiśvānaro bahiḥprajñaḥ saptāṅga ekonaviṃśatimukhaḥ sthūlabhug vaiśvānaraḥ prathamaḥ pādaḥ || 3 ||",
+      "synonyms": [
+        {
+          "term": "jāgaritasthānaḥ",
+          "meaning": "whose sphere is the waking state"
+        },
+        {
+          "term": "vaiśvānaraḥ",
+          "meaning": "the common or universal person; Vaiśvānara"
+        },
+        {
+          "term": "bahiḥprajñaḥ",
+          "meaning": "conscious of what is external"
+        },
+        {
+          "term": "saptāṅgaḥ",
+          "meaning": "having seven limbs"
+        },
+        {
+          "term": "ekonaviṃśatimukhaḥ",
+          "meaning": "having nineteen mouths or channels"
+        },
+        {
+          "term": "sthūlabhuk",
+          "meaning": "experiencing gross objects"
+        },
+        {
+          "term": "prathamaḥ pādaḥ",
+          "meaning": "the first quarter"
+        }
+      ],
+      "english_translation": "The first quarter is Vaiśvānara, whose sphere is the waking state, who is outwardly conscious, has seven limbs and nineteen mouths, and experiences gross objects.",
+      "review_flags": [
+        "The seven limbs and nineteen mouths are cosmological correspondences explained differently in traditional exegesis."
+      ]
+    },
+    {
+      "id": "mandukya-4",
+      "kind": "mantra",
+      "locator": "4",
+      "original_sanskrit": "स्वप्नस्थानस्तैजसोऽन्तःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः प्रविविक्तभुक् तेजसो द्वितीयः पादः ॥ ४॥",
+      "roman_transliteration": "svapnasthānas taijaso'ntaḥprajñaḥ saptāṅga ekonaviṃśatimukhaḥ praviviktabhuk tejaso dvitīyaḥ pādaḥ || 4 ||",
+      "synonyms": [
+        {
+          "term": "svapnasthānaḥ",
+          "meaning": "whose sphere is the dream state"
+        },
+        {
+          "term": "taijasaḥ",
+          "meaning": "the luminous one; Taijasa"
+        },
+        {
+          "term": "antaḥprajñaḥ",
+          "meaning": "conscious of what is internal"
+        },
+        {
+          "term": "saptāṅgaḥ",
+          "meaning": "having seven limbs"
+        },
+        {
+          "term": "ekonaviṃśatimukhaḥ",
+          "meaning": "having nineteen mouths or channels"
+        },
+        {
+          "term": "praviviktabhuk",
+          "meaning": "experiencing distinct or subtle objects"
+        },
+        {
+          "term": "dvitīyaḥ pādaḥ",
+          "meaning": "the second quarter"
+        }
+      ],
+      "english_translation": "The second quarter is Taijasa, whose sphere is the dream state, who is inwardly conscious, has seven limbs and nineteen mouths, and experiences subtle objects.",
+      "review_flags": [
+        "Praviviktabhuk is rendered ‘experiencing subtle objects’; the compound can also mean objects set apart from waking experience."
+      ]
+    },
+    {
+      "id": "mandukya-5",
+      "kind": "mantra",
+      "locator": "5",
+      "original_sanskrit": "यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति तत्सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन एवानन्दमयो ह्यानन्दभुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ ५॥",
+      "roman_transliteration": "yatra supto na kañcana kāmaṃ kāmayate na kañcana svapnaṃ paśyati tat suṣuptam | suṣuptasthāna ekībhūtaḥ prajñānaghana evānandamayo hy ānandabhuk cetomukhaḥ prājñas tṛtīyaḥ pādaḥ || 5 ||",
+      "synonyms": [
+        {
+          "term": "yatra suptaḥ",
+          "meaning": "when the sleeper"
+        },
+        {
+          "term": "na kaṃcana kāmaṃ kāmayate",
+          "meaning": "desires no desire at all"
+        },
+        {
+          "term": "na kaṃcana svapnaṃ paśyati",
+          "meaning": "sees no dream at all"
+        },
+        {
+          "term": "tat suṣuptam",
+          "meaning": "that is deep sleep"
+        },
+        {
+          "term": "suṣuptasthānaḥ",
+          "meaning": "whose sphere is deep sleep"
+        },
+        {
+          "term": "ekībhūtaḥ",
+          "meaning": "become unified, undifferentiated"
+        },
+        {
+          "term": "prajñānaghanaḥ",
+          "meaning": "a mass or undifferentiated fullness of consciousness"
+        },
+        {
+          "term": "ānandamayaḥ",
+          "meaning": "made of bliss, filled with bliss"
+        },
+        {
+          "term": "ānandabhuk",
+          "meaning": "enjoying bliss"
+        },
+        {
+          "term": "cetomukhaḥ",
+          "meaning": "whose doorway is consciousness"
+        },
+        {
+          "term": "prājñaḥ",
+          "meaning": "the wise or conscious one; Prājña"
+        },
+        {
+          "term": "tṛtīyaḥ pādaḥ",
+          "meaning": "the third quarter"
+        }
+      ],
+      "english_translation": "When the sleeper desires no desire at all and sees no dream, that is deep sleep. The third quarter is Prājña, whose sphere is deep sleep: unified, a mass of consciousness, full of bliss and enjoying bliss, with consciousness as its doorway.",
+      "review_flags": [
+        "‘A mass of consciousness’ can suggest undifferentiated awareness or the causal condition of undifferentiated experience."
+      ]
+    },
+    {
+      "id": "mandukya-6",
+      "kind": "mantra",
+      "locator": "6",
+      "original_sanskrit": "एष सर्वेश्वर एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य प्रभवाप्ययौ हि भूतानाम् ॥ ६॥",
+      "roman_transliteration": "eṣa sarveśvara eṣa sarvajña eṣo'ntaryāmy eṣa yoniḥ sarvasya prabhavāpyayau hi bhūtānām || 6 ||",
+      "synonyms": [
+        {
+          "term": "eṣaḥ",
+          "meaning": "this one"
+        },
+        {
+          "term": "sarveśvaraḥ",
+          "meaning": "Lord of all"
+        },
+        {
+          "term": "sarvajñaḥ",
+          "meaning": "knower of all"
+        },
+        {
+          "term": "antaryāmī",
+          "meaning": "inner ruler, indwelling controller"
+        },
+        {
+          "term": "yoniḥ sarvasya",
+          "meaning": "source or womb of all"
+        },
+        {
+          "term": "prabhava",
+          "meaning": "origin, arising"
+        },
+        {
+          "term": "apyayau",
+          "meaning": "and dissolution, return"
+        },
+        {
+          "term": "bhūtānām",
+          "meaning": "of beings"
+        }
+      ],
+      "english_translation": "This one is the Lord of all, the knower of all, the inner ruler, the source of all. For this one is the origin and dissolution of all beings.",
+      "review_flags": [
+        "The verse continues the description of Prājña; whether these predicates refer to the deep-sleep aspect or the underlying Self is interpretively significant."
+      ]
+    },
+    {
+      "id": "mandukya-7",
+      "kind": "mantra",
+      "locator": "7",
+      "original_sanskrit": "नान्तःप्रज्ञं न बहिःप्रज्ञं नोभयतःप्रज्ञं न प्रज्ञानघनं न प्रज्ञं नाप्रज्ञम् । अदृष्टमव्यवहार्यमग्राह्यमलक्षणमचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारं प्रपञ्चोपशमं शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः ॥ ७॥",
+      "roman_transliteration": "nāntaḥprajñaṃ na bahiḥprajñaṃ nobhayataḥprajñaṃ na prajñānaghanaṃ na prajñaṃ nāprajñam | adṛṣṭam avyavahāryam agrāhyam alakṣaṇam acintyam avyapadeśyam ekātmapratyayasāraṃ prapañcopaśamaṃ śāntaṃ śivam advaitaṃ caturthaṃ manyante sa ātmā sa vijñeyaḥ || 7 ||",
+      "synonyms": [
+        {
+          "term": "na antaḥprajñam",
+          "meaning": "not inwardly conscious"
+        },
+        {
+          "term": "na bahiḥprajñam",
+          "meaning": "not outwardly conscious"
+        },
+        {
+          "term": "na ubhayataḥprajñam",
+          "meaning": "not conscious in both ways"
+        },
+        {
+          "term": "na prajñānaghanam",
+          "meaning": "not a mass of consciousness"
+        },
+        {
+          "term": "na prajñam na aprajñam",
+          "meaning": "neither ordinary consciousness nor unconsciousness"
+        },
+        {
+          "term": "adṛṣṭam",
+          "meaning": "unseen"
+        },
+        {
+          "term": "avyavahāryam",
+          "meaning": "beyond empirical dealings"
+        },
+        {
+          "term": "agrāhyam",
+          "meaning": "ungraspable"
+        },
+        {
+          "term": "alakṣaṇam",
+          "meaning": "without distinguishing mark"
+        },
+        {
+          "term": "acintyam",
+          "meaning": "inconceivable"
+        },
+        {
+          "term": "avyapadeśyam",
+          "meaning": "indescribable"
+        },
+        {
+          "term": "ekātmapratyayasāram",
+          "meaning": "whose essence is the awareness of the one Self"
+        },
+        {
+          "term": "prapañcopaśamam",
+          "meaning": "the quieting of phenomenal elaboration"
+        },
+        {
+          "term": "śāntam",
+          "meaning": "peaceful"
+        },
+        {
+          "term": "śivam",
+          "meaning": "auspicious, blessed"
+        },
+        {
+          "term": "advaitam",
+          "meaning": "nondual"
+        },
+        {
+          "term": "caturtham",
+          "meaning": "the fourth"
+        },
+        {
+          "term": "manyante",
+          "meaning": "they regard, they hold"
+        },
+        {
+          "term": "sa ātmā",
+          "meaning": "that is the Self"
+        },
+        {
+          "term": "sa vijñeyaḥ",
+          "meaning": "that is to be known"
+        }
+      ],
+      "english_translation": "They regard the fourth as neither inwardly conscious nor outwardly conscious, neither conscious in both ways nor a mass of consciousness, neither conscious nor unconscious. It is unseen, beyond empirical dealings, ungraspable, without distinguishing mark, inconceivable, and indescribable; its essence is the awareness of the one Self. It is the quieting of phenomenal elaboration, peaceful, auspicious, and nondual. That is the Self; that is to be known.",
+      "review_flags": [
+        "‘Awareness of the one Self’ and ‘quieting of phenomenal elaboration’ preserve the compounds without imposing a school-specific account of turīya."
+      ]
+    },
+    {
+      "id": "mandukya-8",
+      "kind": "mantra",
+      "locator": "8",
+      "original_sanskrit": "सोऽयमात्माऽध्यक्षरमोङ्कारोऽधिमात्रं पादा मात्रा मात्राश्च पादा अकार उकारो मकार इति ॥ ८॥",
+      "roman_transliteration": "so'yam ātmādhyakṣaram oṅkāro'dhimātraṃ pādā mātrā mātrāś ca pādā akāra ukāro makāra iti || 8 ||",
+      "synonyms": [
+        {
+          "term": "saḥ ayam ātmā",
+          "meaning": "this very Self"
+        },
+        {
+          "term": "adhyakṣaram",
+          "meaning": "in relation to the syllable, as syllable"
+        },
+        {
+          "term": "oṃkāraḥ",
+          "meaning": "the sound or syllable Om"
+        },
+        {
+          "term": "adhimātram",
+          "meaning": "in relation to its phonetic measures"
+        },
+        {
+          "term": "pādāḥ",
+          "meaning": "the quarters"
+        },
+        {
+          "term": "mātrāḥ",
+          "meaning": "the sound-measures, phonetic components"
+        },
+        {
+          "term": "mātrāḥ ca pādāḥ",
+          "meaning": "and the sound-measures are the quarters"
+        },
+        {
+          "term": "akāra ukāra makāra",
+          "meaning": "the sounds A, U, and M"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus"
+        }
+      ],
+      "english_translation": "This very Self, considered by syllable, is Om; considered by sound-measure, its quarters are the measures, and the measures are its quarters: A, U, and M. Such is the teaching.",
+      "review_flags": [
+        "The grammatical relation between the Self's quarters and Om's phonetic measures is compressed in the Sanskrit; the translation follows the traditional correspondence."
+      ]
+    },
+    {
+      "id": "mandukya-9",
+      "kind": "mantra",
+      "locator": "9",
+      "original_sanskrit": "जागरितस्थानो वैश्वानरोऽकारः प्रथमा मात्रा आप्तेरादिमत्त्वाद्वा आप्नोति ह वै सर्वान् कामानादिश्च भवति य एवं वेद ॥ ९॥",
+      "roman_transliteration": "jāgaritasthāno vaiśvānaro'kāraḥ prathamā mātrā āpter ādimattvād vā āpnoti ha vai sarvān kāmān ādiś ca bhavati ya evaṃ veda || 9 ||",
+      "synonyms": [
+        {
+          "term": "jāgaritasthānaḥ vaiśvānaraḥ",
+          "meaning": "Vaiśvānara, whose sphere is waking"
+        },
+        {
+          "term": "akāraḥ",
+          "meaning": "the sound A"
+        },
+        {
+          "term": "prathamā mātrā",
+          "meaning": "the first measure"
+        },
+        {
+          "term": "āpteḥ",
+          "meaning": "because of pervasion or attainment"
+        },
+        {
+          "term": "ādimattvāt vā",
+          "meaning": "or because it is first"
+        },
+        {
+          "term": "āpnoti",
+          "meaning": "attains"
+        },
+        {
+          "term": "ha vai",
+          "meaning": "indeed"
+        },
+        {
+          "term": "sarvān kāmān",
+          "meaning": "all desires"
+        },
+        {
+          "term": "ādiḥ ca bhavati",
+          "meaning": "and becomes first, foremost"
+        },
+        {
+          "term": "yaḥ evam veda",
+          "meaning": "whoever knows thus"
+        }
+      ],
+      "english_translation": "The waking-state Vaiśvānara is the sound A, the first measure, because of its pervasiveness—or because it is first. Whoever knows this indeed attains all desires and becomes foremost.",
+      "review_flags": [
+        "Āpteḥ and ādimattvāt give alternative explanations of A; the verse may also imply that its knower attains all aims."
+      ]
+    },
+    {
+      "id": "mandukya-10",
+      "kind": "mantra",
+      "locator": "10",
+      "original_sanskrit": "स्वप्नस्थानस्तैजस उकारो द्वितीया मात्रोत्कर्षादुभयत्वाद्वोत्कर्षति ह वै ज्ञानसन्ततिं समानश्च भवति नास्याब्रह्मवित्कुले भवति य एवं वेद ॥ १०॥",
+      "roman_transliteration": "svapnasthānastaijasa ukāro dvitīyā mātrotkarṣādubhayatvādvotkarṣati ha vai jñānasantatiṃ samānaśca bhavati nāsyābrahmavitkule bhavati ya evaṃ veda || 10||",
+      "synonyms": [
+        {
+          "term": "svapnasthānaḥ taijasaḥ",
+          "meaning": "Taijasa, whose sphere is dreaming"
+        },
+        {
+          "term": "ukāraḥ",
+          "meaning": "the sound U"
+        },
+        {
+          "term": "dvitīyā mātrā",
+          "meaning": "the second measure"
+        },
+        {
+          "term": "utkarṣāt",
+          "meaning": "because of elevation, superiority"
+        },
+        {
+          "term": "ubhayatvāt vā",
+          "meaning": "or because it is between the other two"
+        },
+        {
+          "term": "utkarṣati",
+          "meaning": "raises, excels, elevates"
+        },
+        {
+          "term": "jñānasantatim",
+          "meaning": "the succession or lineage of knowledge"
+        },
+        {
+          "term": "samānaḥ ca bhavati",
+          "meaning": "and becomes equal, balanced"
+        },
+        {
+          "term": "na asya abrahmavit kule bhavati",
+          "meaning": "in his family no one ignorant of Brahman is born"
+        },
+        {
+          "term": "yaḥ evam veda",
+          "meaning": "whoever knows thus"
+        }
+      ],
+      "english_translation": "The dreaming Taijasa is the sound U, the second measure, because of its elevation—or because it stands between the other two. Whoever knows this indeed elevates the succession of knowledge, becomes balanced, and has no one ignorant of Brahman born in the family.",
+      "review_flags": [
+        "The source's jñānasantatiṃ and samānaḥ are interpreted differently; ‘succession of knowledge’ and ‘balanced’ are provisional renderings."
+      ]
+    },
+    {
+      "id": "mandukya-11",
+      "kind": "mantra",
+      "locator": "11",
+      "original_sanskrit": "सुषुप्तस्थानः प्राज्ञो मकारस्तृतीया मात्रा मितेरपीतेर्वा मिनोति ह वा इदं सर्वमपीतिश्च भवति य एवं वेद ॥ ११॥",
+      "roman_transliteration": "suṣuptasthānaḥ prājño makāras tṛtīyā mātrā miter apīter vā minoti ha vā idaṃ sarvam apītiś ca bhavati ya evaṃ veda || 11 ||",
+      "synonyms": [
+        {
+          "term": "suṣuptasthānaḥ prājñaḥ",
+          "meaning": "Prājña, whose sphere is deep sleep"
+        },
+        {
+          "term": "makāraḥ",
+          "meaning": "the sound M"
+        },
+        {
+          "term": "tṛtīyā mātrā",
+          "meaning": "the third measure"
+        },
+        {
+          "term": "miteḥ",
+          "meaning": "because of measuring, delimiting"
+        },
+        {
+          "term": "apiteḥ vā",
+          "meaning": "or because of absorption, resolution"
+        },
+        {
+          "term": "minoti",
+          "meaning": "measures, contains"
+        },
+        {
+          "term": "idam sarvam",
+          "meaning": "all this"
+        },
+        {
+          "term": "apītiḥ ca bhavati",
+          "meaning": "and becomes the place of absorption"
+        },
+        {
+          "term": "yaḥ evam veda",
+          "meaning": "whoever knows thus"
+        }
+      ],
+      "english_translation": "Prājña, whose sphere is deep sleep, is the sound M, the third measure, because it measures—or because it absorbs. Whoever knows this contains all this and becomes its place of absorption.",
+      "review_flags": [
+        "Miteḥ and apiteḥ offer alternative etymological associations for M; the last clause is intentionally kept close to the Sanskrit."
+      ]
+    },
+    {
+      "id": "mandukya-12",
+      "kind": "mantra",
+      "locator": "12",
+      "original_sanskrit": "अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत एवमोङ्कार आत्मैव संविशत्यात्मनाऽऽत्मानं य एवं वेद ॥ १२॥",
+      "roman_transliteration": "amātraścaturtho’vyavahāryaḥ prapañcopaśamaḥ śivo’dvaita evamoṅkāra ātmaiva saṃviśatyātmanā’’tmānaṃ ya evaṃ veda || 12||",
+      "synonyms": [
+        {
+          "term": "amātraḥ",
+          "meaning": "without a measure, measureless"
+        },
+        {
+          "term": "caturthaḥ",
+          "meaning": "the fourth"
+        },
+        {
+          "term": "avyavahāryaḥ",
+          "meaning": "beyond empirical dealings"
+        },
+        {
+          "term": "prapañcopaśamaḥ",
+          "meaning": "cessation or quieting of phenomenal elaboration"
+        },
+        {
+          "term": "śivaḥ",
+          "meaning": "auspicious, blessed"
+        },
+        {
+          "term": "advaitaḥ",
+          "meaning": "nondual"
+        },
+        {
+          "term": "evam oṃkāraḥ",
+          "meaning": "thus is Om"
+        },
+        {
+          "term": "ātmā eva",
+          "meaning": "the very Self"
+        },
+        {
+          "term": "saṃviśati",
+          "meaning": "enters, merges into"
+        },
+        {
+          "term": "ātmanā",
+          "meaning": "by the Self, through oneself"
+        },
+        {
+          "term": "ātmānam",
+          "meaning": "the Self"
+        },
+        {
+          "term": "yaḥ evam veda",
+          "meaning": "whoever knows thus"
+        }
+      ],
+      "english_translation": "The measureless is the fourth: beyond empirical dealings, the quieting of phenomenal elaboration, auspicious, nondual. Thus Om is the very Self. Whoever knows this enters the Self through the Self.",
+      "review_flags": [
+        "The final reflexive phrase is compact; ‘enters the Self through the Self’ follows its instrumental and accusative forms."
+      ]
+    },
+    {
+      "id": "mandukya-text-colophon",
+      "kind": "colophon",
+      "locator": "Text completion marker (before closing invocation)",
+      "original_sanskrit": "इति माण्डूक्योपनिषत्संपूर्णा ॥",
+      "roman_transliteration": "iti māṇḍūkyopaniṣat saṃpūrṇā ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "māṇḍūkya-upaniṣat",
+          "meaning": "the Māṇḍūkya Upaniṣad"
+        },
+        {
+          "term": "sampūrṇā",
+          "meaning": "is complete"
+        }
+      ],
+      "english_translation": "Thus the Māṇḍūkya Upaniṣad is complete.",
+      "review_flags": [],
+      "editorial_note": "The edition prints this completion marker before the closing śānti recitation, then gives a final collection colophon afterward. Both are retained in order."
+    },
+    {
+      "id": "mandukya-closing-shanti",
+      "kind": "invocation",
+      "locator": "Closing śānti mantra",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिः । व्यशेम देवहितं यदायुः । स्वस्ति न इन्द्रो वृद्धश्रवाः । स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः । स्वस्ति नो बृहस्पतिर्दधातु । ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ | bhadraṃ paśyemākṣabhir yajatrāḥ | sthirair aṅgais tuṣṭuvāṃsas tanūbhiḥ | vyaśema devahitaṃ yad āyuḥ | svasti na indro vṛddhaśravāḥ | svasti naḥ pūṣā viśvavedāḥ | svasti nas tārkṣyo ariṣṭanemiḥ | svasti no bṛhaspatir dadhātu | oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "bhadram",
+          "meaning": "auspicious, good"
+        },
+        {
+          "term": "karṇebhiḥ",
+          "meaning": "with the ears"
+        },
+        {
+          "term": "śṛṇuyāma",
+          "meaning": "may we hear"
+        },
+        {
+          "term": "devāḥ",
+          "meaning": "O gods"
+        },
+        {
+          "term": "paśyema",
+          "meaning": "may we see"
+        },
+        {
+          "term": "akṣabhiḥ",
+          "meaning": "with the eyes"
+        },
+        {
+          "term": "yajatrāḥ",
+          "meaning": "O worthy of worship"
+        },
+        {
+          "term": "sthiraiḥ aṅgaiḥ",
+          "meaning": "with firm limbs"
+        },
+        {
+          "term": "tuṣṭuvāṃsaḥ",
+          "meaning": "praising, giving praise"
+        },
+        {
+          "term": "tanūbhiḥ",
+          "meaning": "with our bodies"
+        },
+        {
+          "term": "vyaśema",
+          "meaning": "may we live out"
+        },
+        {
+          "term": "devahitam āyuḥ",
+          "meaning": "the lifespan allotted by the gods"
+        },
+        {
+          "term": "svasti",
+          "meaning": "well-being, blessing"
+        },
+        {
+          "term": "naḥ",
+          "meaning": "for us, to us"
+        },
+        {
+          "term": "indraḥ vṛddhaśravāḥ",
+          "meaning": "Indra of great renown"
+        },
+        {
+          "term": "pūṣā viśvavedāḥ",
+          "meaning": "Pūṣan, knower of all"
+        },
+        {
+          "term": "tārkṣyaḥ ariṣṭanemiḥ",
+          "meaning": "Tārkṣya of the uninjured wheel"
+        },
+        {
+          "term": "bṛhaspatiḥ",
+          "meaning": "Bṛhaspati"
+        },
+        {
+          "term": "dadhātu",
+          "meaning": "may he bestow"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "Om. May we hear what is auspicious with our ears, O gods; may we see what is auspicious with our eyes, O worshipful ones. With firm limbs and bodies praising you, may we live out the lifespan allotted by the gods. May Indra of great renown grant us well-being; may Pūṣan, knower of all, grant us well-being; may Tārkṣya of uninjured wheel grant us well-being; may Bṛhaspati bestow well-being. Om. Peace, peace, peace.",
+      "review_flags": [
+        "The exact identity of Tārkṣya is uncertain; the epithet ariṣṭanemi is rendered literally."
+      ]
+    },
+    {
+      "id": "mandukya-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति माण्डूक्योपनिषत्समाप्ता ॥ ६॥",
+      "roman_transliteration": "iti māṇḍūkyopaniṣat samāptā || 6 ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "māṇḍūkya-upaniṣat",
+          "meaning": "the Māṇḍūkya Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is complete, has ended"
+        },
+        {
+          "term": "6",
+          "meaning": "the sixth text in this collection"
+        }
+      ],
+      "english_translation": "Thus the Māṇḍūkya Upaniṣad, the sixth in this collection, is complete.",
+      "review_flags": []
+    }
+  ]
+}

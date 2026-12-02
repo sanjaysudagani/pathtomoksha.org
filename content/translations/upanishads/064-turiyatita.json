@@ -1,0 +1,71 @@
+{
+  "id": "turiyatita",
+  "order": 64,
+  "name_iast": "Turīyātīta",
+  "name_devanagari": "तुरीयातीत उपनिषद्",
+  "veda": "Śukla Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      424,
+      425
+    ],
+    "printed_pages": [
+      410,
+      411
+    ],
+    "verification": "Title, opening verses and invocation begin on scan page 424; the continuous avadhūta teaching and colophon finish on page 425 before Sannyāsa. Both page images were inspected. Antigravity standalone Sanskrit witness used for transcription; exact character collation remains pending.",
+    "source_boundaries": "Begins on scan page 424 (printed p. 410), ends on scan page 425 (printed p. 411), before Sannyāsa Upaniṣad."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "turiyatita-complete",
+      "kind": "prose",
+      "locator": "Opening verses, Nārāyaṇa’s teaching on the avadhūta path, colophon",
+      "original_sanskrit": "तुरीयातीतोपनिषत्॥६७॥\nॐ तुरीयातीतोपनिषद्वेद्यं यत्परमाक्षरम्।\nतत्तुर्यातीतचिन्मात्रं स्वमात्रं चिन्तयेऽन्वहम्॥१॥\nतुरीयातीतसन्न्यासपरिव्राजाक्षमालिका।\nअव्यक्तैकाक्षरं पूर्णा सूर्याक्ष्यध्यात्मकुण्डिका॥२॥\nहरिः ॐ पूर्णमद इति शान्तिः।\nअथ तुरीयातीतावधूतानां कोऽयं मार्गस्तेषां का स्थितिरिति पितामहो भगवन्तं पितरमादिनारायणं परिसमेत्योवाच। तमाह भगवान्नारायणो योऽयमवधूतमार्गस्थो लोके दुर्लभतरो नतु बाहुल्यो यद्येको भवति स एव नित्यपूतः स एव वैराग्यमूर्तिः स एव ज्ञानाकारः स एव वेदपुरुष इति ज्ञानिनो मन्यन्ते। महापुरुषो यस्तच्चित्तं मय्येवावतिष्ठते। अहं च तस्मिन्नेवावस्थितः सोऽयमादौ तावत्क्रमेण कुटीचको बहूदकत्वं प्राप्य बहूदको हंसत्वमवलम्ब्य हंसः परमहंसो भूत्वा स्वरूपानुसन्धानेन सर्वप्रपञ्चं विदित्वा दण्डकमण्डलुकटिसूत्रकौपीनाच्छादनं स्वविध्युक्तक्रियादिकं सर्वमप्सु सन्न्यस्य दिगम्बरो भूत्वा विवर्णजीर्णवल्कलाजिनपरिग्रहमपि सन्त्यज्य तदूर्ध्वममन्त्रवदाचरन्क्षौराभ्यङ्गस्नानोर्ध्वपुण्ड्रादिकं विहाय लौकिकवैदिकमप्युपसंहृत्य सर्वत्र पुण्यापुण्यवर्जितो ज्ञानाज्ञानमपि विहाय शीतोष्णसुखदुःखमानावमानं निर्जित्य वासनात्रयपूर्वकं निन्दानिन्दागर्वमत्सरदम्भदर्पद्वेषकामक्रोधलोभमोहहर्षामर्षासूयात्मसंरक्षणादिकं दग्ध्वा स्ववपुः कुणपाकारमिव पश्यन्नयत्नेनानियमेन लाभालाभौ समौ कृत्वा गोवृत्त्या प्राणसन्धारणं कुर्वन्यत्प्राप्तं तेनैव निर्लोलुपः सर्वविद्यापाण्डित्यप्रपञ्चं भस्मीकृत्य स्वरूपं गोपयित्वा ज्येष्ठाज्येष्ठत्वानपलापकः सर्वोत्कृष्टत्वसर्वात्मकत्वाद्वैतं कल्पयित्वा मत्तो व्यतिरिक्तः कश्चिन्नान्योऽस्तीति देवगुह्यादिधनमात्मन्युपसंहृत्य दुःखेन नोद्विग्नः सुखेन नानुमोदको रागे निःस्पृहः सर्वत्र शुभाशुभयोरनभिस्नेहः सर्वेन्द्रियोपरमः स्वपूर्वापन्नाश्रमाचारविद्याधर्मप्राभवमननुस्मरन्त्यक्तवर्णाश्रमाचारः सर्वदा दिवानक्तसमत्वेनास्वप्नः सर्वदा सञ्चारशीलो देहमात्रावशिष्टो जलस्थलकमण्डलुः सर्वदानुन्मत्तो बालोन्मत्तपिशाचवदेकाकी सञ्चरन्नसम्भाषणपरः स्वरूपध्यानेन निरालम्बमवलम्ब्य स्वात्मनिष्ठानुकूलेन सर्वं विस्मृत्य तुरीयातीतावधूतवेषेणाद्वैतनिष्ठापरः प्रणवात्मकत्वेन देहत्यागं करोति यः सोऽवधूतः स कृतकृत्यो भवतीत्युपनिषत्॥ ॐ तत्सत्॥ ॐ पूर्णमद इति शान्तिः॥\n॥इति तुरीयातीतोपनिषत्समाप्ता॥",
+      "roman_transliteration": "turīyātītopaniṣat||67||\noṃ turīyātītopaniṣadvedyaṃ yatparamākṣaram|\ntatturyātītacinmātraṃ svamātraṃ cintaye’nvaham||1||\nturīyātītasannyāsaparivrājākṣamālikā|\navyaktaikākṣaraṃ pūrṇā sūryākṣyadhyātmakuṇḍikā||2||\nhariḥ oṃ pūrṇamada iti śāntiḥ|\natha turīyātītāvadhūtānāṃ ko’yaṃ mārgasteṣāṃ kā sthitiriti pitāmaho bhagavantaṃ pitaramādinārāyaṇaṃ parisametyovāca| tamāha bhagavānnārāyaṇo yo’yamavadhūtamārgastho loke durlabhataro natu bāhulyo yadyeko bhavati sa eva nityapūtaḥ sa eva vairāgyamūrtiḥ sa eva jñānākāraḥ sa eva vedapuruṣa iti jñānino manyante| mahāpuruṣo yastaccittaṃ mayyevāvatiṣṭhate| ahaṃ ca tasminnevāvasthitaḥ so’yamādau tāvatkrameṇa kuṭīcako bahūdakatvaṃ prāpya bahūdako haṃsatvamavalambya haṃsaḥ paramahaṃso bhūtvā svarūpānusandhānena sarvaprapañcaṃ viditvā daṇḍakamaṇḍalukaṭisūtrakaupīnācchādanaṃ svavidhyuktakriyādikaṃ sarvamapsu sannyasya digambaro bhūtvā vivarṇajīrṇavalkalājinaparigrahamapi santyajya tadūrdhvamamantravadācarankṣaurābhyaṅgasnānordhvapuṇḍrādikaṃ vihāya laukikavaidikamapyupasaṃhṛtya sarvatra puṇyāpuṇyavarjito jñānājñānamapi vihāya śītoṣṇasukhaduḥkhamānāvamānaṃ nirjitya vāsanātrayapūrvakaṃ nindānindāgarvamatsaradambhadarpadveṣakāmakrodhalobhamohaharṣāmarṣāsūyātmasaṃrakṣaṇādikaṃ dagdhvā svavapuḥ kuṇapākāramiva paśyannayatnenāniyamena lābhālābhau samau kṛtvā govṛttyā prāṇasandhāraṇaṃ kurvanyatprāptaṃ tenaiva nirlolupaḥ sarvavidyāpāṇḍityaprapañcaṃ bhasmīkṛtya svarūpaṃ gopayitvā jyeṣṭhājyeṣṭhatvānapalāpakaḥ sarvotkṛṣṭatvasarvātmakatvādvaitaṃ kalpayitvā matto vyatiriktaḥ kaścinnānyo’stīti devaguhyādidhanamātmanyupasaṃhṛtya duḥkhena nodvignaḥ sukhena nānumodako rāge niḥspṛhaḥ sarvatra śubhāśubhayoranabhisnehaḥ sarvendriyoparamaḥ svapūrvāpannāśramācāravidyādharmaprābhavamananusmarantyaktavarṇāśramācāraḥ sarvadā divānaktasamatvenāsvapnaḥ sarvadā sañcāraśīlo dehamātrāvaśiṣṭo jalasthalakamaṇḍaluḥ sarvadānunmatto bālonmattapiśācavadekākī sañcarannasambhāṣaṇaparaḥ svarūpadhyānena nirālambamavalambya svātmaniṣṭhānukūlena sarvaṃ vismṛtya turīyātītāvadhūtaveṣeṇādvaitaniṣṭhāparaḥ praṇavātmakatvena dehatyāgaṃ karoti yaḥ so’vadhūtaḥ sa kṛtakṛtyo bhavatītyupaniṣat|| oṃ tatsat|| oṃ pūrṇamada iti śāntiḥ||\n||iti turīyātītopaniṣatsamāptā||",
+      "synonyms": [
+        {
+          "term": "avadhūta",
+          "meaning": "one who has shaken off conventional distinctions and attachments"
+        },
+        {
+          "term": "kuṭīcaka",
+          "meaning": "first renunciant order, traditionally dwelling near a hut"
+        },
+        {
+          "term": "bahūdaka",
+          "meaning": "renunciant order traditionally dependent on varied alms"
+        },
+        {
+          "term": "haṃsa",
+          "meaning": "renunciant order and symbol of the liberated self"
+        },
+        {
+          "term": "paramahaṃsa",
+          "meaning": "highest renunciant order"
+        },
+        {
+          "term": "vāsanā",
+          "meaning": "latent impression or tendency"
+        },
+        {
+          "term": "nirālamba",
+          "meaning": "without external support"
+        },
+        {
+          "term": "turīyātīta",
+          "meaning": "beyond the fourth state of consciousness"
+        }
+      ],
+      "english_translation": "Opening verses: “I contemplate every day the supreme imperishable reality known through the Turīyātīta Upaniṣad, pure consciousness beyond the fourth state, whose nature is only itself. The Turīyātīta, Sannyāsa, Parivrājaka, Akṣamālikā, Avyakta, Ekākṣara, Pūrṇa, Sūrya, Akṣi, Adhyātma, and Kuṇḍikā [Upaniṣads] are all radiant with the state of Savitṛ.” Peace invocation. Hariḥ Oṃ.\n\nGrandfather Brahmā approached the blessed primordial Nārāyaṇa and asked: “What is the path of those who are avadhūtas, and what is their state?” Lord Nārāyaṇa said: “One who follows the avadhūta path is exceedingly rare in the world, not numerous. If even one such person exists, the wise consider him ever pure, embodied detachment, formed of knowledge, and the person of the Veda. He is a great person whose mind remains in me alone, and I too abide in him.\n\n“At first he proceeds in order: the kuṭīcaka attains the state of the bahūdaka; the bahūdaka takes up the way of the haṃsa; the haṃsa becomes a paramahaṃsa. Through inquiry into his own true nature he understands the entire manifested world. He lays aside in the waters the staff, water-pot, waist-cord, loincloth, covering, and all the actions prescribed by his rule. Becoming sky-clad, he gives up even variegated, worn bark garments and skins. Thereafter he behaves as one beyond injunctions, abandoning shaving, oiling, bathing, sectarian marks, and the like. He withdraws from worldly and Vedic observances, from merit and demerit, and even from knowledge and ignorance. Having conquered cold and heat, pleasure and pain, honor and dishonor, he burns the threefold latent impressions and such things as censure and praise, pride, envy, hypocrisy, arrogance, hatred, desire, anger, greed, delusion, elation, impatience, jealousy, and the impulse to protect himself.\n\n“He regards his own body as if it were a corpse. Without striving or fixed rules, he treats gain and loss alike, sustaining his life by the ‘cow’s way’ (without grasping or preference), taking whatever comes and remaining free from greed. He burns up the display of learning and scholarship, conceals his own nature, and does not proclaim himself greater or lesser. Knowing nonduality as the highest and as the Self of all, he understands: ‘There is no one distinct from me.’ He gathers within himself the hidden divine treasure and the rest. He is not distressed by sorrow or delighted by happiness; he is desireless, unattached to good and evil everywhere, and withdrawn from all the senses.\n\n“He does not recall the authority of the observances, learning, and religious duties of the stages of life he previously entered; he abandons the customs of social class and life-stage. He is ever equal through day and night, without sleep, always travelling; only the body remains. With a water-vessel or none, never deranged, he wanders alone, like a child, a madman, or a spirit, not given to conversation. Relying on the supportless through contemplation of his own nature, and forgetting everything in a way conducive to abiding in the Self, he remains established in nonduality in the Turīyātīta avadhūta’s guise. He relinquishes the body as the very nature of praṇava. Whoever does so is an avadhūta and has accomplished what must be accomplished.” Thus ends the Upaniṣad. Oṃ. That is Truth. Peace invocation. Thus ends the Turīyātīta Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; the scan transcription and a few technical expressions need exact collation.",
+        "The idiom go-vṛttyā and several renunciant practice descriptions are provisional."
+      ]
+    }
+  ]
+}

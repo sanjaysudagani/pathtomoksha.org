@@ -105,6 +105,40 @@
     update();
   }
 
+  function enhanceUpanishadIndex() {
+    const list = document.querySelector('.upanishad-list');
+    if (!list) return;
+    const entries = Array.from(list.children);
+    const field = element('input', {
+      id: 'upanishad-filter', type: 'search', spellcheck: 'false', autocomplete: 'off',
+      placeholder: 'Name, Sanskrit, Veda or number', class: 'chapter-filter-input',
+      'aria-describedby': 'upanishad-filter-status',
+    });
+    const clear = element('button', { type: 'button', class: 'reader-action' }, 'Clear');
+    clear.disabled = true;
+    const controls = element('div', { class: 'chapter-filter-controls' });
+    controls.append(field, clear);
+    const group = element('div', { class: 'chapter-filter', role: 'search', 'aria-label': 'Search the Muktikā Upaniṣads' });
+    const status = element('p', { id: 'upanishad-filter-status', role: 'status' }, entries.length + ' texts');
+    const empty = element('p', { class: 'chapter-filter-empty', hidden: '' }, 'No Upaniṣads match. Try another name, Veda or number.');
+    group.append(element('label', { for: field.id }, 'Find an Upaniṣad'), controls, status);
+    list.before(group, empty);
+    function update() {
+      const query = normalize(field.value);
+      const matches = query ? entries.filter(entry => normalize(entry.dataset.search + ' ' + entry.textContent).includes(query)) : entries;
+      entries.forEach(entry => { entry.hidden = !matches.includes(entry); });
+      clear.disabled = !field.value;
+      empty.hidden = matches.length !== 0;
+      status.textContent = query ? matches.length + (matches.length === 1 ? ' matching text' : ' matching texts') : entries.length + ' texts';
+    }
+    field.addEventListener('input', update);
+    clear.addEventListener('click', () => { field.value = ''; update(); field.focus(); });
+    field.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && field.value) { event.preventDefault(); field.value = ''; update(); }
+    });
+  }
+
+
   function enhanceHomepage() {
     const actions = document.querySelector('.library-intro .actions');
     if (!actions) return;
@@ -340,6 +374,7 @@
   const chapterGrids = document.querySelectorAll('.chapter-grid');
   chapterGrids.forEach((grid, index) => enhanceChapterIndex(grid, index, chapterGrids.length === 1));
   enhanceHomepage();
+  enhanceUpanishadIndex();
   enhanceRamayanaLayers();
   enhanceReader();
 })();

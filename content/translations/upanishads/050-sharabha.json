@@ -1,0 +1,124 @@
+{
+  "id": "sharabha",
+  "order": 50,
+  "name_iast": "Śarabha",
+  "name_devanagari": "शरभ उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      319,
+      321
+    ],
+    "printed_pages": [
+      305,
+      307
+    ],
+    "verification": "Title, opening verse and peace invocation, verses 1–36, closing peace invocation and colophon checked against scan pages 319–321. Folio markers 355–357 excluded.",
+    "source_boundaries": "Begins on scan page 319 (printed p. 305) and ends on scan page 321 (printed p. 307), before the Skanda Upaniṣad. Edition number 52; canonical Muktikā order 50."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "sharabha-part-1",
+      "kind": "prose",
+      "locator": "Opening and verses 1–16: Śarabha as supreme Rudra",
+      "original_sanskrit": "शरभोपनिषत् ॥ ५२॥सर्वं सन्त्यज्य मुनयोयद्भजन्त्यात्मरूपतः ।तच्छारभंत्रिपाद्ब्रह्म स्वमात्रमवशिष्यते ॥ॐ भद्रं कर्णेभिरितिशान्तिः ॥अथ हैनं पैप्पलादो ब्रह्माणमुवाच भो भगवन्ब्रह्मविष्णुरुद्राणां मध्ये कोवाऽधिकतरो ध्येयःस्यात्तत्त्वमेव नो ब्रूहिति । तस्मै स होवाचपितामहश्चहे पैप्पलाद शृणुवाक्यमेतत् । बहूनि पुण्यानि कृतानि येन तेनैव लभ्यःपरमेश्वरोऽसौ ।यस्याङ्गजोऽहं हरिरिन्द्रमुख्या मोहान्न जानन्तिसुरेन्द्रमुख्याः॥ १॥ प्रभुं वरेण्यं पितरंमहेशं यो ब्रह्माणं विदधाति तस्मै । वेदांश्च सर्वा-न्प्रहिणोतिचाग्र्यं तं वै प्रभुं पितरं देवतानाम् ॥ २॥ ममापिविष्णोर्जनकन्देवमीड्यं योऽन्तकाले सर्वलोकान्सञ्जहार ॥ ३॥ स एकः श्रेष्ठश्च सर्वशास्ता सएव वरिष्ठश्च । यो घोरं वेषमास्थायशरभाख्यं महेश्वरः । नृसिंहं लोकहन्तारंसञ्जघान महाबलः ॥ ४॥हरिं हरन्तं पादाभ्यामनुयान्ति सुरेश्वराः ।मा वधीः पुरुषं विष्णुंविक्रमस्व महानसि ॥ ५॥ कृपया भगवान्विष्णुं विद-दार नखैः खरैः ।चर्माम्बरो महावीरो वीरभद्रो बभूव ह ॥ ६॥ स एकोरुद्रो ध्येयःसर्वेषां सर्वसिद्धये । यो ब्रह्मणः पञ्चमवक्त्रहन्ता तस्मै रुद्रायनमोअस्तु ॥ ७॥ यो विस्फुलिङ्गेन ललाटजेन सर्वंजगद्भस्मसात्सङ्करोति । पुनश्चसृष्ट्वापुनरप्यरक्षदेवं स्वतन्त्रं प्रकटीकरोति । तस्मै रुद्राय नमो अस्तु ॥ ८॥यो वामपादेन जघान कालं घोरं पपेऽथो हालहलं दहन्तम् । तस्मै रुद्रायनमोअस्तु ॥ ९॥ यो वामपादार्चितविष्णुनेत्रस्तस्मै ददौ चक्रमतीवहृष्टः ।तस्मै रुद्राय नमो अस्तु ॥ १०॥ यो दक्षयज्ञेसुरसङ्घान्विजित्य विष्णुं बब-न्धोरगपाशेन वीरः । तस्मैरुद्राय नमो अस्तु ॥ ११॥ यो लीलयैव त्रिपुरन्ददाह विष्णुं कविंसोमसूर्याग्निन्नेत्रः । सर्वे देवाः पशुतामवापुःस्वयं तस्मा-त्पशुपतिर्बभूव । तस्मै रुद्राय नमो अस्तु ॥ १२॥ योमत्स्यकूर्मादिवराहसिं-हान्विष्णुं क्रमन्तं वामनभादिविष्णुम् । विविक्लवंपीड्यमानं सुरेशं भस्मीचकारमन्मथं यमं च । तस्मै रुद्राय नमो अस्तु ॥ १३॥ एवम्प्रकारेण बहुधाप्रतुष्ट्वा क्षमापयामासुर्नीलकण्ठं महेश्वरम् ।तापत्रयसमुद्भूतजन्ममृत्युजरा-दिभिः । नानाविधानि दुःखानि जहारपरमेश्वरः ॥ १४॥ एवं मन्त्रैः प्रार्थ्यमानआत्मा वै सर्वदेहिनाम् ।शङ्करो भगवानाद्यो ररक्ष सकलाः प्रजाः ॥ १५॥यत्पादाम्भोरुहद्वन्द्वंमृग्यते विष्णुना सह । स्तुत्वा स्तुत्यं महेशानमवाङ्मन-सगोचरम् ॥ १६॥भक्त्या नम्रतनोर्विष्णोः प्रसादमकरोद्विभुः । यतोयाचो निवर्तन्तेअप्राप्य मनसा सह । आनन्दं ब्रह्मणो विद्वान्न बिभेतिकदाचनेति",
+      "roman_transliteration": "śarabhopaniṣat || 52||sarvaṃ santyajya munayoyadbhajantyātmarūpataḥ |tacchārabhaṃtripādbrahma svamātramavaśiṣyate ||oṃ bhadraṃ karṇebhiritiśāntiḥ ||atha hainaṃ paippalādo brahmāṇamuvāca bho bhagavanbrahmaviṣṇurudrāṇāṃ madhye kovā’dhikataro dhyeyaḥsyāttattvameva no brūhiti | tasmai sa hovācapitāmahaścahe paippalāda śṛṇuvākyametat | bahūni puṇyāni kṛtāni yena tenaiva labhyaḥparameśvaro’sau |yasyāṅgajo’haṃ haririndramukhyā mohānna jānantisurendramukhyāḥ|| 1|| prabhuṃ vareṇyaṃ pitaraṃmaheśaṃ yo brahmāṇaṃ vidadhāti tasmai | vedāṃśca sarvā-nprahiṇoticāgryaṃ taṃ vai prabhuṃ pitaraṃ devatānām || 2|| mamāpiviṣṇorjanakandevamīḍyaṃ yo’ntakāle sarvalokānsañjahāra || 3|| sa ekaḥ śreṣṭhaśca sarvaśāstā saeva variṣṭhaśca | yo ghoraṃ veṣamāsthāyaśarabhākhyaṃ maheśvaraḥ | nṛsiṃhaṃ lokahantāraṃsañjaghāna mahābalaḥ || 4||hariṃ harantaṃ pādābhyāmanuyānti sureśvarāḥ |mā vadhīḥ puruṣaṃ viṣṇuṃvikramasva mahānasi || 5|| kṛpayā bhagavānviṣṇuṃ vida-dāra nakhaiḥ kharaiḥ |carmāmbaro mahāvīro vīrabhadro babhūva ha || 6|| sa ekorudro dhyeyaḥsarveṣāṃ sarvasiddhaye | yo brahmaṇaḥ pañcamavaktrahantā tasmai rudrāyanamoastu || 7|| yo visphuliṅgena lalāṭajena sarvaṃjagadbhasmasātsaṅkaroti | punaścasṛṣṭvāpunarapyarakṣadevaṃ svatantraṃ prakaṭīkaroti | tasmai rudrāya namo astu || 8||yo vāmapādena jaghāna kālaṃ ghoraṃ pape’tho hālahalaṃ dahantam | tasmai rudrāyanamoastu || 9|| yo vāmapādārcitaviṣṇunetrastasmai dadau cakramatīvahṛṣṭaḥ |tasmai rudrāya namo astu || 10|| yo dakṣayajñesurasaṅghānvijitya viṣṇuṃ baba-ndhoragapāśena vīraḥ | tasmairudrāya namo astu || 11|| yo līlayaiva tripurandadāha viṣṇuṃ kaviṃsomasūryāgninnetraḥ | sarve devāḥ paśutāmavāpuḥsvayaṃ tasmā-tpaśupatirbabhūva | tasmai rudrāya namo astu || 12|| yomatsyakūrmādivarāhasiṃ-hānviṣṇuṃ kramantaṃ vāmanabhādiviṣṇum | viviklavaṃpīḍyamānaṃ sureśaṃ bhasmīcakāramanmathaṃ yamaṃ ca | tasmai rudrāya namo astu || 13|| evamprakāreṇa bahudhāpratuṣṭvā kṣamāpayāmāsurnīlakaṇṭhaṃ maheśvaram |tāpatrayasamudbhūtajanmamṛtyujarā-dibhiḥ | nānāvidhāni duḥkhāni jahāraparameśvaraḥ || 14|| evaṃ mantraiḥ prārthyamānaātmā vai sarvadehinām |śaṅkaro bhagavānādyo rarakṣa sakalāḥ prajāḥ || 15||yatpādāmbhoruhadvandvaṃmṛgyate viṣṇunā saha | stutvā stutyaṃ maheśānamavāṅmana-sagocaram || 16||bhaktyā namratanorviṣṇoḥ prasādamakarodvibhuḥ | yatoyāco nivartanteaprāpya manasā saha | ānandaṃ brahmaṇo vidvānna bibhetikadācaneti",
+      "synonyms": [
+        {
+          "term": "Śarabha",
+          "meaning": "a fearsome composite form of Śiva in this narrative"
+        },
+        {
+          "term": "Paśupati",
+          "meaning": "Lord of beings"
+        },
+        {
+          "term": "Avimukta",
+          "meaning": "the sacred place of liberation, traditionally Kāśī"
+        },
+        {
+          "term": "māyā",
+          "meaning": "the power of appearance and delusion"
+        },
+        {
+          "term": "saṃsāra",
+          "meaning": "the cycle of birth and death"
+        }
+      ],
+      "english_translation": "One should contemplate as one’s own true measure that three-footed Brahman called Śarabha, which sages worship after renouncing everything. Om. Peace invocation. Pippalāda said to Brahmā: “Lord, tell us truly: who among Brahmā, Viṣṇu, and Rudra is most worthy of meditation?” The Grandsire replied: “Pippalāda, hear these words. The Supreme Lord is attained only by one who has performed many meritorious deeds. Even I, his offspring, Hari, and the foremost gods led by Indra do not know him, being deluded.” (1) “He is the Lord, the most worthy, the Father who brings forth Brahmā and sends forth all the Vedas, the foremost, the Father of the gods. (2) He is the worshipful God, the father even of me, Viṣṇu, who at the end of time destroys all the worlds. (3) He alone is highest and the ruler of all teachings; he alone is preeminent. Assuming the fearsome form of Śarabha, that mighty Maheśvara struck down Narasiṃha, the destroyer of the worlds. (4) The lords of the gods followed Hari as he was being carried off, pleading: ‘Do not slay Viṣṇu, O mighty one; show your greatness.’ (5) Out of compassion, the Lord tore Viṣṇu with his sharp claws; the great hero, clad in a hide, became Vīrabhadra. (6) Rudra alone should be meditated upon by all for every accomplishment. Salutation to Rudra, who struck off Brahmā’s fifth head. (7) Salutation to Rudra, who with the spark born from his forehead reduces the whole universe to ashes, then creates it again and independently makes it manifest. (8) Salutation to Rudra, who struck the terrible Kāla with his left foot and drank the burning halāhala poison. (9) Salutation to Rudra, who, worshiped with his left foot by Viṣṇu’s eye, gladly gave him the discus. (10) Salutation to Rudra, the hero who conquered the hosts of gods at Dakṣa’s sacrifice and bound Viṣṇu with a serpent noose. (11) Salutation to Rudra, the three-eyed one whose eyes are the moon, sun, and fire, who sportively burned Tripura. All the gods became cattle, and he himself became Paśupati. (12) Salutation to Rudra, who reduced to ashes Kāma and Yama, and the gods’ lord Viṣṇu when he was afflicted and bewildered in his forms as fish, tortoise, boar, man-lion, and dwarf. (13) Having praised Nīlakaṇṭha Maheśvara in many ways, they begged his forgiveness. The Supreme Lord removed the many sufferings arising from the three afflictions, birth, death, old age, and the rest. (14) Thus entreated by mantra, the primordial Lord Śaṅkara, the Self of all embodied beings, protected every creature. (15) Viṣṇu, together with [Brahmā], sought the pair of Mahādeva’s lotus feet and praised the praiseworthy Lord beyond the reach of speech and mind. (16)",
+      "review_flags": [
+        "First-pass translation; sectarian theological claims, mythic episodes, and several compressed verses require specialist review."
+      ]
+    },
+    {
+      "id": "sharabha-part-2",
+      "kind": "prose",
+      "locator": "Verses 17–31: liberation and the glory of Śiva",
+      "original_sanskrit": "॥ १७॥अणोरणीयान्महतो महीयानात्मास्य जन्तोर्निहितो गुहा-याम् । तमक्रतुंपश्यति वीतशोको धातुः प्रसादान्महिमानमीशम् ॥ १८॥वसिष्ठवैयासकिवामदेवविरिञ्चिमुख्यैर्हृदिभाव्यमानः । सनत्सुजातादिसनात-नाद्यैरीड्यो महेशो भगवानादिदेवः ॥ १९॥सत्यो नित्यः सर्वसाक्षी महेशोनित्यानन्दो निर्विकल्पो निराख्यः। अचिन्त्यशक्तिर्भगवान्गिरीशः स्वाविद्ययाकल्पितमानभूमिः ॥ २०॥अतिमोहकरी माया मम विष्णोश्च सुव्रत ।तस्यपादाम्बुजध्यानाद्दुस्तरासुतरा भवेत् ॥ २१॥ विष्णुर्विश्वजगद्योनिः स्वांश-भूतैः स्वकैः सह। ममांशसम्भवो भूत्वा पालयत्यखिलं जगत् ॥ २२॥विनाशं कालतो यातिततोऽन्यत्सकलं मृषा । ॐ तस्मै महाग्रासायमहा-देवाय शूलिने । महेश्वराय मृडाय तस्मै रुद्राय नमोअस्तु ॥ २३॥ एकोविष्णुर्महद्भूतं पृथग्भूतान्यनेकशः ।त्रीँल्लोकान्व्याप्य भूतात्मा भुङ्क्तेविश्व-भुगव्ययः ॥ २४॥ चतुर्भिश्च चतुर्भिश्च द्वाभ्यांपञ्चभिरेव च । हूयते च पुन-र्द्वाभ्यां स मे विष्णुः प्रसीदतु ॥ २५॥ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणाहुतम् । ब्रह्मैवतेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥ २६॥ शरा जीवास्तदङ्गेषुभातिनित्यं हरिः स्वयम् । ब्रह्मेव शरभः साक्षान्मोक्षदोऽयंमहामुने ॥ २७॥मायावशादेव देवा मोहिता ममतादिभिः । तस्यमाहात्म्यलेशांशं वक्तुं केना-प्यशक्यते ॥ २८॥ परात्परतरंब्रह्म यत्परात्परतो हरिः । परात्परतोहीशस्त-स्मात्तुल्योऽधिको नहि ॥ २९॥ एक एव शिवो नित्यस्ततोऽन्यत्सकलं मृषा ।तस्मात्सर्वान्परित्यज्यध्येयान्विष्ण्वादिकान्सुरान् ॥ ३०॥ शिव एव सदाध्येयः सर्वसंसारमोचकः ।तस्मै महाग्रासाय महेश्वराय नमः ॥ ३१॥ पैप्पलादम्महाशास्त्रं न देयंयस्यकस्यचित् । नास्तिकाय कृतघ्नाय दुर्वृत्ताय दुरात्मने",
+      "roman_transliteration": "|| 17||aṇoraṇīyānmahato mahīyānātmāsya jantornihito guhā-yām | tamakratuṃpaśyati vītaśoko dhātuḥ prasādānmahimānamīśam || 18||vasiṣṭhavaiyāsakivāmadevaviriñcimukhyairhṛdibhāvyamānaḥ | sanatsujātādisanāta-nādyairīḍyo maheśo bhagavānādidevaḥ || 19||satyo nityaḥ sarvasākṣī maheśonityānando nirvikalpo nirākhyaḥ| acintyaśaktirbhagavāngirīśaḥ svāvidyayākalpitamānabhūmiḥ || 20||atimohakarī māyā mama viṣṇośca suvrata |tasyapādāmbujadhyānāddustarāsutarā bhavet || 21|| viṣṇurviśvajagadyoniḥ svāṃśa-bhūtaiḥ svakaiḥ saha| mamāṃśasambhavo bhūtvā pālayatyakhilaṃ jagat || 22||vināśaṃ kālato yātitato’nyatsakalaṃ mṛṣā | oṃ tasmai mahāgrāsāyamahā-devāya śūline | maheśvarāya mṛḍāya tasmai rudrāya namoastu || 23|| ekoviṣṇurmahadbhūtaṃ pṛthagbhūtānyanekaśaḥ |trīm̐llokānvyāpya bhūtātmā bhuṅkteviśva-bhugavyayaḥ || 24|| caturbhiśca caturbhiśca dvābhyāṃpañcabhireva ca | hūyate ca puna-rdvābhyāṃ sa me viṣṇuḥ prasīdatu || 25||brahmārpaṇaṃ brahma havirbrahmāgnau brahmaṇāhutam | brahmaivatena gantavyaṃ brahmakarmasamādhinā || 26|| śarā jīvāstadaṅgeṣubhātinityaṃ hariḥ svayam | brahmeva śarabhaḥ sākṣānmokṣado’yaṃmahāmune || 27||māyāvaśādeva devā mohitā mamatādibhiḥ | tasyamāhātmyaleśāṃśaṃ vaktuṃ kenā-pyaśakyate || 28|| parātparataraṃbrahma yatparātparato hariḥ | parātparatohīśasta-smāttulyo’dhiko nahi || 29|| eka eva śivo nityastato’nyatsakalaṃ mṛṣā |tasmātsarvānparityajyadhyeyānviṣṇvādikānsurān || 30|| śiva eva sadādhyeyaḥ sarvasaṃsāramocakaḥ |tasmai mahāgrāsāya maheśvarāya namaḥ || 31|| paippalādammahāśāstraṃ na deyaṃyasyakasyacit | nāstikāya kṛtaghnāya durvṛttāya durātmane",
+      "synonyms": [
+        {
+          "term": "Śarabha",
+          "meaning": "a fearsome composite form of Śiva in this narrative"
+        },
+        {
+          "term": "Paśupati",
+          "meaning": "Lord of beings"
+        },
+        {
+          "term": "Avimukta",
+          "meaning": "the sacred place of liberation, traditionally Kāśī"
+        },
+        {
+          "term": "māyā",
+          "meaning": "the power of appearance and delusion"
+        },
+        {
+          "term": "saṃsāra",
+          "meaning": "the cycle of birth and death"
+        }
+      ],
+      "english_translation": "By the devotion of Viṣṇu, whose body was bowed low, the Lord bestowed his grace. “From whom words turn back, not attaining him, together with the mind: the knower of Brahman’s bliss never fears.” (17) “The Self, smaller than the small and greater than the great, is hidden in the heart of this creature. By the grace of the Creator, the desireless one sees the glorious Lord and is free of sorrow.” (18) The primordial God, the blessed Maheśa, is contemplated in the heart by Vasiṣṭha, Vyāsa, Vāmadeva, Brahmā, and the other foremost sages, and is revered by Sanatsujāta and the ancient seers. (19) Maheśa is true, eternal, the witness of all, everlasting bliss, without alternatives and beyond description. The blessed Lord of the mountain has inconceivable power; by his own ignorance [the world] is imagined to have measure and place. (20) “O virtuous one, māyā is greatly deluding to me, to Viṣṇu, and to the gods. By meditation on his lotus feet, that difficult-to-cross [māyā] becomes easy to cross.” (21) Viṣṇu is the womb of the whole universe; together with his own portions he becomes born as a portion of me and sustains the entire world. (22) In time all things perish; everything else is therefore false. Om. Salutation to that great devourer, Mahādeva, the bearer of the trident, Maheśvara, the gracious one, Rudra. (23) Viṣṇu alone is the great Being, becoming manifold as distinct beings. Pervading the three worlds as the Self of beings, he enjoys the universe, imperishable. (24) “May that Viṣṇu be gracious to me, who is invoked with four and four, then with two and five, and again with two.” (25) “The offering is Brahman; the oblation is Brahman; it is offered by Brahman into the fire that is Brahman. Brahman alone is to be attained by one absorbed in the action that is Brahman.” (26) Living beings are the arrows in his limbs; Hari himself shines there forever. Brahman itself is Śarabha, the bestower of liberation, O great sage. (27) The gods are deluded by māyā, possessiveness, and the rest; no one can describe even a small portion of his greatness. (28) Beyond the highest is Brahman; beyond Brahman is Hari; beyond Hari is Īśa. Therefore there is none equal or greater. (29) Śiva alone is one and eternal; everything else is false. Therefore, renouncing all, one should meditate on the gods beginning with Viṣṇu. (30) Śiva alone should always be meditated upon; he releases one from all saṃsāra. Salutation to that great devourer, Maheśvara. (31)",
+      "review_flags": [
+        "First-pass translation; sectarian theological claims, mythic episodes, and several compressed verses require specialist review."
+      ]
+    },
+    {
+      "id": "sharabha-part-3",
+      "kind": "prose",
+      "locator": "Verses 32–36: eligibility and fruits of the teaching",
+      "original_sanskrit": "॥ ३२॥दाम्भिकाय नृशंसाय शठायानृतभाषिणे । सुव्रताय सुभक्ताय सुवृत्तायसुशीलिने॥ ३३॥ गुरुभक्ताय दान्ताय शान्ताय् ऋजुचेतसे । शिवभक्तायदातव्यंब्रह्मकर्मोक्तधीमते ॥ ३४॥ स्वभक्तायैवदातव्यमकृतघ्नाय सुव्रत ।न दातव्यं सदा गोप्यंयत्नेनैव द्विजोत्तम ॥ ३५॥ एतत्पैप्पलादं महाशास्त्रंयोऽधीतेश्रावयेद्द्विजः । स जन्ममरणेभ्यो मुक्तो भवति ।यो जानीते सोऽमृ-तत्वं च गच्छति । गर्भवासाद्विमुक्तो भवति ।सुरापानात्पूतो भवति ।स्वर्णस्तेयात्पूतो भवति। ब्रह्महत्यात्पूतो भवति । गुरुतल्पगमनात्पूतो भवति ।स सर्वान्वेदानधीतोभवति । स सर्वान्देवान्ध्यातो भवति । स समस्त-महापातकोपपातकात्पूतोभवति । तस्मादविमुक्तमाश्रितो भवति । ससततंशिवप्रियो भवति । सशिवसायुज्यमेति । न स पुनरावर्तते न सपुनरा-वर्तते । ब्रह्मैव भवति । इत्याहभगवान्ब्रह्मेत्युपनिषत् ॥ ३६॥ॐ भद्रंकर्णेभिरिति शान्तिः ॥इति शरभोपनिषत्समाप्ता ॥ ५२",
+      "roman_transliteration": "|| 32||dāmbhikāya nṛśaṃsāya śaṭhāyānṛtabhāṣiṇe | suvratāya subhaktāya suvṛttāyasuśīline|| 33|| gurubhaktāya dāntāya śāntāy ṛjucetase | śivabhaktāyadātavyaṃbrahmakarmoktadhīmate || 34|| svabhaktāyaivadātavyamakṛtaghnāya suvrata |na dātavyaṃ sadā gopyaṃyatnenaiva dvijottama || 35|| etatpaippalādaṃ mahāśāstraṃyo’dhīteśrāvayeddvijaḥ | sa janmamaraṇebhyo mukto bhavati |yo jānīte so’mṛ-tatvaṃ ca gacchati | garbhavāsādvimukto bhavati |surāpānātpūto bhavati |svarṇasteyātpūto bhavati| brahmahatyātpūto bhavati | gurutalpagamanātpūto bhavati |sa sarvānvedānadhītobhavati | sa sarvāndevāndhyāto bhavati | sa samasta-mahāpātakopapātakātpūtobhavati | tasmādavimuktamāśrito bhavati | sasatataṃśivapriyo bhavati | saśivasāyujyameti | na sa punarāvartate na sapunarā-vartate | brahmaiva bhavati | ityāhabhagavānbrahmetyupaniṣat || 36||oṃ bhadraṃkarṇebhiriti śāntiḥ ||iti śarabhopaniṣatsamāptā || 52",
+      "synonyms": [
+        {
+          "term": "Śarabha",
+          "meaning": "a fearsome composite form of Śiva in this narrative"
+        },
+        {
+          "term": "Paśupati",
+          "meaning": "Lord of beings"
+        },
+        {
+          "term": "Avimukta",
+          "meaning": "the sacred place of liberation, traditionally Kāśī"
+        },
+        {
+          "term": "māyā",
+          "meaning": "the power of appearance and delusion"
+        },
+        {
+          "term": "saṃsāra",
+          "meaning": "the cycle of birth and death"
+        }
+      ],
+      "english_translation": "The great Paippalāda teaching should not be given to just anyone: not to an unbeliever, an ingrate, a wicked or evil person, (32) a hypocrite, cruel person, cheat, or liar. It should be given to one of good vows, devotion, conduct, and character, (33) devoted to the teacher, self-controlled, peaceful, and straightforward in mind; to a devotee of Śiva who understands the teaching of the Brahman-ritual. (34) It should be given only to one devoted to the teacher, never to an ingrate; it should always be carefully guarded, O excellent twice-born. (35) A twice-born person who studies this great Paippalāda teaching or teaches it becomes free from birth and death. One who knows it attains immortality and is freed from gestation. They are purified of drinking liquor, stealing gold, killing a Brahmin, and violating the teacher’s bed. They have studied all the Vedas and meditated on all the gods; they are purified of all great sins and their lesser transgressions. Therefore they take refuge in Avimukta and continually become dear to Śiva. They attain union with Śiva and do not return again; they do not return again. They become Brahman itself. Thus says the Blessed Brahmā. Om. Peace invocation. Here ends the Śarabha Upaniṣad. (36)",
+      "review_flags": [
+        "First-pass translation; sectarian theological claims, mythic episodes, and several compressed verses require specialist review."
+      ]
+    }
+  ]
+}

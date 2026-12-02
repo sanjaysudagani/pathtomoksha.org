@@ -1,0 +1,71 @@
+{
+  "id": "nadabindu",
+  "order": 38,
+  "name_iast": "Nādabindu",
+  "name_devanagari": "नादबिन्दु उपनिषद्",
+  "veda": "Ṛgveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      256,
+      258
+    ],
+    "printed_pages": [
+      242,
+      244
+    ],
+    "verification": "The Nāḍabindu title and verses 1–20 were checked across scan pages 256–258; the closing colophon appears on page 258 before Dhyānabindu. GRETIL’s Devanagari mūla (based on the 1872 Calcutta edition) supplied the transcription; precise orthographic collation remains pending.",
+    "source_boundaries": "Begins with the title and Oṃ on scan page 256 (printed p. 242), ends with verse 20 and colophon on scan page 258 (printed p. 244), before Dhyānabindu."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "nadabindu-complete",
+      "kind": "verse",
+      "locator": "Oṃ as the cosmic person and its twelve measures; 20 verses",
+      "original_sanskrit": "नादबिन्दूपनिषत् ॥ ४० ॥\nॐ\nनादबिन्दूपनिषत्\nॐ\nअकारो दक्षिणः पक्ष उकारस् तूत्तरः स्मृतः ।\nमकारस् तस्य पुच्छं वा अर्धमात्रा शिरस् तथा ॥  ॥\nपादौ रजस् तमस् तस्य शरीरं सत्त्वम् उच्यते ।\nधर्मश् च दक्षिणं चक्षुर् अधर्मश् चोत्तरं स्मृतम् ॥  ॥\nभूर् लोकः पादयोस् तस्य भुवर् लोकस् तु जानुनोः ।\nस्वर् लोकः कटिदेशे तु नाभिदेशे महर् जगत् ॥  ॥\nजनलोकस् तु हृदये कण्ठदेशे तपस् ततः ।\nभ्रुवोर् ललाटमध्ये तु सत्यलोको व्यवस्थितः ॥  ॥\nसहस्रम् इति चात्र मन्त्र एव प्रदर्शितः ।\nएवम् एनं समारूढो हंसं योगविचक्षणः ॥  ॥\nन बध्यते कर्मचारी पापकोटिशतैर् अपि ।\nआग्नेयी प्रथमा मात्रा वायव्यैषा वशानुगा ॥  ॥\nभानुमण्डलसङ्काशा भवेन् मात्रा तथोत्तरा ।\nपरमा चार्धमात्रा च वारुणीं तां विदुर् बुधाः ॥  ॥\nकलात्रयानना वापि तासां मात्राप्रतिष्ठिता ।\nएष ओङ्कार आख्यातो धारणाभिर् निबोधत ॥  ॥\nयोषिणी प्रथमा मात्रा विद्युन्माला तथापरा ।\nपतङ्गी च तृतीया स्याच् चतुर्थी वायुवेगिनी ॥  ॥\nपञ्चमीनाम् अधेया च षष्ठी चैन्द्री विधीयते ।\nसप्तमी वैष्णवी नाम शङ्करी च तथाष्टमी ॥  ॥\nनवमी महती नाम ध्रुवेति दशमी मता ।\nएकादशी भवेन् मौनी ब्राह्मीति द्वादशी मता ॥  ॥\nप्रथमायां तु मात्रायां यदि प्राणैर् वियुज्यते ।\nस राजा भारते वर्षे सार्वभौमः प्रजायते ॥  ॥\nद्वितीयायां समुत्क्रान्तो भवेद् यक्षो महात्मवान् ।\nविद्याधरस् तृतीयायां गन्धर्वस् तु चतुर्थिकाम् ॥  ॥\nपञ्चम्याम् अथ मात्रायां यदि प्राणैर् वियुज्यते ।\nउषितः सहदेवत्वं सोमलोके महीयते ॥  ॥\nषष्ठ्याम् इन्द्रस्य सायुज्यं सप्तम्यां वैष्णवं पदम् ।\nअष्टम्यां व्रजते रुद्रं पशूनां च पतिं तथा ॥  ॥\nनवम्यां च महर्लोकं दशम्यां च ध्रुवं व्रजेत् ।\nएकादश्यां तपोलोकं द्वादश्यां ब्रह्म शाश्वतम् ॥  ॥\nततः परं शुद्धं व्यापकं निष्कलं शिवम् ।\nसदोदितं परं ब्रह्म ज्योतिषाम् उदयो यतः ॥  ॥\nअतीन्द्रियं गुणातीतं मनो लीनं यदा भवेत् ।\nअनौपम्यम् अभावं च योगयुक्तं तदादिशेत् ॥  ॥\nतद्भक्तस् तत्समासक्तः शनैर् मुञ्चेत् कलेवरम् ।\nसुस्थितो योगचारेण सर्वसङ्गविवर्जितः ॥  ॥\nततो विलीनपाशो ऽसौ विमलः केवलः प्रभुः ।\nतेनैव ब्रह्मभावेन परमानन्दम् अश्नुते ॥  ॥\nइति नादबिन्दूपनिषत्समाप्ता ॥",
+      "roman_transliteration": "nādabindūpaniṣat || 40 ||\noṃ\nnādabindūpaniṣat\noṃ\nakāro dakṣiṇaḥ pakṣa ukāras tūttaraḥ smṛtaḥ |\nmakāras tasya pucchaṃ vā ardhamātrā śiras tathā ||  ||\npādau rajas tamas tasya śarīraṃ sattvam ucyate |\ndharmaś ca dakṣiṇaṃ cakṣur adharmaś cottaraṃ smṛtam ||  ||\nbhūr lokaḥ pādayos tasya bhuvar lokas tu jānunoḥ |\nsvar lokaḥ kaṭideśe tu nābhideśe mahar jagat ||  ||\njanalokas tu hṛdaye kaṇṭhadeśe tapas tataḥ |\nbhruvor lalāṭamadhye tu satyaloko vyavasthitaḥ ||  ||\nsahasram iti cātra mantra eva pradarśitaḥ |\nevam enaṃ samārūḍho haṃsaṃ yogavicakṣaṇaḥ ||  ||\nna badhyate karmacārī pāpakoṭiśatair api |\nāgneyī prathamā mātrā vāyavyaiṣā vaśānugā ||  ||\nbhānumaṇḍalasaṅkāśā bhaven mātrā tathottarā |\nparamā cārdhamātrā ca vāruṇīṃ tāṃ vidur budhāḥ ||  ||\nkalātrayānanā vāpi tāsāṃ mātrāpratiṣṭhitā |\neṣa oṅkāra ākhyāto dhāraṇābhir nibodhata ||  ||\nyoṣiṇī prathamā mātrā vidyunmālā tathāparā |\npataṅgī ca tṛtīyā syāc caturthī vāyuveginī ||  ||\npañcamīnām adheyā ca ṣaṣṭhī caindrī vidhīyate |\nsaptamī vaiṣṇavī nāma śaṅkarī ca tathāṣṭamī ||  ||\nnavamī mahatī nāma dhruveti daśamī matā |\nekādaśī bhaven maunī brāhmīti dvādaśī matā ||  ||\nprathamāyāṃ tu mātrāyāṃ yadi prāṇair viyujyate |\nsa rājā bhārate varṣe sārvabhaumaḥ prajāyate ||  ||\ndvitīyāyāṃ samutkrānto bhaved yakṣo mahātmavān |\nvidyādharas tṛtīyāyāṃ gandharvas tu caturthikām ||  ||\npañcamyām atha mātrāyāṃ yadi prāṇair viyujyate |\nuṣitaḥ sahadevatvaṃ somaloke mahīyate ||  ||\nṣaṣṭhyām indrasya sāyujyaṃ saptamyāṃ vaiṣṇavaṃ padam |\naṣṭamyāṃ vrajate rudraṃ paśūnāṃ ca patiṃ tathā ||  ||\nnavamyāṃ ca maharlokaṃ daśamyāṃ ca dhruvaṃ vrajet |\nekādaśyāṃ tapolokaṃ dvādaśyāṃ brahma śāśvatam ||  ||\ntataḥ paraṃ śuddhaṃ vyāpakaṃ niṣkalaṃ śivam |\nsadoditaṃ paraṃ brahma jyotiṣām udayo yataḥ ||  ||\natīndriyaṃ guṇātītaṃ mano līnaṃ yadā bhavet |\nanaupamyam abhāvaṃ ca yogayuktaṃ tadādiśet ||  ||\ntadbhaktas tatsamāsaktaḥ śanair muñcet kalevaram |\nsusthito yogacāreṇa sarvasaṅgavivarjitaḥ ||  ||\ntato vilīnapāśo ’sau vimalaḥ kevalaḥ prabhuḥ |\ntenaiva brahmabhāvena paramānandam aśnute ||  ||\niti nādabindūpaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "mātrā",
+          "meaning": "measure, especially a phonetic measure of Oṃ"
+        },
+        {
+          "term": "ardhamātrā",
+          "meaning": "the half-measure beyond the articulated syllable"
+        },
+        {
+          "term": "haṃsa",
+          "meaning": "the swan; the contemplative Self identified with Oṃ"
+        },
+        {
+          "term": "guṇa",
+          "meaning": "quality or constituent of nature"
+        },
+        {
+          "term": "loka",
+          "meaning": "world or plane of existence"
+        },
+        {
+          "term": "layā",
+          "meaning": "dissolution or absorption"
+        },
+        {
+          "term": "niṣkala",
+          "meaning": "partless"
+        },
+        {
+          "term": "brahmabhāva",
+          "meaning": "the state or nature of Brahman"
+        }
+      ],
+      "english_translation": "1. The letter A is remembered as its right wing, U as its left; M is its tail, and the half-measure is its head. 2. Rajas and tamas are its feet; sattva is said to be its body. Dharma is remembered as its right eye and adharma as its left. 3. The world Bhūr is its feet, Bhuvar its knees, Svar its waist, and the great world Mahas its navel. 4. Janaloka is at its heart, Tapoloka at its throat; Satyaloka is situated between the eyebrows, in the middle of the forehead. 5. Here the mantra itself is shown as “a thousand.” The discerning yogin, having mounted this swan, is not bound by action, even by hundreds of crores of sins.\n\n6. The first measure is fiery; the next is wind-like and follows the will. 7. The succeeding measure shines like the orb of the Sun; the supreme half-measure is known by the wise as belonging to Varuṇa. 8. It has three aspects of kalā; the measures are established in them. This is the Oṃ that has been declared; understand it through the contemplations.\n\n9. The first measure is Yoṣiṇī; the next is Vidyunmālā; the third is Pataṅgī; the fourth is Vāyuveginī. 10. The fifth is named Adheyā; the sixth is prescribed as Aindrī; the seventh is called Vaiṣṇavī, and the eighth Śaṅkarī. 11. The ninth is named Mahatī; the tenth is Dhruvā; the eleventh is Maunī, and the twelfth is called Brāhmī.\n\n12. If one’s life-breath departs while established in the first measure, one is born a universal sovereign in Bhārata. 13. Departing in the second, one becomes a mighty yakṣa; in the third, a vidyādhara; in the fourth, a gandharva. 14. If the breath departs in the fifth measure, one dwells among the gods and is honored in the lunar world. 15. In the sixth one attains union with Indra; in the seventh, Viṣṇu’s state; in the eighth, one goes to Rudra, the Lord of beings. 16. In the ninth one reaches Maharloka; in the tenth, Dhruva; in the eleventh, Tapoloka; in the twelfth, eternal Brahman.\n\n17. Beyond that is the pure, all-pervading, partless, auspicious One, the supreme Brahman, ever-risen, from whom the lights arise. 18. When the mind has become dissolved, beyond the senses and the qualities, that state is described as incomparable, without arising, and joined with yoga. 19. Devoted to That and wholly absorbed in That, one should gradually relinquish the body, steady in the practice of yoga and free from every attachment. 20. Then, with bonds dissolved, one is stainless, solitary, sovereign, and through that very state of Brahman enjoys supreme bliss. Thus ends the Nāḍabindu Upaniṣad.",
+      "review_flags": [
+        "First-pass translation; compare the GRETIL 1872 witness character by character with the 1917 scan.",
+        "The phrase sahasram in verse 5 and the technical expressions in verses 8 and 18 are interpretively uncertain."
+      ]
+    }
+  ]
+}

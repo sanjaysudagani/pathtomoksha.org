@@ -9,6 +9,7 @@ from ramayana import build_ramayana
 from public_collections import (build_garuda, build_mahabharata_translation_index,
                                 build_puranas, install_downloads)
 from markandeya_publication import build_markandeya
+from upanishads.site import build_upanishads, update_publication_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
@@ -34,7 +35,8 @@ def document(path, title, body, *, indexable=True):
         description = ('An open Hindu scripture library with the original Sanskrit Mahābhārata, a Bhagavad Gītā index, and reading tools.'
                        if not path else 'Progress and review status for the Mahāpurāṇas and Garuḍa Purāṇa projects at Path to Moksha.'
                        if path == 'works-in-progress' else f'{title}. Browse the Vālmīki Rāmāyaṇa with Sanskrit, IAST, word meanings, English translations and descriptive Sarga headings.'
-                       if path == 'ramayana' or path.startswith('ramayana/') else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
+                       if path == 'ramayana' or path.startswith('ramayana/') else f'{title}. Read the Sanskrit, Roman transliteration, contextual word meanings and first-pass English translation.'
+                       if path == 'upanishads' or path.startswith('upanishads/') else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
         discovery = (f'<link rel="canonical" href="{escape(public_url(path), quote=True)}">'
                      f'<meta name="description" content="{escape(description, quote=True)}">')
         if path == 'ramayana' or path.startswith('ramayana/'):
@@ -48,12 +50,13 @@ def document(path, title, body, *, indexable=True):
     progress_current = ' aria-current="page"' if path == 'works-in-progress' else ''
     ramayana_current = ' aria-current="page"' if path == 'ramayana' or path.startswith('ramayana/') else ''
     puranas_current = ' aria-current="page"' if path == 'puranas' or path.startswith('puranas/') else ''
+    upanishads_current = ' aria-current="page"' if path == 'upanishads' or path.startswith('upanishads/') else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css"><script src="/reader.js" defer></script></head>
 <body><a class="skip" href="#reading">Skip to main content</a><header class="site-header"><div class="frame masthead">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✧</span><span>Path to Moksha</span></a>
-<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/puranas/"{puranas_current}>Purāṇas</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
+<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/puranas/"{puranas_current}>Purāṇas</a><a href="/upanishads/"{upanishads_current}>Upaniṣads</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
 </div></header><main id="reading" class="frame" tabindex="-1">{body}</main>
 <footer class="site-footer"><div class="frame"><a href="/">Path to Moksha</a><span>An open Hindu scripture library</span><a href="/works-in-progress/">Works in progress</a><a href="/sources/">Sources &amp; method</a></div></footer>
 </body></html>'''
@@ -76,6 +79,7 @@ def build():
         build_garuda(page)
         build_puranas(page)
         build_markandeya(page)
+        integrated_upanishads = build_upanishads(page)
         install_downloads(stage / 'downloads')
         if len(set(pages)) != len(pages):
             raise ValueError('Two public pages have the same URL')
@@ -98,6 +102,7 @@ def build():
             if (Path(tmp) / 'previous').exists():
                 (Path(tmp) / 'previous').rename(output)
             raise
+    update_publication_manifest(integrated_upanishads)
 
 if __name__ == '__main__':
     build()

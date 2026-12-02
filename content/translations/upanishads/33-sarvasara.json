@@ -1,0 +1,664 @@
+{
+  "id": "sarvasara",
+  "order": 33,
+  "name_iast": "Sarvasāra Upaniṣad",
+  "name_devanagari": "सर्वसारोपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      229,
+      230
+    ],
+    "printed_pages": [
+      215,
+      216
+    ],
+    "verification": "Text checked directly against scan pages 229–230; OCR was used only to navigate and compare likely letterforms. The text begins with the Sarvasāra title and benedictory verses on printed page 215, and ends with its colophon on printed page 216, before the Nirālamba Upaniṣad heading.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_note": "The source prints the title as Sarvasāra Upaniṣad, numbered 36 in the running sequence (the preceding heading shows 35), while the Muktikā canon order identifies Sarvasāra as no. 33. The source itself gives no Veda attribution; Kṛṣṇa Yajurveda follows the Muktikā classification. The opening and closing śānti formulas are printed as incipits only."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "sarvasara-opening-verses",
+      "kind": "verse",
+      "locator": "Opening benedictory verses",
+      "original_sanskrit": "समस्तवेदान्तसारसिद्धान्तार्थकलेवरम् । विकलेवरकैवल्यं रामचन्द्रपदं भजे ॥ सर्वसारं निरारम्बं रहस्यं वज्रसूचिकम् । तेजोनादध्यानविद्यायोगतत्त्वात्मबोधकम् ॥",
+      "roman_transliteration": "samastavedāntasārasiddhāntārthakalevaram | vikalevarakaivalyaṃ rāmacandrapadaṃ bhaje || sarvasāraṃ nirārambaṃ rahasyaṃ vajrasūcikam | tejonādadhyānavidyāyogatattvātmabodhakam ||",
+      "synonyms": [
+        {
+          "term": "samasta",
+          "meaning": "all, entire"
+        },
+        {
+          "term": "vedānta-sāra",
+          "meaning": "essence of Vedānta"
+        },
+        {
+          "term": "siddhānta",
+          "meaning": "established teaching"
+        },
+        {
+          "term": "kalevara",
+          "meaning": "embodiment"
+        },
+        {
+          "term": "vikala-vara-kaivalya",
+          "meaning": "the excellent, bodiless liberation"
+        },
+        {
+          "term": "Rāmacandra-pada",
+          "meaning": "the feet of Rāmacandra"
+        },
+        {
+          "term": "nirālamba",
+          "meaning": "unsupported, independent"
+        },
+        {
+          "term": "vajrasūcika",
+          "meaning": "Vajrasūcikā"
+        },
+        {
+          "term": "ātma-bodhaka",
+          "meaning": "revealing the Self"
+        }
+      ],
+      "english_translation": "I worship the feet of Rāmacandra, embodiment of the established essence of all Vedānta, the excellent bodiless liberation. I worship the secret teachings Sarvasāra, Nirālamba, Rahasya and Vajrasūcikā, which reveal the Self through the principles of sound, inner resonance, meditation, knowledge and yoga.",
+      "review_flags": [
+        "The opening is a metrical praise invoking several Upaniṣads; the compound तेजोनाद is read from the scan as “radiance and inner sound,” though its compound division is uncertain."
+      ]
+    },
+    {
+      "id": "sarvasara-opening-shanti",
+      "kind": "invocation",
+      "locator": "Opening śānti formula",
+      "original_sanskrit": "ॐ सह नाववत्विति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāvavatviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may [the Lord] protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; the incipit of the prayer"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May He protect us both”—thus the peace invocation.",
+      "review_flags": [
+        "Only the incipit is printed, not the full prayer; it is preserved as an incipit."
+      ]
+    },
+    {
+      "id": "sarvasara-questions-and-states",
+      "kind": "prose",
+      "locator": "Questions on bondage, liberation, states and sheaths",
+      "original_sanskrit": "कथं बन्धः कथं मोक्षः का विद्या काऽविद्येति । जाग्रत्स्वप्नसुषुप्तितुरीयं च कथम् । अन्नमयप्राणमयमनोमयविज्ञानमयानन्दमयकोशाः कथम् । कर्ता जीवः पञ्चवर्गः क्षेत्रज्ञः साक्षी कूटस्थोऽन्तर्यामी कथम् । प्रत्यगात्मा परात्मा माया चेति कथम् । आत्मेश्वरजीवः अनात्मनां देहादीनामात्मत्वेनाभिमन्यते सोऽभिमान आत्मनो बन्धः । तन्निवृत्तिर्मोक्षः । या तदभिमानं कारयति सा अविद्या । सोऽभिमानो यया निवर्तते सा विद्या । मनआदिचतुर्दशकरणैः पुष्कलैरादित्याद्यनुगृहीतैः शब्दादीन्विषयान् स्थूलान्यदा उपलभते तदात्मनो जागरणम् । तद्वासनासहितैश्चतुर्दशकरणैः शब्दाद्यभावेऽपि वासनामयान् शब्दादीन् विषयान् यदा उपलभते तदात्मनः स्वप्नम् । चतुर्दशकरणोपशमाद्विशेषविज्ञानाभावाद्यदा शब्दादीन् नोपलभते तदात्मनः सुषुप्तम् । अवस्थात्रयभावाभावसाक्षी स्वयम्भावरहितं नैरन्तर्यं चैतन्यं यदा तत्तुरीयं चैतन्यमित्युच्यते ।",
+      "roman_transliteration": "kathaṃ bandhaḥ kathaṃ mokṣaḥ kā vidyā kā’vidyeti | jāgratsvapnasuṣuptiturīyaṃ ca katham | annamayaprāṇamayamanomayavijñānamayānandamayakośāḥ katham | kartā jīvaḥ pañcavargaḥ kṣetrajñaḥ sākṣī kūṭastho’ntaryāmī katham | pratyagātmā parātmā māyā ceti katham | ātmeśvarajīvaḥ anātmanāṃ dehādīnāmātmatvenābhimanyate so’bhimāna ātmano bandhaḥ | tannivṛttirmokṣaḥ | yā tadabhimānaṃ kārayati sā avidyā | so’bhimāno yayā nivartate sā vidyā | manaādicaturdaśakaraṇaiḥ puṣkalairādityādyanugṛhītaiḥ śabdādīnviṣayān sthūlānyadā upalabhate tadātmano jāgaraṇam | tadvāsanāsahitaiścaturdaśakaraṇaiḥ śabdādyabhāve’pi vāsanāmayān śabdādīn viṣayān yadā upalabhate tadātmanaḥ svapnam | caturdaśakaraṇopaśamādviśeṣavijñānābhāvādyadā śabdādīn nopalabhate tadātmanaḥ suṣuptam | avasthātrayabhāvābhāvasākṣī svayambhāvarahitaṃ nairantaryaṃ caitanyaṃ yadā tatturīyaṃ caitanyamityucyate |",
+      "synonyms": [
+        {
+          "term": "bandha",
+          "meaning": "bondage"
+        },
+        {
+          "term": "mokṣa",
+          "meaning": "liberation"
+        },
+        {
+          "term": "vidyā / avidyā",
+          "meaning": "knowledge / ignorance"
+        },
+        {
+          "term": "jāgrat",
+          "meaning": "waking"
+        },
+        {
+          "term": "svapna",
+          "meaning": "dream"
+        },
+        {
+          "term": "suṣupti",
+          "meaning": "deep sleep"
+        },
+        {
+          "term": "turīya",
+          "meaning": "the fourth"
+        },
+        {
+          "term": "kośa",
+          "meaning": "sheath"
+        },
+        {
+          "term": "kṣetrajña",
+          "meaning": "knower of the field"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "kūṭastha",
+          "meaning": "unchanging"
+        },
+        {
+          "term": "antaryāmin",
+          "meaning": "inner controller"
+        },
+        {
+          "term": "pratyagātman",
+          "meaning": "inward Self"
+        },
+        {
+          "term": "abhimāna",
+          "meaning": "identification, conceit"
+        }
+      ],
+      "english_translation": "How does bondage arise? How liberation? What are knowledge and ignorance? What are waking, dream, deep sleep and the fourth state? What are the food, vital, mental, intellectual and bliss sheaths? How are the agent, the individual self, the fivefold group, the field-knower, witness, immutable Self and inner controller understood? What are the inward Self, supreme Self and māyā? The Self, the Lord and the individual self identify themselves with non-Self things such as the body; that identification is the Self’s bondage. Its cessation is liberation. That which causes this identification is ignorance; the knowledge by which it ceases is knowledge. When the fourteen faculties, active and aided by the sun and other powers, apprehend gross objects such as sound, that is the Self’s waking state. When, with the impressions of those objects, the fourteen faculties apprehend impression-made objects even in the absence of external sound and the rest, that is the Self’s dream. When, because the fourteen faculties have subsided and specific cognition is absent, one does not apprehend sound and the other objects, that is deep sleep. The continuous consciousness that witnesses the presence and absence of the three states and is free from becoming is called the fourth consciousness.",
+      "review_flags": [
+        "The source’s technical terms and syntax are compressed. “Fourteen faculties” and “fivefold group” are translated literally; their precise enumeration is not supplied in this passage."
+      ]
+    },
+    {
+      "id": "sarvasara-sheaths-and-embodied-self",
+      "kind": "prose",
+      "locator": "Definition of the five sheaths and the embodied individual",
+      "original_sanskrit": "अन्नकार्याणां कोशानां समूहोऽन्नमयः कोश इत्युच्यते । प्राणादिचतुर्दशवायुभेदा अन्नमयकोशं यदा वर्तन्ते तदा प्राणमयः कोश इत्युच्यते । एतत्कोशद्वयसंसक्तं मनआदिचतुर्दशकरणैरात्मा शब्दादिविषयसङ्कल्पादीन् यदा करोति तदा मनोमयः कोश इत्युच्यते । एतत्कोशत्रयसंसक्तं तद्भूतविशेषज्ञो यदा आस्ते तदा विज्ञानमयः कोश इत्युच्यते । एतत्कोशचतुष्टयं संसक्तं स्वकारणाज्ञाने वटबीजकणिकायामिव वृक्षो यदा वर्तते तदानन्दमयः कोश इत्युच्यते । सुखदुःखलक्षणास्त्रयोऽन्तःकरणा यदा तदा इष्टविषये बुद्धिः सुखबुद्धिरनिष्टविषये बुद्धिर्दुःखबुद्धिः । शब्दस्पर्शरूपरसगन्धाः सुखदुःखहेतवः । पुण्यपापकर्मानुसारिभूत्वा प्राप्तशरीरसंयोगमप्राप्तशरीरसंयोगमिव कुर्वाणो यदा दृश्यते तदोपहितजीव इत्युच्यते । मनआदिश्च प्राणादिश्चेच्छादिश्च सत्त्वादिश्च पुण्यादिश्चैते पञ्चवर्गा इत्येतेषां पञ्चवर्गाणां धर्मभूतात्मा ज्ञानादते न विनश्यत्यात्मसन्निधौ नित्यत्वेन प्रतीयमान आत्मोपाधिर्यस्तल्लिङ्गशरीरं हृद्ग्रन्थिरित्युः । तत्र यत्प्रकाशते चैतन्यं स क्षेत्रज्ञ इत्युच्यते ।",
+      "roman_transliteration": "annakāryāṇāṃ kośānāṃ samūho’nnamayaḥ kośa ityucyate | prāṇādicaturdaśavāyubhedā annamayakośaṃ yadā vartante tadā prāṇamayaḥ kośa ityucyate | etatkośadvayasaṃsaktaṃ manaādicaturdaśakaraṇairātmā śabdādiviṣayasaṅkalpādīn yadā karoti tadā manomayaḥ kośa ityucyate | etatkośatrayasaṃsaktaṃ tadbhūtaviśeṣajño yadā āste tadā vijñānamayaḥ kośa ityucyate | etatkośacatuṣṭayaṃ saṃsaktaṃ svakāraṇājñāne vaṭabījakaṇikāyāmiva vṛkṣo yadā vartate tadānandamayaḥ kośa ityucyate | sukhaduḥkhalakṣaṇāstrayo’ntaḥkaraṇā yadā tadā iṣṭaviṣaye buddhiḥ sukhabuddhiraniṣṭaviṣaye buddhirduḥkhabuddhiḥ | śabdasparśarūparasagandhāḥ sukhaduḥkhahetavaḥ | puṇyapāpakarmānusāribhūtvā prāptaśarīrasaṃyogamaprāptaśarīrasaṃyogamiva kurvāṇo yadā dṛśyate tadopahitajīva ityucyate | manaādiśca prāṇādiścecchādiśca sattvādiśca puṇyādiścaite pañcavargā ityeteṣāṃ pañcavargāṇāṃ dharmabhūtātmā jñānādate na vinaśyatyātmasannidhau nityatvena pratīyamāna ātmopādhiryastalliṅgaśarīraṃ hṛdgranthirityuḥ | tatra yatprakāśate caitanyaṃ sa kṣetrajña ityucyate |",
+      "synonyms": [
+        {
+          "term": "annamaya",
+          "meaning": "made of food"
+        },
+        {
+          "term": "prāṇamaya",
+          "meaning": "made of vital breath"
+        },
+        {
+          "term": "manomaya",
+          "meaning": "made of mind"
+        },
+        {
+          "term": "vijñānamaya",
+          "meaning": "made of understanding"
+        },
+        {
+          "term": "ānandamaya",
+          "meaning": "made of bliss"
+        },
+        {
+          "term": "antaḥkaraṇa",
+          "meaning": "inner faculty"
+        },
+        {
+          "term": "upahita-jīva",
+          "meaning": "individual self conditioned by adjuncts"
+        },
+        {
+          "term": "liṅga-śarīra",
+          "meaning": "subtle body"
+        },
+        {
+          "term": "hṛdaya-granthi",
+          "meaning": "knot of the heart"
+        },
+        {
+          "term": "kṣetrajña",
+          "meaning": "knower of the field"
+        }
+      ],
+      "english_translation": "The collection of sheaths formed by food and its products is called the food-made sheath. When the fourteen divisions of the vital breaths, beginning with prāṇa, operate within the food-made sheath, it is called the vital sheath. When the Self, associated with these two sheaths, forms intentions concerning objects such as sound through the fourteen faculties beginning with mind, that is called the mental sheath. When, associated with these three sheaths, it abides as the knower of particular elements, that is called the intellectual sheath. When associated with these four sheaths it remains in its causal ignorance, as a tree rests in the kernel of a banyan seed; that is called the bliss sheath. The inner faculties are characterized by pleasure and pain: cognition of a desired object is cognition of pleasure, while cognition of an undesired object is cognition of pain. Sound, touch, form, taste and smell cause pleasure and pain. Following meritorious and harmful actions, when it appears to enter a body it has attained, as though entering one it has not attained, it is called the conditioned individual self. Mind and the rest, breath and the rest, desire and the rest, the qualities and the rest, and merit and the rest are the five groups. The Self, whose attributes these five groups are, does not perish; appearing eternal in the presence of the Self, the limiting adjunct is the subtle body, called the knot of the heart. The consciousness that shines there is called the field-knower.”",
+      "review_flags": [
+        "The scan’s phrase around “the Self … does not perish” and the construction defining the subtle body are difficult; punctuation and compound division are editorial. The OCR reading “आत्मोपाधि” is checked against the scan but the following compound remains uncertain."
+      ]
+    },
+    {
+      "id": "sarvasara-witness-and-inner-controller",
+      "kind": "prose",
+      "locator": "Witness, immutable Self, inner controller and supreme Self",
+      "original_sanskrit": "ज्ञातृज्ञानज्ञेयानामाविर्भावतिरोभाववत्ता स्वयमाविर्भावतिरोभावरहितः स्वयं ज्योतिः साक्षीत्युच्यते । ब्रह्मादिपिपीलिकापर्यन्तं सर्वप्राणिबुद्धिष्ववशिष्टतयोपलभ्यमानः सर्वप्राणिबुद्धिस्थो यदा तदा कूटस्थ इत्युच्यते । कूटस्थोपहितभेदानां स्वरूपलाभहेतुभूत्वा मणिगणे सूत्रमिव सर्वक्षेत्रेष्वनुस्यूतत्वेन यदा भासते आत्मा तदान्तर्यामीत्युच्यते । सत्यज्ञानमनन्तमानन्दं सर्वोपाधिविनिर्मुक्तं कटकमुकुटाद्युपाधिरहितसुवर्णघनवद्विज्ञानचिन्मात्रस्वभावात्मा यदा भासते तदा त्वंपदार्थः । सत्यं ज्ञानमनन्तं ब्रह्म । सत्यमविनाशि । अविनाशि नाम देशकालवस्तुनिमित्तेषु विनश्यत्सु यन्न विनश्यति तदविनाशि । ज्ञानं नामोत्पत्तिविनाशरहितं नैरन्तर्यं चैतन्यं ज्ञानमित्युच्यते । अनन्तं नाम मृद्विकारघटादिषु सुवर्णविकारेषु सुवर्णमिव तन्तुविकारेषु तन्तुरिवाव्यक्तादिस्थूलप्रपञ्चेषु पूर्णं व्यापकं चैतन्यमनन्तमित्युच्यते । आनन्दं नाम सुखचैतन्यस्वरूपोऽपरिमितानन्दसमुद्रोऽवशिष्टसुखस्वरूपश्चानन्द इत्युच्यते । एतद्वस्तुचतुष्टयं यस्य लक्षणं देशकालवस्तुनिमित्तेष्वव्यभिचारी तत्पदार्थः परमात्मेत्युच्यते । त्वंपदार्थोपाधिकात्तत्पदार्थोपाधिकभेदाद्विलक्षणमाकाशवत्सूक्ष्मं केवलसत्तामात्रस्वभावं परं ब्रह्मेत्युच्यते ।",
+      "roman_transliteration": "jñātṛjñānajñeyānāmāvirbhāvatirobhāvavattā svayamāvirbhāvatirobhāvarahitaḥ svayaṃ jyotiḥ sākṣītyucyate | brahmādipipīlikāparyantaṃ sarvaprāṇibuddhiṣvavaśiṣṭatayopalabhyamānaḥ sarvaprāṇibuddhistho yadā tadā kūṭastha ityucyate | kūṭasthopahitabhedānāṃ svarūpalābhahetubhūtvā maṇigaṇe sūtramiva sarvakṣetreṣvanusyūtatvena yadā bhāsate ātmā tadāntaryāmītyucyate | satyajñānamanantamānandaṃ sarvopādhivinirmuktaṃ kaṭakamukuṭādyupādhirahitasuvarṇaghanavadvijñānacinmātrasvabhāvātmā yadā bhāsate tadā tvaṃpadārthaḥ | satyaṃ jñānamanantaṃ brahma | satyamavināśi | avināśi nāma deśakālavastunimitteṣu vinaśyatsu yanna vinaśyati tadavināśi | jñānaṃ nāmotpattivināśarahitaṃ nairantaryaṃ caitanyaṃ jñānamityucyate | anantaṃ nāma mṛdvikāraghaṭādiṣu suvarṇavikāreṣu suvarṇamiva tantuvikāreṣu tanturivāvyaktādisthūlaprapañceṣu pūrṇaṃ vyāpakaṃ caitanyamanantamityucyate | ānandaṃ nāma sukhacaitanyasvarūpo’parimitānandasamudro’vaśiṣṭasukhasvarūpaścānanda ityucyate | etadvastucatuṣṭayaṃ yasya lakṣaṇaṃ deśakālavastunimitteṣvavyabhicārī tatpadārthaḥ paramātmetyucyate | tvaṃpadārthopādhikāttatpadārthopādhikabhedādvilakṣaṇamākāśavatsūkṣmaṃ kevalasattāmātrasvabhāvaṃ paraṃ brahmetyucyate |",
+      "synonyms": [
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "svayaṃjyotis",
+          "meaning": "self-luminous"
+        },
+        {
+          "term": "kūṭastha",
+          "meaning": "unchanging, constant"
+        },
+        {
+          "term": "antaryāmin",
+          "meaning": "inner controller"
+        },
+        {
+          "term": "satya",
+          "meaning": "reality, truth"
+        },
+        {
+          "term": "jñāna",
+          "meaning": "consciousness, knowledge"
+        },
+        {
+          "term": "ananta",
+          "meaning": "infinite"
+        },
+        {
+          "term": "ānanda",
+          "meaning": "bliss"
+        },
+        {
+          "term": "tat-padārtha",
+          "meaning": "referent of “That”"
+        },
+        {
+          "term": "tvam-padārtha",
+          "meaning": "referent of “you”"
+        },
+        {
+          "term": "upādhi",
+          "meaning": "limiting adjunct"
+        },
+        {
+          "term": "param-brahman",
+          "meaning": "supreme Brahman"
+        }
+      ],
+      "english_translation": "The witness to the arising and disappearance of knower, knowing and known, itself free from arising and disappearance and self-luminous, is called the witness. Present in the understanding of all beings, from Brahmā down to the ant, the Self is called the immutable one. When the Self shines threaded through all fields, like a string through a cluster of gems, enabling the distinct conditioned forms grounded in the immutable to manifest their nature, it is called the inner controller. When the Self shines as reality, consciousness, infinity and bliss, free of every limiting adjunct, of the nature of pure awareness like a mass of gold free from ornaments such as bracelets and crowns, it is the meaning of ‘you.’ Brahman is reality, consciousness and infinity. Reality is imperishable: amid the destruction of things dependent on place, time and circumstance, that which does not perish is imperishable. Knowledge is continuous consciousness, free from arising and passing away. Infinity is the complete, all-pervading consciousness in the gross universe from the unmanifest onward, like clay amid its products such as pots, gold amid products of gold, or thread amid woven forms. Bliss is said to be the nature of joyful consciousness, an immeasurable ocean of bliss, the remaining nature of happiness. The supreme Self is the meaning of ‘That,’ marked by these four features and unchanging through place, time, objects and circumstances. Distinct from the conditioned meaning of ‘you’ and the conditioned meaning of ‘That,’ subtle as space and of the nature of sheer being alone, is called supreme Brahman.”",
+      "review_flags": [
+        "The text applies the phrase “meaning of you” after describing the unconditioned Self; the relation of the Upaniṣadic “you/That” terms is not fully explicit. The first comparison after ananta is faint and reconstructed from a partly legible scan reading."
+      ]
+    },
+    {
+      "id": "sarvasara-maya-and-ignorance",
+      "kind": "prose",
+      "locator": "Māyā and ignorance",
+      "original_sanskrit": "माया नाम अनादिरन्तवती प्रमाणाप्रमाणसाधारणा न सती नासती न सदसती स्वयमधिका विकाररहिता निरूप्यमाणा सतीतरलक्षणशून्या सा मायेयुच्यते । अज्ञानं तुच्छाप्यसती कालत्रयेऽपि पामराणां वास्तवी च सत्त्वबुद्धिलौकिकानामिदमित्थमिति अनिर्वचनीया वक्तुं न शक्यते ।",
+      "roman_transliteration": "māyā nāma anādirantavatī pramāṇāpramāṇasādhāraṇā na satī nāsatī na sadasatī svayamadhikā vikārarahitā nirūpyamāṇā satītaralakṣaṇaśūnyā sā māyeyucyate | ajñānaṃ tucchāpyasatī kālatraye’pi pāmarāṇāṃ vāstavī ca sattvabuddhilaukikānāmidamitthamiti anirvacanīyā vaktuṃ na śakyate |",
+      "synonyms": [
+        {
+          "term": "māyā",
+          "meaning": "cosmic illusion, appearance"
+        },
+        {
+          "term": "anādi",
+          "meaning": "beginningless"
+        },
+        {
+          "term": "anta-vatī",
+          "meaning": "having an end"
+        },
+        {
+          "term": "pramāṇa",
+          "meaning": "valid means of knowledge"
+        },
+        {
+          "term": "sat",
+          "meaning": "existent"
+        },
+        {
+          "term": "asat",
+          "meaning": "nonexistent"
+        },
+        {
+          "term": "anirvacanīya",
+          "meaning": "indefinable"
+        },
+        {
+          "term": "ajñāna",
+          "meaning": "ignorance"
+        }
+      ],
+      "english_translation": "Māyā is beginningless yet has an end; it is common to what is established by valid and invalid means of knowledge. It is neither existent nor nonexistent, neither both nor simply other; it is independent and changeless. When described, it is said to have no defining characteristic of its own; this is called māyā. Ignorance is insubstantial and unreal in all three times, yet to ordinary people who take worldly being as real it appears as ‘this is so.’ It cannot be stated definitively.”",
+      "review_flags": [
+        "This compressed definition contains a difficult phrase, “satyetara-lakṣaṇa-śūnyā”; the translation follows its literal sense."
+      ]
+    },
+    {
+      "id": "sarvasara-verse-1",
+      "kind": "verse",
+      "locator": "Closing declaration 1",
+      "original_sanskrit": "नाहं भवाम्यहं देवो नेन्द्रियाणि दशैव तु । न बुद्धिर्न मनः श्रोत्रं नाहङ्कारस्तथैव च ॥ १ ॥",
+      "roman_transliteration": "nāhaṃ bhavāmyahaṃ devo nendriyāṇi daśaiva tu | na buddhirna manaḥ śrotraṃ nāhaṅkārastathaiva ca || 1 ||",
+      "synonyms": [
+        {
+          "term": "aham",
+          "meaning": "I; the Self"
+        },
+        {
+          "term": "deha",
+          "meaning": "body"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "kartṛ",
+          "meaning": "agent"
+        },
+        {
+          "term": "bhoktṛ",
+          "meaning": "experiencer"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being-consciousness-bliss"
+        }
+      ],
+      "english_translation": "I am not the “I,” nor a god; I am not the ten senses, nor the intellect, mind, hearing or ego.",
+      "review_flags": [
+        "The opening phrase “nāhaṃ bhavāmi” is awkward; translated literally as denying identification with the empirical “I.”"
+      ]
+    },
+    {
+      "id": "sarvasara-verse-2",
+      "kind": "verse",
+      "locator": "Closing declaration 2",
+      "original_sanskrit": "अप्राणो ह्यमनाः शुभ्रो बुद्ध्यादीनां हि सर्वदा । साक्ष्यहं सर्वदा नित्यश्चिन्मात्रोऽहं न संशयः ॥ २ ॥",
+      "roman_transliteration": "aprāṇo hyamanāḥ śubhro buddhyādīnāṃ hi sarvadā | sākṣyahaṃ sarvadā nityaścinmātro’haṃ na saṃśayaḥ || 2 ||",
+      "synonyms": [
+        {
+          "term": "aham",
+          "meaning": "I; the Self"
+        },
+        {
+          "term": "deha",
+          "meaning": "body"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "kartṛ",
+          "meaning": "agent"
+        },
+        {
+          "term": "bhoktṛ",
+          "meaning": "experiencer"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being-consciousness-bliss"
+        }
+      ],
+      "english_translation": "I am without breath and mind, pure, beyond intellect and the rest. I am always the witness, eternal, consciousness alone—of this there is no doubt.",
+      "review_flags": []
+    },
+    {
+      "id": "sarvasara-verse-3",
+      "kind": "verse",
+      "locator": "Closing declaration 3",
+      "original_sanskrit": "नाहं कर्ता नैव भोक्ता प्रकृतेः साक्षिरूपकः । मत्सान्निध्यात्प्रवर्तन्ते देहादा अजडा इव ॥ ३ ॥",
+      "roman_transliteration": "nāhaṃ kartā naiva bhoktā prakṛteḥ sākṣirūpakaḥ | matsānnidhyātpravartante dehādā ajaḍā iva || 3 ||",
+      "synonyms": [
+        {
+          "term": "aham",
+          "meaning": "I; the Self"
+        },
+        {
+          "term": "deha",
+          "meaning": "body"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "kartṛ",
+          "meaning": "agent"
+        },
+        {
+          "term": "bhoktṛ",
+          "meaning": "experiencer"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being-consciousness-bliss"
+        }
+      ],
+      "english_translation": "I am neither agent nor enjoyer, but the witness of nature. Through my presence the body and its powers function as though sentient.",
+      "review_flags": []
+    },
+    {
+      "id": "sarvasara-verse-4",
+      "kind": "verse",
+      "locator": "Closing declaration 4",
+      "original_sanskrit": "स्थाणुनित्यः सदानन्दः शुद्धो ज्ञानमयोऽमलः । आत्माहं सर्वभूतानां विभुः साक्षी न संशयः ॥ ४ ॥",
+      "roman_transliteration": "sthāṇunityaḥ sadānandaḥ śuddho jñānamayo’malaḥ | ātmāhaṃ sarvabhūtānāṃ vibhuḥ sākṣī na saṃśayaḥ || 4 ||",
+      "synonyms": [
+        {
+          "term": "aham",
+          "meaning": "I; the Self"
+        },
+        {
+          "term": "deha",
+          "meaning": "body"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "kartṛ",
+          "meaning": "agent"
+        },
+        {
+          "term": "bhoktṛ",
+          "meaning": "experiencer"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being-consciousness-bliss"
+        }
+      ],
+      "english_translation": "I am the Self of all beings: stable, eternal, ever-blissful, pure, made of knowledge, stainless, all-pervading and the witness—of this there is no doubt.",
+      "review_flags": []
+    },
+    {
+      "id": "sarvasara-verse-5",
+      "kind": "verse",
+      "locator": "Closing declaration 5",
+      "original_sanskrit": "वेदैश्चाहं स्ववेदान्तवेद्यो नाहं वेदं न च यज्ञम् । रूपं नाहं नाम नाहं न कर्म ब्रह्मैवाहं सच्चिदानन्दरूपम् ॥ ५ ॥",
+      "roman_transliteration": "vedaiścāhaṃ svavedāntavedyo nāhaṃ vedaṃ na ca yajñam | rūpaṃ nāhaṃ nāma nāhaṃ na karma brahmaivāhaṃ saccidānandarūpam || 5 ||",
+      "synonyms": [
+        {
+          "term": "aham",
+          "meaning": "I; the Self"
+        },
+        {
+          "term": "deha",
+          "meaning": "body"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "kartṛ",
+          "meaning": "agent"
+        },
+        {
+          "term": "bhoktṛ",
+          "meaning": "experiencer"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being-consciousness-bliss"
+        }
+      ],
+      "english_translation": "I am to be known through the Vedānta of the Vedas. I am not a Veda, nor a sacrifice; I am not form, name or action. I am Brahman alone, whose nature is being, consciousness and bliss.",
+      "review_flags": [
+        "Verse 5 has damaged or irregular wording in the scan; readings around स्ववेदान्तवेद्य and वेदं are tentative."
+      ]
+    },
+    {
+      "id": "sarvasara-final-declaration",
+      "kind": "closing_declaration",
+      "locator": "Closing declaration (unnumbered)",
+      "original_sanskrit": "नाहं देहो जन्ममृत्यू कुतो मे नाहं प्राणः क्षुत्पिपासे कुतो मे । नाहं चेता शोकमोहौ कुतो मे नाहं कर्ता बन्धमोक्षौ कुतो म इत्युपनिषत् ॥",
+      "roman_transliteration": "nāhaṃ deho janmamṛtyū kuto me nāhaṃ prāṇaḥ kṣutpipāse kuto me | nāhaṃ cetā śokamohau kuto me nāhaṃ kartā bandhamokṣau kuto ma ityupaniṣat ||",
+      "synonyms": [
+        {
+          "term": "aham",
+          "meaning": "I; the Self"
+        },
+        {
+          "term": "deha",
+          "meaning": "body"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "vital breath"
+        },
+        {
+          "term": "kartṛ",
+          "meaning": "agent"
+        },
+        {
+          "term": "bhoktṛ",
+          "meaning": "experiencer"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "witness"
+        },
+        {
+          "term": "brahman",
+          "meaning": "ultimate reality"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being-consciousness-bliss"
+        }
+      ],
+      "english_translation": "I am not the body; how could birth and death be mine? I am not the breath; how could hunger and thirst be mine? I am not the thinker; how could grief and delusion be mine? I am not the agent; how could bondage and liberation be mine? Thus is the Upaniṣad.",
+      "review_flags": [
+        "The final verse is unnumbered in the scan; a few syllables in its first pāda are difficult to read."
+      ]
+    },
+    {
+      "id": "sarvasara-closing-shanti",
+      "kind": "invocation",
+      "locator": "Closing śānti formula",
+      "original_sanskrit": "ॐ सह नाववत्विति शान्तिः ॥",
+      "roman_transliteration": "oṃ saha nāvavatviti śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "oṃ",
+          "meaning": "the sacred syllable Om"
+        },
+        {
+          "term": "saha",
+          "meaning": "together"
+        },
+        {
+          "term": "nau",
+          "meaning": "us two"
+        },
+        {
+          "term": "avatu",
+          "meaning": "may [the Lord] protect"
+        },
+        {
+          "term": "iti",
+          "meaning": "thus; prayer incipit"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace invocation"
+        }
+      ],
+      "english_translation": "Om. “May He protect us both”—thus the peace invocation.",
+      "review_flags": [
+        "Only the incipit is printed; no words from the full traditional prayer are supplied."
+      ]
+    },
+    {
+      "id": "sarvasara-colophon",
+      "kind": "colophon",
+      "locator": "Colophon",
+      "original_sanskrit": "इति सर्वसारोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "iti sarvasāropaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "iti",
+          "meaning": "thus"
+        },
+        {
+          "term": "sarvasāra-upaniṣat",
+          "meaning": "Sarvasāra Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is completed"
+        }
+      ],
+      "english_translation": "Thus the Sarvasāra Upaniṣad is completed.",
+      "review_flags": []
+    }
+  ]
+}

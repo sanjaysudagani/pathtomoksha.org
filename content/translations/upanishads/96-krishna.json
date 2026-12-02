@@ -1,0 +1,85 @@
+{
+  "id": "krishna",
+  "order": 96,
+  "name_iast": "Kṛṣṇa",
+  "name_devanagari": "कृष्णोपनिषत्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      535,
+      537
+    ],
+    "printed_pages": [
+      521,
+      523
+    ],
+    "verification": "Opening transition from Gopālatāpanī, complete Kṛṣṇa text, ending and transition to Yājñavalkya checked against scan images 535–537. Combined archive Sanskrit witness used as transcription aid; scan folio markers removed.",
+    "source_boundaries": "Begins on scan page 535 (printed p. 521), continues through page 536, and ends on page 537 (printed p. 523) before Yājñavalkya Upaniṣad. Edition number 100; canonical Muktikā order 96."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "krishna-opening",
+      "kind": "prose",
+      "locator": "Opening verse, peace formula, dialogue, and verses 1–12",
+      "original_sanskrit": "॥कृष्णोपनिषत् ॥ १०० ॥यो रामः\nकृष्णतामेत्य सार्वात्म्यं प्राप्य लीलया ।अतोषयद्देवमौनिपटलं तं\nनतोऽस्म्यहम् ॥ १ ॥ॐ भद्रं कर्णेभिरिति शान्तिः ।हरिः ॐ ॥ श्रीमहाविष्णुं\nसच्चिदानन्दलक्षणं रामचन्द्रं दृष्ट्वा सर्वाङ्गसुन्दरम्मुनयो वनवासिनो\nविस्मिता बभूवुः । तं होचुर्नोऽवद्यमवतारान्वै गण्यन्तेआलिङ्गामो\nभवन्तमिति । भवान्तरे कृष्णावतारे यूयं गोपिका भूत्वा\nमामालिङ्गथअन्ये येऽवतारास्ते हि गोपा न स्त्रीश्च नो कुरु ।\nअन्योन्यविग्रहं धार्यं तवाङ्गस्प-र्शनादिह ।\nशश्वत्स्पर्शयिताऽस्माकं\nगृह्णीमोऽवतारान्वयम् ॥ १ ॥ रुद्रादीनां वचःश्रुत्वा प्रोवाच\nभगवान्स्वयम् । अङ्गसङ्गं करिष्यामि भवद्वाक्यं करोम्यहम् ॥ २ ॥मोदितास्ते\nसुराः सर्वे कृतकृत्याधुना वयम् । यो नन्दः परमानन्दो\nयशोदामुक्तिगेहिनी ॥ ३ ॥ माया सा\nत्रिविधा प्रोक्ता सत्त्वराजसतामसी । प्रोक्ताच सात्त्विकी रुद्रे\nभक्ते ब्रह्मणि राजसी ॥ ४ ॥ तामसी दैत्यपक्षेषु मायात्रेधा\nह्युदाहृता । अजेया वैष्णवी माया जप्येन च सुता पुरा ॥\n५ ॥ देवकीब्रह्मपुत्रा सा या वेदैरुपगीयते । निगमो वसुदेवो यो वेदार्थः\nकृष्णरामयोः॥ ६ ॥ स्तुवते सततं यस्तु सोऽवतीर्णो महीतले । वने\nवृन्दावने क्रीडन्गोपगोपीसुरैः सह ॥ ७ ॥ गोप्यो गाव ऋचस्तस्य\nयष्टिका कमलासनः ।वंशस्तु भगवान्रुद्रः शृङ्गमिन्द्रः सगोसुरः ॥ ८ ॥\nगोकुलं वनवैकुण्ठं तापसास्तत्र ते द्रुमाः । लोभक्रोधादयो दैत्याः\nकलिकालस्तिरस्कृतः ॥ ९ ॥गोपरूपो हरिः साक्षान्मायाविग्रहधारणः\n। दुर्बोधं कुहकं तस्य माययामोहितं जगत् ॥ १० ॥ दुर्जया सा सुरैः\nसर्वैर्धृष्टिरूपो भवेद्द्विजः । रुद्रोयेन कृतो वंशस्तस्य\nमाया जगत्कथम् ॥ ११ ॥ बलं ज्ञानं सुराणां वै तेषाञ्ज्ञानं हृतं क्षणात् ।\nशेषनागो भवेद्रामः कृष्णो ब्रह्मैव शाश्वतम् ॥ १२ ॥",
+      "roman_transliteration": "||kṛṣṇopaniṣat || 100 ||yo rāmaḥ\nkṛṣṇatāmetya sārvātmyaṃ prāpya līlayā |atoṣayaddevamaunipaṭalaṃ taṃ\nnato’smyaham || 1 ||oṃ bhadraṃ karṇebhiriti śāntiḥ |hariḥ oṃ || śrīmahāviṣṇuṃ\nsaccidānandalakṣaṇaṃ rāmacandraṃ dṛṣṭvā sarvāṅgasundarammunayo vanavāsino\nvismitā babhūvuḥ | taṃ hocurno’vadyamavatārānvai gaṇyanteāliṅgāmo\nbhavantamiti | bhavāntare kṛṣṇāvatāre yūyaṃ gopikā bhūtvā\nmāmāliṅgathaanye ye’vatārāste hi gopā na strīśca no kuru |\nanyonyavigrahaṃ dhāryaṃ tavāṅgaspa-rśanādiha |\nśaśvatsparśayitā’smākaṃ\ngṛhṇīmo’vatārānvayam || 1 || rudrādīnāṃ vacaḥśrutvā provāca\nbhagavānsvayam | aṅgasaṅgaṃ kariṣyāmi bhavadvākyaṃ karomyaham || 2 ||moditāste\nsurāḥ sarve kṛtakṛtyādhunā vayam | yo nandaḥ paramānando\nyaśodāmuktigehinī || 3 || māyā sā\ntrividhā proktā sattvarājasatāmasī | proktāca sāttvikī rudre\nbhakte brahmaṇi rājasī || 4 || tāmasī daityapakṣeṣu māyātredhā\nhyudāhṛtā | ajeyā vaiṣṇavī māyā japyena ca sutā purā ||\n5 || devakībrahmaputrā sā yā vedairupagīyate | nigamo vasudevo yo vedārthaḥ\nkṛṣṇarāmayoḥ|| 6 || stuvate satataṃ yastu so’vatīrṇo mahītale | vane\nvṛndāvane krīḍangopagopīsuraiḥ saha || 7 || gopyo gāva ṛcastasya\nyaṣṭikā kamalāsanaḥ |vaṃśastu bhagavānrudraḥ śṛṅgamindraḥ sagosuraḥ || 8 ||\ngokulaṃ vanavaikuṇṭhaṃ tāpasāstatra te drumāḥ | lobhakrodhādayo daityāḥ\nkalikālastiraskṛtaḥ || 9 ||goparūpo hariḥ sākṣānmāyāvigrahadhāraṇaḥ\n| durbodhaṃ kuhakaṃ tasya māyayāmohitaṃ jagat || 10 || durjayā sā suraiḥ\nsarvairdhṛṣṭirūpo bhaveddvijaḥ | rudroyena kṛto vaṃśastasya\nmāyā jagatkatham || 11 || balaṃ jñānaṃ surāṇāṃ vai teṣāñjñānaṃ hṛtaṃ kṣaṇāt |\nśeṣanāgo bhavedrāmaḥ kṛṣṇo brahmaiva śāśvatam || 12 ||",
+      "synonyms": [
+        {
+          "term": "Rāma",
+          "meaning": "the form of Viṣṇu addressed by the forest sages"
+        },
+        {
+          "term": "Kṛṣṇa",
+          "meaning": "Viṣṇu’s cowherd incarnation"
+        },
+        {
+          "term": "Gopikā",
+          "meaning": "a cowherd woman of Vraja"
+        },
+        {
+          "term": "Māyā",
+          "meaning": "the divine power of manifestation and concealment"
+        }
+      ],
+      "english_translation": "Kṛṣṇa Upaniṣad. I bow to him who, by assuming the form of Kṛṣṇa, attained all-pervasiveness in play and delighted the hosts of gods and sages. Om. This is the peace invocation. Hariḥ Om. The forest-dwelling sages were astonished when they saw Śrī Mahāviṣṇu, whose nature is being, consciousness, and bliss, as Rāmacandra, beautiful in every limb. They said to him: “We long to embrace you, whose incarnations are counted as blameless.” He replied: “In another birth, in my Kṛṣṇa incarnation, you shall become cowherd women and embrace me. Let the other incarnations be cowherds, not women; do not make us assume one another’s forms. Through contact with your limbs here, we shall receive a lasting bond with the lineage of incarnations.” Hearing the words of Rudra and the others, the Lord himself replied: “I shall embrace you; I grant your request.” All the gods rejoiced: “Now our purpose is fulfilled. Nanda is supreme bliss, and Yaśodā is the home of liberation. Māyā is said to be threefold: of sattva, rajas, and tamas. The sāttvic belongs to Rudra, the devoted, and Brahmā; the rājasic is declared among the demonic hosts. Thus Māyā is described as threefold. The invincible Vaiṣṇavī Māyā was formerly overcome through repetition of the mantra. She is Devakī, sung by the Vedas, the daughter of Brahman. The sacred tradition is Vasudeva; the meaning of the Vedas is Kṛṣṇa and Rāma. Whoever continually praises him descends to earth, sporting in the forest of Vṛndāvana with cowherds, cowherd women, and gods. The cowherd women are the Ṛg verses; the staff is the lotus-seated Brahmā; the flute is the Lord Rudra; the horn is Indra with the gods. Gokula is the forest Vaikuṇṭha, and the ascetics there are its trees; greed, anger, and the rest are demons, while the age of Kali is cast away. Hari himself takes the form of a cowherd and assumes a body through Māyā. The world, deluded by his Māyā, cannot understand his wondrous play. That Māyā is hard for all the gods to overcome; a twice-born sage may become an object of pride. If Rudra himself was made into a flute, how could the world understand that Māyā? The strength and knowledge of the gods are taken away in an instant. Rāma is the serpent Śeṣa; Kṛṣṇa is the eternal Brahman itself.”",
+      "review_flags": [
+        "First-pass translation. The text’s theological allegories and several compressed readings require specialist review.",
+        "Scan page folio transitions were removed; hyphenated line breaks were rejoined."
+      ]
+    },
+    {
+      "id": "krishna-allegories",
+      "kind": "prose",
+      "locator": "Verses 13–25 and concluding peace formula",
+      "original_sanskrit": "अष्टावष्टसहस्रे\nद्वे शताधिक्यः स्त्रियस्तथा । ऋचोपनिषदस्ता वै ब्रह्मरूपा ऋचःस्त्रियः\n॥ १३ ॥ द्वेषश्चाणूरमल्लोऽयं मत्सरो मुष्टिको जयः । दर्पः कुवलयापीडो\nगर्वो रक्षः खगो बकः ॥ १४ ॥ दया सा रोहिणी माता सत्यभामाधरेति वै\n। अघासुरो महाव्याधिः कलिः कंसः स भूपतिः ॥ १५ ॥ शमोमित्रः सुदामा च\nसत्याक्रूरोद्धवो दमः । यः शङ्खः स स्वयं\nविष्णुर्लक्ष्मीरूपोव्यवस्थितः ॥ १६\n॥ दुग्धसिन्धौ समुत्पन्नो मेघघोषस्तु संस्मृतः । दुग्धोदधिः कृतस्तेन\nभग्नभाण्डो दधिग्रहे ॥ १७ ॥ क्रीडते बालको भूत्वा\nपूर्ववत्सुमहोदधौ । संहारार्थं च शत्रूणां\nरक्षणाय च संस्थितः ॥ १८ ॥ कृपार्थेसर्वभूतानां गोप्तारं\nधर्ममात्मजम् । यत्स्रष्टुमीश्वरेणासीत्तच्चक्रं\nब्रह्मरूपधृक्॥ १९ ॥ जयन्तीसम्भवो वायुश्चमरो धर्मसञ्ज्ञितः । यस्यासौ\nज्वलनाभासःखङ्गरूपो महेश्वरः ॥ २० ॥ कश्यपोलूखलः ख्यातो\nरज्जुर्माताऽदितिस्तथा ।चक्रं शङ्खं च संसिद्धिं\nबिन्दुं च सर्वमूर्धनि ॥ २१ ॥ यावन्ति देवरूपाणिवदन्ति विबुधा जनाः ।\nनमन्ति देवरूपेभ्य एवमादि न संशयः ॥ २२ ॥गदा च कालिका\nसाक्षात्सर्वशत्रुनिबर्हिणी । धनुः शार्ङ्गं स्वमाया च\nशरत्कालः सुभोजनः ॥ २३ ॥ अब्जकाण्डं जगद्बीजं धृतं पाणौ स्वलीलया\n।गरुडो वटभाण्डीरः सुदामा नारदो मुनिः ॥ २४ ॥ वृन्दा भक्तिः\nक्रियाबुद्धिः सर्वजन्तुप्रकाशिनी । तस्मान्न भिन्नं\nनाभिन्नमाभिर्भिन्नो न वै विभुः\n॥भूमावुत्तारितं सर्वं वैकुण्ठं\nस्वर्गवासिनाम् ॥ २५ ॥ सर्वतीर्थफलं लभते यएवं वेद\n। देहबन्धाद्विमुच्यते इत्युपनिषत् ॥ हरिः ॐ तत्सत् ॥ॐ भद्रं कर्णेभिरिति\nशान्तिः ॥इति कृष्णोपनिषत्समाप्ता ॥ १००",
+      "roman_transliteration": "aṣṭāvaṣṭasahasre\ndve śatādhikyaḥ striyastathā | ṛcopaniṣadastā vai brahmarūpā ṛcaḥstriyaḥ\n|| 13 || dveṣaścāṇūramallo’yaṃ matsaro muṣṭiko jayaḥ | darpaḥ kuvalayāpīḍo\ngarvo rakṣaḥ khago bakaḥ || 14 || dayā sā rohiṇī mātā satyabhāmādhareti vai\n| aghāsuro mahāvyādhiḥ kaliḥ kaṃsaḥ sa bhūpatiḥ || 15 || śamomitraḥ sudāmā ca\nsatyākrūroddhavo damaḥ | yaḥ śaṅkhaḥ sa svayaṃ\nviṣṇurlakṣmīrūpovyavasthitaḥ || 16\n|| dugdhasindhau samutpanno meghaghoṣastu saṃsmṛtaḥ | dugdhodadhiḥ kṛtastena\nbhagnabhāṇḍo dadhigrahe || 17 || krīḍate bālako bhūtvā\npūrvavatsumahodadhau | saṃhārārthaṃ ca śatrūṇāṃ\nrakṣaṇāya ca saṃsthitaḥ || 18 || kṛpārthesarvabhūtānāṃ goptāraṃ\ndharmamātmajam | yatsraṣṭumīśvareṇāsīttaccakraṃ\nbrahmarūpadhṛk|| 19 || jayantīsambhavo vāyuścamaro dharmasañjñitaḥ | yasyāsau\njvalanābhāsaḥkhaṅgarūpo maheśvaraḥ || 20 || kaśyapolūkhalaḥ khyāto\nrajjurmātā’ditistathā |cakraṃ śaṅkhaṃ ca saṃsiddhiṃ\nbinduṃ ca sarvamūrdhani || 21 || yāvanti devarūpāṇivadanti vibudhā janāḥ |\nnamanti devarūpebhya evamādi na saṃśayaḥ || 22 ||gadā ca kālikā\nsākṣātsarvaśatrunibarhiṇī | dhanuḥ śārṅgaṃ svamāyā ca\nśaratkālaḥ subhojanaḥ || 23 || abjakāṇḍaṃ jagadbījaṃ dhṛtaṃ pāṇau svalīlayā\n|garuḍo vaṭabhāṇḍīraḥ sudāmā nārado muniḥ || 24 || vṛndā bhaktiḥ\nkriyābuddhiḥ sarvajantuprakāśinī | tasmānna bhinnaṃ\nnābhinnamābhirbhinno na vai vibhuḥ\n||bhūmāvuttāritaṃ sarvaṃ vaikuṇṭhaṃ\nsvargavāsinām || 25 || sarvatīrthaphalaṃ labhate yaevaṃ veda\n| dehabandhādvimucyate ityupaniṣat || hariḥ oṃ tatsat ||oṃ bhadraṃ karṇebhiriti\nśāntiḥ ||iti kṛṣṇopaniṣatsamāptā || 100",
+      "synonyms": [
+        {
+          "term": "Ṛg verses",
+          "meaning": "the Ṛgvedic hymns, here identified with Kṛṣṇa’s cowherd women"
+        },
+        {
+          "term": "Aghāsura",
+          "meaning": "a demon identified with great disease"
+        },
+        {
+          "term": "Kamsa",
+          "meaning": "the king of Mathurā, identified with the age of Kali"
+        },
+        {
+          "term": "Vṛndā",
+          "meaning": "devotion personified"
+        }
+      ],
+      "english_translation": "There are sixteen thousand and one hundred women; they are the Ṛg verses, the women of the Upaniṣads, verses whose nature is Brahman. Hatred is the wrestler Cāṇūra; envy is Muṣṭika; pride is the elephant Kuvalayāpīḍa; arrogance is the demon-bird Baka. Compassion is mother Rohiṇī; truth is Satyabhāmā. Aghāsura is great disease; Kali is king Kamsa. Tranquility is Mitra; Sudāman is restraint; truth is Akrūra and Uddhava. The conch is Viṣṇu himself, established in the form of Lakṣmī. Born in the ocean of milk, he is remembered as the sound of clouds; by him milk was made into curds, and he broke the pot to seize the curds. Taking the form of a child, he plays as before in the great ocean. He stands to destroy enemies and protect [the world]. The discus, which the Lord intended to create for compassion toward all beings and for the protection of dharma, bears the form of Brahman. The wind born on the Jayantī festival is the fly-whisk, called Dharma; the one shining like fire is the great Lord in the form of the sword. Kaśyapa is the mortar; the rope is Mother Aditi. The discus and conch, accomplishment and bindu, are all upon his head. Whatever divine forms the wise people speak of, they bow to those divine forms; of this there is no doubt. The mace is Kālī herself, who destroys all enemies; the bow is Śārṅga, his own Māyā, and the arrow is time, the source of nourishment. The lotus stalk, seed of the universe, is playfully held in his hand. Garuḍa is the banyan enclosure; Sudāman is the sage Nārada. Vṛndā is devotion, action, and the intelligence that illumines all beings. Therefore the all-pervading Lord is neither different from these nor separate from them, yet is not divided by them. Everything on earth is lifted up as Vaikuṇṭha for the dwellers in heaven. Whoever knows this obtains the fruit of all sacred fords and is freed from the bondage of the body. Thus ends the Upaniṣad. Hariḥ Om. That is Truth. Om. This is the peace invocation. Here ends the Kṛṣṇa Upaniṣad, numbered 100 in this edition.",
+      "review_flags": [
+        "First-pass translation. The text’s theological allegories and several compressed readings require specialist review.",
+        "Scan page folio transitions were removed; hyphenated line breaks were rejoined."
+      ]
+    }
+  ]
+}

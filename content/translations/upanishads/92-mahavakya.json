@@ -1,0 +1,71 @@
+{
+  "id": "mahavakya",
+  "order": 92,
+  "name_iast": "Mahāvākya",
+  "name_devanagari": "महावाक्य उपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      523,
+      523
+    ],
+    "printed_pages": [
+      509,
+      509
+    ],
+    "verification": "The title, benedictory verse, opening peace invocation, all twelve numbered verses, closing peace invocation, and colophon were checked against scan image 523. The supplied Antigravity witness was used as an aid; its editorial section labels were excluded because they do not appear in the printed mūla.",
+    "source_boundaries": "Mahāvākya occupies printed page 509 (scan page 523), between Pāśupata-brāhmaṇa and Pañcabrahma in this edition. The edition numbers it 96; the Muktikā inventory assigns order 92."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "mahavakya-complete-text",
+      "kind": "prose",
+      "locator": "Title, invocation, verses 1–12, closing peace formula, and colophon",
+      "original_sanskrit": "॥ महावाक्योपनिषद ॥ यन्महावाक्यसिद्धान्तमहाविद्याकलेवरम् । विकलेवरकैवल्यं रामचन्द्रपदं भजे ॥ ॐ भद्रं कर्णेभिः श्रुणुयाम देवाः भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवाँसस्तनूभिः व्यशेम देवहितं यदायुः ॥ ॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ ॥ अथ होवाच भगवान्ब्रह्मापरोक्षानुभवपरोपनिषदं व्याख्यास्यामः ॥ १ ॥ गुह्याद्‌गुह्यपरमेषा न प्राकृतायोपदेष्टव्या । सात्विकायान्तर्मुखाय परिशुश्रूषवे ॥ २ ॥ अथ संसृतिबन्धमोक्षयोर्विद्याविद्ये चक्षुषी उपसंहृत्य विज्ञायाविद्यालोकाण्डस्तमोदृक् ॥ ३ ॥ तमो हि शारीरप्रपञ्चमाब्रह्मस्थावरान्तं अनन्ताखिलाजाण्डभूतम् । निखिलनिगमोदितसकामकर्मव्यवहारो लोकः ॥ ४ ॥ नैषोऽन्धकारोऽयमात्मा । विद्या हि काण्डान्तरादित्यो ज्योतिर्मण्डलं ग्राह्यं नापरम् ॥ ५ ॥ असावादित्यो ब्रह्मेत्यजपयोपहितं हंसः सोऽहम् । प्राणापानाभ्यां प्रतिलोमानुलोमाभ्यां समुपलभ्यैवं सा चिरं लब्ध्वा त्रिवृदात्मनि ब्रह्मण्यभिध्यायमाने सच्चिदानन्दः परमात्माविर्भवति ॥ ६ ॥ सहस्रभानुमच्छुरिता पूरितत्वादलिया पारावारपूर इव । नैषा समाधिः । नैषा योगसिद्धिः । नैषा मनोलयः । ब्रह्मैक्यं तत् ॥ ७ ॥ आदित्यवर्णं तमसस्तु पारे । सर्वाणि रूपाणि विचित्य धीरः । नामानि कृत्वाऽभिवदन्यदास्ते ॥ ८ ॥ धाता पुरस्ताद्यमुदाजहार । शक्रः प्रविद्वान्प्रदिशश्चतस्रः । तमेव विद्वानमृत इह भवति । नान्यः पन्था अयनाय विद्यते ॥ ९ ॥ यज्ञेन यज्ञमयजन्त देवाः । तानि धर्माणि प्रथमान्यासन् । ते ह नाकं महिमानः सचन्ते । यत्र पूर्वे साध्याः सन्ति देवाः ॥ १० ॥ सोऽहमर्कः परं ज्योतिरर्कज्योतिरहं शिवः । आत्मज्योतिरहं शुक्रः सर्वज्योतिरसावदोम् ॥ ११ ॥ य एतदथर्वशिरोऽधीते । प्रातरधीयानो रात्रिकृतं पापं नाशयति । सायमधीयानो दिवसकृतं पापं नाशयति । तत्सायं प्रातः प्रयुञ्जानः पापोऽपापो भवति । मध्यन्दिनमादित्याभिमुखोऽधीयानः पञ्चमहापातकोपपातकात्प्रमुच्यते । सर्ववेदपारायणपुण्यं लभते । महाविष्णुसायुज्यमवाप्नोति ॥ १२ ॥ इत्युपनिषत् ॥\nॐ भद्रं कर्णेभिरिति शान्तिः ॥ हरिः ॐ तत्सत् ॥ इति महावाक्योपनिषत्समाप्ता ॥",
+      "roman_transliteration": "|| mahāvākyopaniṣada || yanmahāvākyasiddhāntamahāvidyākalevaram | vikalevarakaivalyaṃ rāmacandrapadaṃ bhaje || oṃ bhadraṃ karṇebhiḥ śruṇuyāma devāḥ bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvām̐sastanūbhiḥ vyaśema devahitaṃ yadāyuḥ || oṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ || atha hovāca bhagavānbrahmāparokṣānubhavaparopaniṣadaṃ vyākhyāsyāmaḥ || 1 || guhyād‌guhyaparameṣā na prākṛtāyopadeṣṭavyā | sātvikāyāntarmukhāya pariśuśrūṣave || 2 || atha saṃsṛtibandhamokṣayorvidyāvidye cakṣuṣī upasaṃhṛtya vijñāyāvidyālokāṇḍastamodṛk || 3 || tamo hi śārīraprapañcamābrahmasthāvarāntaṃ anantākhilājāṇḍabhūtam | nikhilanigamoditasakāmakarmavyavahāro lokaḥ || 4 || naiṣo’ndhakāro’yamātmā | vidyā hi kāṇḍāntarādityo jyotirmaṇḍalaṃ grāhyaṃ nāparam || 5 || asāvādityo brahmetyajapayopahitaṃ haṃsaḥ so’ham | prāṇāpānābhyāṃ pratilomānulomābhyāṃ samupalabhyaivaṃ sā ciraṃ labdhvā trivṛdātmani brahmaṇyabhidhyāyamāne saccidānandaḥ paramātmāvirbhavati || 6 || sahasrabhānumacchuritā pūritatvādaliyā pārāvārapūra iva | naiṣā samādhiḥ | naiṣā yogasiddhiḥ | naiṣā manolayaḥ | brahmaikyaṃ tat || 7 || ādityavarṇaṃ tamasastu pāre | sarvāṇi rūpāṇi vicitya dhīraḥ | nāmāni kṛtvā’bhivadanyadāste || 8 || dhātā purastādyamudājahāra | śakraḥ pravidvānpradiśaścatasraḥ | tameva vidvānamṛta iha bhavati | nānyaḥ panthā ayanāya vidyate || 9 || yajñena yajñamayajanta devāḥ | tāni dharmāṇi prathamānyāsan | te ha nākaṃ mahimānaḥ sacante | yatra pūrve sādhyāḥ santi devāḥ || 10 || so’hamarkaḥ paraṃ jyotirarkajyotirahaṃ śivaḥ | ātmajyotirahaṃ śukraḥ sarvajyotirasāvadom || 11 || ya etadatharvaśiro’dhīte | prātaradhīyāno rātrikṛtaṃ pāpaṃ nāśayati | sāyamadhīyāno divasakṛtaṃ pāpaṃ nāśayati | tatsāyaṃ prātaḥ prayuñjānaḥ pāpo’pāpo bhavati | madhyandinamādityābhimukho’dhīyānaḥ pañcamahāpātakopapātakātpramucyate | sarvavedapārāyaṇapuṇyaṃ labhate | mahāviṣṇusāyujyamavāpnoti || 12 || ityupaniṣat ||\noṃ bhadraṃ karṇebhiriti śāntiḥ || hariḥ oṃ tatsat || iti mahāvākyopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "mahāvākya",
+          "meaning": "great Upaniṣadic declaration concerning the identity of Self and Brahman"
+        },
+        {
+          "term": "aparoक्षानुभव",
+          "meaning": "direct, immediate experience"
+        },
+        {
+          "term": "avidyā",
+          "meaning": "ignorance that sustains worldly perception and action"
+        },
+        {
+          "term": "ajapā",
+          "meaning": "unvoiced mantra recitation identified with the breath"
+        },
+        {
+          "term": "haṃsa so’ham",
+          "meaning": "the breath mantra “I am He”"
+        },
+        {
+          "term": "sat-cit-ānanda",
+          "meaning": "being, consciousness, and bliss"
+        },
+        {
+          "term": "samādhi",
+          "meaning": "absorptive meditative state"
+        },
+        {
+          "term": "Mahāviṣṇu-sāyujya",
+          "meaning": "union or close communion with Mahāviṣṇu"
+        }
+      ],
+      "english_translation": "Mahāvākya Upaniṣad. I adore the state of Rāmacandra, the embodiment of the great knowledge and doctrine of the mahāvākyas, liberation without a body. Om. O gods, may we hear what is auspicious with our ears and see what is auspicious with our eyes, O worshipful ones. With firm limbs and bodies, may we live out the span of life allotted by the gods. Om. Peace, peace, peace. Hariḥ Om. The Blessed Lord said: We shall explain the Upaniṣad that leads to the direct experience of Brahman. This most secret of secrets must not be taught to an ordinary person, but to one of sāttvika nature, turned inward, and eager to hear. Having gathered the two eyes—knowledge and ignorance—of bondage in transmigration and liberation, one should understand: the realm of ignorance is a region of darkness. Darkness indeed is the bodily world, extending from Brahmā down to immovable beings, comprising the innumerable cosmic eggs; it is the world of desire-driven actions and transactions declared throughout the Vedas. This Self is not that darkness. Knowledge is the sun of another sphere; that circle of light alone is to be grasped, nothing else. That sun is Brahman. Joined with the unvoiced recitation, the Haṃsa is “I am He.” By the breaths moving contrary and in their natural direction, one realizes it. Having attained it over a long time, while meditating on the threefold Self in Brahman, the supreme Self, being existence, consciousness, and bliss, becomes manifest. Filled with a radiance like a thousand suns, it is like the flood of the ocean filling all. This is not samādhi, not a yogic accomplishment, not the dissolution of mind: it is unity with Brahman. The wise one, whose nature is the color of the sun beyond darkness, having contemplated all forms, remains, assigning their names. The Creator declared him at the beginning; Indra, the wise, proclaimed him in the four directions. Knowing him alone, one becomes immortal here; there is no other path for reaching the goal. The gods worshiped the sacrifice through sacrifice; these were the first sacred duties. The mighty ones attain heaven, where the ancient perfected gods dwell. “I am He, the Sun, the supreme light; I am the light of the Sun; I am Śiva. I am the light of the Self, the pure one; I am all light. That is Om.” Whoever studies this Atharvaśiras destroys the sin committed at night by reciting it in the morning, and the sin committed by day by reciting it in the evening. Reciting it morning and evening, one becomes sinless instead of sinful. Reciting it at midday while facing the Sun, one is freed from the five great sins and their subsidiary sins. One gains the merit of reciting all the Vedas and attains union with Mahāviṣṇu. Om. May we hear what is auspicious with our ears, and see what is auspicious with our eyes, O worshipful ones. Hariḥ Om. That is Truth. Om. May we hear what is auspicious with our ears and see what is auspicious with our eyes, O worshipful ones. Hariḥ Om. That is Truth. Here ends the Mahāvākya Upaniṣad.",
+      "review_flags": [
+        "This 1917 edition labels the text as item 96 in its collected sequence; the Muktikā inventory lists Mahāvākya at order 92. The text calls itself Atharvaśiras in its concluding benefit passage.",
+        "Verse 3 and the compressed account of the haṃsa practice in verse 6 contain difficult compounds; translation is a first pass."
+      ]
+    }
+  ]
+}

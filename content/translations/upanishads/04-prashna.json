@@ -1,0 +1,383 @@
+{
+  "id": "prashna",
+  "order": 4,
+  "name_iast": "Praśna Upaniṣad",
+  "name_devanagari": "प्रश्नोपनिषद्",
+  "veda": "Atharvaveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      24,
+      28
+    ],
+    "printed_pages": [
+      10,
+      14
+    ],
+    "verification": "Boundaries and sequence checked against scan images 24–28 (printed pages 10–14): title and opening invocation on printed page 10; closing invocation and colophon on page 14 before Muṇḍaka. All six question-and-answer spans are present. The long source transcription is a first-pass reading with unresolved individual letterforms, flagged at the chapter level for scan collation.",
+    "license": "The scanned Internet Archive item is labeled CC0 1.0; the 1917 edition is public domain.",
+    "textual_note": "The edition numbers this as the fourth Upaniṣad in sequence. It contains six questions and answers. Source numbering and several printed readings are unclear. The colophon gives no Veda attribution; Atharvaveda follows the Muktikā classification. First-pass transcription and translation cover the full bounded text; transcription uncertainties remain for review."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "unreviewed",
+  "records": [
+    {
+      "id": "prashna-invocation",
+      "kind": "invocation",
+      "locator": "Opening Atharvavedic śānti mantra",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ॥ स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ || svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ svasti no bṛhaspatirdadhātu || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+      "synonyms": [
+        {
+          "term": "bhadram",
+          "meaning": "auspiciously, well"
+        },
+        {
+          "term": "karṇebhiḥ",
+          "meaning": "with the ears"
+        },
+        {
+          "term": "paśyema",
+          "meaning": "may we see"
+        },
+        {
+          "term": "devahitāyuḥ",
+          "meaning": "the lifespan allotted by the gods"
+        },
+        {
+          "term": "svasti",
+          "meaning": "well-being"
+        },
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        }
+      ],
+      "english_translation": "May we hear what is auspicious, O gods, and see what is auspicious, O worshipful ones. With firm limbs and bodies praising you, may we live out the lifespan granted by the gods. May Indra of great renown grant us well-being; may Pūṣan, knower of all, grant us well-being; may Tārkṣya of unbroken course grant us well-being; may Bṛhaspati grant us well-being. Om, peace, peace, peace.",
+      "review_flags": []
+    },
+    {
+      "id": "prashna-intro-q1",
+      "kind": "chapter",
+      "locator": "Introductory frame and first question",
+      "original_sanskrit": "ॐ सुकेशा च भारद्वाजः शैब्यश्च सत्यकामः सौर्यायणी च गार्ग्यः कौशल्यश्चाश्वलायनो भार्गवो वैदर्भिः कबन्धी कात्यायनस्ते ह्येते ब्रह्मपरा ब्रह्मनिष्ठाः परं ब्रह्मान्वेषमाणा एष ह वै तत्सर्वं वक्ष्यतीति ते ह समित्पाणयो भगवन्तं पिप्पलादमुपसन्नाः ॥ १ ॥ तान्ह स ऋषिरुवाच भूय एव तपसा बद्यचर्येण श्रद्धया संवत्सरं संवत्स्यथ यथाकामं प्रश्चान्प्रच्छथ यदि विज्ञास्यामः सर्व ह वो वक्ष्याम इति ॥२॥ अथ कबन्धी कालायन उपेल्य पप्रच्छ ॥ भगवन्तो ह वा इमाः प्रजाः प्रजायन्त इति ॥३॥ तस्मे स होवाच प्रजाकामो वै प्रजा पतिः स तपोऽतप्यत स तपस्तकष्वा स॒ मिधुनसुत्पादयते ॥ रथि च प्राणं चेत्येतौ मे बहुधा प्रजाः करिष्य इति ॥ ४ ॥ आदित्यो ह वे प्राणो रयिरेव चन्द्रमा रयिर्वा एतत्सव यन्मूतं चामूतं च तस्मान्मूतिरेव रयिः ॥ ५ ॥ अथादिलय उदयन्यत्प्राचीं दिशं प्रविशति तेन प्राच्यान्प्राणान्रदिमपु संनिधत्ते ॥ यदक्षिणां यस्प्रतीचीं यदुदीचीं यदधो यदूध्वं यदन्तरा दिशो यत्सर्वं प्रका रयति तेन सर्वौन्प्राणान्‌ रदमु संनिधत्ते ॥ ६॥ स एष वैश्वानरो विश्च रूपः प्राणोऽश्निरुदयते ॥ तदेतद चाभ्युक्तम्‌ ॥७॥ विश्वरूपं हरिणं जातवेदसं परायणं ज्योतिरेकं तपन्तम्‌ ॥ सहस्ररदिमः शतधा वर्तमानः प्राणः प्रजाना खदयत्येष सूयः ॥ ८ ॥ संवत्सरो वे ्रजापतिस्तस्यायने दक्षिणं चोत्तरं च ॥ (९ =. ल ५ तद्य ह व तद्ष्टापूत ङतमिल्युपासते ते चान्द्र॑मसमेव लोकमभिजयन्ते ॥ त एव युनरावतेन्ते तस्मादेते रषयः प्रजाकामा दक्षिणं प्रतिपद्यन्ते ॥ एष ह वे रयिर्यः पितृयाणः ॥९॥ अथोत्तरेण तपसा ब्रह्मचर्येण श्रद्धया बिययात्मानम न्विष्यादिल्भिजयन्त एतदव प्राणानामायतनमेतदद्तमभयसेतत्परायणसेत स्मान्न पुनरावर्तन्त इत्येष निरोधस्तदेष छोकः ॥ १० ॥ पञ्चपादं पितरं द्रा दच्ाङृतिं दिव आहुः परे अधं पुरीषिणम्‌ ॥ अथेमे अन्य उपरे विचक्षणं सप्तचक्रे षर त ॥ ११॥ मासो वै प्रजापतिस्तस्य कृष्णपश्च एव रयिः शुद्धः प्राणस्त 45 ऋषयः शु्ध इष्टि कुर्वन्तीतर इतरस्मिन्‌ ॥ १२ ॥ अहोरात्रो वें प्रजापतिस्तस्याहरेव प्राणो रात्रिरेव रयिः प्राणं वा एते प्रस्कन्दन्ति ॥ ये दिवा रत्या संयुज्यन्ते ब्रह्मचर्यमेव तचद्ात्रौ रत्या संयुज्य प्रभोपनिषत्‌ ॥ ४ ॥ ११। न्ते ॥ १३ ॥ अन्नं वें .अजापतिस्ततो ह वे तदेतस्तस्मादिमाः प्रजाः म्रजायन्त इति ॥१४॥ तये ह वे तत्प्रजापतिच्तं चरन्ति ये मिशथुनसुत्पादयन्ते ॥ तेषा सेवेष ब्रह्यरोको येषां तपो ब्रह्मचर्यं येषु सय प्रतिष्ठितम्‌ ॥ १५ ॥ तेषामसौ बिरजो बह्मरोको न येषु जिद्यमनरतं न माया चेति ॥ इति प्रथमः प्रश्चः ॥ १॥",
+      "roman_transliteration": "oṃ sukeśā ca bhāradvājaḥ śaibyaśca satyakāmaḥ sauryāyaṇī ca gārgyaḥ kauśalyaścāśvalāyano bhārgavo vaidarbhiḥ kabandhī kātyāyanaste hyete brahmaparā brahmaniṣṭhāḥ paraṃ brahmānveṣamāṇā eṣa ha vai tatsarvaṃ vakṣyatīti te ha samitpāṇayo bhagavantaṃ pippalādamupasannāḥ || 1 || tānha sa ṛṣiruvāca bhūya eva tapasā badyacaryeṇa śraddhayā saṃvatsaraṃ saṃvatsyatha yathākāmaṃ praścānpracchatha yadi vijñāsyāmaḥ sarva ha vo vakṣyāma iti ||2|| atha kabandhī kālāyana upelya papraccha || bhagavanto ha vā imāḥ prajāḥ prajāyanta iti ||3|| tasme sa hovāca prajākāmo vai prajā patiḥ sa tapo’tapyata sa tapastakaṣvā sa॒ midhunasutpādayate || rathi ca prāṇaṃ cetyetau me bahudhā prajāḥ kariṣya iti || 4 || ādityo ha ve prāṇo rayireva candramā rayirvā etatsava yanmūtaṃ cāmūtaṃ ca tasmānmūtireva rayiḥ || 5 || athādilaya udayanyatprācīṃ diśaṃ praviśati tena prācyānprāṇānradimapu saṃnidhatte || yadakṣiṇāṃ yaspratīcīṃ yadudīcīṃ yadadho yadūdhvaṃ yadantarā diśo yatsarvaṃ prakā rayati tena sarvaunprāṇān‌ radamu saṃnidhatte || 6|| sa eṣa vaiśvānaro viśca rūpaḥ prāṇo’śnirudayate || tadetada cābhyuktam‌ ||7|| viśvarūpaṃ hariṇaṃ jātavedasaṃ parāyaṇaṃ jyotirekaṃ tapantam‌ || sahasraradimaḥ śatadhā vartamānaḥ prāṇaḥ prajānā khadayatyeṣa sūyaḥ || 8 || saṃvatsaro ve rajāpatistasyāyane dakṣiṇaṃ cottaraṃ ca || (9 =. la 5 tadya ha va tadṣṭāpūta ṅatamilyupāsate te cāndra॑masameva lokamabhijayante || ta eva yunarāvatente tasmādete raṣayaḥ prajākāmā dakṣiṇaṃ pratipadyante || eṣa ha ve rayiryaḥ pitṛyāṇaḥ ||9|| athottareṇa tapasā brahmacaryeṇa śraddhayā biyayātmānama nviṣyādilbhijayanta etadava prāṇānāmāyatanametadadtamabhayasetatparāyaṇaseta smānna punarāvartanta ityeṣa nirodhastadeṣa chokaḥ || 10 || pañcapādaṃ pitaraṃ drā dacāṅṛtiṃ diva āhuḥ pare adhaṃ purīṣiṇam‌ || atheme anya upare vicakṣaṇaṃ saptacakre ṣara ta || 11|| māso vai prajāpatistasya kṛṣṇapaśca eva rayiḥ śuddhaḥ prāṇasta 45 ṛṣayaḥ śudha iṣṭi kurvantītara itarasmin‌ || 12 || ahorātro veṃ prajāpatistasyāhareva prāṇo rātrireva rayiḥ prāṇaṃ vā ete praskandanti || ye divā ratyā saṃyujyante brahmacaryameva tacadātrau ratyā saṃyujya prabhopaniṣat‌ || 4 || 11| nte || 13 || annaṃ veṃ .ajāpatistato ha ve tadetastasmādimāḥ prajāḥ mrajāyanta iti ||14|| taye ha ve tatprajāpatictaṃ caranti ye miśathunasutpādayante || teṣā seveṣa brahyaroko yeṣāṃ tapo brahmacaryaṃ yeṣu saya pratiṣṭhitam‌ || 15 || teṣāmasau birajo bahmaroko na yeṣu jidyamanarataṃ na māyā ceti || iti prathamaḥ praścaḥ || 1||",
+      "synonyms": [
+        {
+          "term": "Pippalāda",
+          "meaning": "the sage addressed by the students"
+        },
+        {
+          "term": "brahmapara",
+          "meaning": "devoted to Brahman"
+        },
+        {
+          "term": "brahmaniṣṭha",
+          "meaning": "established in Brahman"
+        },
+        {
+          "term": "tapas",
+          "meaning": "disciplined austerity"
+        },
+        {
+          "term": "prajāpati",
+          "meaning": "Lord of creatures"
+        },
+        {
+          "term": "rayi",
+          "meaning": "matter, nourishment, the lunar principle"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "life-breath, the solar principle"
+        },
+        {
+          "term": "dakṣiṇāyana",
+          "meaning": "southern course of the sun"
+        },
+        {
+          "term": "uttarāyaṇa",
+          "meaning": "northern course"
+        },
+        {
+          "term": "pitṛyāna",
+          "meaning": "path of the ancestors"
+        },
+        {
+          "term": "devayāna",
+          "meaning": "path of the gods"
+        }
+      ],
+      "english_translation": "Six students—Sukesha Bhāradvāja, Satyakāma Śaibya, Sauryāyaṇī Gārgya, Kauśalya Āśvalāyana, Bhārgava Vaidarbhi and Kabandhī Kātyāyana—devoted to Brahman and seeking the supreme Brahman, approached the revered Pippalāda with fuel in their hands. He told them to live for another year with austerity, celibacy and faith, then ask as they wished; if he knew, he would answer everything. Kabandhī asked how creatures come to be. Pippalāda explained that Prajāpati, desiring offspring, practiced austerity and produced a pair: rayi and prāṇa, intending them to generate creatures in many forms. The sun is prāṇa, and the moon is rayi; all that is formed and unformed is rayi, though formed matter is especially so. The sun, entering the quarters and illuminating the world, gathers all beings into its life-giving power. As the universal fire and the many-formed prāṇa, it rises; the hymn praises the radiant sun as the life of creatures. The year is Prajāpati, with its southern and northern courses. Those who follow ritual works and meritorious gifts reach the lunar world and return; this is the ancestors’ path. Those who seek the Self through austerity, celibacy, faith and knowledge follow the northern course and attain the abode of prāṇa, deathlessness, fearlessness and the final goal, from which they do not return. The text then identifies the year, month, day and night, food and seed with Prajāpati and explains their role in generating offspring. It praises disciplined householders whose offspring are established in austerity, celibacy and truth, and distinguishes the stainless Brahman-world of those who are free from crookedness, falsehood and illusion. The answer closes with a verse about the cosmic person and the ordered courses of time.",
+      "review_flags": [
+        "This source span is OCR-navigated and visually checked across scan pages 24–25; multiple damaged OCR letterforms remain to be audited directly. The source numbers verses unevenly; source numbering is retained in the Devanagari run."
+      ]
+    },
+    {
+      "id": "prashna-q2",
+      "kind": "chapter",
+      "locator": "Second question: the powers that sustain the creature",
+      "original_sanskrit": "अथ हैनं भार्गवो वेदर्भिः पप्रच्छ ॥ भगवन्कलेव देवाः प्रजां विधारयन्ते कतर एतस्प्रकाश्चयन्ते कः पुनरेषां वरिष्ठ इति ॥ १॥ तसे स होवाचा कारो ह वा एष देवो वायुरभिरापः धथिवी वाडनश्चष्चुः ्रोच्रं च ॥ ते भर कारयाभिवदन्ति वयमेतद्वाणमवष्टभ्य विधारयामः ॥ २ ॥ तान्वरिष्ठः प्राण उवाच मा मोहमापद्यथाहमेवेतत्पञ्चधात्मानं प्रविभज्येतदाणमवष्टभ्य विधा रयामीति ॥ ३ ॥ तेऽश्रदधाना बभूवुः सोऽभिमानादृरध्व॑सुत्कमत इव त सिन्चत्रामल्यथेतरे सर्वं एवोच्रामन्ते तस्मिश्च प्रतिष्ठमाने सर्वं एव प्रतिष्ठन्ते तद्यथा मक्षिका मधुकरराजानमुच्कामन्तं सवां एवोच्करामन्ते एवमस्मिश्च ग्रतिष्ठमाने सवां एव प्रतिष्टन्त एवं वाञ्नश्चक्षुः श्रोत्रं चते प्रीताः अरां स्तुन्वन्ति ॥ ४ ॥ एषोऽभ्निसतपलयेष सूय एष पजन्यो मघवानेष वायुरेष प धिवी रयिर्देवः सदसचचाण्धतं च यत्‌ ॥ ५॥ अरा इव रथनाभो प्राणे सर्द प्रतिष्ठितम्‌ ॥ चटचो यजूषि सामानि यज्ञः क्षत्रं बद्य च ॥ £ ॥ प्रजापतिश्च रसि गर्भे त्वमेव प्रतिजायसे ॥ तुभ्यं प्राणः भ्रजास्त्विमा बलि हरस्ति य प्राणेः ्रतितिष्ठसि ॥ ७ ॥ देवानामसि वदह्धितमः पिद्णां प्रथमा स्वधा ॥ ऋषीणां चरितं सलययमथवाङ्गिरसामसि ॥ ८ ॥ इन्द्रस्त्वं प्राणतेजसा रुद्रोऽसि परिरक्षिता ॥ त्वमन्तरिक्षे चरसि सूर्यस्त्वं ज्योतिषां पतिः ॥ ९॥ यदा त्व मभिवषस्यथेमाः प्राण ते प्रजाः ॥ आनन्दरूपास्तिष्टन्ति कामायान्नं भविष्य तीति ॥ १० ॥ बालस्त्वं भ्राणेकक्रषिरत्ता विश्वस्य सत्पतिः ॥ वयमाद्यस्य दातारः पिता स्वं मातरिश्वनः ॥ ११॥ याते तनूवाचि प्रतिष्ठिता या श्रोत्रे याच चक्षुषि ॥ या च मनसि संतता शिवां तां कुरु मोत्करमीः ॥ १२॥ प्राणखेदं वशो सर्वं त्रिदिवे यत्प्रतिष्ठितम्‌ ॥ मातेव पुत्रात्क्षस्व श्रीश्च भर्ता च विधेहि इति ॥ १३ ॥ इति द्वितीयः प्रश्नः ॥ २॥",
+      "roman_transliteration": "atha hainaṃ bhārgavo vedarbhiḥ papraccha || bhagavankaleva devāḥ prajāṃ vidhārayante katara etasprakāścayante kaḥ punareṣāṃ variṣṭha iti || 1|| tase sa hovācā kāro ha vā eṣa devo vāyurabhirāpaḥ dhathivī vāḍanaścaṣcuḥ rocraṃ ca || te bhara kārayābhivadanti vayametadvāṇamavaṣṭabhya vidhārayāmaḥ || 2 || tānvariṣṭhaḥ prāṇa uvāca mā mohamāpadyathāhamevetatpañcadhātmānaṃ pravibhajyetadāṇamavaṣṭabhya vidhā rayāmīti || 3 || te’śradadhānā babhūvuḥ so’bhimānādṛradhva॑sutkamata iva ta sincatrāmalyathetare sarvaṃ evocrāmante tasmiśca pratiṣṭhamāne sarvaṃ eva pratiṣṭhante tadyathā makṣikā madhukararājānamuckāmantaṃ savāṃ evockarāmante evamasmiśca gratiṣṭhamāne savāṃ eva pratiṣṭanta evaṃ vāñnaścakṣuḥ śrotraṃ cate prītāḥ arāṃ stunvanti || 4 || eṣo’bhnisatapalayeṣa sūya eṣa pajanyo maghavāneṣa vāyureṣa pa dhivī rayirdevaḥ sadasacacāṇdhataṃ ca yat‌ || 5|| arā iva rathanābho prāṇe sarda pratiṣṭhitam‌ || caṭaco yajūṣi sāmāni yajñaḥ kṣatraṃ badya ca || £ || prajāpatiśca rasi garbhe tvameva pratijāyase || tubhyaṃ prāṇaḥ bhrajāstvimā bali harasti ya prāṇeḥ ratitiṣṭhasi || 7 || devānāmasi vadahdhitamaḥ pidṇāṃ prathamā svadhā || ṛṣīṇāṃ caritaṃ salayayamathavāṅgirasāmasi || 8 || indrastvaṃ prāṇatejasā rudro’si parirakṣitā || tvamantarikṣe carasi sūryastvaṃ jyotiṣāṃ patiḥ || 9|| yadā tva mabhivaṣasyathemāḥ prāṇa te prajāḥ || ānandarūpāstiṣṭanti kāmāyānnaṃ bhaviṣya tīti || 10 || bālastvaṃ bhrāṇekakraṣirattā viśvasya satpatiḥ || vayamādyasya dātāraḥ pitā svaṃ mātariśvanaḥ || 11|| yāte tanūvāci pratiṣṭhitā yā śrotre yāca cakṣuṣi || yā ca manasi saṃtatā śivāṃ tāṃ kuru motkaramīḥ || 12|| prāṇakhedaṃ vaśo sarvaṃ tridive yatpratiṣṭhitam‌ || māteva putrātkṣasva śrīśca bhartā ca vidhehi iti || 13 || iti dvitīyaḥ praśnaḥ || 2||",
+      "synonyms": [
+        {
+          "term": "Bhārgava Vaidarbhi",
+          "meaning": "the second questioner"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "life-breath"
+        },
+        {
+          "term": "vāyu",
+          "meaning": "wind"
+        },
+        {
+          "term": "agni",
+          "meaning": "fire"
+        },
+        {
+          "term": "pañcadhā",
+          "meaning": "fivefold"
+        },
+        {
+          "term": "ratha-nābhi",
+          "meaning": "hub of a wheel"
+        },
+        {
+          "term": "svadhā",
+          "meaning": "ancestral offering"
+        }
+      ],
+      "english_translation": "Bhārgava Vaidarbhi asks which powers sustain a creature, which illuminate it, and which is foremost. Pippalāda names space, wind, fire, water, earth, speech, mind, eye and ear, among the powers. They each claim to support and maintain the body. The chief prāṇa tells them not to be deluded: dividing itself fivefold, it sustains the body. When prāṇa appears to withdraw upward, the other powers withdraw too; when it remains, they remain, as bees follow their queen. Speech, mind, eye and ear praise prāṇa as fire, sun, rain, Indra, wind, earth, matter, the manifest and unmanifest, and immortality. All the Vedas, sacrifice, social authority and Brahman are established in prāṇa as spokes in a wheel’s hub. Prāṇa is Prajāpati, born in the womb and reborn; beings offer strength to it. It is honored by gods, ancestors and seers, as Indra and Rudra, protector and lord of lights. The powers pray that prāṇa’s forms in speech, hearing, sight and mind be auspicious. They ask it, as a mother forgives a child, to forgive their faults and grant prosperity.",
+      "review_flags": [
+        "Several verses in this section are metrically irregular in the scan/OCR; review the wording of the hymn and the body-powers enumeration."
+      ]
+    },
+    {
+      "id": "prashna-q3",
+      "kind": "chapter",
+      "locator": "Third question: origin, division and course of prāṇa",
+      "original_sanskrit": "अथ हैनं कोसल्यश्चाश्चखायनः पप्रच्छ ॥ भगवन्कुत एष प्राणो जायते कथमायालयस्सिज्छरीर आत्मानं वा प्रविभज्य कथं प्रातिष्ठते केनो्रमते कथं बाद्यमभिधत्ते कथमध्यात्ममिति ॥ 4 ॥ तस्मे स॒दोवाचाति प्रश्ान्पृच्छसि ्रह्धिष्ठोऽसीति तस्मात्तेऽहं वीमि ॥ २ ॥ आत्मन एष प्राणो जायते ॥ य येषा पुरुषे छयैतस्मिन्नेतदाततं मनोऽधिृतेनायायसिज्छरीरे ॥ ३ ॥ यथा सन्राडेवाधिक्रतान्विनियुङ्क एतान्प्रामानधितिष्टसखेलेवमेवैष प्राण ((0 ॥\\/81118 (0166100. 01411260 0 6810011 १२ ईेरादुपनिषत्सु इतरान्प्राणान्षथक्षथगेव संनिधत्ते ॥ ४ ॥ पायूपस्थेऽपानं च्चुःश्रोत्र सुखनासिकाभ्यां प्राणः स्वयं प्रातिष्ठते मध्ये तु समानः ॥ एष द्येतद्धु तमस्न ससुन्नयति तस्मादेताः सक्षार्चिषो भवन्ति ॥ ५॥ हृदि ल्येष आत्मा ॥ अत्रेतदेकडातं नाडीनां तासां शतं शतमेकेकस्यां दासक्ततिद्रसप्ततिः प्रतिश्ा खानाडीसहस्राणि भवन्लयासु व्यानश्चरति ॥ & ॥ अथेकयो््वं उदानः पुण्येन पुण्यं रोकं नयति पापेन पापसुभाभ्यामेव मचुष्यखोकम्‌ ॥ ७ ॥ आदिलो ह वै बाद्यः प्राण उद्ययेष ह्येनं चा्षुषं प्राणमनुगरह्णानः ॥ प्रथिव्यां या दे वता सेषा पुरुषस्यापानमवष्टभ्यान्तरा यदाकाङ्ञः स समानो वायुर्व्यानः ॥ < ॥ तेजो ह॒ वाव उदानस्तस्मादुपश्ञान्ततेजाः ॥ पुनर्भवमिन्दियेर्मनसि संपद्यमानैः ॥ ९ ॥ यच्चित्तस्तेनैष प्राणमायाति प्राणस्तेजसा युक्तः ॥ सहा त्मना यथासंकद्पितं रोकं नयति ॥ १०॥ य एवं विद्धान्प्राणं वेद्‌ ॥ न हास्यं प्रजा दीयतेऽश्धतो भवति तदेष श्छोकः ॥ ११ ॥ उत्पत्तिमायतिं स्थानं विभुत्वं चेव पञ्चधा ॥ अध्यात्मं चैव प्राणस्य विक्तायाटतमश्चते विन्ञायाग्रत मश्च॒त इति ॥ ५२॥ इति तृतीयः प्रक्षः॥",
+      "roman_transliteration": "atha hainaṃ kosalyaścāścakhāyanaḥ papraccha || bhagavankuta eṣa prāṇo jāyate kathamāyālayassijcharīra ātmānaṃ vā pravibhajya kathaṃ prātiṣṭhate kenoramate kathaṃ bādyamabhidhatte kathamadhyātmamiti || 4 || tasme sa॒dovācāti praśānpṛcchasi rahdhiṣṭho’sīti tasmātte’haṃ vīmi || 2 || ātmana eṣa prāṇo jāyate || ya yeṣā puruṣe chayaitasminnetadātataṃ mano’dhiṛtenāyāyasijcharīre || 3 || yathā sanrāḍevādhikratānviniyuṅka etānprāmānadhitiṣṭasakhelevamevaiṣa prāṇa ((0 ||\\/81118 (0166100. 01411260 0 6810011 12 īerādupaniṣatsu itarānprāṇānṣathakṣathageva saṃnidhatte || 4 || pāyūpasthe’pānaṃ ccuḥśrotra sukhanāsikābhyāṃ prāṇaḥ svayaṃ prātiṣṭhate madhye tu samānaḥ || eṣa dyetaddhu tamasna sasunnayati tasmādetāḥ sakṣārciṣo bhavanti || 5|| hṛdi lyeṣa ātmā || atretadekaḍātaṃ nāḍīnāṃ tāsāṃ śataṃ śatamekekasyāṃ dāsaktatidrasaptatiḥ pratiśā khānāḍīsahasrāṇi bhavanlayāsu vyānaścarati || & || athekayovaṃ udānaḥ puṇyena puṇyaṃ rokaṃ nayati pāpena pāpasubhābhyāmeva macuṣyakhokam‌ || 7 || ādilo ha vai bādyaḥ prāṇa udyayeṣa hyenaṃ cāṣuṣaṃ prāṇamanugarahṇānaḥ || prathivyāṃ yā de vatā seṣā puruṣasyāpānamavaṣṭabhyāntarā yadākāṅñaḥ sa samāno vāyurvyānaḥ || < || tejo ha॒ vāva udānastasmādupaśñāntatejāḥ || punarbhavamindiyermanasi saṃpadyamānaiḥ || 9 || yaccittastenaiṣa prāṇamāyāti prāṇastejasā yuktaḥ || sahā tmanā yathāsaṃkadpitaṃ rokaṃ nayati || 10|| ya evaṃ viddhānprāṇaṃ ved‌ || na hāsyaṃ prajā dīyate’śdhato bhavati tadeṣa śchokaḥ || 11 || utpattimāyatiṃ sthānaṃ vibhutvaṃ ceva pañcadhā || adhyātmaṃ caiva prāṇasya viktāyāṭatamaścate vinñāyāgrata maśca॒ta iti || 52|| iti tṛtīyaḥ prakṣaḥ||",
+      "synonyms": [
+        {
+          "term": "Kauśalya Āśvalāyana",
+          "meaning": "the third questioner"
+        },
+        {
+          "term": "ātman",
+          "meaning": "Self"
+        },
+        {
+          "term": "apāna",
+          "meaning": "downward-moving breath"
+        },
+        {
+          "term": "samāna",
+          "meaning": "equalizing breath"
+        },
+        {
+          "term": "vyāna",
+          "meaning": "pervasive breath"
+        },
+        {
+          "term": "udāna",
+          "meaning": "upward-moving breath"
+        },
+        {
+          "term": "nāḍī",
+          "meaning": "subtle channel"
+        },
+        {
+          "term": "karma",
+          "meaning": "action"
+        }
+      ],
+      "english_translation": "Kauśalya Āśvalāyana asks where prāṇa is born, how it enters the body, how it divides itself, how it stays, and how it leaves. The sage answers: prāṇa arises from the Self. As a shadow follows a person, it is joined to the Self; it enters the body through the activity of mind. Like a king appointing officials, the chief prāṇa assigns the other breaths their functions. Apāna governs the lower apertures; prāṇa is established in the eyes, ears, mouth and nose; samāna is in the middle and distributes food, from which the seven flames arise. The Self is in the heart, from which the channels spread: each principal channel has many branches, and vyāna moves through them. Through one channel udāna rises and leads a person, according to good or bad action, to a good or bad world; with both, to the human world. The sun is the external prāṇa and supports sight; the deity of earth supports apāna; space between them is samāna, and wind is vyāna. Heat is udāna; when it subsides at death, the person enters another birth with the senses gathered into mind. Whatever the person’s thought, prāṇa, joined with heat and the Self, leads them to the world formed by that resolve. Whoever knows prāṇa in this way becomes wise and attains immortality. A closing verse declares that one who knows prāṇa’s origin, arrival, station, sovereignty, fivefold division and relation to the Self attains immortality.",
+      "review_flags": [
+        "The channel count, number of branches and a few phrases at the end of the chapter are difficult to read; retain for direct collation."
+      ]
+    },
+    {
+      "id": "prashna-q4",
+      "kind": "chapter",
+      "locator": "Fourth question: sleep, dream and the resting place of all",
+      "original_sanskrit": "अथ हैनं सोर्यायणी गाग्यैः पम्रच्छ ॥ भगवन्नेतस्मिन्पुरुषे कानि स्वपन्ति कान्यस्मिन्‌ जाग्रति कतर एष देवः स्व्रान्परयति कस्येतत्सुखं भवति कस्मिञ सवं संप्रतिष्ठिता भवन्तीति ॥ १ ॥ तस्मे स होवाच ॥ यथा गार्ग्यं मरीच योऽकंस्यास्तं गच्छतः सव एतस्मिस्तेजोमण्डल एकीभवन्ति ॥ ताः पुनः पुन रदबतः भचरन्त्येवं ह वे तत्सवं परे देवे मनकी भवति ॥ तेन तर्घैष पुरूषो न णोति न परयति न जिघ्रति न रसयते न स्पशते नाभिवदते नादत्ते ना नन्द्यते न विखजते नेयायते स्वपितीत्याचश्चते ॥२॥ प्राणाञ्चय एवेतस्मिन्पुरे जाग्रति गाहपदयो ह वा एषोऽपानो व्यानोऽन्वाहार्यपचनो यद्वार्हपलयास्प्रणी यते प्रणयनादाहवनीयः प्राणः ॥ ३ ॥ यदुच्छरासनिःश्चासावेतावाडृती समं नयतीति स समानः मनो ह वाव यजमान इष्टफलमेवोदानः स एनं यजमा नमहरहव्रह्य गमयति ॥ ४ ॥ अत्रेष देवः खमे महिमानमनुभवति ॥ यदुष ष्टमनुपरयति श्रुतं श्रुतमेवा्थेमनुश्णोति देशदिगन्तरेश्च प्रयनुभूतं पुनः पुनः प्रयनुभवति ट्ट चादृष्टं च श्रुतं चाश्रुतं चानुभूतं चाननुभूतं च सचा सच सवं परयति स्वैः परयति ॥ ५॥ स यदा तेजसाभिभूतो भवययत्रैष देवः ख्वसान्न परयल्यथ तदैतस्िन्छरीरे एतत्सुखं भवति ॥ ६॥ स यथा सोम्य वयांसि वासो वर्षं संप्रतिष्न्ते ॥ एवं इ वै तत्सर्वं पर आत्मनि संप्र तिष्ठते ॥ ७ ॥ षथिवी च पूथिवीमाच्ना चापश्चापोमात्रा च तेजश्च तेजोमाच्रा च वायुश्च वायुमात्रा चाकाराश्चाकाशमात्रा च चक्षुश्च द्रष्टव्यं च श्रोत्रं च श्रो तव्यं च घ्राण च घ्रातव्यं च रसश्च रसयितव्यं च त्व्‌ च स्पैयितथ्यं च वाक 000 ०५।५/2118 0601011. 0101260 0 €6810011 / › मि चच वक्तव्यं च हस्तो चादातव्यं चोपस्थश्वानन्दयितव्यं च पायुश्च विसजयितव्यं च पादा च गन्तव्य च मनश्च मन्तव्यं च जुद्धिश्च बोद्धव्यं चाहङ्कारश्चाहंकतेव्यं च चित्तं च चेतयितव्यं च तेजश्च बिद्योत्तयितव्यं च प्राणश्च विधारयितग्यं च ॥ ८ ॥ एष हि दष्टा स्पष्टा श्रोता घाता रसयिता मन्ता बोद्धा कर्ता बि व्तानात्मा पुरुषः ॥ स परेऽक्षर आत्मनि संप्रतिष्ठते ॥ ९॥ परमेवाक्षरं प्रति प्यते स यो ह वै तदच्छायमदारीरमरो हितं शुभ्रमक्षरं वेदयते यस्तु सोम्य ॥ स सर्वज्ञः सर्वो भवति तदेष शोकः ॥ १० ॥ विज्ञानात्मा सह देवैश्च सवैः म्राणा भूतानि संम्रतिष्ठन्ति यत्र ॥ तदक्षरं वेद्यते यस्तु सोम्य स सर्व्तः स वमेवाविवेरोति ॥ ११ ॥ इति चतुथः प्रश्चः ॥ ४॥ ॑",
+      "roman_transliteration": "atha hainaṃ soryāyaṇī gāgyaiḥ pamraccha || bhagavannetasminpuruṣe kāni svapanti kānyasmin‌ jāgrati katara eṣa devaḥ svrānparayati kasyetatsukhaṃ bhavati kasmiña savaṃ saṃpratiṣṭhitā bhavantīti || 1 || tasme sa hovāca || yathā gārgyaṃ marīca yo’kaṃsyāstaṃ gacchataḥ sava etasmistejomaṇḍala ekībhavanti || tāḥ punaḥ puna radabataḥ bhacarantyevaṃ ha ve tatsavaṃ pare deve manakī bhavati || tena targhaiṣa purūṣo na ṇoti na parayati na jighrati na rasayate na spaśate nābhivadate nādatte nā nandyate na vikhajate neyāyate svapitītyācaścate ||2|| prāṇāñcaya evetasminpure jāgrati gāhapadayo ha vā eṣo’pāno vyāno’nvāhāryapacano yadvārhapalayāspraṇī yate praṇayanādāhavanīyaḥ prāṇaḥ || 3 || yaduccharāsaniḥścāsāvetāvāḍṛtī samaṃ nayatīti sa samānaḥ mano ha vāva yajamāna iṣṭaphalamevodānaḥ sa enaṃ yajamā namaharahavrahya gamayati || 4 || atreṣa devaḥ khame mahimānamanubhavati || yaduṣa ṣṭamanuparayati śrutaṃ śrutamevāthemanuśṇoti deśadigantareśca prayanubhūtaṃ punaḥ punaḥ prayanubhavati ṭṭa cādṛṣṭaṃ ca śrutaṃ cāśrutaṃ cānubhūtaṃ cānanubhūtaṃ ca sacā saca savaṃ parayati svaiḥ parayati || 5|| sa yadā tejasābhibhūto bhavayayatraiṣa devaḥ khvasānna parayalyatha tadaitasincharīre etatsukhaṃ bhavati || 6|| sa yathā somya vayāṃsi vāso varṣaṃ saṃpratiṣnte || evaṃ i vai tatsarvaṃ para ātmani saṃpra tiṣṭhate || 7 || ṣathivī ca pūthivīmācnā cāpaścāpomātrā ca tejaśca tejomācrā ca vāyuśca vāyumātrā cākārāścākāśamātrā ca cakṣuśca draṣṭavyaṃ ca śrotraṃ ca śro tavyaṃ ca ghrāṇa ca ghrātavyaṃ ca rasaśca rasayitavyaṃ ca tv‌ ca spaiyitathyaṃ ca vāka 000 05|5/2118 0601011. 0101260 0 €6810011 / › mi caca vaktavyaṃ ca hasto cādātavyaṃ copasthaśvānandayitavyaṃ ca pāyuśca visajayitavyaṃ ca pādā ca gantavya ca manaśca mantavyaṃ ca juddhiśca boddhavyaṃ cāhaṅkāraścāhaṃkatevyaṃ ca cittaṃ ca cetayitavyaṃ ca tejaśca bidyottayitavyaṃ ca prāṇaśca vidhārayitagyaṃ ca || 8 || eṣa hi daṣṭā spaṣṭā śrotā ghātā rasayitā mantā boddhā kartā bi vtānātmā puruṣaḥ || sa pare’kṣara ātmani saṃpratiṣṭhate || 9|| paramevākṣaraṃ prati pyate sa yo ha vai tadacchāyamadārīramaro hitaṃ śubhramakṣaraṃ vedayate yastu somya || sa sarvajñaḥ sarvo bhavati tadeṣa śokaḥ || 10 || vijñānātmā saha devaiśca savaiḥ mrāṇā bhūtāni saṃmratiṣṭhanti yatra || tadakṣaraṃ vedyate yastu somya sa sarvtaḥ sa vamevāviveroti || 11 || iti catuthaḥ praścaḥ || 4|| ॑",
+      "synonyms": [
+        {
+          "term": "Sauryāyaṇī Gārgya",
+          "meaning": "the fourth questioner"
+        },
+        {
+          "term": "svapna",
+          "meaning": "dream"
+        },
+        {
+          "term": "suṣupti",
+          "meaning": "deep sleep"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "life-breath"
+        },
+        {
+          "term": "udāna",
+          "meaning": "upward breath"
+        },
+        {
+          "term": "gārhapatya",
+          "meaning": "householder’s fire"
+        },
+        {
+          "term": "dakṣiṇāgni",
+          "meaning": "southern sacrificial fire"
+        },
+        {
+          "term": "āhavanīya",
+          "meaning": "offering fire"
+        }
+      ],
+      "english_translation": "Sauryāyaṇī Gārgya asks which powers sleep in a person, which remain awake, who sees dreams, whose happiness is experienced, and in whom all things rest. Pippalāda replies with the image of the sun’s rays gathering into its disk at sunset and spreading again at sunrise: likewise, all things gather into the highest deity, the mind. Then the person neither hears nor sees, smells, tastes, touches, speaks, takes, enjoys, releases or moves; people say that the person sleeps. Yet the life-breaths remain awake in the body. Apāna is the gārhapatya fire, vyāna the southern fire, and prāṇa the āhavanīya, for it is brought forward from the householder’s fire. The balanced breaths are the offerings; samāna distributes them evenly. Mind is the sacrificer, and udāna leads the sacrificer each day to Brahman. In dreams the deity experiences its greatness: it sees again what was seen, hears again what was heard, and re-experiences what was experienced in different places; it also sees what was seen and unseen, heard and unheard, experienced and not experienced, real and unreal. When the person is overcome by light and sees no dreams, happiness arises in the body. As birds return to a tree for shelter, all things rest in the supreme Self: earth and its subtle essence, water, fire, wind, space, the senses and their objects, action faculties, mind, understanding, ego, thought, radiance and prāṇa. The seer, toucher, hearer, smeller, taster, thinker, knower and agent—the conscious person—rests in the imperishable supreme Self. One who knows that imperishable, shadowless, bodiless, colorless, pure reality becomes all-knowing and all. The answer closes by saying all beings and powers rest in that imperishable, which the knower of Brahman realizes everywhere.",
+      "review_flags": [
+        "Technical ritual correspondences and the list of faculties are preserved in translation but may require review; the source’s prose is compressed."
+      ]
+    },
+    {
+      "id": "prashna-q5",
+      "kind": "chapter",
+      "locator": "Fifth question: meditation on the syllable Om",
+      "original_sanskrit": "अथ डेनं शोव्यः सलयकामः पप्रच्छ ॥ स यो ह ॒वैतद्धगवन्मयुष्येषु भ्राय णान्तमोङ्कारमभिध्यायीत ॥ कतमं वाव स तेन लोकं जयतीति ॥ 4 ॥ त स्मे स होवाच ॥ एतद्रे सलयकाम परं चापरं च बह्म यदोंकारस्तस्माद्िद्धानेते नैवायतनेनेकतरमन्वेति ॥२॥ स ययेकमान्रमभिध्यायीत सख तेनेव सं वेदितस्तू्ैमेव जगव्यामभिसपदयते ॥ तश्धचो मनुष्योकमुपनयन्ते स तत्र तपसा ब्रह्मचर्येण द्धया संपन्नो महिमानमनुभवति ॥ ३ ॥ अथ यदि द्टि मात्रेण मनसि संपद्यते सोऽन्तरिश्चं यजुर्भिरसन्नीयते सख सोमलोक स सोम रोके विभूतिमनुभूय पुनरावतेते ॥ ४ ॥ यः पुनरेतच्धिमात्रेणोमित्येतेनेवा क्षरेण परं पुरुषमभिध्यायीत स तेजसि सूर्ये संपन्नः ॥ यथा पादोदरस्त्वचा विनि्युच्यत एवं ह वै स पाप्मना विनिर्मुक्तः स सामभिरनीयते बह्मरोकं स एतस्माजी वघनात्परात्परं पुरिशयं पुरुषमीक्षते ॥ तदेतो श्छोकौ भवतः ॥५॥ तिखो मात्रा खल्युमलयः प्रयुक्ता अन्योन्यसक्ता अनुविप्रयुक्ताः ॥ क्रियासु बा द्याभ्यन्तरमध्यमासु सम्यक्‌ प्रयुक्तासु न कम्पते क्तः ॥ ६ ॥ उरग्भिरेतं यज भिरन्तरिक्षं ससामभियत्तत्कवयो वेद्यन्ते ॥ तमोंकारेणेवायतनेनान्वेति बवि दवान्यत्तच्छान्तमजरमद्तमभयं परं चेति ॥ ७ ॥ इति पञ्चमः प्रश्नः ॥ ५ ॥",
+      "roman_transliteration": "atha ḍenaṃ śovyaḥ salayakāmaḥ papraccha || sa yo ha ॒vaitaddhagavanmayuṣyeṣu bhrāya ṇāntamoṅkāramabhidhyāyīta || katamaṃ vāva sa tena lokaṃ jayatīti || 4 || ta sme sa hovāca || etadre salayakāma paraṃ cāparaṃ ca bahma yadoṃkārastasmādiddhānete naivāyatanenekataramanveti ||2|| sa yayekamānramabhidhyāyīta sakha teneva saṃ veditastūaimeva jagavyāmabhisapadayate || taśdhaco manuṣyokamupanayante sa tatra tapasā brahmacaryeṇa ddhayā saṃpanno mahimānamanubhavati || 3 || atha yadi dṭi mātreṇa manasi saṃpadyate so’ntariścaṃ yajurbhirasannīyate sakha somaloka sa soma roke vibhūtimanubhūya punarāvatete || 4 || yaḥ punaretacdhimātreṇomityetenevā kṣareṇa paraṃ puruṣamabhidhyāyīta sa tejasi sūrye saṃpannaḥ || yathā pādodarastvacā viniyucyata evaṃ ha vai sa pāpmanā vinirmuktaḥ sa sāmabhiranīyate bahmarokaṃ sa etasmājī vaghanātparātparaṃ puriśayaṃ puruṣamīkṣate || tadeto śchokau bhavataḥ ||5|| tikho mātrā khalyumalayaḥ prayuktā anyonyasaktā anuviprayuktāḥ || kriyāsu bā dyābhyantaramadhyamāsu samyak‌ prayuktāsu na kampate ktaḥ || 6 || uragbhiretaṃ yaja bhirantarikṣaṃ sasāmabhiyattatkavayo vedyante || tamoṃkāreṇevāyatanenānveti bavi davānyattacchāntamajaramadtamabhayaṃ paraṃ ceti || 7 || iti pañcamaḥ praśnaḥ || 5 ||",
+      "synonyms": [
+        {
+          "term": "Satyakāma Śaibya",
+          "meaning": "the fifth questioner"
+        },
+        {
+          "term": "oṃkāra",
+          "meaning": "the syllable Om"
+        },
+        {
+          "term": "mātrā",
+          "meaning": "phonetic measure"
+        },
+        {
+          "term": "ṛc",
+          "meaning": "Ṛgvedic verse"
+        },
+        {
+          "term": "yajus",
+          "meaning": "Yajurvedic formula"
+        },
+        {
+          "term": "sāman",
+          "meaning": "Sāmavedic chant"
+        },
+        {
+          "term": "brahmaloka",
+          "meaning": "world of Brahmā"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "Person, Self"
+        }
+      ],
+      "english_translation": "Satyakāma asks what world a person attains by meditating on Om until death. Pippalāda says Om is both the higher and lower Brahman; by this support the knower reaches one or the other. Meditating on one measure of Om, the meditator is quickly reborn in the human world, where austerity, celibacy and faith lead to greatness. Meditating on two measures leads through the Yajus to the intermediate, lunar world; after enjoying its splendor, the meditator returns. But one who meditates on the supreme Person with all three measures of Om becomes united with the sun’s radiance and is freed from evil as a snake sheds its skin. Through the Sāmans the meditator is led to Brahman’s world and sees the supreme Person dwelling in the city beyond the highest. The three measures, when rightly joined or separately applied in outer, inner and intermediate practices, do not lead the knower astray. Through the Ṛc verses one reaches the human world, through the Yajus the intermediate world, and through the Sāmans the world of the seers; the wise reach the peaceful, ageless, immortal, fearless supreme reality by Om alone.",
+      "review_flags": [
+        "The final stanza’s reading is textually difficult in this scan; the translation follows the apparent contrast of the three measures and their proper use."
+      ]
+    },
+    {
+      "id": "prashna-q6",
+      "kind": "chapter",
+      "locator": "Sixth question: the sixteen parts of the Person",
+      "original_sanskrit": "अथ हैनं सुकेशा भारद्वाजः पप्रच्छ ॥ भगवन्हिरण्यनाभः कोसव्यो राजपुत्रो माुपेत्येत प्रश्चमप्रच्छत ॥ षोडशकरुं भारद्वाज पुरषं वेत्थ तमहं ऊमारमचरुवं नाहमिमं वेद यद्यहमिममवेदिषं कथं ते नावक्ष्य मिति समूलो वा एष परिद्यष्यत्ति योऽदरृतमभिवदति तस्मान्नाहोम्यचरतं वक्तु स तूष्णीं रथमारद्य भ्रवचाज ॥ तं त्वा पृच्छामि कासौ पुरुष इति ॥ १॥ तस्मे स होवाच ॥ इहैवान्तःशरीरे सोम्य स पुरुषो यस्मि ज्ेताः षोडशकलाः प्रभवन्तीति ॥२॥ स ईक्षां चक्रे ॥ कस्िज्नहसुत्कान्ते उत्का न्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्टाखामीति ॥३॥ स प्राणमसजत भरा ((0 7५/88 (0661010. 1911260 0 €6817001 ९४ इशाद्युपनिषत्सु णाच्छद्धां खं वायुर्ज्योतिरापः पथिवीन्द्रियं मनोऽन्नमन्नाद्रीर्यं तपो मच्राः क्मेरोका लोकेषु नाम च॥४॥ स यथेमा नयः सखन्दमानाः सञुद्धा यणाः सुद्‌ प्राप्यास्तं गच्छन्ति भियेते चासां नामरूपे समुद्र इत्येवं प्रोच्यते ॥ एवमेवास्य परिद्रष्टुरिमाः षोडशकखाः पुरुषायणाः पुरुषं प्राप्यास्तं गच्छन्ति भियेते तासां नामरूपे पुरूष इत्येवं प्रोच्यते स एषोऽकलोऽद्धतो भवति तदे ख छोकः ॥ ५॥ अरा इव रथनाभो कला यस्मिन्प्रतिष्टिताः ॥ तं चेदयं पुरुषं चेद्‌ यथामा वो ल्युः परिव्यथा इति ॥ ६ ॥ तान्होवाचैतावदेवाहमे तत्परं जह्य वेद्‌ नातः परमस्तीति ॥ ७ ॥ ते तमर्चयन्तस्स्वं हि नः पिता योऽस्रा कमविय्यायाः परं पारं तारयसीति ॥ नमः परमक्षिभ्यो नमः परमक्रभिभ्यः ॥ <.॥ नमः परमर्षिभ्यो नमः परमर्षिभ्यः ॥ इति षष्ठः प्रश्नः ॥ ६ ॥",
+      "roman_transliteration": "atha hainaṃ sukeśā bhāradvājaḥ papraccha || bhagavanhiraṇyanābhaḥ kosavyo rājaputro māupetyeta praścamapracchata || ṣoḍaśakaruṃ bhāradvāja puraṣaṃ vettha tamahaṃ ūmāramacaruvaṃ nāhamimaṃ veda yadyahamimamavediṣaṃ kathaṃ te nāvakṣya miti samūlo vā eṣa paridyaṣyatti yo’darṛtamabhivadati tasmānnāhomyacarataṃ vaktu sa tūṣṇīṃ rathamāradya bhravacāja || taṃ tvā pṛcchāmi kāsau puruṣa iti || 1|| tasme sa hovāca || ihaivāntaḥśarīre somya sa puruṣo yasmi jetāḥ ṣoḍaśakalāḥ prabhavantīti ||2|| sa īkṣāṃ cakre || kasijnahasutkānte utkā nto bhaviṣyāmi kasminvā pratiṣṭhite pratiṣṭākhāmīti ||3|| sa prāṇamasajata bharā ((0 75/88 (0661010. 1911260 0 €6817001 94 iśādyupaniṣatsu ṇācchaddhāṃ khaṃ vāyurjyotirāpaḥ pathivīndriyaṃ mano’nnamannādrīryaṃ tapo macrāḥ kmerokā lokeṣu nāma ca||4|| sa yathemā nayaḥ sakhandamānāḥ sañuddhā yaṇāḥ sud‌ prāpyāstaṃ gacchanti bhiyete cāsāṃ nāmarūpe samudra ityevaṃ procyate || evamevāsya paridraṣṭurimāḥ ṣoḍaśakakhāḥ puruṣāyaṇāḥ puruṣaṃ prāpyāstaṃ gacchanti bhiyete tāsāṃ nāmarūpe purūṣa ityevaṃ procyate sa eṣo’kalo’ddhato bhavati tade kha chokaḥ || 5|| arā iva rathanābho kalā yasminpratiṣṭitāḥ || taṃ cedayaṃ puruṣaṃ ced‌ yathāmā vo lyuḥ parivyathā iti || 6 || tānhovācaitāvadevāhame tatparaṃ jahya ved‌ nātaḥ paramastīti || 7 || te tamarcayantassvaṃ hi naḥ pitā yo’srā kamaviyyāyāḥ paraṃ pāraṃ tārayasīti || namaḥ paramakṣibhyo namaḥ paramakrabhibhyaḥ || <.|| namaḥ paramarṣibhyo namaḥ paramarṣibhyaḥ || iti ṣaṣṭhaḥ praśnaḥ || 6 ||",
+      "synonyms": [
+        {
+          "term": "Sukesha Bhāradvāja",
+          "meaning": "the sixth questioner"
+        },
+        {
+          "term": "ṣoḍaśakala",
+          "meaning": "having sixteen parts"
+        },
+        {
+          "term": "puruṣa",
+          "meaning": "Person, Self"
+        },
+        {
+          "term": "prāṇa",
+          "meaning": "life-breath"
+        },
+        {
+          "term": "śraddhā",
+          "meaning": "faith"
+        },
+        {
+          "term": "ākāśa",
+          "meaning": "space"
+        },
+        {
+          "term": "jyotis",
+          "meaning": "light"
+        },
+        {
+          "term": "anna",
+          "meaning": "food"
+        },
+        {
+          "term": "vīrya",
+          "meaning": "vital power"
+        },
+        {
+          "term": "mantra",
+          "meaning": "sacred formula"
+        },
+        {
+          "term": "karma",
+          "meaning": "action"
+        },
+        {
+          "term": "loka",
+          "meaning": "world"
+        },
+        {
+          "term": "nāman",
+          "meaning": "name"
+        }
+      ],
+      "english_translation": "Sukesha Bhāradvāja recounts that Hiraṇyanābha, a prince of Kosala, asked whether he knew the Person of sixteen parts. Sukesha had answered that he did not, because one who speaks falsely is uprooted along with all that belongs to him. The prince departed silently in his chariot. Sukesha now asks Pippalāda where that Person is. The sage replies that the Person is here within the body, from whom the sixteen parts arise. The Person reflects: “When I depart, what will depart with me? In what will I remain established?” Then the Person projects prāṇa, faith, space, wind, light, water, earth, the senses, mind, food, strength, austerity, sacred formulas, action, worlds and names. Just as rivers flowing toward the sea lose their names and forms and are called only the sea, so these sixteen parts, having reached the Person, disappear into him and lose their separate names and forms; the Person becomes partless and immortal. The parts are established in him like spokes in a wheel’s hub. Pippalāda says that he knows no reality higher than this supreme Brahman. The students worship him as their father who has carried them across ignorance to the farther shore. They bow to the highest seers.",
+      "review_flags": [
+        "The prose records a disputed question about the prince’s departure; certain words and the simile verse are faint, so the source reading needs collation.",
+        "Closing homage and section marker were restored from the directly legible scan; compare spelling of “paramarṣibhyaḥ” in editorial review."
+      ]
+    },
+    {
+      "id": "prashna-closing",
+      "kind": "invocation",
+      "locator": "Closing śānti mantra and colophon",
+      "original_sanskrit": "ॐ भद्रं कर्णेभिः शृणुयाम देवाः भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ॥ स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥ इति प्रश्नोपनिषत्समाप्ता ॥",
+      "roman_transliteration": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ || svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ svasti no bṛhaspatirdadhātu || oṃ śāntiḥ śāntiḥ śāntiḥ || iti praśnopaniṣatsamāptā ||",
+      "synonyms": [
+        {
+          "term": "śāntiḥ",
+          "meaning": "peace"
+        },
+        {
+          "term": "praśna-upaniṣat",
+          "meaning": "Praśna Upaniṣad"
+        },
+        {
+          "term": "samāptā",
+          "meaning": "is completed"
+        }
+      ],
+      "english_translation": "May we hear what is auspicious, O gods, and see what is auspicious, O worshipful ones. With firm limbs and bodies praising you, may we live out the lifespan granted by the gods. May Indra, Pūṣan, Tārkṣya and Bṛhaspati grant us well-being. Om, peace, peace, peace. Thus the Praśna Upaniṣad is completed.",
+      "review_flags": []
+    }
+  ]
+}

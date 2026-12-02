@@ -1,0 +1,195 @@
+{
+  "id": "rudrahridaya",
+  "order": 85,
+  "name_iast": "Rudrahṛdaya",
+  "name_devanagari": "रुद्रहृदय उपनिषद्",
+  "veda": "Kṛṣṇa Yajurveda",
+  "source": {
+    "source_id": "nirnaya-sagara-108-1917",
+    "edition": "Īśādy-aṣṭottaraśatopaniṣadaḥ, 2nd ed., Nirṇaya Sāgara Press, Bombay, 1917",
+    "scan_pages": [
+      484,
+      486
+    ],
+    "printed_pages": [
+      470,
+      472
+    ],
+    "verification": "OCR title, text, peace formula, and explicit colophon bounded between Bhāvanā and Yogakuṇḍalinī; page estimate based on adjacent folios and must be visually verified.",
+    "source_boundaries": "Begins with Rudrahṛdaya title and opening verse after Bhāvanā; ends at explicit colophon before Yogakuṇḍalinī."
+  },
+  "translation_status": "first_pass_complete",
+  "review_status": "needs_collation",
+  "records": [
+    {
+      "id": "rudrahridaya-section-1",
+      "kind": "section",
+      "locator": "Teaching section 1",
+      "original_sanskrit": "सुद्रहटदयोपनिषत्‌ ॥ ८८ ॥\nयद्रदह्य रसुद्रहृदयमहाविदयाप्रका हितम्‌ ।\nतद्रद्यमाच्रावस्थानपद्वीमधुना भजे ॥ 4॥\nॐ सह नाववत्विति शान्तिः ॥\nदरिः ॐ हदयं ण्डली भसमरद्राक्षगणद्‌ शनम्‌ । तारसारं महावाक्यं\nपञ्चव्रह्याननिहोत्रकम्‌ ॥ १ ॥ प्रणम्य शिरसा पादौ शको व्यासमुवाच ह।\nको देवः सं्वदेवेषु कस्सिन्देवाश्च सर्वेशः ॥ २ ॥ कसय शुश्रूपणान्निव्यं प्रीता\nदेवा भवन्ति मे । तस्य तद्वचनं श्रुत्वा प्रत्युवाच पिता छ्ुकम्‌ ॥ ३ ॥ सर्व.\nदेवार्मको इद्रः स्वँ देवाः दिवातमकाः । रद्रस दक्षिणे पाच रवित्रह्या\nत्रयोऽप्मयः ॥४॥ वामपाश्च उमा देवी विष्णुः सोमोऽपि ते ज्रयः । या उमा\nसा स्वयं विष्णुर्यो विष्णुः स दहि चन्द्रमाः ॥५॥ ये नमस्यन्ति गोविन्दं ते\nनमस्यन्ति शाकरम्‌ । येऽचयन्ति हरिं भक्त्या तेऽचयन्ति वृषध्वजम्‌ ॥ ६ ॥\nये द्विषन्ति विरूपाश्च ते द्विषन्ति जनादैनम्‌ । ये सुद्र नाभिजानन्ति ते न\nजानन्ति केशवम्‌ ॥ ७ ॥ रद्रास्प्रव्ेते बीजं बीजयो निजनादनः । यो रुद्रः खं\nस्वय ब्रह्मा यो ब्रह्मा स इताद्रनः ॥ ८ ॥ बह्यविष्णुमयो इद्र अभ्रीषोमात्मकं",
+      "roman_transliteration": "sudrahaṭadayopaniṣat‌ || 88 ||\nyadradahya rasudrahṛdayamahāvidayāprakā hitam‌ |\ntadradyamācrāvasthānapadvīmadhunā bhaje || 4||\noṃ saha nāvavatviti śāntiḥ ||\ndariḥ oṃ hadayaṃ ṇḍalī bhasamaradrākṣagaṇad‌ śanam‌ | tārasāraṃ mahāvākyaṃ\npañcavrahyānanihotrakam‌ || 1 || praṇamya śirasā pādau śako vyāsamuvāca ha|\nko devaḥ saṃvadeveṣu kassindevāśca sarveśaḥ || 2 || kasaya śuśrūpaṇānnivyaṃ prītā\ndevā bhavanti me | tasya tadvacanaṃ śrutvā pratyuvāca pitā chukam‌ || 3 || sarva.\ndevārmako idraḥ svam̐ devāḥ divātamakāḥ | radrasa dakṣiṇe pāca ravitrahyā\ntrayo’pmayaḥ ||4|| vāmapāśca umā devī viṣṇuḥ somo’pi te jrayaḥ | yā umā\nsā svayaṃ viṣṇuryo viṣṇuḥ sa dahi candramāḥ ||5|| ye namasyanti govindaṃ te\nnamasyanti śākaram‌ | ye’cayanti hariṃ bhaktyā te’cayanti vṛṣadhvajam‌ || 6 ||\nye dviṣanti virūpāśca te dviṣanti janādainam‌ | ye sudra nābhijānanti te na\njānanti keśavam‌ || 7 || radrāspravete bījaṃ bījayo nijanādanaḥ | yo rudraḥ khaṃ\nsvaya brahmā yo brahmā sa itādranaḥ || 8 || bahyaviṣṇumayo idra abhrīṣomātmakaṃ",
+      "synonyms": [
+        {
+          "term": "Rudra",
+          "meaning": "the fierce and auspicious Lord, identified here with reality as a whole"
+        },
+        {
+          "term": "Umā",
+          "meaning": "the Goddess, paired with Rudra as manifest power"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable Brahman"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "the witnessing consciousness"
+        }
+      ],
+      "english_translation": "The opening verse honors the knowledge of Rudra that reveals Brahman, and the text invokes peace. Śuka asks Vyāsa which deity is supreme and how the gods may be pleased. Vyāsa teaches that Rudra is the essence of all the gods: Brahmā, Viṣṇu, Agni, Soma, Umā, and the entire moving and unmoving world are forms of one reality. Those who worship Govinda worship Śaṅkara; those who understand Rudra know Keśava. The text pairs Rudra and Umā throughout the cosmos and teaches that the visible is Umā’s manifest form, while the unmanifest is Maheśvara. Knowing the individual Self, inner Self, and supreme Self as one leads beyond division.",
+      "review_flags": [
+        "1917 OCR transcription; severe character corruption in several verses requires scan collation.",
+        "Section boundaries are editorial groupings within the continuous source, not printed khāṇḍas."
+      ]
+    },
+    {
+      "id": "rudrahridaya-section-2",
+      "kind": "section",
+      "locator": "Teaching section 2",
+      "original_sanskrit": "जगत्‌ । पुलिङ्ग सर्वमीशानं खीखिङ्गं भगवयव्युमा ॥ ९ ॥ उमादद्रात्मिकाः\nसवो, प्रजाः स्थावरजङ्गमाः । व्यक्तं सर्वमुमारूपमव्यक्तं तु महेश्वरम्‌ ॥ १० ॥\nउमा शकरयोगो यः स योगो विष्णुरुच्यते । यस्तु तस्मे नमस्कारं ऊर्याद्क्तिख-\n११४९ ॥ ११ ॥ आस्मानं परमात्मानमन्तरात्मानमेव च । ज्ञात्वा त्रिवि.\n= वाशेत्‌ ॥ १२ ॥ अन्तरार्मा भवेद्रह्या प्रमास्मा\nम मूस ५ १ दिष्णुरामा सनातनः ॥ १३ ॥ अख तरेरोक्य-\n॥ ९४ ॥ का चिष्ु १,६ जभ मध्यं तथा मूलं बिष्णुव्रह्ममहेश्वराः\nरुद्रेण मूतिरेका रि कृता । नषा कारणे त॒ मदेश्वरः । प्रयोजना\nज्ञानं पितामहः । श्रीसद्र्‌ श य धमो रद्र जगद्िष्णुः सतै\nकीतनात्सवैदेवस्य सवैपापैः प्रमुच्यते । = ख ब्रूयाद्विचक्षणः ॥ < 5\nमो नमः ॥ १७। ।रुढो नर उसा नारी तस्मे तै\nन । रुद्रो व्रह्मा उमा वाणी तसमै ॐ, रुद्रो\nविष्णुरुमा रक्ष्मीस्तसरे तये नमो नमः ॥ कि\nतस तस्ये नमो नमः । रुदः सोम उमा ता 0. उमा छा\nरद्रौ दिवा उमा रावरिलसे तथे प रा तस्मे तस्ये नमो नमः ॥१९॥\nन॒मः} ससे\nलस्य नमो नमः ॥ २० ॥ रुदो वदिरुमा स्वाहा ५५ 1 |\nर्ट वेद्‌ उमा शाखं तस्मे तस्थै नमो नमः ॥ २१ ॥ रुद्रो वृश्च उमा वटी",
+      "roman_transliteration": "jagat‌ | puliṅga sarvamīśānaṃ khīkhiṅgaṃ bhagavayavyumā || 9 || umādadrātmikāḥ\nsavo, prajāḥ sthāvarajaṅgamāḥ | vyaktaṃ sarvamumārūpamavyaktaṃ tu maheśvaram‌ || 10 ||\numā śakarayogo yaḥ sa yogo viṣṇurucyate | yastu tasme namaskāraṃ ūryādktikha-\n1149 || 11 || āsmānaṃ paramātmānamantarātmānameva ca | jñātvā trivi.\n= vāśet‌ || 12 || antarārmā bhavedrahyā pramāsmā\nma mūsa 5 1 diṣṇurāmā sanātanaḥ || 13 || akha tarerokya-\n|| 94 || kā ciṣu 1,6 jabha madhyaṃ tathā mūlaṃ biṣṇuvrahmamaheśvarāḥ\nrudreṇa mūtirekā ri kṛtā | naṣā kāraṇe ta॒ madeśvaraḥ | prayojanā\njñānaṃ pitāmahaḥ | śrīsadr‌ śa ya dhamo radra jagadiṣṇuḥ satai\nkītanātsavaidevasya savaipāpaiḥ pramucyate | = kha brūyādvicakṣaṇaḥ || < 5\nmo namaḥ || 17| |ruḍho nara usā nārī tasme tai\nna | rudro vrahmā umā vāṇī tasamai oṃ, rudro\nviṣṇurumā rakṣmīstasare taye namo namaḥ || ki\ntasa tasye namo namaḥ | rudaḥ soma umā tā 0. umā chā\nradrau divā umā rāvarilase tathe pa rā tasme tasye namo namaḥ ||19||\nna॒maḥ} sase\nlasya namo namaḥ || 20 || rudo vadirumā svāhā 55 1 |\nrṭa ved‌ umā śākhaṃ tasme tasthai namo namaḥ || 21 || rudro vṛśca umā vaṭī",
+      "synonyms": [
+        {
+          "term": "Rudra",
+          "meaning": "the fierce and auspicious Lord, identified here with reality as a whole"
+        },
+        {
+          "term": "Umā",
+          "meaning": "the Goddess, paired with Rudra as manifest power"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable Brahman"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "the witnessing consciousness"
+        }
+      ],
+      "english_translation": "The teaching identifies the Trimūrti as expressions of one cause and declares the unity of Rudra and Viṣṇu. A sequence of paired invocations presents Rudra with Umā as the Veda and its branches, tree and vine, fragrance and flower, and sacred seat. The worshipper salutes the all-deity Rudra repeatedly. The supreme, eternal ground is beyond speech and mind; when known, everything is known because nothing exists apart from it.",
+      "review_flags": [
+        "1917 OCR transcription; severe character corruption in several verses requires scan collation.",
+        "Section boundaries are editorial groupings within the continuous source, not printed khāṇḍas."
+      ]
+    },
+    {
+      "id": "rudrahridaya-section-3",
+      "kind": "section",
+      "locator": "Teaching section 3",
+      "original_sanskrit": "तस्मे तस्थै नमो नमः । रुद्रो गन्ध उमा पुष्पं तस्मे तस्ये नमो नमः ॥२२॥\nरुद्रोऽथ अक्षरः सोमा तस्मै तस्थै नमो नमः । रुद्रो शिङ्गसुमा पीठं तसे\nतस्ये नमो नमः ॥ २३ ॥ सर्वदेवात्मकं रुद्रं नमस्कुयत्ए्थक्णथक्‌ । एभि-\n॑च्रपदैरेव नमस्यामीशपार्वतीम्‌ ॥ २४ ॥ यत्रयत्र भवेत्सार्धमिमं मच्रसु-\nदीरयेत्‌ । बह्मा जलमध्ये ठ सर्वपापैः भ्रसुच्यते ॥ २५ ॥ सवौधिष्टानम-\nन्द्रं परं ह्म सनातनम्‌ । ५.७ तद्‌वाञ्नसगो चरम्‌ ॥ २६ ॥\nतस्मिन्सुविदिते सर्वं विज्ञातं स्यादिदं शुक । तदात्मकस्वात्सर्वसख तस्माद्धिजनं\nनहि कचित्‌ ॥ २७ ॥ द्वे विये वेदितव्ये हि परा चेवापरा च ते। तत्रापरा\nत विधेषा ऋग्वेदो यजुरेव च ॥ २८ ॥ सामवेदस्तथाथर्ववेद्‌ः शिक्षा सुनी-\nशवर । कल्पो व्याकरणं चेव निरुक्तं छन्द एव च ॥ २९ ॥ ज्योतिषं च तथा-\nनात्मविषया अपि बुद्धयः । अथषा परमा विद्या ययात्मा परमाक्षरम्‌ ॥३०॥\nयत्तदद्वेरयमम्राद्यमगोत्रं रूपवजितम्‌ । अचक्षुः ्रोत्रमलयथ॑ तदपाणिपदं तथा\n॥ ३१ ॥ नियं विशं सर्वगतं सुसुक्ष्म च तदव्ययम्‌ । तद्धूतयोनिं पदयन्ति",
+      "roman_transliteration": "tasme tasthai namo namaḥ | rudro gandha umā puṣpaṃ tasme tasye namo namaḥ ||22||\nrudro’tha akṣaraḥ somā tasmai tasthai namo namaḥ | rudro śiṅgasumā pīṭhaṃ tase\ntasye namo namaḥ || 23 || sarvadevātmakaṃ rudraṃ namaskuyatethakṇathak‌ | ebhi-\n॑crapadaireva namasyāmīśapārvatīm‌ || 24 || yatrayatra bhavetsārdhamimaṃ macrasu-\ndīrayet‌ | bahmā jalamadhye ṭha sarvapāpaiḥ bhrasucyate || 25 || savaudhiṣṭānama-\nndraṃ paraṃ hma sanātanam‌ | 5.7 tad‌vāñnasago caram‌ || 26 ||\ntasminsuvidite sarvaṃ vijñātaṃ syādidaṃ śuka | tadātmakasvātsarvasakha tasmāddhijanaṃ\nnahi kacit‌ || 27 || dve viye veditavye hi parā cevāparā ca te| tatrāparā\nta vidheṣā ṛgvedo yajureva ca || 28 || sāmavedastathātharvaved‌ḥ śikṣā sunī-\nśavara | kalpo vyākaraṇaṃ ceva niruktaṃ chanda eva ca || 29 || jyotiṣaṃ ca tathā-\nnātmaviṣayā api buddhayaḥ | athaṣā paramā vidyā yayātmā paramākṣaram‌ ||30||\nyattadadverayamamrādyamagotraṃ rūpavajitam‌ | acakṣuḥ rotramalayatha॑ tadapāṇipadaṃ tathā\n|| 31 || niyaṃ viśaṃ sarvagataṃ susukṣma ca tadavyayam‌ | taddhūtayoniṃ padayanti",
+      "synonyms": [
+        {
+          "term": "Rudra",
+          "meaning": "the fierce and auspicious Lord, identified here with reality as a whole"
+        },
+        {
+          "term": "Umā",
+          "meaning": "the Goddess, paired with Rudra as manifest power"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable Brahman"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "the witnessing consciousness"
+        }
+      ],
+      "english_translation": "The text distinguishes higher from lower knowledge. The Vedas and their ancillary disciplines are lower knowledge; the higher is that by which the imperishable is realized. Brahman is unborn, without lineage or form, beyond the senses, eternal, all-pervading, subtle, and the source of beings. The wise see it within the Self. From it the world arises, is sustained, and is resolved. Knowledge alone destroys saṃsāra; therefore the seeker approaches a teacher grounded in Brahman and receives the knowledge that awakens the Self.",
+      "review_flags": [
+        "1917 OCR transcription; severe character corruption in several verses requires scan collation.",
+        "Section boundaries are editorial groupings within the continuous source, not printed khāṇḍas."
+      ]
+    },
+    {
+      "id": "rudrahridaya-section-4",
+      "kind": "section",
+      "locator": "Teaching section 4",
+      "original_sanskrit": "धीरा आत्मानमात्मनि ॥ ३२ ॥ यः सर्वज्ञः सर्वविद्यो यस्य ज्ञानमयं तपः ।\nतस्मादत्रान्नरूपेण जायते जगदावलिः ॥ २२ ॥ सल्यवद्धाति तत्सर्वं रञ्जस\nपैवदास्थितम्‌ । तदेतदक्षरं सलं तद्विज्ञाय बिसुच्यते ॥ ३४ ॥ ज्ञानेनैव हि\nसंसारविनाशो नेव कमेण । श्रोत्रियं ब्रह्मनिष्ठं खगुरं गच्छेयथाविधि ॥२५॥\n` गरुससर परां विद्यां दचाद्रह्यात्मबोधिनीम्‌ । गुहायां निहितं साक्षादक्षरं\nवेद्‌ चेन्नरः ॥ २३ ॥ चत्वाऽविद्यामहाम्रन्थि शिवं गच्छेत्सनातनम्‌ । तदे\nतद्टतं सदयं तदोद्धव्यं सुसुश्चभिः ॥ ३७ ॥ धनुस्तारं शारो ह्यात्मा ब्रह्म\nतद्ष्यञुच्यते । अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत्‌ ॥ ३८ ॥ रक्ष्यं सर्व-\nगतं चेव शरः सर्वेगतो सुखः । वेद्धा स्वगतैव हिवरक्यं न संशयः\n1 क्ष्यं न संहायः\n॥ ३९ ॥ न तत्र चन्द्ाकेवपुः भकाशते न वाम्ति वाताः सकला देवताश्च ।\nस एष देवः इृतभावभूतः स्वयं विशुद्धो विरजः प्रकादाते ॥ ४० ॥ दौ\n। सुपर्णो शरीरेऽसि्जीवेश्ञाख्यो सह्‌ स्थितो | तयोर्जावः फट भुङ्ख\nन महेश्वर :॥ ७१ ॥ केवरं साक्षिरूपेण विना भोगं सहर | प्रकाशते",
+      "roman_transliteration": "dhīrā ātmānamātmani || 32 || yaḥ sarvajñaḥ sarvavidyo yasya jñānamayaṃ tapaḥ |\ntasmādatrānnarūpeṇa jāyate jagadāvaliḥ || 22 || salyavaddhāti tatsarvaṃ rañjasa\npaivadāsthitam‌ | tadetadakṣaraṃ salaṃ tadvijñāya bisucyate || 34 || jñānenaiva hi\nsaṃsāravināśo neva kameṇa | śrotriyaṃ brahmaniṣṭhaṃ khaguraṃ gaccheyathāvidhi ||25||\n` garusasara parāṃ vidyāṃ dacādrahyātmabodhinīm‌ | guhāyāṃ nihitaṃ sākṣādakṣaraṃ\nved‌ cennaraḥ || 23 || catvā’vidyāmahāmranthi śivaṃ gacchetsanātanam‌ | tade\ntadṭataṃ sadayaṃ tadoddhavyaṃ susuścabhiḥ || 37 || dhanustāraṃ śāro hyātmā brahma\ntadṣyañucyate | apramattena veddhavyaṃ śaravattanmayo bhavet‌ || 38 || rakṣyaṃ sarva-\ngataṃ ceva śaraḥ sarvegato sukhaḥ | veddhā svagataiva hivarakyaṃ na saṃśayaḥ\n1 kṣyaṃ na saṃhāyaḥ\n|| 39 || na tatra candākevapuḥ bhakāśate na vāmti vātāḥ sakalā devatāśca |\nsa eṣa devaḥ iṛtabhāvabhūtaḥ svayaṃ viśuddho virajaḥ prakādāte || 40 || dau\n| suparṇo śarīre’sijīveśñākhyo sah‌ sthito | tayorjāvaḥ phaṭa bhuṅkha\nna maheśvara :|| 71 || kevaraṃ sākṣirūpeṇa vinā bhogaṃ sahara | prakāśate",
+      "synonyms": [
+        {
+          "term": "Rudra",
+          "meaning": "the fierce and auspicious Lord, identified here with reality as a whole"
+        },
+        {
+          "term": "Umā",
+          "meaning": "the Goddess, paired with Rudra as manifest power"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable Brahman"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "the witnessing consciousness"
+        }
+      ],
+      "english_translation": "The Self is taught through bow, arrow, and target: Oṃ is the bow, the Self the arrow, and Brahman the target. With undistracted attention the seeker becomes one with the target. The sun, moon, and winds do not illuminate that supreme light; it shines by itself, pure and stainless. Two birds, the individual enjoyer and the witnessing Lord, dwell in the body; the first experiences the fruit, while the second shines as witness. Their separation is imagined through māyā, like space divided by pots. In truth, Śiva alone is present. The knower of this nondual ground neither grieves nor rejoices and reaches supreme bliss.",
+      "review_flags": [
+        "1917 OCR transcription; severe character corruption in several verses requires scan collation.",
+        "Section boundaries are editorial groupings within the continuous source, not printed khāṇḍas."
+      ]
+    },
+    {
+      "id": "rudrahridaya-section-5",
+      "kind": "section",
+      "locator": "Teaching section 5",
+      "original_sanskrit": "स्वयं भेदः कट्पितो मायया तयोः ॥ ४२ ॥ घटाकारामराकालौ यथाकाश-\nस 1 परमो जीवरिवरूपेण कटिपतौ ॥ ७३ ॥ तत्वतश्च रिवः\nदेका सर्वदा खल भयते बसत 1.\nठका सवय, लं ॥ ४.२ ॥ तकेतश्च प्रमाणाच्च विदेकत्वन्यवस्थितेः । चिदे-\n१ चित्रशे्रः २ कारा भित न\n४८० इेशाद्युपनिषत्सु-\nकत्वपरिक्ञाने न शोचति न सुद्यति ॥ ४६ ॥ अद्वैतं परमानन्दं दिवं याति\nतु केवलम्‌ ॥ ४७ ॥ अधिष्टानं समस्तस्य जगतः सलयविद्धनम्‌ 1 अहम-\nसीति निश्चि वीतशोको भवेन्मुनिः ॥ ४८ ॥ स्वशरीरे स्वयं ज्योतिस्स्वरूपं\nस्वैसाक्षिणम्‌ । क्षीणदोषाः प्रपरयन्ति नेतरे माययावृताः ॥ ४९॥ एवं\nरूपपरिक्तानं यस्यासि परयोगिनः । कुत्र विद्धमनं नासि तस्य पूणीस्नरू-\nपिणः ॥ ५० ॥ जाकारमेकं संपूर्णं कुत्रचिन्नैव गच्छति । तदर्स्वात्मपरित्तानी\nङत्रविननैव गच्छति ॥ ५१ ॥ सयो हवै तत्परमं ब्रह्मयो वेद्‌ वे ुनिः। `\nबरद्यव भवति स्वस्थः सचिदानन्दमातृकः ॥ ५२ ॥ इद्युपनिषत्‌ ॥ ॥ ॐ\nसह नाववत्विति शान्तिः ॥ हरिः ॐ तत्सत्‌ ॥\nइति रद्रहृद्योपनिषत्समाक्ता ॥",
+      "roman_transliteration": "svayaṃ bhedaḥ kaṭpito māyayā tayoḥ || 42 || ghaṭākārāmarākālau yathākāśa-\nsa 1 paramo jīvarivarūpeṇa kaṭipatau || 73 || tatvataśca rivaḥ\ndekā sarvadā khala bhayate basata 1.\nṭhakā savaya, laṃ || 4.2 || taketaśca pramāṇācca videkatvanyavasthiteḥ | cide-\n1 citraśeraḥ 2 kārā bhita na\n480 ieśādyupaniṣatsu-\nkatvaparikñāne na śocati na sudyati || 46 || advaitaṃ paramānandaṃ divaṃ yāti\ntu kevalam‌ || 47 || adhiṣṭānaṃ samastasya jagataḥ salayaviddhanam‌ 1 ahama-\nsīti niści vītaśoko bhavenmuniḥ || 48 || svaśarīre svayaṃ jyotissvarūpaṃ\nsvaisākṣiṇam‌ | kṣīṇadoṣāḥ praparayanti netare māyayāvṛtāḥ || 49|| evaṃ\nrūpapariktānaṃ yasyāsi parayoginaḥ | kutra viddhamanaṃ nāsi tasya pūṇīsnarū-\npiṇaḥ || 50 || jākāramekaṃ saṃpūrṇaṃ kutracinnaiva gacchati | tadarsvātmaparittānī\nṅatravinanaiva gacchati || 51 || sayo havai tatparamaṃ brahmayo ved‌ ve uniḥ| `\nbaradyava bhavati svasthaḥ sacidānandamātṛkaḥ || 52 || idyupaniṣat‌ || || oṃ\nsaha nāvavatviti śāntiḥ || hariḥ oṃ tatsat‌ ||\niti radrahṛdyopaniṣatsamāktā ||",
+      "synonyms": [
+        {
+          "term": "Rudra",
+          "meaning": "the fierce and auspicious Lord, identified here with reality as a whole"
+        },
+        {
+          "term": "Umā",
+          "meaning": "the Goddess, paired with Rudra as manifest power"
+        },
+        {
+          "term": "akṣara",
+          "meaning": "the imperishable Brahman"
+        },
+        {
+          "term": "praṇava",
+          "meaning": "the sacred syllable Oṃ"
+        },
+        {
+          "term": "sākṣin",
+          "meaning": "the witnessing consciousness"
+        }
+      ],
+      "english_translation": "The foundation of the world is the true, undivided reality. “I am That”: knowing this, the sage is free from sorrow. Those whose faults have been exhausted behold the self-luminous witness within their own body. The one who realizes this fullness is established in existence, consciousness, and bliss. The text concludes with the Saha nāvavatu peace invocation, Hariḥ Oṃ, and the colophon: thus ends the Rudrahṛdaya Upaniṣad.",
+      "review_flags": [
+        "1917 OCR transcription; severe character corruption in several verses requires scan collation.",
+        "Section boundaries are editorial groupings within the continuous source, not printed khāṇḍas."
+      ]
+    }
+  ]
+}
