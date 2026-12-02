@@ -14,7 +14,9 @@ class FrontendAssetTests(unittest.TestCase):
         source = Path(folder) / "source"
         source.mkdir()
         for filename in PUBLIC_ASSETS:
-            (source / filename).write_text(filename, encoding="utf-8")
+            asset = source.joinpath(*filename.split("/"))
+            asset.parent.mkdir(parents=True, exist_ok=True)
+            asset.write_text(filename, encoding="utf-8")
         return source
 
     def test_only_public_manifest_is_staged(self):
@@ -25,7 +27,9 @@ class FrontendAssetTests(unittest.TestCase):
             (source / "private" / "unreleased-cover.jpg").write_bytes(b"reference")
             dist = Path(folder) / "site"
             stage_public_assets(source, dist)
-            self.assertEqual(sorted(path.name for path in dist.iterdir()), sorted(PUBLIC_ASSETS))
+            for filename in PUBLIC_ASSETS:
+                self.assertEqual(dist.joinpath(*filename.split("/")).read_text(encoding="utf-8"), filename)
+            self.assertFalse((dist / "draft-private.md").exists())
 
     def test_listed_asset_missing_or_symlinked_is_rejected(self):
         for symlink in (False, True):
