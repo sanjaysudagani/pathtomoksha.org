@@ -9,13 +9,13 @@ from ramayana_titles import load_sarga_titles
 
 DATA_DIR = Path(__file__).resolve().parents[1] / 'assets/ramayana'
 DATA_FILES = (
-    ('bala', '0c992677d3e197b8a1a2cec514cbf50c7f7b7d94051ec6581867e415caadb32b'),
-    ('ayodhya', '89b65e672c3a609e923eddb2c4d5fef3b58d73e13c0996015590070b3d69224d'),
-    ('aranya', 'dc87544998c6a20bf9827d185a22be4128eb65ae7fb00f8275bbe263e8733143'),
-    ('kishkindha', 'f968e829f2904c844fddf543f2043c88a671d39dcce548f8939e5395d222a0c1'),
-    ('sundara', 'b47b7dd87b4dcdcd2e4fd324d7057d9c15510087afa1a56f91fcceeb7dba7539'),
-    ('yuddha', '828a792dd1ffca13076feaa6f4d4ef98538eac0ec0e3768e6a9fa669f279d455'),
-    ('uttara', '248c0306b1b2fec70e73bb5f8897ed65fd013714bf0d1884a0679eb08b2014a3'),
+    ('bala', 'bdd3e7bf7d4fb8fae64279eedb1c76cfb08745a6ce818f1fe0ba547680085b59'),
+    ('ayodhya', 'ed59df8ba78d88cbb33d1764e7ac7ea70d0de61f550b4290b50d3c3d4c61ef81'),
+    ('aranya', '89f4533fa03c8e52c40222bcde715a1c19fc37629b8a41e4160f90da098a8230'),
+    ('kishkindha', '6cd2f75270991ee612cb29cc223a8e44ba2e6b8ba9af41852e473b9cc2dacbaa'),
+    ('sundara', '6e5b005b86440f8e9ea054bca68e3c0078d0f51f3269b3ddff49fede41b18cab'),
+    ('yuddha', 'aca5afa08b120659f3bd42451a314a6c7b4133cfee2a2ab3966b2facd0a2f9d7'),
+    ('uttara', '774ec3999f124486782066deb5bcbb9dd61731cb5117b7a717c4a2e85f0881ce'),
 )
 SOURCE_NOTE = ('English translation by Sanjay Sudagani, presented as a first-pass draft without independent specialist review. '
                'Sanskrit and Roman transliteration follow the electronic Baroda Critical Edition text identified in the supplied manuscript '
