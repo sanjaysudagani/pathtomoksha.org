@@ -73,7 +73,7 @@ def layer_controls():
     choices = (('sa', 'Sanskrit'), ('iast', 'IAST transliteration'),
                ('glosses', 'Word meanings'), ('english', 'English translation'))
     checks = ''.join(f'<label><input type="checkbox" id="show-{key}"'
-                     + (' checked' if key == 'english' else '')
+                     + (' checked' if key in ('sa', 'glosses', 'english') else '')
                      + f'> <span>{label}</span></label>' for key, label in choices)
     return ('<fieldset class="layers"><legend>Choose reading layers</legend>' + checks + '</fieldset>'
             + '<p class="reader-layer-status" role="status" aria-live="polite"></p>')
@@ -162,7 +162,7 @@ def build_ramayana(page):
          '<span aria-current="page">Rāmāyaṇa</span></nav>'
          '<section class="page-intro ramayana-hero"><div class="ramayana-hero-copy"><p class="eyebrow">The timeless Itihāsa · Seven kāṇḍas</p>'
          '<h1>Vālmīki Rāmāyaṇa</h1><p class="native-title" lang="sa">रामायणम्</p>'
-         '<p>A chapter-by-chapter journey through Rāma’s story. Read each passage in English, or reveal the Sanskrit, transliteration and word meanings as you go.</p>'
+         '<p>A chapter-by-chapter journey through Rāma’s story. Read the Sanskrit, word-to-word meanings and English together, and reveal the Roman transliteration when you need it.</p>'
          '<p class="reading-index-note">Where no individual Sarga title is attested in this edition’s project data, English headings are descriptive editorial reading aids, not titles attributed to Vālmīki. Kāṇḍa and Sarga numbering follow the selected edition.</p>'
          '<div class="ramayana-hero-actions"><a class="primary" href="/ramayana/bala/sarga-001/">Begin reading <span aria-hidden="true">→</span></a>'
          '<a class="text-link" href="#ramayana-kandas">Explore the seven kāṇḍas ↓</a></div>'

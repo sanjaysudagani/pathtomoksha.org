@@ -308,24 +308,22 @@ try {
       assert.equal(await evaluate('document.querySelectorAll(".ramayana-sarga-list > li:not([hidden])").length'), 4);
       await navigate('/ramayana/bala/sarga-001/');
       const state = () => evaluate(`Object.fromEntries(['sa','iast','glosses','english'].map(key => [key, getComputedStyle(document.querySelector('.ramayana-layer--' + key)).display !== 'none']))`);
-      assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
+      assert.deepEqual(await state(), { sa: true, iast: false, glosses: true, english: true });
       assert(await evaluate('document.querySelector(".ramayana-translation-row").innerText.includes("bala-1-1-1:")'));
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display'), 'inline');
       assert(await evaluate('!document.querySelector(".ramayana-layer--english h3")'));
       await click('#show-sa');
       await click('#show-iast');
-      assert.deepEqual(await state(), { sa: true, iast: true, glosses: false, english: true });
+      assert.deepEqual(await state(), { sa: false, iast: true, glosses: true, english: true });
       await click('#show-glosses');
       await click('#show-english');
-      assert.deepEqual(await state(), { sa: true, iast: true, glosses: true, english: false });
-      await click('#show-sa');
+      assert.deepEqual(await state(), { sa: false, iast: true, glosses: false, english: false });
       await click('#show-iast');
-      await click('#show-glosses');
       assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
       assert.match(await evaluate('document.querySelector(".reader-layer-status").textContent'), /English/);
       await navigate('/ramayana/bala/sarga-002/');
       assert.deepEqual(await state(), { sa: false, iast: false, glosses: false, english: true });
-      await evaluate('localStorage.removeItem("path-to-moksha:ramayana-layers:1")');
+      await evaluate('localStorage.removeItem("path-to-moksha:ramayana-layers:2")');
     }),
     test('Keyboard access: skip link, filter, escape to clear, and text-switch navigation', async () => {
       await navigate('/');

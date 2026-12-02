@@ -4,7 +4,7 @@
 
   const SETTINGS_KEY = 'path-to-moksha:reader-settings:1';
   const BOOKMARK_KEY = 'path-to-moksha:bookmark:1';
-  const RAMAYANA_LAYERS_KEY = 'path-to-moksha:ramayana-layers:1';
+  const RAMAYANA_LAYERS_KEY = 'path-to-moksha:ramayana-layers:2';
   const sizes = ['standard', 'large', 'extra-large'];
   const labels = ['Standard', 'Large', 'Extra large'];
   const chapterPath = /^\/mahabharata\/sarit\/(?:[1-9]|1[0-8])\/section-[1-9]\d*\/$/;
@@ -318,6 +318,9 @@
       controls.forEach((control, index) => { control.checked = saved[['sa', 'iast', 'glosses', 'english'][index]]; });
     }
     if (!saved) {
+      controls[0].checked = true;
+      controls[1].checked = false;
+      controls[2].checked = true;
       controls[3].checked = true;
     }
     const store = () => writeLocal(RAMAYANA_LAYERS_KEY, Object.fromEntries(
