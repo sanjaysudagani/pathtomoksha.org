@@ -219,6 +219,20 @@ try {
     }),
   ];
   const tests = privateReview ? privateCases : [
+    test('Mārkaṇḍeya source records lead to the visible English translation and readable chapter cards', async () => {
+      await setTheme('light');
+      await setWidth(1440);
+      await navigate('/puranas/markandeya/');
+      assert(await evaluate('document.querySelector(".markandeya-translation-cta a[href=\\"/puranas/markandeya/translation/\\"]")'));
+      assert(await evaluate('document.querySelector(".markandeya-list a strong").getBoundingClientRect().width > 200'),
+        'Markandeya source card title is squeezed into the number column');
+      await navigate('/puranas/markandeya/142907/');
+      assert.match(await evaluate('document.querySelector("h1").textContent'), /Sanskrit source record/);
+      assert(await evaluate('document.querySelector(".markandeya-translation-cta a[href=\\"/puranas/markandeya/translation/\\"]")'));
+      await navigate('/puranas/markandeya/translation/chapter-001/');
+      assert(await evaluate('getComputedStyle(document.querySelector(".ramayana-layer--english")).display !== "none"'));
+      assert((await evaluate('document.querySelector(".ramayana-layer--english p").textContent.length')) > 50);
+    }),
     test('Desktop and mobile overflow matrix (light and dark)', async () => {
       for (const theme of ['light', 'dark']) {
         await setTheme(theme);

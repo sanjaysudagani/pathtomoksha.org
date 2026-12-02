@@ -99,6 +99,8 @@ def build_puranas(page):
                     source = json.loads(corpus.read(row['json_path']))['source']
                     raw = corpus.read(row['text_path'])
                     title = f'{name} Purāṇa · {range_label(row["range"])}'
+                    if key == 'markandeya':
+                        title += ' · Sanskrit source record'
                     flags = ''.join(f'<li>{escape(flag)}</li>' for flag in source.get('review_flags', []))
                     warning = (f'<p class="reader-note">This source record has {row["sequence_warning_count"]} sequence warning(s).</p>'
                                if row['sequence_warning_count'] else '')
@@ -116,6 +118,8 @@ def build_puranas(page):
                         f'<div class="page-intro purana-record-intro"><p class="eyebrow">Sanskrit source record · {escape(CATEGORIES[row["category"]])}</p>'
                         f'<h1>{escape(title)}</h1><p>{row["numbered_blocks"]:,} numbered block candidates · '
                         f'{row["section"]} · revision {escape(record)}</p></div>'
+                        + ('<p class="markandeya-translation-cta"><a class="primary" href="/puranas/markandeya/translation/">Read the English first-pass translation →</a></p>'
+                           if key == 'markandeya' else '') +
                         '<div class="edition-panel"><p>This is a source-witness segment from the supplied Wikisource corpus. '
                         'It has not been independently collated or certified as a complete Purāṇa edition. Chapter numbering and '
                         'sequence may differ among witnesses.</p>'
@@ -131,7 +135,7 @@ def build_puranas(page):
                                          '<span class="item-arrow" aria-hidden="true">→</span></a></li>')
                 record_items.append(f'<section class="section-block"><div class="section-title"><div><p class="eyebrow">Source section</p>'
                                     f'<h2 lang="sa">{escape(section)}</h2></div><p>{len(section_rows)} source records</p></div>'
-                                    f'<ol class="chapter-grid ramayana-sarga-list" role="list">{"".join(section_items)}</ol></section>')
+                                    f'<ol class="chapter-grid {"markandeya-list" if key == "markandeya" else "ramayana-sarga-list"}" role="list">{"".join(section_items)}</ol></section>')
             handout_name = f'{info["handout"]}'
             handout = handouts.read(handout_name)
             # Keep assignments readable while making clear that they are not translations.
@@ -143,7 +147,7 @@ def build_puranas(page):
                                f'<pre class="source-batch">{escape(handout.decode("utf-8"))}</pre>')
             page(assignment_route, f'{name} Purāṇa · translation assignment', assignment_body)
             assignment_link = f'<p><a href="/{assignment_route}/">Read the translation assignment</a>. It is not a completed translation.</p>'
-            translation_link = ('<p><a href="/puranas/markandeya/translation/">Read the Mārkaṇḍeya Purāṇa first-pass translation →</a></p>'
+            translation_link = ('<p class="markandeya-translation-cta"><a class="primary" href="/puranas/markandeya/translation/">Read the English first-pass translation →</a></p>'
                                 if key == 'markandeya' else '')
             body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/puranas/">Purāṇa sources</a> / {escape(name)} Purāṇa</nav>'
                     f'<div class="page-intro"><p class="eyebrow">Sanskrit source inventory</p><h1>{escape(name)} Purāṇa</h1>'

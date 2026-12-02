@@ -171,7 +171,7 @@ def build_markandeya(page):
         '<section class="section-block" aria-labelledby="chapters-title"><div class="section-title">'
         '<div><p class="eyebrow">Contents</p><h2 id="chapters-title">Choose a chapter</h2></div>'
         '<p>Previous and next chapter links appear on every reading page.</p></div>'
-        f'<ol class="chapter-grid ramayana-sarga-list" role="list">{"".join(chapter_items)}</ol></section>')
+        f'<ol class="chapter-grid markandeya-list" role="list">{"".join(chapter_items)}</ol></section>')
     page(BASE_ROUTE, 'Mārkaṇḍeya Purāṇa · complete first-pass translation', index_body)
 
     for chapter in range(1, 138):
@@ -229,6 +229,7 @@ def build_markandeya(page):
         body = (
             f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Library</a> / '
             f'<a href="/puranas/">Purāṇa sources</a> / <a href="/{BASE_ROUTE}/">Mārkaṇḍeya Purāṇa</a></nav>'
+            '<div class="ramayana-reader markandeya-reader">'
             f'<div class="reader-title"><p class="eyebrow">Mārkaṇḍeya Purāṇa · first-pass translation</p>'
             f'<h1>Chapter {chapter}</h1><p>{len(rows)} translated text units · {escape(source_note)}</p>'
             '<p class="reader-note">First-pass draft; specialist linguistic review is pending.</p></div>'
@@ -237,7 +238,7 @@ def build_markandeya(page):
             f'<p>The V7 archive carries a general CC BY-SA notice; check the source revision for its exact license terms. '
             f'<a rel="license" href="{LICENSE_URL}">Wikisource CC BY-SA 4.0 reference</a>. '
             'Rights for underlying print editions and alternate-witness editorial sources have not been independently verified.</p></div>'
-            + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passage_html) + '</div>' + pager)
+            + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passage_html) + '</div>' + pager + '</div>')
         page(f'{BASE_ROUTE}/chapter-{chapter:03d}', f'Mārkaṇḍeya Purāṇa · Chapter {chapter}', body)
 
     return {'chapters': len(by_chapter), 'records': total, 'structural_units': structural_total,

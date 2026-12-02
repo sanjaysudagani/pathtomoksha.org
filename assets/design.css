@@ -147,6 +147,15 @@ a { color: var(--accent); }
 .ramayana-breadcrumb-action { margin-top: 1.4rem; }
 .ramayana-index { max-width: 70rem; margin-inline: auto; }
 .ramayana-sarga-list a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: center; gap: .6rem 1rem; min-height: 4.4rem; }
+.markandeya-list { max-width: 70rem; margin-inline: auto; }
+.markandeya-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .1rem .8rem; min-height: 4.4rem; }
+.markandeya-list a > span:first-child { display: grid; gap: .1rem; min-width: 0; }
+.markandeya-list a > span.chapter-theme { grid-column: 1; }
+.markandeya-list a > small { grid-column: 1; grid-row: 2; }
+.markandeya-list a > span:last-child { grid-column: 2; grid-row: 1 / span 2; }
+.markandeya-list strong, .markandeya-list .chapter-theme { overflow-wrap: normal; }
+.markandeya-list small { color: var(--muted); font-size: .8rem; }
+.markandeya-translation-cta { margin-block: 1rem; }
 
 .ramayana-reader { max-width: none; margin-inline: 0; padding-inline: clamp(1rem, 5vw, 5rem); }
 .ramayana-reader .reader-title { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding: clamp(1.5rem, 4vw, 3rem) 0 1.25rem; }
