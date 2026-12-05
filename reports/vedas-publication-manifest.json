@@ -1,17 +1,17 @@
 {
   "generated_on": "2026-12-05",
-  "source_record_count": 3073,
-  "publication_record_count": 3049,
-  "withheld_record_count": 24,
+  "source_record_count": 3097,
+  "publication_record_count": 3072,
+  "withheld_record_count": 25,
   "publication_by_veda": {
-    "Atharvaveda": 1990,
+    "Atharvaveda": 2008,
     "Kṛṣṇa Yajurveda": 2,
     "Sāmaveda": 200,
     "Śukla Yajurveda": 12,
-    "Ṛgveda": 845
+    "Ṛgveda": 850
   },
   "withheld_by_veda": {
-    "Atharvaveda": 14,
+    "Atharvaveda": 15,
     "Sāmaveda": 10
   },
   "source_count": 8,
@@ -147,6 +147,10 @@
       "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
     },
     {
+      "id": "AVP.Paippalada.5.39.3",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
       "id": "AVŚ.Śaunaka.1.1.1",
       "reason": "The GRETIL text is marked reference-only and its reuse terms are not stated clearly in the source manifest."
     },
@@ -203,6 +207,6 @@
       "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
     }
   ],
-  "package_sha256": "770a86ae08cf992d4ec1bbcb20564c5d08f0b4cba7cb45de34908f8ea3b9b32e",
-  "package_bytes": 1163454
+  "package_sha256": "679fdc8649cd95ea45ca6392451438b1939fa022bd4366d9bebd9ba91786aef3",
+  "package_bytes": 1175692
 }
