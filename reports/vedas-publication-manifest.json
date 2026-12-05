@@ -1,0 +1,172 @@
+{
+  "generated_on": "2026-12-05",
+  "source_record_count": 2827,
+  "publication_record_count": 2812,
+  "withheld_record_count": 15,
+  "publication_by_veda": {
+    "Atharvaveda": 1817,
+    "Kṛṣṇa Yajurveda": 2,
+    "Sāmaveda": 200,
+    "Śukla Yajurveda": 8,
+    "Ṛgveda": 785
+  },
+  "withheld_by_veda": {
+    "Atharvaveda": 5,
+    "Sāmaveda": 10
+  },
+  "source_count": 8,
+  "sources": [
+    {
+      "id": "src-a72737520171",
+      "path": "sources/shukla-yajurveda/madhyandina/weber_1852_vajasaneyi_samhita_ocr.txt",
+      "title": "Albrecht Weber (ed.), The Vājasaneyi-Saṃhitā in the Mādhyandina and Kāṇva Śākhās with Mahīdhara commentary, Berlin, 1849–1852",
+      "edition": "Albrecht Weber (ed.), The Vājasaneyi-Saṃhitā in the Mādhyandina and Kāṇva Śākhās with Mahīdhara commentary, Berlin, 1849–1852",
+      "url": "https://archive.org/details/in.ernet.dli.2015.345056",
+      "license": "1852 printed edition is public domain; OCR derivative from Internet Archive/Digital Library of India",
+      "license_url": "",
+      "source_status": "preserved_public_domain_edition_ocr",
+      "credit": ""
+    },
+    {
+      "id": "src-2ffd17e1db2a",
+      "path": "sources/krishna-yajurveda/taittiriya/titus_ts_1_1.htm",
+      "title": "Based on Albrecht Weber, Die Taittirîya-Saṃhitâ (Leipzig: Brockhaus, 1871–1872); TITUS transcription/version by Jost Gippert, editing history credits Makoto Fushimi.",
+      "edition": "Based on Albrecht Weber, Die Taittirîya-Saṃhitâ (Leipzig: Brockhaus, 1871–1872); TITUS transcription/version by Jost Gippert, editing history credits Makoto Fushimi.",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/ts/ts001.htm",
+      "license": "CC BY-NC-SA 3.0 as specified by Sanskrit Library catalog for the associated XML edition; noncommercial reuse and share-alike terms apply.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "source_status": "downloaded_source_text",
+      "credit": ""
+    },
+    {
+      "id": "src-51ef440c8505",
+      "path": "sources/atharvaveda/saunaka/dcs_atharvaveda_saunaka_book01_hymn02.conllu",
+      "title": "Digital Corpus of Sanskrit: Atharvaveda (Śaunaka), Book 1, Hymn 2",
+      "edition": "",
+      "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Atharvaveda%20(%C5%9Aaunaka)/Atharvaveda%20(%C5%9Aaunaka)-0001-AV%C5%9A%2C%201%2C%202-10440.conllu",
+      "license": "CC BY 4.0 for DCS text and analysis",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_status": "preserved_source_data",
+      "credit": ""
+    },
+    {
+      "id": "src-ffcf71c41f23",
+      "path": "sources/atharvaveda/gopatha_brahmana_gretil.xml",
+      "title": "Gopathabrāhmaṇa",
+      "edition": "",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+      "license": "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_status": "downloaded_unreviewed",
+      "credit": "Digital title: Gopathabrāhmaṇa Credits: Arlo Griffiths; Reinhold Grünendahl; Maximilian Mehner Edition/source notes: Dieuke Gaastra: Das Gopatha Brāhmaṇa, Leiden : Brill 1919."
+    },
+    {
+      "id": "src-c22630bc6ac2",
+      "path": "sources/atharvaveda/paippalada_gretil.xml",
+      "title": "Paippalāda-Saṃhitā",
+      "edition": "",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paippalAdasaMhitA.xml",
+      "license": "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_status": "downloaded_unreviewed",
+      "credit": "Digital title: Paippalāda-Saṃhitā Credits: Arlo Griffiths; Thomas Zehnder; Philipp Kubisch; Duccio Lelli; Alexander Lubotsky; Carmen Spiers; Michael Witzel; Maximilian Mehner Edition/source notes: Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume One, Consisting of the first fifteen Kāṇḍas Calcutta The Asiatic Society; Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume Two, Consisting of the sixteenth Kāṇḍa Calcutta The Asiatic Society; Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume three, consisting of the Seventeenth and Eighteenth Kāṇḍas Calcutta The Asiatic Society; Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda.Volume Four, Consisting of the nineteenth and twentieth Kāṇḍas Calcutta The Asiatic Society; Durgamohan Bhattacharyya Paippalāda Saṁhitā of the Atharvaveda. First Kāṇḍa. Edited from Original Manuscripts with Critical Notes Calcutta Sanskrit College; Durgamohan Bhattacharyya Paippalāda Saṁhitā of the Atharvaveda. Volume Two. Edited from Original Manuscripts with Critical Notes Calcutta Sanskrit College; Thomas Zehnder Atharvaveda-Paippalāda, Buch 2, Text, Übersetzung, Kommentar Idstein Schulz-Kirchner; Alexander Lubotsky Atharvaveda-Paippalāda, Kāṇḍa Five. Text, translation, commentary. Cambridge, Mass. Harvard University Press; Arlo Griffiths The Paippalādasaṁhitā of the Atharvaveda, Kāṇḍas 6 and 7: A new edition with translation and commentary Groningen E. Forsten; Philipp Kubisch Paippalāda-Saṁhitā Kāṇḍa 20, Sūkta 1-30: Kritische Edition, Übersetzung, Kommentar [PhD Thesis] Bonn Bonn University"
+    },
+    {
+      "id": "src-71ca7012369e",
+      "path": "sources/samaveda/pancavimsha_brahmana.xml",
+      "title": "Pañcaviṃśabrāhmaṇa",
+      "edition": "",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+      "license": "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_status": "downloaded_unreviewed",
+      "credit": "Digital title: Pañcaviṃśabrāhmaṇa Credits: Martin Kümmel; Arlo Griffiths; Masato Kobayashi; Reinhold Grünendahl; Maximilian Mehner Edition/source notes: "
+    },
+    {
+      "id": "src-bf63b135e67f",
+      "path": "sources/krishna-yajurveda/taittiriya/ts_1_1_1_wikisource.json",
+      "title": "Taittirīya Saṃhitā, Kāṇḍa 1, Prapāṭhaka 1 (Wikisource revision 400524)",
+      "edition": "",
+      "url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE%28%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%83%29%2F%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D%20%E0%A5%A7%2F%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%95%E0%A4%83%20%E0%A5%A7&oldid=400524",
+      "license": "Underlying ancient Sanskrit text is public domain; Wikisource page markup available under CC BY-SA 4.0. Attribution and license link retained.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_status": "preserved_source_excerpt",
+      "credit": ""
+    },
+    {
+      "id": "src-a382f68a4028",
+      "path": "sources/rigveda/rgveda_gretil.xml",
+      "title": "Ṛgveda-Saṃhitā",
+      "edition": "",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_Rgveda-edAufrecht.xml",
+      "license": "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_status": "downloaded_unreviewed",
+      "credit": "Digital title: Ṛgveda-Saṃhitā Credits: Barend A. Van Nooten; Gary B. Holland; Detlef Eichler; Reinhold Grünendahl; Maximilian Mehner Edition/source notes: Theodor Aufrecht Die Hymnen des Rigveda. Mandala I-VI Bonn Mareus; Theodor Aufrecht Die Hymnen des Rigveda. Mandala VII-X Bonn Mareus"
+    }
+  ],
+  "withheld_records": [
+    {
+      "id": "AVP.Paippalada.1.4.3",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVŚ.Śaunaka.1.1.1",
+      "reason": "The GRETIL text is marked reference-only and its reuse terms are not stated clearly in the source manifest."
+    },
+    {
+      "id": "AVŚ.Śaunaka.1.1.2",
+      "reason": "The GRETIL text is marked reference-only and its reuse terms are not stated clearly in the source manifest."
+    },
+    {
+      "id": "AVŚ.Śaunaka.1.1.3",
+      "reason": "The GRETIL text is marked reference-only and its reuse terms are not stated clearly in the source manifest."
+    },
+    {
+      "id": "AVŚ.Śaunaka.1.1.4",
+      "reason": "The GRETIL text is marked reference-only and its reuse terms are not stated clearly in the source manifest."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.1",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.2",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.3",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.4",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.5",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.6",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.7",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.8",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.9",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    },
+    {
+      "id": "SV.Kauthuma.Purvarcika.Agneya.1.1.10",
+      "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
+    }
+  ],
+  "package_sha256": "f29283ec67976825a1f89865aecf4a4cd5204d3b8411b601850a80830e5d2dbe",
+  "package_bytes": 1077387
+}

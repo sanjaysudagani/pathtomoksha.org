@@ -10,12 +10,13 @@ from public_collections import (build_garuda, build_mahabharata_translation_inde
                                 build_puranas, install_downloads)
 from markandeya_publication import build_markandeya
 from upanishads.site import build_upanishads, update_publication_manifest
+from vedas import build_vedas
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # Never copy the assets directory wholesale: source drafts, screenshots, and
 # other local-only files must not become public just by being placed there.
-PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png",
+PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "veda-reader.js", "veda.css", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png",
                  "covers/bhagavad-gita.png", "covers/markandeya-purana.png", "covers/shiva-purana.png",
                  "covers/valmiki-ramayana.png", "covers/vishnu-purana.png", "covers/bhagavata-purana.png",
                  "covers/brahma-purana.png", "covers/padma-purana.png", "covers/narada-purana.png",
@@ -44,7 +45,8 @@ def document(path, title, body, *, indexable=True):
     if indexable:
         description = ('An open Hindu scripture library with the original Sanskrit Mahābhārata, a Bhagavad Gītā index, and reading tools.'
                        if not path else 'Progress and review status for the Mahāpurāṇas and Garuḍa Purāṇa projects at Path to Moksha.'
-                       if path == 'works-in-progress' else f'{title}. Browse the Vālmīki Rāmāyaṇa with Sanskrit, IAST, word meanings, English translations and descriptive Sarga headings.'
+                       if path == 'works-in-progress' else f'{title}. Browse partial source-linked Vedic text translations with Sanskrit, IAST, contextual meanings and English translation.'
+                       if path == 'vedas' or path.startswith('vedas/') else f'{title}. Browse the Vālmīki Rāmāyaṇa with Sanskrit, IAST, word meanings, English translations and descriptive Sarga headings.'
                        if path == 'ramayana' or path.startswith('ramayana/') else f'{title}. Read the Sanskrit, Roman transliteration, contextual word meanings and first-pass English translation.'
                        if path == 'upanishads' or path.startswith('upanishads/') else f'{title}. Browse the original Sanskrit of the Kumbhakonam edition and use the reader’s study tools on Path to Moksha.')
         discovery = (f'<link rel="canonical" href="{escape(public_url(path), quote=True)}">'
@@ -61,14 +63,17 @@ def document(path, title, body, *, indexable=True):
     ramayana_current = ' aria-current="page"' if path == 'ramayana' or path.startswith('ramayana/') else ''
     puranas_current = ' aria-current="page"' if path == 'puranas' or path.startswith('puranas/') else ''
     upanishads_current = ' aria-current="page"' if path == 'upanishads' or path.startswith('upanishads/') else ''
+    vedas_current = ' aria-current="page"' if path == 'vedas' or path.startswith('vedas/') else ''
+    vedas_script = '<script src="/veda-reader.js" defer></script>' if path == 'vedas' or path.startswith('vedas/') else ''
+    vedas_style = '<link rel="stylesheet" href="/veda.css">' if path == 'vedas' or path.startswith('vedas/') else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css"><script src="/reader.js" defer></script></head>
+<title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css">{vedas_style}<script src="/reader.js" defer></script>{vedas_script}</head>
 <body><a class="skip" href="#reading">Skip to main content</a><header class="site-header"><div class="frame masthead">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✧</span><span>Path to Moksha</span></a>
-<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/puranas/"{puranas_current}>Purāṇas</a><a href="/upanishads/"{upanishads_current}>Upaniṣads</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
+<nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/puranas/"{puranas_current}>Purāṇas</a><a href="/upanishads/"{upanishads_current}>Upaniṣads</a><a href="/vedas/"{vedas_current}>Vedas</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
 </div></header><main id="reading" class="frame" tabindex="-1">{body}</main>
-<footer class="site-footer"><div class="frame"><a href="/">Path to Moksha</a><span>An open Hindu scripture library</span><a href="/works-in-progress/">Works in progress</a><a href="/sources/">Sources &amp; method</a></div></footer>
+<footer class="site-footer"><div class="frame"><a href="/">Path to Moksha</a><span>An open Hindu scripture library</span><a href="/works-in-progress/">Works in progress</a><a href="/vedas/">Vedas</a><a href="/sources/">Sources &amp; method</a></div></footer>
 </body></html>'''
 
 def build():
@@ -78,6 +83,8 @@ def build():
         stage_public_assets(ROOT / 'assets', stage)
         pages = []
         def page(path, title, body):
+            if not path:
+                body += '<section class="veda-home-callout"><p class="eyebrow">New collection · partial coverage</p><h2>Vedic texts</h2><p>Browse source-linked first-pass translations across available Vedic traditions.</p><a class="secondary" href="/vedas/">Explore Vedic texts</a></section>'
             target = stage / path / 'index.html'
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(document(path, title, body), encoding='utf-8')
@@ -90,6 +97,7 @@ def build():
         build_puranas(page)
         build_markandeya(page)
         integrated_upanishads = build_upanishads(page)
+        build_vedas(page, ROOT)
         install_downloads(stage / 'downloads')
         if len(set(pages)) != len(pages):
             raise ValueError('Two public pages have the same URL')

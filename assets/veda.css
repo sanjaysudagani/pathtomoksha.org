@@ -1,0 +1,30 @@
+/* Vedic library and four-field reader. */
+.veda-home-callout{border-top:1px solid var(--line);margin:3rem 0;padding:2rem 0;max-width:45rem}
+.veda-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.5rem 0 3rem}
+.veda-card{background:var(--surface);border:1px solid var(--line);border-radius:.35rem;padding:1.25rem}
+.veda-card h2{font-size:1.7rem;margin:.15rem 0 .7rem}
+.breadcrumbs{font-size:.86rem;color:var(--muted);margin:1.2rem 0}
+.division-list,.source-list{padding:0;list-style:none;border-top:1px solid var(--line)}
+.division-list li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem .4rem;border-bottom:1px solid var(--line)}
+.division-list li:nth-child(even){background:color-mix(in srgb,var(--surface) 60%,transparent)}
+.division-list span{color:var(--muted);white-space:nowrap}
+.vedic-search{display:grid;gap:.35rem;max-width:35rem;margin:1rem 0;color:var(--muted);font-weight:650}
+.vedic-search input{font:inherit;border:1px solid var(--control-line);border-radius:.25rem;background:var(--surface);color:var(--ink);padding:.65rem .75rem;min-height:2.8rem}
+.vedic-record{background:var(--surface);border:1px solid var(--line);border-radius:.35rem;margin:1rem 0;padding:clamp(1rem,2.5vw,1.6rem);scroll-margin-top:1rem}
+.vedic-record:target{outline:2px solid var(--gold);outline-offset:2px}
+.vedic-locator{color:var(--muted);font-size:.82rem;font-weight:700;overflow-wrap:anywhere;border-bottom:1px solid var(--line);padding-bottom:.65rem}
+.vedic-field{margin:1rem 0}
+.vedic-field h3{color:var(--muted);font:700 .76rem/1.5 var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.vedic-field p{margin:.3rem 0}
+.vedic-sanskrit{font-size:clamp(1.2rem,2.1vw,1.7rem);line-height:1.9;overflow-wrap:anywhere}
+.vedic-iast{color:var(--muted);font-style:italic;overflow-wrap:anywhere}
+.vedic-synonyms{margin:.25rem 0;padding-inline-start:1.25rem}
+.vedic-synonyms li{padding:.15rem 0}
+.vedic-translation{border-inline-start:3px solid var(--gold);padding:.45rem .8rem;background:var(--paper)}
+.vedic-translation p{font-size:1.04rem}
+.vedic-review{font-size:.9rem;color:var(--muted);margin-top:.8rem}
+.source-citation{font-size:.9rem;margin:.35rem 0}
+.source-list>li{padding:.75rem .3rem;border-bottom:1px solid var(--line)}
+[hidden]{display:none!important}
+@media print{.site-header,.site-footer,.vedic-search,.breadcrumbs{display:none}.vedic-record{break-inside:avoid;border:1px solid #aaa}}
+.vedic-accent-note{font-size:.78rem;color:var(--muted);margin:.75rem 0 0}
