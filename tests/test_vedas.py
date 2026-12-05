@@ -48,7 +48,9 @@ class VedaReleaseTests(unittest.TestCase):
                             for r in package['records']))
         ids = [r['id'] for r in package['records']]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(len(package['exclusions']), 15)
+        with open('reports/vedas-publication-manifest.json', encoding='utf-8') as stream:
+            manifest = json.load(stream)
+        self.assertEqual(len(package['exclusions']), manifest['withheld_record_count'])
         self.assertFalse(any('Upaniṣad' in r['location'].get('text', '') for r in package['records']))
 
     def test_veda_routes_and_rendered_records(self):
