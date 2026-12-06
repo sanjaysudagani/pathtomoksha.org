@@ -1,17 +1,17 @@
 {
-  "generated_on": "2026-12-05",
-  "source_record_count": 3898,
-  "publication_record_count": 3823,
-  "withheld_record_count": 75,
+  "generated_on": "2026-12-06",
+  "source_record_count": 4112,
+  "publication_record_count": 4014,
+  "withheld_record_count": 98,
   "publication_by_veda": {
-    "Atharvaveda": 2354,
+    "Atharvaveda": 2415,
     "Kṛṣṇa Yajurveda": 2,
     "Sāmaveda": 200,
     "Śukla Yajurveda": 12,
-    "Ṛgveda": 1255
+    "Ṛgveda": 1385
   },
   "withheld_by_veda": {
-    "Atharvaveda": 65,
+    "Atharvaveda": 88,
     "Sāmaveda": 10
   },
   "source_count": 8,
@@ -351,6 +351,98 @@
       "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
     },
     {
+      "id": "AVP.Paippalada.7.13.2",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.3",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.4",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.5",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.6",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.7",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.8",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.9",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.10",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.11",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.12",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.13.13",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.14.2",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.14.3",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.14.4",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.14.5",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.14.6",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.16.2",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.16.3",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.16.4",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.16.7",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.16.8",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
+      "id": "AVP.Paippalada.7.16.9",
+      "reason": "Source passage is explicitly marked incomplete; withheld until its textual boundary is resolved."
+    },
+    {
       "id": "AVŚ.Śaunaka.1.1.1",
       "reason": "The GRETIL text is marked reference-only and its reuse terms are not stated clearly in the source manifest."
     },
@@ -407,6 +499,6 @@
       "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
     }
   ],
-  "package_sha256": "5625f0c20493ccd985de9a731cd1c12517301e53c6b90bb25311f98b32a58e62",
-  "package_bytes": 1456453
+  "package_sha256": "50e909c605fb2eac9c9d132eeab3db707c9d9e9ffefa4f0cd068b9267fdcf8b3",
+  "package_bytes": 1524378
 }
