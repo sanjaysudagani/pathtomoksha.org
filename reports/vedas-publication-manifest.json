@@ -1,13 +1,13 @@
 {
   "generated_on": "2026-12-06",
-  "source_record_count": 4418,
-  "publication_record_count": 4320,
+  "source_record_count": 4419,
+  "publication_record_count": 4321,
   "withheld_record_count": 98,
   "publication_by_veda": {
     "Atharvaveda": 2475,
     "Kṛṣṇa Yajurveda": 12,
     "Sāmaveda": 200,
-    "Śukla Yajurveda": 13,
+    "Śukla Yajurveda": 18,
     "Ṛgveda": 1616
   },
   "withheld_by_veda": {
@@ -499,6 +499,6 @@
       "reason": "The GRETIL TEI license conflicts with an embedded legacy notice requiring consent for modification/publication."
     }
   ],
-  "package_sha256": "a7ede7e0e00793fb533dc63eff641a9ab4a891afb0b75b5e8f7fec9a1e9218c0",
-  "package_bytes": 1747285
+  "package_sha256": "f8e499141ab3580ccabd2afadbd2dcc2c57f5cae17d913fd61fa1b578a6e7206",
+  "package_bytes": 1748885
 }
