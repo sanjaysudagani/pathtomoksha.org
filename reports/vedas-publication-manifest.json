@@ -1,13 +1,13 @@
 {
   "generated_on": "2026-12-06",
-  "source_record_count": 4417,
-  "publication_record_count": 4319,
+  "source_record_count": 4418,
+  "publication_record_count": 4320,
   "withheld_record_count": 98,
   "publication_by_veda": {
     "Atharvaveda": 2475,
     "Kṛṣṇa Yajurveda": 12,
     "Sāmaveda": 200,
-    "Śukla Yajurveda": 16,
+    "Śukla Yajurveda": 13,
     "Ṛgveda": 1616
   },
   "withheld_by_veda": {
