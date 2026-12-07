@@ -6,759 +6,759 @@
     {
       "id": "isha",
       "order": 1,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/isha/"
     },
     {
       "id": "kena",
       "order": 2,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kena/"
     },
     {
       "id": "katha",
       "order": 3,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/katha/"
     },
     {
       "id": "prashna",
       "order": 4,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/prashna/"
     },
     {
       "id": "mundaka",
       "order": 5,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mundaka/"
     },
     {
       "id": "mandukya",
       "order": 6,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mandukya/"
     },
     {
       "id": "taittiriya",
       "order": 7,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/taittiriya/"
     },
     {
       "id": "aitareya",
       "order": 8,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/aitareya/"
     },
     {
       "id": "chandogya",
       "order": 9,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/chandogya/"
     },
     {
       "id": "brihadaranyaka",
       "order": 10,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/brihadaranyaka/"
     },
     {
       "id": "brahma",
       "order": 11,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/brahma/"
     },
     {
       "id": "kaivalya",
       "order": 12,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kaivalya/"
     },
     {
       "id": "jabala_yajur",
       "order": 13,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/jabala_yajur/"
     },
     {
       "id": "shvetashvatara",
       "order": 14,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/shvetashvatara/"
     },
     {
       "id": "hamsa",
       "order": 15,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/hamsa/"
     },
     {
       "id": "aruneya",
       "order": 16,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/aruneya/"
     },
     {
       "id": "garbha",
       "order": 17,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/garbha/"
     },
     {
       "id": "narayana",
       "order": 18,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/narayana/"
     },
     {
       "id": "paramahamsa",
       "order": 19,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/paramahamsa/"
     },
     {
       "id": "amritabindu",
       "order": 20,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/amritabindu/"
     },
     {
       "id": "amritanada",
       "order": 21,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/amritanada/"
     },
     {
       "id": "atharvashiras",
       "order": 22,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/atharvashiras/"
     },
     {
       "id": "atharvashikha",
       "order": 23,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/atharvashikha/"
     },
     {
       "id": "maitrayani",
       "order": 24,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/maitrayani/"
     },
     {
       "id": "kaushitaki",
       "order": 25,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kaushitaki/"
     },
     {
       "id": "brihajjabala",
       "order": 26,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/brihajjabala/"
     },
     {
       "id": "nrisimhatapaniya",
       "order": 27,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/nrisimhatapaniya/"
     },
     {
       "id": "kalagnirudra",
       "order": 28,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kalagnirudra/"
     },
     {
       "id": "maitreyi",
       "order": 29,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/maitreyi/"
     },
     {
       "id": "subala",
       "order": 30,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/subala/"
     },
     {
       "id": "kshurika",
       "order": 31,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kshurika/"
     },
     {
       "id": "mantrika",
       "order": 32,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mantrika/"
     },
     {
       "id": "sarvasara",
       "order": 33,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/sarvasara/"
     },
     {
       "id": "niralamba",
       "order": 34,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/niralamba/"
     },
     {
       "id": "shukarahasya",
       "order": 35,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/shukarahasya/"
     },
     {
       "id": "vajrasuchi",
       "order": 36,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/vajrasuchi/"
     },
     {
       "id": "tejobindu",
       "order": 37,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/tejobindu/"
     },
     {
       "id": "nadabindu",
       "order": 38,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/nadabindu/"
     },
     {
       "id": "dhyanabindu",
       "order": 39,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/dhyanabindu/"
     },
     {
       "id": "brahmavidya",
       "order": 40,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/brahmavidya/"
     },
     {
       "id": "yogatattva",
       "order": 41,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/yogatattva/"
     },
     {
       "id": "atmabodha",
       "order": 42,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/atmabodha/"
     },
     {
       "id": "naradaparivrajaka",
       "order": 43,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/naradaparivrajaka/"
     },
     {
       "id": "trishikhibrahmana",
       "order": 44,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/trishikhibrahmana/"
     },
     {
       "id": "sita",
       "order": 45,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/sita/"
     },
     {
       "id": "yogachudamani",
       "order": 46,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/yogachudamani/"
     },
     {
       "id": "nirvana",
       "order": 47,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/nirvana/"
     },
     {
       "id": "mandalabrahmana",
       "order": 48,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mandalabrahmana/"
     },
     {
       "id": "dakshinamurti",
       "order": 49,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/dakshinamurti/"
     },
     {
       "id": "sharabha",
       "order": 50,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/sharabha/"
     },
     {
       "id": "skanda",
       "order": 51,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/skanda/"
     },
     {
       "id": "mahanarayana",
       "order": 52,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mahanarayana/"
     },
     {
       "id": "advayataraka",
       "order": 53,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/advayataraka/"
     },
     {
       "id": "ramarahasya",
       "order": 54,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/ramarahasya/"
     },
     {
       "id": "ramatapaniya",
       "order": 55,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/ramatapaniya/"
     },
     {
       "id": "vasudeva",
       "order": 56,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/vasudeva/"
     },
     {
       "id": "mudgala",
       "order": 57,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mudgala/"
     },
     {
       "id": "shandilya",
       "order": 58,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/shandilya/"
     },
     {
       "id": "paingala",
       "order": 59,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/paingala/"
     },
     {
       "id": "bhikshuka",
       "order": 60,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/bhikshuka/"
     },
     {
       "id": "mahat",
       "order": 61,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mahat/"
     },
     {
       "id": "shariraka",
       "order": 62,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/shariraka/"
     },
     {
       "id": "yogashikha",
       "order": 63,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/yogashikha/"
     },
     {
       "id": "turiyatita",
       "order": 64,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/turiyatita/"
     },
     {
       "id": "sannyasa",
       "order": 65,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/sannyasa/"
     },
     {
       "id": "paramahamsaparivrajaka",
       "order": 66,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/paramahamsaparivrajaka/"
     },
     {
       "id": "akshamalika",
       "order": 67,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/akshamalika/"
     },
     {
       "id": "avyakta",
       "order": 68,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/avyakta/"
     },
     {
       "id": "ekakshara",
       "order": 69,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/ekakshara/"
     },
     {
       "id": "annapurna",
       "order": 70,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/annapurna/"
     },
     {
       "id": "surya",
       "order": 71,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/surya/"
     },
     {
       "id": "akshi",
       "order": 72,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/akshi/"
     },
     {
       "id": "adhyatma",
       "order": 73,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/adhyatma/"
     },
     {
       "id": "kundika",
       "order": 74,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kundika/"
     },
     {
       "id": "savitri",
       "order": 75,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/savitri/"
     },
     {
       "id": "atman",
       "order": 76,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/atman/"
     },
     {
       "id": "pashupata",
       "order": 77,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/pashupata/"
     },
     {
       "id": "parabrahma",
       "order": 78,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/parabrahma/"
     },
     {
       "id": "avadhuta",
       "order": 79,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/avadhuta/"
     },
     {
       "id": "tripuratapini",
       "order": 80,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/tripuratapini/"
     },
     {
       "id": "devi",
       "order": 81,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/devi/"
     },
     {
       "id": "tripura",
       "order": 82,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/tripura/"
     },
     {
       "id": "katharudra",
       "order": 83,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/katharudra/"
     },
     {
       "id": "bhavana",
       "order": 84,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/bhavana/"
     },
     {
       "id": "rudrahridaya",
       "order": 85,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/rudrahridaya/"
     },
     {
       "id": "yogakundalini",
       "order": 86,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/yogakundalini/"
     },
     {
       "id": "bhasma",
       "order": 87,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/bhasma/"
     },
     {
       "id": "rudrakshajabala",
       "order": 88,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/rudrakshajabala/"
     },
     {
       "id": "ganapati",
       "order": 89,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/ganapati/"
     },
     {
       "id": "darshana",
       "order": 90,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/darshana/"
     },
     {
       "id": "tarasara",
       "order": 91,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/tarasara/"
     },
     {
       "id": "mahavakya",
       "order": 92,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/mahavakya/"
     },
     {
       "id": "panchabrahma",
       "order": 93,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/panchabrahma/"
     },
     {
       "id": "pranagnihotra",
       "order": 94,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/pranagnihotra/"
     },
     {
       "id": "gopalatapani",
       "order": 95,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/gopalatapani/"
     },
     {
       "id": "krishna",
       "order": 96,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/krishna/"
     },
     {
       "id": "yajnavalkya",
       "order": 97,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/yajnavalkya/"
     },
     {
       "id": "varaha",
       "order": 98,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/varaha/"
     },
     {
       "id": "shatyayani",
       "order": 99,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/shatyayani/"
     },
     {
       "id": "hayagriva",
       "order": 100,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/hayagriva/"
     },
     {
       "id": "dattatreya",
       "order": 101,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/dattatreya/"
     },
     {
       "id": "garuda",
       "order": 102,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/garuda/"
     },
     {
       "id": "kalisantarana",
       "order": 103,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/kalisantarana/"
     },
     {
       "id": "jabala_sama",
       "order": 104,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/jabala_sama/"
     },
     {
       "id": "saubhagyalakshmi",
       "order": 105,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/saubhagyalakshmi/"
     },
     {
       "id": "sarasvatirahasya",
       "order": 106,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/sarasvatirahasya/"
     },
     {
       "id": "bahvricha",
       "order": 107,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/bahvricha/"
     },
     {
       "id": "muktika",
       "order": 108,
-      "integrated": true,
+      "integrated": false,
       "deployed": false,
       "url": "/upanishads/muktika/"
     }
   ],
-  "locally_integrated_count": 108
+  "locally_integrated_count": 0
 }

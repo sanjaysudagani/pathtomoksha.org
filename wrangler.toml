@@ -1,7 +1,11 @@
 name = "path-to-moksha"
-account_id = "eaf1bec7aada696d29ca8c00b78576a0"
-compatibility_date = "2026-11-22"
-previews = {}
+account_id = "1a0c82cb26323e2fdee1d2eac7b749c4"
+compatibility_date = "2026-12-07"
+workers_dev = false
+
+[[routes]]
+pattern = "pathtomoksha.org"
+custom_domain = true
 
 [assets]
 directory = "./dist"

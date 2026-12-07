@@ -9,6 +9,7 @@ import re
 import sys
 import unittest
 import xml.etree.ElementTree as ET
+from zipfile import ZipFile
 
 sys.path.insert(0, str(Path('scripts').resolve()))
 from source_locators import source_units
@@ -66,6 +67,24 @@ class UnitReader(HTMLParser):
 
 
 class ReleaseIsolationTests(unittest.TestCase):
+    def test_workers_deployment_uses_the_production_custom_domain(self):
+        config = Path('wrangler.toml').read_text(encoding='utf-8')
+        self.assertIn('name = "path-to-moksha"\n', config)
+        self.assertIn('account_id = "1a0c82cb26323e2fdee1d2eac7b749c4"\n', config)
+        self.assertIn('workers_dev = false\n', config)
+        self.assertIn('[[routes]]\npattern = "pathtomoksha.org"\ncustom_domain = true\n', config)
+
+    def test_upanishad_reading_texts_are_withheld_until_public_access_is_verified(self):
+        publication = json.loads(Path('content/translations/upanishads/publication-manifest.json').read_text(encoding='utf-8'))
+        collection = (DIST / 'upanishads/index.html').read_text(encoding='utf-8')
+        sitemap = (DIST / 'sitemap.xml').read_text(encoding='utf-8')
+        self.assertFalse(publication['public_access_verified'])
+        self.assertIn('Publication review in progress', collection)
+        self.assertIn('will be published after that review is complete', collection)
+        self.assertNotIn('Original Sanskrit', collection)
+        self.assertFalse((DIST / 'upanishads/isha/index.html').exists())
+        self.assertNotIn('/upanishads/isha/', sitemap)
+
     def test_all_completed_translation_fields_are_published_in_order(self):
         with gzip.open(TRANSLATION_PACKAGE, 'rt', encoding='utf-8') as stream:
             manifest = json.load(stream)
@@ -171,6 +190,15 @@ class ReleaseIsolationTests(unittest.TestCase):
         for name, ceiling in budgets.items():
             count = (DIST / name).stat().st_size
             self.assertLessEqual(count, ceiling, f'{name}: {count} exceeds {ceiling} bytes')
+
+    def test_markandeya_package_excludes_private_database_and_progress_checkpoints(self):
+        package = Path('content/packages/markandeya-publication-data.zip')
+        with ZipFile(package) as archive:
+            names = set(archive.namelist())
+        self.assertNotIn('resources/markandeya_translation_memory.sqlite', names)
+        self.assertNotIn('TRANSLATION_PROGRESS.json', names)
+        self.assertNotIn('TRANSLATION_PROGRESS.md', names)
+        self.assertFalse(any(name.lower().endswith(('.sqlite', '.sqlite3', '.db')) for name in names))
 
     def test_sitemap_and_canonicals_only_cover_live_pages(self):
         robots = (DIST / 'robots.txt').read_text()
