@@ -12,10 +12,15 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
 2. Pass the build, unit suite, browser suite, public-content provenance review,
    accessibility checks, and release isolation checks.
 3. Confirm `wrangler.toml` targets the intended account
-   (`1a0c82cb26323e2fdee1d2eac7b749c4`). In that exact account, verify the account and
-   Workers plans, static asset limits, custom-domain eligibility, and billing
-   controls. A zone plan or a successful historical deployment does not prove
-   Workers Free eligibility. The first verified production deploy creates the
+   (`1a0c82cb26323e2fdee1d2eac7b749c4`). On 2026-12-08, the Cloudflare dashboard
+   for that account showed the Workers **Free** plan as current ($0), no existing
+   Workers & Pages projects, and 0/100,000 requests and 0/200,000 observability
+   events for the current UTC day. The zone is active and on the Free Website
+   plan. The current build measured 10,392 static files (9,608 below the Free
+   per-version limit) and a largest file of 15,463,409 bytes (below 25 MiB).
+   Static asset requests and storage are free; excess Worker invocations on
+   Free fail at the daily cap instead of becoming paid overage. The first
+   verified production deploy creates the
    `path-to-moksha` Worker and attaches `pathtomoksha.org` as a Custom Domain;
    Cloudflare manages its DNS record and certificate. `workers_dev = false`
    keeps the production Worker off a separate `workers.dev` URL.
@@ -29,8 +34,11 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
    will change the custom-domain connection. Billing permissions are not needed
    for deployment. Do not print, copy into files, or request the token value.
 5. Confirm all resources and the expected release fit verified free limits.
-   If plan, account, or charge exposure is unknown, stop before merging to
-   `main`; a merge can start a deployment.
+   The evidence above verifies the current Workers plan and static asset fit.
+   The deployment token's scopes are not inspectable through GitHub; the
+   workflow uses the configured account ID, and the production deploy result
+   must verify its access. A permission failure must be fixed without broadening
+   billing access or changing plans.
 6. Obtain any review required by repository policy. Do not bypass protection.
 
 ## Pipeline behavior

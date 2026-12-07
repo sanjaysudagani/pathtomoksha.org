@@ -31,16 +31,32 @@ eligibility. Keep enough headroom for the next corpus increment; stop before
 deploying if a limit or billing implication is unknown. Do not split resources
 across accounts to evade a limit.
 
-At the 2026-12-07 release candidate build, after gating the unverified
+At the 2026-12-08 release candidate build, after gating the unverified
 Upaniṣad texts, the output measured 10,392 files and 445,519,457 bytes; the
 largest file was
 `downloads/mahabharata-source-batches.zip` at 15,463,409 bytes, with no file
 over 25 MiB. Against Cloudflare's documented 20,000 static files per Worker
 version and 25 MiB maximum per file, that is 9,608 file slots of headroom. These
-are build measurements, not confirmation of the configured account's Workers
-plan or remaining account capacity. Check the [current Worker limits](https://developers.cloudflare.com/workers/platform/limits/)
-and [static asset billing and limitations](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)
-before deployment.
+measurements were repeated on 2026-12-08 and match. In the configured account
+`1a0c82cb26323e2fdee1d2eac7b749c4`, the Cloudflare Workers Plans dashboard showed
+**Free — Current plan ($0)**. The Workers & Pages account overview showed no
+projects and usage of 0/100,000 requests and 0/200,000 observability events for
+the current UTC day. This confirms the current plan and current observed usage;
+it does not predict future traffic. Cloudflare documents that static-asset
+requests are free and unlimited, asset storage has no additional cost, and
+requests to Worker code are subject to plan limits. On Free, excess Worker
+requests fail with Error 1027 instead of becoming paid overage. The configured
+site uses static assets first and does not enable `run_worker_first`. The Worker
+code can therefore be invoked only for requests that do not match a static
+asset; if the Free daily invocation cap is reached, such requests can fail.
+
+See the [current Worker limits](https://developers.cloudflare.com/workers/platform/limits/)
+and [static asset billing and limitations](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/).
+The account's Billable Usage API is unavailable to this connection; this
+release does not rely on it to establish current Workers eligibility because
+the dashboard explicitly identifies Workers Free and shows no deployed Worker
+projects. Recheck the plan and usage after release. No plan upgrade, billing
+setting, or paid resource was changed.
 
 Keep generated content static, avoid runtime work for static requests, and do
 not add paid APIs, databases, analytics, monitoring, or storage. Revisit
