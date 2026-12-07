@@ -31,11 +31,12 @@ eligibility. Keep enough headroom for the next corpus increment; stop before
 deploying if a limit or billing implication is unknown. Do not split resources
 across accounts to evade a limit.
 
-At the 2026-12-07 release candidate build, the output measured 10,500 files
-and 453,732,261 bytes; the largest file was
+At the 2026-12-07 release candidate build, after gating the unverified
+Upaniṣad texts, the output measured 10,392 files and 445,519,457 bytes; the
+largest file was
 `downloads/mahabharata-source-batches.zip` at 15,463,409 bytes, with no file
 over 25 MiB. Against Cloudflare's documented 20,000 static files per Worker
-version and 25 MiB maximum per file, that is 9,500 file slots of headroom. These
+version and 25 MiB maximum per file, that is 9,608 file slots of headroom. These
 are build measurements, not confirmation of the configured account's Workers
 plan or remaining account capacity. Check the [current Worker limits](https://developers.cloudflare.com/workers/platform/limits/)
 and [static asset billing and limitations](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)
