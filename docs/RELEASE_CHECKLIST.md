@@ -28,6 +28,10 @@
 - [ ] Domain route/custom-domain mapping and TLS are verified.
 - [ ] Deployment secret is present in GitHub and scoped appropriately; its
       value is never exposed.
+- [ ] First deployment token can create `path-to-moksha` and its apex custom
+      domain using Workers Admin plus Workers Routes Write for this zone; narrow
+      the token to the existing Worker after provisioning. No billing scope is
+      required for deployment.
 - [ ] Required reviews and checks pass; no protection is bypassed.
 - [ ] Main push triggers the verified GitHub Actions workflow.
 - [ ] Cloudflare deployment identifier/version is recorded.

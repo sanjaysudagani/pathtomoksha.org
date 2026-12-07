@@ -19,8 +19,15 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
    `path-to-moksha` Worker and attaches `pathtomoksha.org` as a Custom Domain;
    Cloudflare manages its DNS record and certificate. `workers_dev = false`
    keeps the production Worker off a separate `workers.dev` URL.
-4. Confirm the repository's `CLOUDFLARE_API_TOKEN` secret is scoped to that
-   account and Worker. Do not print, copy into files, or request the token value.
+4. Confirm the repository's `CLOUDFLARE_API_TOKEN` is an account-owned token
+   scoped to account `1a0c82cb26323e2fdee1d2eac7b749c4`. Because the first
+   deployment creates a Worker and custom domain, its initial permissions must
+   allow Worker creation (`Workers Admin` at the Workers product scope) and
+   `Workers Routes Write` scoped to the `pathtomoksha.org` zone. After the
+   Worker and domain are created, replace it with a token limited to `Editor`
+   on `path-to-moksha`; keep the zone route scope only if future deployments
+   will change the custom-domain connection. Billing permissions are not needed
+   for deployment. Do not print, copy into files, or request the token value.
 5. Confirm all resources and the expected release fit verified free limits.
    If plan, account, or charge exposure is unknown, stop before merging to
    `main`; a merge can start a deployment.
