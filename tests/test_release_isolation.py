@@ -67,6 +67,13 @@ class UnitReader(HTMLParser):
 
 
 class ReleaseIsolationTests(unittest.TestCase):
+    def test_workers_deployment_uses_the_production_custom_domain(self):
+        config = Path('wrangler.toml').read_text(encoding='utf-8')
+        self.assertIn('name = "path-to-moksha"\n', config)
+        self.assertIn('account_id = "1a0c82cb26323e2fdee1d2eac7b749c4"\n', config)
+        self.assertIn('workers_dev = false\n', config)
+        self.assertIn('[[routes]]\npattern = "pathtomoksha.org"\ncustom_domain = true\n', config)
+
     def test_upanishad_reading_texts_are_withheld_until_public_access_is_verified(self):
         publication = json.loads(Path('content/translations/upanishads/publication-manifest.json').read_text(encoding='utf-8'))
         collection = (DIST / 'upanishads/index.html').read_text(encoding='utf-8')
