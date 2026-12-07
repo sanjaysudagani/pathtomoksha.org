@@ -125,6 +125,21 @@ def collection_page(canonical: dict, completed: dict[str, dict]) -> str:
 
 def build_upanishads(page) -> list[str]:
     canonical = json.loads(INVENTORY.read_text(encoding="utf-8"))
+    publication = json.loads(PUBLICATION.read_text(encoding="utf-8"))
+    # Keep the translation/source corpus out of the production artifact until
+    # publication rights and public access have been explicitly verified.
+    if not publication.get("public_access_verified", False):
+        content = (
+            '<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a>'
+            '<span aria-hidden="true">/</span><span aria-current="page">Muktikā Upaniṣads</span></nav>'
+            '<section class="page-intro"><p class="eyebrow">Publication review in progress</p>'
+            '<h1>Muktikā Upaniṣads</h1><p class="native-title" lang="sa">मुक्तिकोपनिषदः</p>'
+            '<p>The Sanskrit source editions and publication permissions are being verified. '
+            'The reading texts will be published after that review is complete.</p></section>'
+        )
+        page("upanishads", "Muktikā Upaniṣads", content)
+        return ["upanishads"]
+
     books = {}
     for path in sorted(TRANSLATIONS.glob("*.json")):
         book = json.loads(path.read_text(encoding="utf-8"))

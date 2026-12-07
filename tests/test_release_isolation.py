@@ -67,6 +67,17 @@ class UnitReader(HTMLParser):
 
 
 class ReleaseIsolationTests(unittest.TestCase):
+    def test_upanishad_reading_texts_are_withheld_until_public_access_is_verified(self):
+        publication = json.loads(Path('content/translations/upanishads/publication-manifest.json').read_text(encoding='utf-8'))
+        collection = (DIST / 'upanishads/index.html').read_text(encoding='utf-8')
+        sitemap = (DIST / 'sitemap.xml').read_text(encoding='utf-8')
+        self.assertFalse(publication['public_access_verified'])
+        self.assertIn('Publication review in progress', collection)
+        self.assertIn('will be published after that review is complete', collection)
+        self.assertNotIn('Original Sanskrit', collection)
+        self.assertFalse((DIST / 'upanishads/isha/index.html').exists())
+        self.assertNotIn('/upanishads/isha/', sitemap)
+
     def test_all_completed_translation_fields_are_published_in_order(self):
         with gzip.open(TRANSLATION_PACKAGE, 'rt', encoding='utf-8') as stream:
             manifest = json.load(stream)
