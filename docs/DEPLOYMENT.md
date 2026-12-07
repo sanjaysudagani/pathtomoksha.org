@@ -13,9 +13,12 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
    accessibility checks, and release isolation checks.
 3. Confirm `wrangler.toml` targets the intended account
    (`1a0c82cb26323e2fdee1d2eac7b749c4`). In that exact account, verify the account and
-   Workers plans, static asset limits, existing `path-to-moksha` Worker,
-   `pathtomoksha.org` custom domain/route, and billing controls. A zone plan or a
-   successful historical deployment does not prove Workers Free eligibility.
+   Workers plans, static asset limits, custom-domain eligibility, and billing
+   controls. A zone plan or a successful historical deployment does not prove
+   Workers Free eligibility. The first verified production deploy creates the
+   `path-to-moksha` Worker and attaches `pathtomoksha.org` as a Custom Domain;
+   Cloudflare manages its DNS record and certificate. `workers_dev = false`
+   keeps the production Worker off a separate `workers.dev` URL.
 4. Confirm the repository's `CLOUDFLARE_API_TOKEN` secret is scoped to that
    account and Worker. Do not print, copy into files, or request the token value.
 5. Confirm all resources and the expected release fit verified free limits.
