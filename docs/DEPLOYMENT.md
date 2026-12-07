@@ -1,0 +1,47 @@
+# Production deployment
+
+Production releases follow one path: reviewed GitHub commit on `main` → the
+`Verify reader` workflow → Wrangler deploy to the Worker configured in
+`wrangler.toml`. Pull requests run build, unit, and browser checks; they do not
+deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
+
+## Before a production merge
+
+1. Confirm the release commit is based on current `main` and review its complete
+   diff, including generated data and archives.
+2. Pass the build, unit suite, browser suite, public-content provenance review,
+   accessibility checks, and release isolation checks.
+3. Confirm the configured Cloudflare account ID in `wrangler.toml` is the
+   intended production account. In that exact account, verify the account and
+   Workers plans, static asset limits, existing `path-to-moksha` Worker,
+   `pathtomoksha.org` custom domain/route, and billing controls. A zone plan or a
+   successful historical deployment does not prove Workers Free eligibility.
+4. Confirm the repository's `CLOUDFLARE_API_TOKEN` secret is scoped to that
+   account and Worker. Do not print, copy into files, or request the token value.
+5. Confirm all resources and the expected release fit verified free limits.
+   If plan, account, or charge exposure is unknown, stop before merging to
+   `main`; a merge can start a deployment.
+6. Obtain any review required by repository policy. Do not bypass protection.
+
+## Pipeline behavior
+
+The workflow builds the static site and runs the Python unit and Chromium
+browser suites before the deploy job can start. The deploy job runs only for a
+push to `main`, uses the existing secret, and is serialized to prevent two
+production deploy jobs from running at once. The GitHub repository is the
+release source of truth.
+
+After a production run, record the commit SHA, workflow run, Cloudflare
+deployment/version, and live verification in the release record. Confirm HTTPS,
+the homepage, representative deep links and reader controls, sitemap, robots,
+static assets, response headers, and a real 404. A green build or a successful
+deployment command alone does not prove the public site serves the intended
+release.
+
+## Credentials and cost
+
+Store deployment credentials only as GitHub Actions secrets. Use the public
+repository's standard hosted runner. Do not add a paid service, billing method,
+plan upgrade, or usage-based resource for a release. See
+[`FREE_TIER_ARCHITECTURE.md`](FREE_TIER_ARCHITECTURE.md) and
+[`COST_CONTROL_POLICY.md`](COST_CONTROL_POLICY.md).
