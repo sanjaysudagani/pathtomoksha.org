@@ -9,6 +9,7 @@ import re
 import sys
 import unittest
 import xml.etree.ElementTree as ET
+from zipfile import ZipFile
 
 sys.path.insert(0, str(Path('scripts').resolve()))
 from source_locators import source_units
@@ -171,6 +172,15 @@ class ReleaseIsolationTests(unittest.TestCase):
         for name, ceiling in budgets.items():
             count = (DIST / name).stat().st_size
             self.assertLessEqual(count, ceiling, f'{name}: {count} exceeds {ceiling} bytes')
+
+    def test_markandeya_package_excludes_private_database_and_progress_checkpoints(self):
+        package = Path('content/packages/markandeya-publication-data.zip')
+        with ZipFile(package) as archive:
+            names = set(archive.namelist())
+        self.assertNotIn('resources/markandeya_translation_memory.sqlite', names)
+        self.assertNotIn('TRANSLATION_PROGRESS.json', names)
+        self.assertNotIn('TRANSLATION_PROGRESS.md', names)
+        self.assertFalse(any(name.lower().endswith(('.sqlite', '.sqlite3', '.db')) for name in names))
 
     def test_sitemap_and_canonicals_only_cover_live_pages(self):
         robots = (DIST / 'robots.txt').read_text()
