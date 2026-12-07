@@ -11,8 +11,8 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
    diff, including generated data and archives.
 2. Pass the build, unit suite, browser suite, public-content provenance review,
    accessibility checks, and release isolation checks.
-3. Confirm the configured Cloudflare account ID in `wrangler.toml` is the
-   intended production account. In that exact account, verify the account and
+3. Confirm `wrangler.toml` targets the intended account
+   (`1a0c82cb26323e2fdee1d2eac7b749c4`). In that exact account, verify the account and
    Workers plans, static asset limits, existing `path-to-moksha` Worker,
    `pathtomoksha.org` custom domain/route, and billing controls. A zone plan or a
    successful historical deployment does not prove Workers Free eligibility.
