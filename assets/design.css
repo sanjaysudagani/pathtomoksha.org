@@ -257,3 +257,4 @@ a { color: var(--accent); }
 
 /* Upaniṣad. */
 .upanishad-passage .upanishad-layer{display:block}
+@media(max-width:700px){.section-title{display:block}}

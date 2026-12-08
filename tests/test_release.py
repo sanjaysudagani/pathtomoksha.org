@@ -59,8 +59,10 @@ class SanskritReader(HTMLParser):
 class ReleaseTests(unittest.TestCase):
     def test_opening_study_and_navigation(self):
         from study import NOTES
+        from library_pages import OPENING
         home = Path('dist/index.html').read_text()
-        start = re.search(r'class="secondary" href="([^"]+)"', home).group(1)
+        self.assertIn('class="book" href="/mahabharata/"', home)
+        start = OPENING
         route, anchor = start.split('#')
         chapter = (Path('dist') / route.strip('/') / 'index.html').read_text()
         self.assertIn(f'id="{anchor}"', chapter)
@@ -99,8 +101,12 @@ class ReleaseTests(unittest.TestCase):
         home = (root / 'index.html').read_text()
         self.assertIn('class="book" href="/mahabharata/"', home)
         self.assertIn('class="book" href="/bhagavad-gita/"', home)
-        self.assertIn('id="planned-title">Growing the library', home)
+        self.assertIn('id="planned-title">Upapurāṇas, Upaniṣads &amp; Vedas', home)
         self.assertIn('class="book book--ramayana" href="/ramayana/"', home)
+        self.assertEqual(home.count('class="purana-cover-card"'), 18)
+        self.assertLess(home.index('id="catalog-title">Itihāsas'), home.index('id="mahapurana-title">The 18 Mahāpurāṇas'))
+        self.assertLess(home.index('id="mahapurana-title">The 18 Mahāpurāṇas'), home.index('id="planned-title">Upapurāṇas'))
+        self.assertNotIn('Two great epics', home)
         self.assertEqual(home.count('class="status">Planned</span>'), 2)
         self.assertTrue((root / 'optimized/images/vyasa-ganesha-240.webp').stat().st_size > 0)
         self.assertFalse((root / 'ramayana-cover.jpg').exists())

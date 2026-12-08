@@ -278,14 +278,18 @@ try {
       await setWidth(1440);
       await setTheme('light');
     }),
-    test('Library separates published reading links from project status links', async () => {
+    test('Library orders Itihāsas, eighteen Mahāpurāṇas and later collections', async () => {
       await navigate('/');
-      assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 5);
+      assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 3);
       assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/optimized/images/covers/valmiki-ramayana-240.webp\\\"]"))'));
-      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/puranas/").length'), 1);
-      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") !== "/puranas/").length'), 0);
+      assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery .purana-cover-card").length'), 18);
+      assert(await evaluate('document.querySelector(".purana-cover-gallery").innerText.includes("creation, devotion")'));
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/upanishads/").length'), 1);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned .status").length'), 3);
+      assert(await evaluate('document.querySelector("#catalog-title").getBoundingClientRect().top < document.querySelector("#mahapurana-title").getBoundingClientRect().top'));
+      assert(await evaluate('document.querySelector("#mahapurana-title").getBoundingClientRect().top < document.querySelector("#planned-title").getBoundingClientRect().top'));
+      assert(await evaluate('!document.querySelector("main").innerText.includes("Two great epics")'));
       await navigate('/sources/');
       assert(await evaluate('document.querySelector("main").innerText.includes("What the build checks")'));
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
@@ -298,7 +302,7 @@ try {
       await navigate('/bhagavad-gita/');
       assert(await evaluate('document.querySelector(".collection-cover img").naturalWidth > 0'));
       await navigate('/');
-      assert(await evaluate('document.querySelector(".book--purana img").naturalWidth > 0'));
+      assert.equal(await evaluate('document.querySelectorAll("#mahapuranas .purana-cover-card img").length'), 18);
     }),
     test('Rāmāyaṇa navigation, cover and reading layers', async () => {
       await setWidth(1440);
