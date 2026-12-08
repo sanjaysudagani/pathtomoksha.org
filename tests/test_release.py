@@ -101,6 +101,7 @@ class ReleaseTests(unittest.TestCase):
         home = (root / 'index.html').read_text()
         self.assertIn('class="book" href="/mahabharata/"', home)
         self.assertIn('class="book" href="/bhagavad-gita/"', home)
+        self.assertIn('src="/optimized/images/covers/bhagavad-gita-240.webp"', home)
         self.assertIn('id="planned-title">Upapurāṇas, Upaniṣads &amp; Vedas', home)
         self.assertIn('class="book book--ramayana" href="/ramayana/"', home)
         self.assertEqual(home.count('class="purana-cover-card"'), 18)

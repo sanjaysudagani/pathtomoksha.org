@@ -281,6 +281,7 @@ try {
     test('Library orders Itihāsas, eighteen Mahāpurāṇas and later collections', async () => {
       await navigate('/');
       assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 3);
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-available img")).filter(image => image.complete && image.naturalWidth > 0).length'), 3);
       assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/optimized/images/covers/valmiki-ramayana-240.webp\\\"]"))'));
       assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery .purana-cover-card").length'), 18);
       assert(await evaluate('document.querySelector(".purana-cover-gallery").innerText.includes("creation, devotion")'));
