@@ -104,13 +104,16 @@ class ReleaseTests(unittest.TestCase):
         self.assertIn('src="/optimized/images/covers/bhagavad-gita-240.webp"', home)
         self.assertIn('id="planned-title">Upapurāṇas, Upaniṣads &amp; Vedas', home)
         self.assertIn('class="book book--ramayana" href="/ramayana/"', home)
-        self.assertEqual(home.count('class="book book--purana"'), 1)
+        home_gallery = home.split('<section class="shelf-section purana-cover-gallery', 1)[1].split('</section>', 1)[0]
+        self.assertEqual(home_gallery.count('<a class=book href='), 18)
+        self.assertEqual(home_gallery.count('class="book-summary"'), 18)
+        self.assertIn('href="/puranas/brahma/"', home_gallery)
         puranas = (root / 'puranas/index.html').read_text()
         self.assertEqual(puranas.count('class="book purana-cover-card"'), 18)
         gallery = puranas.split('<section class="shelf-section purana-cover-gallery', 1)[1].split('</section>', 1)[0]
         self.assertEqual(gallery.count('class="book-summary"'), 18)
         self.assertIn('class="book-sanskrit" lang="sa">ब्रह्मपुराणम्', puranas)
-        self.assertIn('Creation accounts, sacred geography and pilgrimage.', puranas)
+        self.assertIn('Creation, sacred geography and pilgrimage.', puranas)
         self.assertLess(home.index('id="catalog-title">Itihāsas'), home.index('id="mahapurana-title">The 18 Mahāpurāṇas'))
         self.assertLess(home.index('id="mahapurana-title">The 18 Mahāpurāṇas'), home.index('id="planned-title">Upapurāṇas'))
         self.assertNotIn('Two great epics', home)

@@ -91,6 +91,8 @@ a { color: var(--accent); }
 .book-copy { gap: .5rem; padding: 1rem 1.1rem 1.2rem; }
 .book-title { font-size: clamp(1.15rem, 1.6vw, 1.45rem); }
 .book-summary { color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.purana-cover-gallery .book-copy > span:first-child { color: var(--accent); font: 600 clamp(1.15rem, 1.6vw, 1.45rem)/1.12 var(--serif); letter-spacing: -.025em; overflow-wrap: anywhere; }
+.purana-cover-gallery .book-copy > span[lang="sa"] { color: var(--accent); font-size: .92rem; }
 .book-cta { margin-top: .2rem; color: var(--accent); }
 .status--readable { align-self: start; border-color: var(--line); color: var(--muted); }
 .books-planned .book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
