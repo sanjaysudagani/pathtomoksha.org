@@ -13,9 +13,33 @@ The image optimizer converts 23 source images totaling 74,434,564 bytes into
 uses responsive image sources, and the lead Ramayana illustration is the
 existing four-brothers cover.
 
-The homepage document is 17,730 bytes, within the existing 18,000-byte test budget. The public image resource selection and file inventory
-are build measurements. Lighthouse mobile performance/accessibility scores,
-real-user LCP/INP/CLS, and network transfer sizes have not been measured and are
-not claimed. Use Lighthouse or field data before making user-experience timing
-claims; `srcset` means actual image bytes depend on viewport and browser
-selection.
+The homepage document is 17,730 bytes, within the existing 18,000-byte test
+budget.
+
+## Live mobile Lighthouse (2026-12-08)
+
+A Lighthouse 12.6.1 mobile run against `https://pathtomoksha.org/` used the
+simulated throttling preset. It measured:
+
+| Category or metric | Result |
+| --- | ---: |
+| Performance | 99 / 100 |
+| Accessibility | 100 / 100 |
+| Best Practices | 93 / 100 |
+| SEO | 92 / 100 |
+| First Contentful Paint | 1.64 s |
+| Largest Contentful Paint | 1.64 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0 |
+| Speed Index | 1.64 s |
+
+These are lab measurements, not real-user field data. Resource transfer sizes
+vary with viewport and browser image selection through `srcset`.
+
+Lighthouse could not download `robots.txt` in its run, so its SEO score
+includes that audit failure. The file was separately opened successfully in
+the browser and served the expected crawler rules and sitemap URL. Cloudflare
+Web Analytics also injects a beacon that the site's self-only
+`script-src 'self'` Content Security Policy blocks. The policy remains
+unchanged; enabling the beacon would require an explicit decision to allow a
+third-party script origin.
