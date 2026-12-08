@@ -164,9 +164,11 @@ class ReleaseIsolationTests(unittest.TestCase):
 
     def test_public_output_contains_only_allowed_data_and_bundled_assets(self):
         html_files = sorted(DIST.rglob('*.html'))
-        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'veda-reader.js', 'veda.css', 'mahabharata.jpg', 'vyasa-ganesha.jpg', 'ramayana-cover.jpg', 'ramayana-cover.png',
-                   'covers/bhagavad-gita.png', 'covers/markandeya-purana.png', 'covers/shiva-purana.png', 'covers/valmiki-ramayana.png',
-                   'covers/vishnu-purana.png', 'covers/bhagavata-purana.png', 'covers/brahma-purana.png', 'covers/padma-purana.png', 'covers/narada-purana.png', 'covers/agni-purana.png', 'covers/bhavishya-purana.png', 'covers/brahmavaivarta-purana.png', 'covers/linga-purana.png', 'covers/varaha-purana.png', 'covers/skanda-purana.png', 'covers/vamana-purana.png', 'covers/kurma-purana.png', 'covers/matsya-purana.png', 'covers/garuda-purana.png', 'covers/brahmanda-purana.png', 'covers/dasharatha-ominous-mountain-dream.png', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
+        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'veda-reader.js', 'veda.css', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
+        allowed.update(
+            f'optimized/images/{path.relative_to(Path("assets/optimized/images")).as_posix()}'
+            for path in Path('assets/optimized/images').rglob('*.webp')
+        )
         self.assertEqual({x.relative_to(DIST).as_posix() for x in DIST.rglob('*') if x.is_file() and x.suffix != '.html'},
                          allowed)
         for path in html_files:
@@ -183,6 +185,7 @@ class ReleaseIsolationTests(unittest.TestCase):
         self.assertNotIn('unsafe-inline', headers)
         self.assertNotIn('unsafe-eval', headers)
         self.assertIn('X-Content-Type-Options: nosniff', headers)
+        self.assertIn('/optimized/images/*', headers)
 
     def test_public_reader_payload_budget(self):
         budgets = {'style.css': 24_500, 'design.css': 17_000, 'veda.css': 3_500, 'reader.js': 24_000, 'veda-reader.js': 3_000, 'index.html': 18_000,

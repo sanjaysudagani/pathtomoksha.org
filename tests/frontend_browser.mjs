@@ -281,7 +281,7 @@ try {
     test('Library separates published reading links from project status links', async () => {
       await navigate('/');
       assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 5);
-      assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/covers/valmiki-ramayana.png\\\"]"))'));
+      assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/optimized/images/covers/valmiki-ramayana-240.webp\\\"]"))'));
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/puranas/").length'), 1);
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") !== "/puranas/").length'), 0);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
@@ -290,11 +290,21 @@ try {
       assert(await evaluate('document.querySelector("main").innerText.includes("What the build checks")'));
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
     }),
+    test('Responsive Purāṇa, Gītā and Rāmāyaṇa covers load', async () => {
+      await navigate('/puranas/');
+      assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery img").length'), 18);
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".purana-cover-gallery img")).filter(image => image.naturalWidth > 0).length'), 18);
+      assert(await evaluate('Array.from(document.querySelectorAll(".purana-cover-gallery img")).every(image => image.src.endsWith("-240.webp") && image.srcset.includes("-400.webp"))'));
+      await navigate('/bhagavad-gita/');
+      assert(await evaluate('document.querySelector(".collection-cover img").naturalWidth > 0'));
+      await navigate('/');
+      assert(await evaluate('document.querySelector(".book--purana img").naturalWidth > 0'));
+    }),
     test('Rāmāyaṇa navigation, cover and reading layers', async () => {
       await setWidth(1440);
       await evaluate('localStorage.removeItem("path-to-moksha:ramayana-layers:1")');
       await navigate('/');
-      assert(await evaluate('Boolean(document.querySelector(\'.book--ramayana img[src="/covers/valmiki-ramayana.png"]\'))'));
+      assert(await evaluate('Boolean(document.querySelector(\'.book--ramayana img[src="/optimized/images/covers/valmiki-ramayana-240.webp"]\'))'));
       await navigate('/ramayana/');
       assert(await evaluate('document.querySelector(".ramayana-cover img").naturalWidth > 0'));
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".ramayana-kanda-list")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);

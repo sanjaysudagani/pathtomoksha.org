@@ -11,8 +11,10 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - run: python3 scripts/build.py
-      - run: python3 -m unittest discover -s tests -v
+      - name: Set up build dependencies
+        run: python3 -m venv .venv && .venv/bin/pip install --disable-pip-version-check -r requirements-build.txt
+      - run: .venv/bin/python scripts/build.py
+      - run: .venv/bin/python -m unittest discover -s tests -v
       - name: Verify browser reading flows
         run: node tests/frontend_browser.mjs
 
@@ -30,8 +32,10 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Set up build dependencies
+        run: python3 -m venv .venv && .venv/bin/pip install --disable-pip-version-check -r requirements-build.txt
       - name: Build static site
-        run: python3 scripts/build.py
+        run: .venv/bin/python scripts/build.py
       - name: Deploy verified site
         run: npx --yes wrangler@4.34.0 deploy
         env:
