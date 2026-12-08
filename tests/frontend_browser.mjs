@@ -280,10 +280,10 @@ try {
     }),
     test('Library orders Itihāsas, eighteen Mahāpurāṇas and later collections', async () => {
       await navigate('/');
-      assert.equal(await evaluate('document.querySelectorAll(".books-available a.book").length'), 3);
-      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-available img")).filter(image => image.complete && image.naturalWidth > 0).length'), 3);
+      assert.equal(await evaluate('document.querySelectorAll(".books > .books-available a.book").length'), 3);
+      assert.equal(await evaluate('Array.from(document.querySelectorAll(".books > .books-available img")).filter(image => image.complete && image.naturalWidth > 0).length'), 3);
       assert(await evaluate('Boolean(document.querySelector(".book--ramayana img[src=\\\"/optimized/images/covers/valmiki-ramayana-240.webp\\\"]"))'));
-      assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery .purana-cover-card").length'), 18);
+      assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery a.book").length'), 1);
       assert(await evaluate('document.querySelector(".purana-cover-gallery").innerText.includes("creation, devotion")'));
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".books-planned a.book")).filter(a => a.getAttribute("href") === "/upanishads/").length'), 1);
       assert.equal(await evaluate('document.querySelectorAll(".books-planned article.book").length'), 2);
@@ -296,14 +296,22 @@ try {
       assert(await evaluate('document.querySelector("main code").textContent.length === 64'));
     }),
     test('Responsive Purāṇa, Gītā and Rāmāyaṇa covers load', async () => {
+      await setWidth(1440);
       await navigate('/puranas/');
       assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery img").length'), 18);
+      await evaluate('document.querySelectorAll(".purana-cover-gallery img").forEach(image => image.loading = "eager")');
+      await waitFor('Array.from(document.querySelectorAll(".purana-cover-gallery img")).every(image => image.complete && image.naturalWidth > 0)', 'all Mahāpurāṇa covers');
       assert.equal(await evaluate('Array.from(document.querySelectorAll(".purana-cover-gallery img")).filter(image => image.naturalWidth > 0).length'), 18);
       assert(await evaluate('Array.from(document.querySelectorAll(".purana-cover-gallery img")).every(image => image.src.endsWith("-240.webp") && image.srcset.includes("-400.webp"))'));
+      assert.equal(await evaluate('document.querySelectorAll(".purana-cover-gallery .book-summary").length'), 18);
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".purana-cover-gallery .book-grid")).gridTemplateColumns.trim().split(/\\s+/).length'), 3);
+      await setWidth(390);
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".purana-cover-gallery .book-grid")).gridTemplateColumns.trim().split(/\\s+/).length'), 1);
+      assert(await hasNoOverflow());
       await navigate('/bhagavad-gita/');
       assert(await evaluate('document.querySelector(".collection-cover img").naturalWidth > 0'));
       await navigate('/');
-      assert.equal(await evaluate('document.querySelectorAll("#mahapuranas .purana-cover-card img").length'), 18);
+      assert.equal(await evaluate('document.querySelectorAll("#mahapuranas a.book img").length'), 1);
     }),
     test('Rāmāyaṇa navigation, cover and reading layers', async () => {
       await setWidth(1440);
