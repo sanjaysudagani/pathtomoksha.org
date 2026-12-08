@@ -24,9 +24,9 @@ RAMAYANA_BOOKS = (
     ('Yuddha Kāṇḍa', 'yuddha'), ('Uttara Kāṇḍa', 'uttara'),
 )
 ROADMAP = (
-    ('puranas', 'Mahāpurāṇas', 'महापुराणानि', '18 titles, including Garuḍa; Vāyu listed separately'),
     ('upapuranas', 'Upapurāṇas', 'उपपुराणानि', '18 minor Purāṇas'),
-    ('vedas', 'Vedas & Upaniṣads', 'वेदाः · उपनिषदः', 'Vedic texts and philosophical works'),
+    ('upanishads', 'Upaniṣads', 'उपनिषदः', 'Teachings on the self, reality and liberation'),
+    ('vedas', 'Vedas', 'वेदाः', 'Hymns, ritual, chant and sacred knowledge'),
 )
 GITA_THEMES = (
     'Arjuna’s dilemma', 'The self and steady wisdom', 'Action without attachment',
@@ -49,7 +49,7 @@ def collection_cards():
         '</span></a></li>'
         for _, title, script, image, width, height, meta, summary, count, url in WORKS
     )
-    return available + ramayana_home_card() + purana_home_card() + garuda_home_card()
+    return ramayana_home_card() + available
 
 
 def ramayana_home_card():
@@ -85,8 +85,8 @@ def garuda_home_card():
 
 def shelves():
     return f'''<section class="shelf-section" aria-labelledby="catalog-title" id="library" tabindex="-1">
-      <div class="section-title"><div><p class="eyebrow">01 / The collection</p><h2 id="catalog-title">Choose what to read</h2></div>
-      <p>Open an edition, or start with a passage. No account required.</p></div>
+      <div class="section-title"><div><p class="eyebrow">The two Itihāsas</p><h2 id="catalog-title">Itihāsas</h2></div>
+      <p>Epic histories exploring dharma, devotion, kinship and the choices that shape a life.</p></div>
       <div class="books"><section class="books-available" aria-labelledby="available-title"><h3 class="shelf-label" id="available-title">Available to read</h3>
       <ul class="book-grid" role="list">{collection_cards()}</ul></section></div></section>'''
 
@@ -120,28 +120,29 @@ def mahapurana_gallery():
         for name, slug, scene, route in MAHAPURANA_COVERS
         for href in ['/garuda-purana/' if route == 'garuda' else f'/puranas/{route}/']
     )
-    return ('<section class="section-block purana-cover-gallery" aria-labelledby="mahapurana-title">'
+    return ('<section class="section-block purana-cover-gallery" aria-labelledby="mahapurana-title" id="mahapuranas">'
             '<div class="section-title"><div><p class="eyebrow">Explore the collection</p>'
-            '<h2 id="mahapurana-title">Mahāpurāṇas</h2></div>'
-            '<p><a href="/puranas/">Browse all source collections →</a></p></div>'
+            '<h2 id="mahapurana-title">The 18 Mahāpurāṇas</h2></div>'
+            '<p>Ancient stories of creation, devotion, sacred places and the lives of gods, sages and kings. Garuḍa is included; Vāyu is listed separately in the source catalog. <a href="/puranas/">Browse the source collections →</a></p></div>'
             f'<ul class="purana-cover-grid" role="list">{cards}</ul></section>')
 
 
 def planned_collections():
     planned = ''
     for theme, title, script, meta in ROADMAP:
-        active = theme == 'puranas'
+        active = theme == 'upanishads'
         entry = (f'<span class="roadmap-script" lang="sa">{escape(script)}</span>'
                  f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
                  f'<span class="status">{"Research underway" if active else "Planned"}</span>')
         if active:
-            planned += (f'<li class="roadmap-entry roadmap-entry--{theme}"><a class="book" href="/puranas/">'
-                        + entry + '<span class="book-cta">Browse Sanskrit source records →</span></a></li>')
+            url = '/upanishads/'
+            planned += (f'<li class="roadmap-entry roadmap-entry--{theme}"><a class="book" href="{url}">'
+                        + entry + '<span class="book-cta">Explore the available texts →</span></a></li>')
         else:
             planned += f'<li class="roadmap-entry roadmap-entry--{theme}"><article class="book">{entry}</article></li>'
-    return f'''<section class="roadmap" aria-labelledby="planned-title">
-      <div class="section-title"><div><p class="eyebrow">03 / Beyond the current edition</p><h2 id="planned-title">Growing the library</h2></div>
-      <p>Some collections are available as source records while edition review and English translation continue.</p></div>
+    return f'''<section class="roadmap" aria-labelledby="planned-title" id="later-collections">
+      <div class="section-title"><div><p class="eyebrow">The wider canon</p><h2 id="planned-title">Upapurāṇas, Upaniṣads &amp; Vedas</h2></div>
+      <p>Continue from the Purāṇas into the shorter Purāṇa traditions, philosophical teachings and Vedic collections.</p></div>
       <section class="books-planned" aria-label="Planned texts"><ul class="book-grid" role="list">{planned}</ul></section></section>'''
 
 
@@ -177,21 +178,15 @@ def epic_index(parvas):
 
 
 def home(book_count, chapter_count, line_count, *, parvas=()):
-    return f'''<section class="library-intro" aria-labelledby="library-hero-heading">
-      <div class="hero-copy"><p class="eyebrow"><span aria-hidden="true">✦</span> An open digital collection</p>
-      <h1 id="library-hero-heading">Two great epics.<br>A deeper reading<span class="title-period">.</span></h1>
-      <p class="intro-copy">Explore the complete English Rāmāyaṇa alongside the Mahābhārata in its original Sanskrit. Read at your own pace, with clear source notes and passage references.</p>
-      <div class="actions"><a class="primary" href="/ramayana/">Read the Rāmāyaṇa <span aria-hidden="true">→</span></a>
-      <a class="secondary" href="{OPENING}">Open the Mahābhārata <span aria-hidden="true">↗</span></a>
-      </div></div>
-      <figure class="hero-art hero-art--ramayana"><img src="/optimized/images/covers/valmiki-ramayana-400.webp" width="1024" height="1536" srcset="/optimized/images/covers/valmiki-ramayana-240.webp 240w, /optimized/images/covers/valmiki-ramayana-400.webp 400w" sizes="(max-width: 700px) 80vw, 22rem" fetchpriority="high" decoding="async" alt="Illustrated cover of Valmiki Ramayana">
-      <figcaption>Valmiki Ramayana <span aria-hidden="true">·</span> Cover artwork</figcaption></figure>
+    return f'''<section class="page-intro library-heading" aria-labelledby="library-hero-heading" id="library-top" tabindex="-1">
+      <p class="eyebrow">An open digital collection</p><h1 id="library-hero-heading">Explore the Itihāsas</h1>
+      <p>Begin with the great epics, then continue through the Purāṇas, Upaniṣads and Vedas.</p>
       </section>
+      {shelves()}{mahapurana_gallery()}{planned_collections()}{epic_index(parvas)}
       <dl class="collection-totals" aria-label="Mahābhārata source coverage"><div><dd>{book_count}</dd><dt>Parvas</dt></div>
       <div><dd>{chapter_count:,}</dd><dt>Chapter divisions</dt></div><div><dd>{line_count:,}</dd><dt>Sanskrit line groups</dt></div></dl>
       <dl class="collection-totals collection-totals--ramayana" aria-label="Rāmāyaṇa translation coverage"><div><dd>7</dd><dt>Kāṇḍas</dt></div>
       <div><dd>606</dd><dt>Sargas</dt></div><div><dd>18,761</dd><dt>Passage translations</dt></div></dl>
-      {mahapurana_gallery()}{shelves()}{epic_index(parvas)}{planned_collections()}
       <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p>
       <h2 id="edition-title">Know what you’re reading.</h2>
       <p>The Mahābhārata reader follows the pinned SARIT Kumbhakonam edition and displays Sanskrit, Roman transliteration, contextual word meanings and first-pass English throughout all eighteen parvas. The Rāmāyaṇa and Garuḍa Purāṇa offer Sanskrit, Roman transliteration, word meanings and English as separate reading layers. Their translations are first-pass drafts.</p>

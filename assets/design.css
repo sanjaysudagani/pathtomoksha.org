@@ -257,3 +257,4 @@ a { color: var(--accent); }
 
 /* Upaniṣad. */
 .upanishad-passage .upanishad-layer{display:block}
+.shelf-section .section-title,.purana-cover-gallery .section-title,.roadmap .section-title{align-items:flex-start}@media(max-width:700px){.shelf-section .section-title,.purana-cover-gallery .section-title,.roadmap .section-title{align-items:flex-start;flex-direction:column}}
