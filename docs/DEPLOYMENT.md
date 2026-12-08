@@ -13,10 +13,11 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
    accessibility checks, and release isolation checks.
 3. Confirm `wrangler.toml` targets the intended account
    (`1a0c82cb26323e2fdee1d2eac7b749c4`). On 2026-12-08, the Cloudflare dashboard
-   for that account showed the Workers **Free** plan as current ($0), no existing
-   Workers & Pages projects, and 0/100,000 requests and 0/200,000 observability
-   events for the current UTC day. The zone is active and on the Free Website
-   plan. The current build measured 10,392 static files (9,608 below the Free
+   for that account showed the Workers **Free** plan as current ($0), a static-assets-only `path-to-moksha` Worker attached to `pathtomoksha.org`,
+   and 0/100,000 requests and 0/200,000 observability events for the current
+   UTC day. Cloudflare notes that metrics are unavailable for Workers with only
+   static assets and those requests are served at no charge. The zone is active and on the Free Website
+   plan. The current build measured 10,413 static files (9,587 below the Free
    per-version limit) and a largest file of 15,463,409 bytes (below 25 MiB).
    Static asset requests and storage are free; excess Worker invocations on
    Free fail at the daily cap instead of becoming paid overage. The first

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Remove the incorrect Ramayana artwork and use the existing four-brothers
+  cover throughout the homepage, Rāmāyaṇa landing page, and Purāṇa gallery.
+- Generate bounded responsive WebP cover variants at build time, retain source
+  originals, and stage only optimized public images with cache headers.
+- Pin the Pillow build dependency and add image optimization, design, and
+  measured performance documentation.
+
 - Serialize GitHub Actions production deploy jobs to avoid concurrent Worker
   releases.
 - Update the production Cloudflare account ID to the user's permanent account.

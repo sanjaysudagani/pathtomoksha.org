@@ -1,0 +1,647 @@
+{
+  "schema_version": 1,
+  "encoder": {
+    "format": "WebP",
+    "pillow": "11.3.0",
+    "quality": 82,
+    "method": 6
+  },
+  "variant_bounds": [
+    {
+      "max_width": 240,
+      "max_height": 360
+    },
+    {
+      "max_width": 400,
+      "max_height": 600
+    }
+  ],
+  "original_count": 23,
+  "original_total_bytes": 74434564,
+  "derivative_count": 46,
+  "derivative_total_bytes": 2908164,
+  "images": [
+    {
+      "source": "assets/covers/agni-purana.png",
+      "source_sha256": "7ee15ad5f49080b020fc59b72ff2044f7eef89bdde58a30a7e2eee2a99399f97",
+      "source_bytes": 3431563,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/agni-purana-240.webp",
+          "source_sha256": "7ee15ad5f49080b020fc59b72ff2044f7eef89bdde58a30a7e2eee2a99399f97",
+          "width": 240,
+          "height": 360,
+          "bytes": 37650,
+          "sha256": "856d7aecf3854930dc7dc63f51908a40830f69e79c2a1bf8c4e10e2ada2e2b8d",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/agni-purana-400.webp",
+          "source_sha256": "7ee15ad5f49080b020fc59b72ff2044f7eef89bdde58a30a7e2eee2a99399f97",
+          "width": 400,
+          "height": 600,
+          "bytes": 95384,
+          "sha256": "92b7e87fc745cfb2b71554d53454d5a46d82fc6cf89e4e406282e4e6a9293b59",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 37650,
+      "largest_variant_bytes": 95384
+    },
+    {
+      "source": "assets/covers/bhagavad-gita.png",
+      "source_sha256": "de4db97dc8e4259fcfc1544def6156624e83af7ecc55b6a31d379cde4365a412",
+      "source_bytes": 3397337,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/bhagavad-gita-240.webp",
+          "source_sha256": "de4db97dc8e4259fcfc1544def6156624e83af7ecc55b6a31d379cde4365a412",
+          "width": 240,
+          "height": 360,
+          "bytes": 31996,
+          "sha256": "4c2b5690a2fc8ebc754ba5e37bcaeb1b5b26528e9e089989490894e1e58b4713",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/bhagavad-gita-400.webp",
+          "source_sha256": "de4db97dc8e4259fcfc1544def6156624e83af7ecc55b6a31d379cde4365a412",
+          "width": 400,
+          "height": 600,
+          "bytes": 83076,
+          "sha256": "3bd9278ab9316cce2a14ba5f8e20cc2ba9f4698c60f5cf6412a73bd2ee02ca1a",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 31996,
+      "largest_variant_bytes": 83076
+    },
+    {
+      "source": "assets/covers/bhagavata-purana.png",
+      "source_sha256": "ddbcba700710721a74df2bc5cb35a05c7be3ed9661e6c0f770e44a8f818df913",
+      "source_bytes": 3665012,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/bhagavata-purana-240.webp",
+          "source_sha256": "ddbcba700710721a74df2bc5cb35a05c7be3ed9661e6c0f770e44a8f818df913",
+          "width": 240,
+          "height": 360,
+          "bytes": 34338,
+          "sha256": "e65ad35c0c00cc7a4cb9c304794aa27d78c749c610d99c978b3295e233155819",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/bhagavata-purana-400.webp",
+          "source_sha256": "ddbcba700710721a74df2bc5cb35a05c7be3ed9661e6c0f770e44a8f818df913",
+          "width": 400,
+          "height": 600,
+          "bytes": 89660,
+          "sha256": "3266218583237682abbdd70e0f2073fb3b01c252aa199240fd0aa03219c1a9ff",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 34338,
+      "largest_variant_bytes": 89660
+    },
+    {
+      "source": "assets/covers/bhavishya-purana.png",
+      "source_sha256": "746209542fde92ad1e98c68ac556783356db026a8d71f00c335f20ebddd95167",
+      "source_bytes": 3598743,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/bhavishya-purana-240.webp",
+          "source_sha256": "746209542fde92ad1e98c68ac556783356db026a8d71f00c335f20ebddd95167",
+          "width": 240,
+          "height": 360,
+          "bytes": 40274,
+          "sha256": "f5dbd9ab44dcdac1bb21d4a6834dec95562accd49dff5373bf0da055e57c7dd1",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/bhavishya-purana-400.webp",
+          "source_sha256": "746209542fde92ad1e98c68ac556783356db026a8d71f00c335f20ebddd95167",
+          "width": 400,
+          "height": 600,
+          "bytes": 107130,
+          "sha256": "9508c0fe1a8fcc6b3e6d4198fdcd3017dd4a527c8ef0149766b658d61c31311f",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 40274,
+      "largest_variant_bytes": 107130
+    },
+    {
+      "source": "assets/covers/brahma-purana.png",
+      "source_sha256": "d456470e5f856b5e51a0aac0f85e41c071df380d4408f9328661001fde245302",
+      "source_bytes": 3337038,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/brahma-purana-240.webp",
+          "source_sha256": "d456470e5f856b5e51a0aac0f85e41c071df380d4408f9328661001fde245302",
+          "width": 240,
+          "height": 360,
+          "bytes": 35840,
+          "sha256": "c493684230df2ad1057ae732e899d322e5048f937d11323cff35116885742f98",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/brahma-purana-400.webp",
+          "source_sha256": "d456470e5f856b5e51a0aac0f85e41c071df380d4408f9328661001fde245302",
+          "width": 400,
+          "height": 600,
+          "bytes": 92314,
+          "sha256": "f07a2b8207280a37bb07812d7bae48091a11b648fef0f03b2019fbb97df6edd3",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 35840,
+      "largest_variant_bytes": 92314
+    },
+    {
+      "source": "assets/covers/brahmanda-purana.png",
+      "source_sha256": "e18be42ba9b450496284d54d001183c3cdf0817f0a5d6908a2e16ae81829c12e",
+      "source_bytes": 3592724,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/brahmanda-purana-240.webp",
+          "source_sha256": "e18be42ba9b450496284d54d001183c3cdf0817f0a5d6908a2e16ae81829c12e",
+          "width": 240,
+          "height": 360,
+          "bytes": 39228,
+          "sha256": "3cdf7ee1f20a825e71c6df1cb4886eec9d7c7f6262fb0a7e2ca021b479fd1479",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/brahmanda-purana-400.webp",
+          "source_sha256": "e18be42ba9b450496284d54d001183c3cdf0817f0a5d6908a2e16ae81829c12e",
+          "width": 400,
+          "height": 600,
+          "bytes": 103558,
+          "sha256": "9cf3038d6835f07f737c63f38df0a35631bc30f2f9fb2a1f00308d7d86dee31d",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 39228,
+      "largest_variant_bytes": 103558
+    },
+    {
+      "source": "assets/covers/brahmavaivarta-purana.png",
+      "source_sha256": "b69cdbf694203c6b212f8944d52903646e5b9454237f8fc9b27271f09742fad9",
+      "source_bytes": 3375682,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/brahmavaivarta-purana-240.webp",
+          "source_sha256": "b69cdbf694203c6b212f8944d52903646e5b9454237f8fc9b27271f09742fad9",
+          "width": 240,
+          "height": 360,
+          "bytes": 42492,
+          "sha256": "5b3664935ff470b6055f7615c81fc6f91eb1f4740825a309be9a946b136fd677",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/brahmavaivarta-purana-400.webp",
+          "source_sha256": "b69cdbf694203c6b212f8944d52903646e5b9454237f8fc9b27271f09742fad9",
+          "width": 400,
+          "height": 600,
+          "bytes": 108780,
+          "sha256": "497cf5b1992bdc7a860c42f15cd37a12a9646bf84498b053c451ba3100216003",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 42492,
+      "largest_variant_bytes": 108780
+    },
+    {
+      "source": "assets/covers/dasharatha-ominous-mountain-dream.png",
+      "source_sha256": "2c75e4b26209bf4d9603e9359d9e4b80fff805a2f6441f51c69199cbcc7c1066",
+      "source_bytes": 4062596,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/dasharatha-ominous-mountain-dream-240.webp",
+          "source_sha256": "2c75e4b26209bf4d9603e9359d9e4b80fff805a2f6441f51c69199cbcc7c1066",
+          "width": 240,
+          "height": 160,
+          "bytes": 16730,
+          "sha256": "bb20adf9f9130251f1d3013ffad8a71b1dff07b50d74deb1d1bb8a92d7880a00",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/dasharatha-ominous-mountain-dream-400.webp",
+          "source_sha256": "2c75e4b26209bf4d9603e9359d9e4b80fff805a2f6441f51c69199cbcc7c1066",
+          "width": 400,
+          "height": 267,
+          "bytes": 47246,
+          "sha256": "b86ed858e1c1b3da76bc9b414fa5fed6e89fdec83065010d4bcf6e72204d4ebf",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 16730,
+      "largest_variant_bytes": 47246
+    },
+    {
+      "source": "assets/covers/garuda-purana.png",
+      "source_sha256": "f24d411fd112737fa41d09e12c4c0933fc55cf6405f547eb44a053043d60a73f",
+      "source_bytes": 3546658,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/garuda-purana-240.webp",
+          "source_sha256": "f24d411fd112737fa41d09e12c4c0933fc55cf6405f547eb44a053043d60a73f",
+          "width": 240,
+          "height": 360,
+          "bytes": 40718,
+          "sha256": "97ce2ba2122a9039055f548006e3d6235d8c485ab8e0e2baf9395ab9ea40f124",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/garuda-purana-400.webp",
+          "source_sha256": "f24d411fd112737fa41d09e12c4c0933fc55cf6405f547eb44a053043d60a73f",
+          "width": 400,
+          "height": 600,
+          "bytes": 106158,
+          "sha256": "016fe215e8d15ccdd6d3b18a2d2cae59ac54e9d1b30f27b07592b379ce1afcbc",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 40718,
+      "largest_variant_bytes": 106158
+    },
+    {
+      "source": "assets/covers/kurma-purana.png",
+      "source_sha256": "5c3e545fd0c37059b7d672ec7acb0c432ff3aea6096953005373c573d699bdaf",
+      "source_bytes": 3403812,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/kurma-purana-240.webp",
+          "source_sha256": "5c3e545fd0c37059b7d672ec7acb0c432ff3aea6096953005373c573d699bdaf",
+          "width": 240,
+          "height": 263,
+          "bytes": 28212,
+          "sha256": "5fdc346a106d2a1bbfa175b9b0d9b2ffb85f23ea8a208e4657a0a69aab4f6f44",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/kurma-purana-400.webp",
+          "source_sha256": "5c3e545fd0c37059b7d672ec7acb0c432ff3aea6096953005373c573d699bdaf",
+          "width": 400,
+          "height": 438,
+          "bytes": 71272,
+          "sha256": "f850b1d423ee02a1ac4655aa9ebeb681b537b0ec98cb339b82531d6df236c246",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 28212,
+      "largest_variant_bytes": 71272
+    },
+    {
+      "source": "assets/covers/linga-purana.png",
+      "source_sha256": "2e890057ad7854e08eba7efbd9a6bb67f032999d046aabb4b9e66a0faffb4ad9",
+      "source_bytes": 3366131,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/linga-purana-240.webp",
+          "source_sha256": "2e890057ad7854e08eba7efbd9a6bb67f032999d046aabb4b9e66a0faffb4ad9",
+          "width": 240,
+          "height": 360,
+          "bytes": 31976,
+          "sha256": "313630a5766398ab4da8f5f9a1250f4270da45e0542e9399af279c140efe97ba",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/linga-purana-400.webp",
+          "source_sha256": "2e890057ad7854e08eba7efbd9a6bb67f032999d046aabb4b9e66a0faffb4ad9",
+          "width": 400,
+          "height": 600,
+          "bytes": 80560,
+          "sha256": "e8365a0d2be67c5529f685c5443b640c1074d418986dd5448cd080a7d7aeb836",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 31976,
+      "largest_variant_bytes": 80560
+    },
+    {
+      "source": "assets/covers/markandeya-purana.png",
+      "source_sha256": "ea1151cc0941d8f497671a27e65ce6b01138fb34ce33208d04b68a9e90f56e2a",
+      "source_bytes": 3787273,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/markandeya-purana-240.webp",
+          "source_sha256": "ea1151cc0941d8f497671a27e65ce6b01138fb34ce33208d04b68a9e90f56e2a",
+          "width": 240,
+          "height": 360,
+          "bytes": 37962,
+          "sha256": "359d1bc59526a94071ab908b96c11845398886c391b7a6440eda510bf4f8a853",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/markandeya-purana-400.webp",
+          "source_sha256": "ea1151cc0941d8f497671a27e65ce6b01138fb34ce33208d04b68a9e90f56e2a",
+          "width": 400,
+          "height": 600,
+          "bytes": 98700,
+          "sha256": "5ecea925dbc42f0205cfce823f2f1816ed05153c3aecd75d984a7c23fbc65cc2",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 37962,
+      "largest_variant_bytes": 98700
+    },
+    {
+      "source": "assets/covers/matsya-purana.png",
+      "source_sha256": "91daea03d7688e9beaa2f020d6c9df9c61121c58368b4ed0c80d1ce73d50695a",
+      "source_bytes": 3445739,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/matsya-purana-240.webp",
+          "source_sha256": "91daea03d7688e9beaa2f020d6c9df9c61121c58368b4ed0c80d1ce73d50695a",
+          "width": 240,
+          "height": 360,
+          "bytes": 35106,
+          "sha256": "ba0e2f236b2ecd306da8ffcc047fd455a4834f402658e4cf351914c7a8314851",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/matsya-purana-400.webp",
+          "source_sha256": "91daea03d7688e9beaa2f020d6c9df9c61121c58368b4ed0c80d1ce73d50695a",
+          "width": 400,
+          "height": 600,
+          "bytes": 92798,
+          "sha256": "b5fc9de6b28259535a6c64eed1f9aa59685633355e72b5553272c30ceb436c1d",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 35106,
+      "largest_variant_bytes": 92798
+    },
+    {
+      "source": "assets/covers/narada-purana.png",
+      "source_sha256": "96c21d53bfb413be718c8b532dfe71871b77ee0841e6b24d5cc3fb07c56b9b8b",
+      "source_bytes": 3317580,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/narada-purana-240.webp",
+          "source_sha256": "96c21d53bfb413be718c8b532dfe71871b77ee0841e6b24d5cc3fb07c56b9b8b",
+          "width": 240,
+          "height": 360,
+          "bytes": 39314,
+          "sha256": "268e27469fb800dacefb28f1a9563bb84560069e14964859f0bf83b287ba9db7",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/narada-purana-400.webp",
+          "source_sha256": "96c21d53bfb413be718c8b532dfe71871b77ee0841e6b24d5cc3fb07c56b9b8b",
+          "width": 400,
+          "height": 600,
+          "bytes": 98568,
+          "sha256": "ce354ddc0d7d8473db884ba3d45935b9998cf42129012f8665054a1e4b8e31ce",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 39314,
+      "largest_variant_bytes": 98568
+    },
+    {
+      "source": "assets/covers/padma-purana.png",
+      "source_sha256": "092fa616fe521089c748cd8d9cb429f93649398f2f923d0eac61ad980e274d88",
+      "source_bytes": 3504754,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/padma-purana-240.webp",
+          "source_sha256": "092fa616fe521089c748cd8d9cb429f93649398f2f923d0eac61ad980e274d88",
+          "width": 240,
+          "height": 360,
+          "bytes": 39456,
+          "sha256": "f9a9113bda4b926e9f91980aee779622c571487bec930ba69b5e36c7da293ebc",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/padma-purana-400.webp",
+          "source_sha256": "092fa616fe521089c748cd8d9cb429f93649398f2f923d0eac61ad980e274d88",
+          "width": 400,
+          "height": 600,
+          "bytes": 103728,
+          "sha256": "6d2dbf56361a6099bfcb409ff9be2d0271994143dd7d0d3edea3ec341768fb11",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 39456,
+      "largest_variant_bytes": 103728
+    },
+    {
+      "source": "assets/covers/shiva-purana.png",
+      "source_sha256": "aa8d2ba34d2c04553f8c8571077ee8cdbd645ee53f1614bc13aaa52de6d9c532",
+      "source_bytes": 3697318,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/shiva-purana-240.webp",
+          "source_sha256": "aa8d2ba34d2c04553f8c8571077ee8cdbd645ee53f1614bc13aaa52de6d9c532",
+          "width": 240,
+          "height": 360,
+          "bytes": 35480,
+          "sha256": "49daf6debb7241ced7b440549d3ea403566be2fd9abc63cd259858bf570a15be",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/shiva-purana-400.webp",
+          "source_sha256": "aa8d2ba34d2c04553f8c8571077ee8cdbd645ee53f1614bc13aaa52de6d9c532",
+          "width": 400,
+          "height": 600,
+          "bytes": 91806,
+          "sha256": "582c597e7222eb62f77ecbc886ac5188ca1bdb4ad90efb941b7f82afa5cd7c94",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 35480,
+      "largest_variant_bytes": 91806
+    },
+    {
+      "source": "assets/covers/skanda-purana.png",
+      "source_sha256": "eb76836836a2ac308fd6d0306ec0ad8f882e6eb2761ef3b079038c49b89728fe",
+      "source_bytes": 3631547,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/skanda-purana-240.webp",
+          "source_sha256": "eb76836836a2ac308fd6d0306ec0ad8f882e6eb2761ef3b079038c49b89728fe",
+          "width": 240,
+          "height": 360,
+          "bytes": 37124,
+          "sha256": "3afe2f594e765abfc0f7a0ca6aa44090351c8ccdabf4cc49b9fa796f4133293b",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/skanda-purana-400.webp",
+          "source_sha256": "eb76836836a2ac308fd6d0306ec0ad8f882e6eb2761ef3b079038c49b89728fe",
+          "width": 400,
+          "height": 600,
+          "bytes": 99060,
+          "sha256": "1496fed2b2ece6b7ac74e3d33f951566f7ba536282f12f3694f47251864864a5",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 37124,
+      "largest_variant_bytes": 99060
+    },
+    {
+      "source": "assets/covers/valmiki-ramayana.png",
+      "source_sha256": "e97d9e747d3fa614430abfbd8b28b0e7441debe8e3592d39b8bc2e6f18f0a32b",
+      "source_bytes": 3468454,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/valmiki-ramayana-240.webp",
+          "source_sha256": "e97d9e747d3fa614430abfbd8b28b0e7441debe8e3592d39b8bc2e6f18f0a32b",
+          "width": 240,
+          "height": 360,
+          "bytes": 32032,
+          "sha256": "086f797a0fcf0f7b9209af979dcb53902fdc51122cffdf58634ff4aed2328f98",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/valmiki-ramayana-400.webp",
+          "source_sha256": "e97d9e747d3fa614430abfbd8b28b0e7441debe8e3592d39b8bc2e6f18f0a32b",
+          "width": 400,
+          "height": 600,
+          "bytes": 81384,
+          "sha256": "8338ee4dc01ee376eda0ed3ba8446f5538d4af92603de5f633a6f6f4bb34c186",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 32032,
+      "largest_variant_bytes": 81384
+    },
+    {
+      "source": "assets/covers/vamana-purana.png",
+      "source_sha256": "54d9e33945a71b344ec821291127e0813a4c514b84ef9227155cfa31e6b2bf84",
+      "source_bytes": 3601122,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/vamana-purana-240.webp",
+          "source_sha256": "54d9e33945a71b344ec821291127e0813a4c514b84ef9227155cfa31e6b2bf84",
+          "width": 240,
+          "height": 360,
+          "bytes": 40320,
+          "sha256": "cc69c6015bca7a89a2ddef6ae7070029028a2d41a78c2244b9377c1c6347f58a",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/vamana-purana-400.webp",
+          "source_sha256": "54d9e33945a71b344ec821291127e0813a4c514b84ef9227155cfa31e6b2bf84",
+          "width": 400,
+          "height": 600,
+          "bytes": 107106,
+          "sha256": "d3f50c0d6bb298c141c7540d232a529638da960f710be53678f12d331d63f86e",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 40320,
+      "largest_variant_bytes": 107106
+    },
+    {
+      "source": "assets/covers/varaha-purana.png",
+      "source_sha256": "090f6b184fdab4d7c954f15d77616c68e3954d2aebfc8cff8e382f3dfbda1fcf",
+      "source_bytes": 3151844,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/varaha-purana-240.webp",
+          "source_sha256": "090f6b184fdab4d7c954f15d77616c68e3954d2aebfc8cff8e382f3dfbda1fcf",
+          "width": 240,
+          "height": 360,
+          "bytes": 32802,
+          "sha256": "30cbf33aa50d3b651f25455b491e1fce26fefa79e9bde71c104cc32329d9d2ea",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/varaha-purana-400.webp",
+          "source_sha256": "090f6b184fdab4d7c954f15d77616c68e3954d2aebfc8cff8e382f3dfbda1fcf",
+          "width": 400,
+          "height": 600,
+          "bytes": 83236,
+          "sha256": "392b50d8b0aefaaa3c6594d2f36cce6b77a0bfdec44fc788b51d24d85200fd12",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 32802,
+      "largest_variant_bytes": 83236
+    },
+    {
+      "source": "assets/covers/vishnu-purana.png",
+      "source_sha256": "d8378a1b95d33e1dafbda991358c357b7a9d5661c9b73e3ef2fd428f0ebd10f7",
+      "source_bytes": 3425235,
+      "variants": [
+        {
+          "path": "assets/optimized/images/covers/vishnu-purana-240.webp",
+          "source_sha256": "d8378a1b95d33e1dafbda991358c357b7a9d5661c9b73e3ef2fd428f0ebd10f7",
+          "width": 240,
+          "height": 360,
+          "bytes": 28258,
+          "sha256": "ba6b3b3477b5e721d6eb3fdfe33a8cd23125e532298f617bbea128cdeb3761ff",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/covers/vishnu-purana-400.webp",
+          "source_sha256": "d8378a1b95d33e1dafbda991358c357b7a9d5661c9b73e3ef2fd428f0ebd10f7",
+          "width": 400,
+          "height": 600,
+          "bytes": 71188,
+          "sha256": "93d09a25e4a06c23357bc792ef47bd2393fa765ad11a0ad99f1248fbb32d3eea",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 28258,
+      "largest_variant_bytes": 71188
+    },
+    {
+      "source": "assets/mahabharata.jpg",
+      "source_sha256": "d2f3d4ddd97d70b874201730016b48457a63d854f123370506382a73fc9e777b",
+      "source_bytes": 272260,
+      "variants": [
+        {
+          "path": "assets/optimized/images/mahabharata-240.webp",
+          "source_sha256": "d2f3d4ddd97d70b874201730016b48457a63d854f123370506382a73fc9e777b",
+          "width": 240,
+          "height": 360,
+          "bytes": 32030,
+          "sha256": "b2461f13156152751a77dbced28027fc402ed6250e1402e866147d7630173605",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/mahabharata-400.webp",
+          "source_sha256": "d2f3d4ddd97d70b874201730016b48457a63d854f123370506382a73fc9e777b",
+          "width": 400,
+          "height": 600,
+          "bytes": 80566,
+          "sha256": "df59a859559593ec8a83cb43a7b359867712fffded82ea9871c591fd981264e1",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 32030,
+      "largest_variant_bytes": 80566
+    },
+    {
+      "source": "assets/vyasa-ganesha.jpg",
+      "source_sha256": "9d9e6adae746f5cf8d80d36f3cf04c1017b6fc5fbee04f347c9da4a6c6d3cf5e",
+      "source_bytes": 354142,
+      "variants": [
+        {
+          "path": "assets/optimized/images/vyasa-ganesha-240.webp",
+          "source_sha256": "9d9e6adae746f5cf8d80d36f3cf04c1017b6fc5fbee04f347c9da4a6c6d3cf5e",
+          "width": 240,
+          "height": 360,
+          "bytes": 40948,
+          "sha256": "0d8cf90647fa865d059ad7b55258964d6802dda2f3c4ff6f559a65a81858a46b",
+          "quality_setting": 82
+        },
+        {
+          "path": "assets/optimized/images/vyasa-ganesha-400.webp",
+          "source_sha256": "9d9e6adae746f5cf8d80d36f3cf04c1017b6fc5fbee04f347c9da4a6c6d3cf5e",
+          "width": 400,
+          "height": 600,
+          "bytes": 104600,
+          "sha256": "d453bd7edf6e9e0bcc36d01f40d4d5c5fa118d019d3cbdc114f7809ec04a5ccc",
+          "quality_setting": 82
+        }
+      ],
+      "smallest_variant_bytes": 40948,
+      "largest_variant_bytes": 104600
+    }
+  ],
+  "quality_review": "Automated checks passed; visual comparison of all archived book covers is recorded in docs/IMAGE_OPTIMIZATION.md."
+}

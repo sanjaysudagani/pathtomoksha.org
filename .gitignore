@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 /dist/
+/assets/optimized/
+/local-archive/
 /public/
 /fixtures/
 /scripts/study_preview.py
@@ -32,3 +34,4 @@ node_modules/
 /content/incoming/
 /local-translation/review-dist/
 /DOT_HANDOFF.md
+/.venv/

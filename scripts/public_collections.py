@@ -192,7 +192,7 @@ def build_puranas(page):
         ('Brahmāṇḍa Purāṇa', 'brahmanda-purana', 'Lalita’s Radiant Himalayan Yajna'),
     )
     cover_cards = ''.join(
-        f'<li><article class="purana-cover-card"><img src="/covers/{slug}.png" width="1024" height="1536" loading="lazy" decoding="async" alt="Illustrated cover of {escape(name)}: {escape(scene)}">'
+        f'<li><article class="purana-cover-card"><img src="/optimized/images/covers/{slug}-240.webp" srcset="/optimized/images/covers/{slug}-240.webp 240w, /optimized/images/covers/{slug}-400.webp 400w" sizes="(max-width: 700px) 44vw, (max-width: 1024px) 22vw, 190px" width="1024" height="1536" loading="lazy" decoding="async" alt="Illustrated cover of {escape(name)}: {escape(scene)}">'
         f'<h3>{escape(name)}</h3></article></li>' for name, slug, scene in cover_specs)
     cover_gallery = ('<section class="section-block purana-cover-gallery" aria-labelledby="purana-covers-title">'
                      '<div class="section-title"><div><p class="eyebrow">Cover artwork</p><h2 id="purana-covers-title">The Purāṇas</h2></div>'

@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import shutil
 
+from optimize_images import main as optimize_images
 from sarit import build_corpus
 from ramayana import build_ramayana
 from public_collections import (build_garuda, build_mahabharata_translation_index,
@@ -16,15 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # Never copy the assets directory wholesale: source drafts, screenshots, and
 # other local-only files must not become public just by being placed there.
-PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "veda-reader.js", "veda.css", "mahabharata.jpg", "vyasa-ganesha.jpg", "ramayana-cover.jpg", "ramayana-cover.png",
-                 "covers/bhagavad-gita.png", "covers/markandeya-purana.png", "covers/shiva-purana.png",
-                 "covers/valmiki-ramayana.png", "covers/vishnu-purana.png", "covers/bhagavata-purana.png",
-                 "covers/brahma-purana.png", "covers/padma-purana.png", "covers/narada-purana.png",
-                 "covers/agni-purana.png", "covers/bhavishya-purana.png", "covers/brahmavaivarta-purana.png",
-                 "covers/linga-purana.png", "covers/varaha-purana.png", "covers/skanda-purana.png",
-                 "covers/vamana-purana.png", "covers/kurma-purana.png", "covers/matsya-purana.png",
-                 "covers/garuda-purana.png", "covers/brahmanda-purana.png",
-                 "covers/dasharatha-ominous-mountain-dream.png")
+PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "veda-reader.js", "veda.css")
 
 
 def stage_public_assets(source, destination):
@@ -34,6 +27,15 @@ def stage_public_assets(source, destination):
         if not asset.is_file() or asset.is_symlink():
             raise ValueError(f"Missing or unsupported public asset: {name}")
         target = destination.joinpath(*name.split('/'))
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(asset, target)
+    optimized = source / "optimized/images"
+    if not optimized.is_dir() or optimized.is_symlink():
+        raise ValueError("Missing optimized public image directory")
+    for asset in optimized.rglob("*.webp"):
+        if asset.is_symlink():
+            raise ValueError(f"Unsupported public image symlink: {asset}")
+        target = destination / asset.relative_to(source)
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(asset, target)
 
@@ -77,6 +79,7 @@ def document(path, title, body, *, indexable=True):
 </body></html>'''
 
 def build():
+    optimize_images()
     output = ROOT / 'dist'
     with TemporaryDirectory(dir=ROOT) as tmp:
         stage = Path(tmp) / 'site'
