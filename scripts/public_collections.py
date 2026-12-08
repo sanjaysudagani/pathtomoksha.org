@@ -182,7 +182,7 @@ def build_puranas(page):
     cover_gallery = ('<section class="shelf-section purana-cover-gallery books-available" aria-labelledby="purana-covers-title">'
                      '<div class="section-title"><div><p class="eyebrow">Explore the collection</p><h2 id="purana-covers-title">The 18 Mahāpurāṇas</h2></div>'
                      '<p>Choose a Purāṇa to browse its available Sanskrit source records. A short guide to each title is included below.</p></div>'
-                     f'<h3 class="shelf-label">Source collections</h3><ul class="book-grid purana-cover-grid" role="list">{cover_cards}</ul></section>')
+                     f'<h3 class="shelf-label">Source collections</h3><ul class="book-grid" role="list">{cover_cards}</ul></section>')
     body = (f'<div class="page-intro"><p class="eyebrow">18 Mahāpurāṇas</p><h1>The eighteen Mahāpurāṇas</h1>'
             f'<p>Browse the traditional eighteen-title collection, including Garuḍa Purāṇa. The supplied Sanskrit source archive has '
             f'{manifest["records"]:,} indexed records and {manifest["numbered_block_candidates"]:,} candidate numbered blocks across its 17 other Purāṇas and a separately listed Vāyu Purāṇa.</p>'
