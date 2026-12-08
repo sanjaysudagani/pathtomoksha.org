@@ -12,34 +12,24 @@ deploy. Never use a local Wrangler deploy as a shortcut around failed checks.
 2. Pass the build, unit suite, browser suite, public-content provenance review,
    accessibility checks, and release isolation checks.
 3. Confirm `wrangler.toml` targets the intended account
-   (`1a0c82cb26323e2fdee1d2eac7b749c4`). On 2026-12-08, the Cloudflare dashboard
-   for that account showed the Workers **Free** plan as current ($0), a static-assets-only `path-to-moksha` Worker attached to `pathtomoksha.org`,
-   and 0/100,000 requests and 0/200,000 observability events for the current
-   UTC day. Cloudflare notes that metrics are unavailable for Workers with only
-   static assets and those requests are served at no charge. The zone is active and on the Free Website
-   plan. The current build measured 10,413 static files (9,587 below the Free
-   per-version limit) and a largest file of 15,463,409 bytes (below 25 MiB).
-   Static asset requests and storage are free; excess Worker invocations on
-   Free fail at the daily cap instead of becoming paid overage. The first
-   verified production deploy creates the
-   `path-to-moksha` Worker and attaches `pathtomoksha.org` as a Custom Domain;
-   Cloudflare manages its DNS record and certificate. `workers_dev = false`
-   keeps the production Worker off a separate `workers.dev` URL.
-4. Confirm the repository's `CLOUDFLARE_API_TOKEN` is an account-owned token
-   scoped to account `1a0c82cb26323e2fdee1d2eac7b749c4`. Because the first
-   deployment creates a Worker and custom domain, its initial permissions must
-   allow Worker creation (`Workers Admin` at the Workers product scope) and
-   `Workers Routes Write` scoped to the `pathtomoksha.org` zone. After the
-   Worker and domain are created, replace it with a token limited to `Editor`
-   on `path-to-moksha`; keep the zone route scope only if future deployments
-   will change the custom-domain connection. Billing permissions are not needed
-   for deployment. Do not print, copy into files, or request the token value.
-5. Confirm all resources and the expected release fit verified free limits.
-   The evidence above verifies the current Workers plan and static asset fit.
-   The deployment token's scopes are not inspectable through GitHub; the
-   workflow uses the configured account ID, and the production deploy result
-   must verify its access. A permission failure must be fixed without broadening
-   billing access or changing plans.
+   (`1a0c82cb26323e2fdee1d2eac7b749c4`). On 2026-12-08, the Cloudflare
+   dashboard showed Workers **Free — Current plan ($0)** and an existing
+   static-assets-only `path-to-moksha` Worker attached to `pathtomoksha.org`.
+   The account overview showed 0/100,000 requests and 0/200,000 observability
+   events for that UTC day. Cloudflare says static-asset requests for this
+   Worker are served at no charge; metrics are unavailable for static-assets-only
+   Workers. The zone is active on the Free Website plan. The candidate build has
+   10,413 files (9,587 slots below the 20,000 per-version limit) and a largest
+   file of 15,463,409 bytes (below 25 MiB). No paid product or plan was enabled.
+4. Keep `CLOUDFLARE_API_TOKEN` in GitHub Actions secrets. Secret values are not
+   readable through GitHub and must never be printed or copied into project
+   files. Wrangler must have the minimum Workers and custom-domain permissions
+   for the existing Worker and zone. Billing permissions are not required for
+   deployment.
+5. Confirm the build fits the verified static-asset limits. The workflow uses
+   the configured account ID and deploys only after verification. If
+   authorization fails, resolve it with the minimum required scope without
+   adding billing access or changing the plan.
 6. Obtain any review required by repository policy. Do not bypass protection.
 
 ## Pipeline behavior
