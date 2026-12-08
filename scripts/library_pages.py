@@ -97,39 +97,33 @@ def shelves():
 
 
 MAHAPURANA_COVERS = (
-    ('Brahma Purāṇa', 'brahma-purana', 'Divine Wisdom at Dawn', 'brahma'),
-    ('Padma Purāṇa', 'padma-purana', 'Devotional cover', 'padma'),
-    ('Viṣṇu Purāṇa', 'vishnu-purana', 'Vishnu Blesses Dhruva in the Forest', 'vishnu'),
-    ('Śiva Purāṇa', 'shiva-purana', 'Shiva–Parvati Wedding in the Himalayas', 'shiva'),
-    ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'Vishnu Rescues Gajendra', 'bhagavata'),
-    ('Nārada Purāṇa', 'narada-purana', 'Devotional Riverbank Gathering', 'narada'),
-    ('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'Durga’s Divine Assembly', 'markandeya'),
-    ('Agni Purāṇa', 'agni-purana', 'A Divine Forest Assembly', 'agni'),
-    ('Bhaviṣya Purāṇa', 'bhavishya-purana', 'Sūrya’s Celestial Chariot', 'bhavishya'),
-    ('Brahmavaivarta Purāṇa', 'brahmavaivarta-purana', 'Krishna and Radha in Paradise', 'brahmavaivarta'),
-    ('Liṅga Purāṇa', 'linga-purana', 'Shiva’s Cosmic Flame and Ocean Depths', 'linga'),
-    ('Varāha Purāṇa', 'varaha-purana', 'Earth Rises from the Ocean', 'varaha'),
-    ('Skanda Purāṇa', 'skanda-purana', 'Sacred Abhisheka by the Lotus Lake', 'skanda'),
-    ('Vāmana Purāṇa', 'vamana-purana', 'Mahābalī’s Sacred Offering', 'vamana'),
-    ('Kūrma Purāṇa', 'kurma-purana', 'Cosmic Churning', 'kurma'),
-    ('Matsya Purāṇa', 'matsya-purana', 'Divine Ark of Preservation', 'matsya'),
-    ('Garuḍa Purāṇa', 'garuda-purana', 'Divine Court', 'garuda'),
-    ('Brahmāṇḍa Purāṇa', 'brahmanda-purana', 'Lalita’s Radiant Himalayan Yajna', 'brahmanda'),
+    ('Brahma Purāṇa', 'brahma-purana', 'ब्रह्मपुराणम्', 'Creation accounts, sacred geography and pilgrimage.', 'brahma'),
+    ('Padma Purāṇa', 'padma-purana', 'पद्मपुराणम्', 'Devotional stories and sacred places across the ages.', 'padma'),
+    ('Viṣṇu Purāṇa', 'vishnu-purana', 'विष्णुपुराणम्', 'Viṣṇu’s incarnations, cosmic cycles and royal lineages.', 'vishnu'),
+    ('Śiva Purāṇa', 'shiva-purana', 'शिवपुराणम्', 'The glory of Śiva, sacred places and devotion.', 'shiva'),
+    ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'श्रीमद्भागवतपुराणम्', 'Kṛṣṇa’s stories and the path of loving devotion.', 'bhagavata'),
+    ('Nārada Purāṇa', 'narada-purana', 'नारदपुराणम्', 'Teachings on worship, devotion and sacred observances.', 'narada'),
+    ('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'मार्कण्डेयपुराणम्', 'The Devī Māhātmya and accounts of cosmic cycles.', 'markandeya'),
+    ('Agni Purāṇa', 'agni-purana', 'अग्निपुराणम्', 'Ritual, ethics, arts and practical sacred knowledge.', 'agni'),
+    ('Bhaviṣya Purāṇa', 'bhavishya-purana', 'भविष्यपुराणम्', 'Sacred observances, dynasties and accounts of future ages.', 'bhavishya'),
+    ('Brahmavaivarta Purāṇa', 'brahmavaivarta-purana', 'ब्रह्मवैवर्तपुराणम्', 'Creation, Kṛṣṇa, Rādhā and devotional traditions.', 'brahmavaivarta'),
+    ('Liṅga Purāṇa', 'linga-purana', 'लिङ्गपुराणम्', 'Śiva, the liṅga and accounts of cosmic creation.', 'linga'),
+    ('Varāha Purāṇa', 'varaha-purana', 'वराहपुराणम्', 'Varāha’s story, sacred places and Vaiṣṇava devotion.', 'varaha'),
+    ('Skanda Purāṇa', 'skanda-purana', 'स्कन्दपुराणम्', 'Skanda’s legends and the sacred geography of pilgrimage.', 'skanda'),
+    ('Vāmana Purāṇa', 'vamana-purana', 'वामनपुराणम्', 'Vāmana’s story, Śiva traditions and sacred places.', 'vamana'),
+    ('Kūrma Purāṇa', 'kurma-purana', 'कूर्मपुराणम्', 'The Kūrma incarnation, yoga and sacred teachings.', 'kurma'),
+    ('Matsya Purāṇa', 'matsya-purana', 'मत्स्यपुराणम्', 'Matsya’s story, renewal and preservation through the flood.', 'matsya'),
+    ('Garuḍa Purāṇa', 'garuda-purana', 'गरुडपुराणम्', 'Dharma, the soul’s journey and the path beyond death.', 'garuda'),
+    ('Brahmāṇḍa Purāṇa', 'brahmanda-purana', 'ब्रह्माण्डपुराणम्', 'Cosmology, creation and the Lalitā tradition.', 'brahmanda'),
 )
 
 
 def mahapurana_gallery():
-    cards = ''.join(
-        f'<li><a class="purana-cover-card" href="{href}"><img src="/optimized/images/covers/{slug}-240.webp" width="1024" height="1536" loading="lazy" decoding="async" alt="">'
-        f'<h3>{escape(name)}</h3></a></li>'
-        for name, slug, scene, route in MAHAPURANA_COVERS
-        for href in ['/garuda-purana/' if route == 'garuda' else f'/puranas/{route}/']
-    )
-    return ('<section class="section-block purana-cover-gallery" aria-labelledby="mahapurana-title" id="mahapuranas">'
+    return ('<section class="shelf-section purana-cover-gallery books-available" aria-labelledby="mahapurana-title" id="mahapuranas">'
             '<div class="section-title"><div><p class="eyebrow">Explore the collection</p>'
             '<h2 id="mahapurana-title">The 18 Mahāpurāṇas</h2></div>'
-            '<p>Ancient stories of creation, devotion, sacred places and the lives of gods, sages and kings. Garuḍa is included; Vāyu is listed separately in the source catalog. <a href="/puranas/">Browse the source collections →</a></p></div>'
-            f'<ul class="purana-cover-grid" role="list">{cards}</ul></section>')
+            '<p>Stories of creation, devotion, sacred places and the lives of gods, sages and kings.</p></div>'
+            f'<ul class="book-grid" role="list">{purana_home_card()}</ul></section>')
 
 
 def planned_collections():

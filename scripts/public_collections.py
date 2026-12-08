@@ -16,6 +16,7 @@ import gzip
 import shutil
 
 from pending_epics import GARUDA_NOTES
+from library_pages import MAHAPURANA_COVERS
 from sarit import HASH as SARIT_HASH, PARVAS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -171,33 +172,17 @@ def build_puranas(page):
     canonical_links = ''.join(collection_links[key].format(number=f'{index:02}')
                               for index, key in enumerate(MAHAPURANA_ORDER, 1))
     vayu_link = collection_links['vayu'].format(number='—')
-    cover_specs = (
-        ('Brahma Purāṇa', 'brahma-purana', 'Divine Wisdom at Dawn'),
-        ('Padma Purāṇa', 'padma-purana', 'Devotional cover'),
-        ('Viṣṇu Purāṇa', 'vishnu-purana', 'Vishnu Blesses Dhruva in the Forest'),
-        ('Śiva Purāṇa', 'shiva-purana', 'Shiva–Parvati Wedding in the Himalayas'),
-        ('Śrīmad Bhāgavata Purāṇa', 'bhagavata-purana', 'Vishnu Rescues Gajendra'),
-        ('Nārada Purāṇa', 'narada-purana', 'Devotional Riverbank Gathering'),
-        ('Mārkaṇḍeya Purāṇa', 'markandeya-purana', 'Durga’s Divine Assembly'),
-        ('Agni Purāṇa', 'agni-purana', 'A Divine Forest Assembly'),
-        ('Bhaviṣya Purāṇa', 'bhavishya-purana', 'Sūrya’s Celestial Chariot'),
-        ('Brahmavaivarta Purāṇa', 'brahmavaivarta-purana', 'Krishna and Radha in Paradise'),
-        ('Liṅga Purāṇa', 'linga-purana', 'Shiva’s Cosmic Flame and Ocean Depths'),
-        ('Varāha Purāṇa', 'varaha-purana', 'Earth Rises from the Ocean'),
-        ('Skanda Purāṇa', 'skanda-purana', 'Sacred Abhisheka by the Lotus Lake'),
-        ('Vāmana Purāṇa', 'vamana-purana', 'Mahābalī’s Sacred Offering'),
-        ('Kūrma Purāṇa', 'kurma-purana', 'Cosmic Churning'),
-        ('Matsya Purāṇa', 'matsya-purana', 'Divine Ark of Preservation'),
-        ('Garuḍa Purāṇa', 'garuda-purana', 'Divine Court'),
-        ('Brahmāṇḍa Purāṇa', 'brahmanda-purana', 'Lalita’s Radiant Himalayan Yajna'),
-    )
     cover_cards = ''.join(
-        f'<li><article class="purana-cover-card"><img src="/optimized/images/covers/{slug}-240.webp" srcset="/optimized/images/covers/{slug}-240.webp 240w, /optimized/images/covers/{slug}-400.webp 400w" sizes="(max-width: 700px) 44vw, (max-width: 1024px) 22vw, 190px" width="1024" height="1536" loading="lazy" decoding="async" alt="Illustrated cover of {escape(name)}: {escape(scene)}">'
-        f'<h3>{escape(name)}</h3></article></li>' for name, slug, scene in cover_specs)
-    cover_gallery = ('<section class="section-block purana-cover-gallery" aria-labelledby="purana-covers-title">'
-                     '<div class="section-title"><div><p class="eyebrow">Cover artwork</p><h2 id="purana-covers-title">The Purāṇas</h2></div>'
-                     '<p>Illustrated covers for all eighteen Mahāpurāṇas.</p></div>'
-                     f'<ul class="purana-cover-grid" role="list">{cover_cards}</ul></section>')
+        f'<li><a class="book purana-cover-card" href="{("/garuda-purana/" if route == "garuda" else f"/puranas/{route}/")}">'
+        f'<span class="book-art"><img src="/optimized/images/covers/{slug}-240.webp" srcset="/optimized/images/covers/{slug}-240.webp 240w, /optimized/images/covers/{slug}-400.webp 400w" sizes="(max-width: 700px) 45vw, 200px" width="1024" height="1536" loading="lazy" decoding="async" alt=""></span>'
+        f'<span class="book-copy"><span class="book-meta">Mahāpurāṇa · Sanskrit source</span><span class="book-title">{escape(name)}</span>'
+        f'<span class="book-sanskrit" lang="sa">{escape(script)}</span><span class="book-summary">{escape(summary)}</span>'
+        f'<span class="book-cta">Browse source <span aria-hidden="true">→</span></span><span class="status">Source collection</span></span></a></li>'
+        for name, slug, script, summary, route in MAHAPURANA_COVERS)
+    cover_gallery = ('<section class="shelf-section purana-cover-gallery books-available" aria-labelledby="purana-covers-title">'
+                     '<div class="section-title"><div><p class="eyebrow">Explore the collection</p><h2 id="purana-covers-title">The 18 Mahāpurāṇas</h2></div>'
+                     '<p>Choose a Purāṇa to browse its available Sanskrit source records. A short guide to each title is included below.</p></div>'
+                     f'<h3 class="shelf-label">Source collections</h3><ul class="book-grid purana-cover-grid" role="list">{cover_cards}</ul></section>')
     body = (f'<div class="page-intro"><p class="eyebrow">18 Mahāpurāṇas</p><h1>The eighteen Mahāpurāṇas</h1>'
             f'<p>Browse the traditional eighteen-title collection, including Garuḍa Purāṇa. The supplied Sanskrit source archive has '
             f'{manifest["records"]:,} indexed records and {manifest["numbered_block_candidates"]:,} candidate numbered blocks across its 17 other Purāṇas and a separately listed Vāyu Purāṇa.</p>'
