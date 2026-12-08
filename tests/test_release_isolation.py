@@ -164,7 +164,7 @@ class ReleaseIsolationTests(unittest.TestCase):
 
     def test_public_output_contains_only_allowed_data_and_bundled_assets(self):
         html_files = sorted(DIST.rglob('*.html'))
-        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'veda-reader.js', 'veda.css', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
+        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'veda-reader.js', 'veda.css', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
         allowed.update(
             f'optimized/images/{path.relative_to(Path("assets/optimized/images")).as_posix()}'
             for path in Path('assets/optimized/images').rglob('*.webp')
@@ -179,6 +179,8 @@ class ReleaseIsolationTests(unittest.TestCase):
             self.assertNotIn('Private review copy', text, file)
             self.assertNotIn('Awaiting independent review</p></section>', text, file)
             self.assertNotIn('imported_translation_drafts', text, file)
+            self.assertIn('<link rel="icon" href="/favicon.svg" type="image/svg+xml">', text, file)
+        self.assertTrue((DIST / 'favicon.svg').is_file())
         headers = (DIST / '_headers').read_text(encoding='utf-8')
         self.assertIn("default-src 'none'", headers)
         self.assertIn("script-src 'self'", headers)
