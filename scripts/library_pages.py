@@ -37,10 +37,15 @@ GITA_THEMES = (
     'Divine and harmful tendencies', 'Three kinds of faith', 'Freedom and surrender',
 )
 
+def optimized_image_path(image, size):
+    source = Path(image).with_suffix('').as_posix().lstrip('/')
+    return f'/optimized/images/{source}-{size}.webp'
+
+
 def collection_cards():
     available = ''.join(
-        f'<li><a class="book" href="{url}"><span class="book-art"><img src="/optimized/images/{Path(image).stem}-240.webp" width="{width}" height="{height}" '
-        f'srcset="/optimized/images/{Path(image).stem}-240.webp 240w, /optimized/images/{Path(image).stem}-400.webp 400w" sizes="(max-width: 700px) 45vw, 200px" '
+        f'<li><a class="book" href="{url}"><span class="book-art"><img src="{optimized_image_path(image, 240)}" width="{width}" height="{height}" '
+        f'srcset="{optimized_image_path(image, 240)} 240w, {optimized_image_path(image, 400)} 400w" sizes="(max-width: 700px) 45vw, 200px" '
         f'loading="lazy" decoding="async" alt=""></span><span class="book-copy">'
         f'<span class="book-meta">{escape(meta)}</span><span class="book-title">{escape(title)}</span>'
         f'<span class="book-sanskrit" lang="sa">{escape(script)}</span>'
