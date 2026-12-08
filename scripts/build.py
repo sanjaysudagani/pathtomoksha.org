@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PRODUCTION_ORIGIN = 'https://pathtomoksha.org'
 # Never copy the assets directory wholesale: source drafts, screenshots, and
 # other local-only files must not become public just by being placed there.
-PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "veda-reader.js", "veda.css")
+PUBLIC_ASSETS = ("_headers", "style.css", "design.css", "reader.js", "veda-reader.js", "veda.css", "favicon.svg")
 
 
 def stage_public_assets(source, destination):
@@ -70,7 +70,7 @@ def document(path, title, body, *, indexable=True):
     vedas_style = '<link rel="stylesheet" href="/veda.css">' if path == 'vedas' or path.startswith('vedas/') else ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css">{vedas_style}<script src="/reader.js" defer></script>{vedas_script}</head>
+<title>{escape(title)} · Path to Moksha</title>{discovery}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css">{vedas_style}<script src="/reader.js" defer></script>{vedas_script}</head>
 <body><a class="skip" href="#reading">Skip to main content</a><header class="site-header"><div class="frame masthead">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✧</span><span>Path to Moksha</span></a>
 <nav aria-label="Main navigation"><a href="/#library"{library_current}>Library</a><a href="/ramayana/"{ramayana_current}>Rāmāyaṇa</a><a href="/puranas/"{puranas_current}>Purāṇas</a><a href="/upanishads/"{upanishads_current}>Upaniṣads</a><a href="/vedas/"{vedas_current}>Vedas</a><a href="/works-in-progress/"{progress_current}>In progress</a><a href="/sources/"{source_current}>Sources <span class="nav-extra">&amp; method</span></a></nav>
