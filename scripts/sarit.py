@@ -235,7 +235,7 @@ def build_corpus(page, study_link=True, translations=None):
                  f'<span aria-hidden="true">/</span><a href="../../../">Mahābhārata</a><span aria-hidden="true">/</span><a href="../">{escape(label)}</a></nav>'
                  f'<div class="reader-title"><p class="eyebrow">{escape(label)} · Kumbhakonam edition</p><h1>{escape(title)}</h1></div>'
                  f'{pager}{controls}{source_gap_note}<p class="reader-note">{message}</p><div class="reading-text">'
-                 + render(node, counts, number, (seq+1,), translations, nested_titles=nested_titles) + '</div>' + pager + CREDIT + '</div>')
+                 + render(node, counts, number, (seq+1,), translations, nested_titles=nested_titles) + '</div>' + pager.replace('Chapter navigation', 'After this chapter') + CREDIT + '</div>')
         intro = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>'
                  f'<a href="../../">Mahābhārata</a><span aria-hidden="true">/</span><span aria-current="page">{escape(label)}</span></nav>'
                  f'<div class="page-intro"><p class="eyebrow">Mahābhārata · Parva {number:02}</p><h1>{escape(label)}</h1>'

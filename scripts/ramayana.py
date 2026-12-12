@@ -150,7 +150,7 @@ def build_ramayana(page):
                  f'<span aria-hidden="true">/</span><span aria-current="page">{escape(sarga_label)}</span></nav>'
                  f'<div class="ramayana-reader"><div class="reader-title"><p class="eyebrow">Vālmīki Rāmāyaṇa · {escape(title)}</p>'
                  f'<h1>{escape(sarga_label)}</h1><p class="reader-note">English translation · first-pass draft</p></div>'
-                 f'{pagenav}{layer_controls()}<div class="reading-text ramayana-text">{passages}</div>{pagenav}'
+                 f'{pagenav}{layer_controls()}<div class="reading-text ramayana-text">{passages}</div>{pagenav.replace("Sarga navigation", "After this sarga")}'
                  f'<aside class="edition-panel"><h2>About this edition</h2><p>{escape(SOURCE_NOTE)}</p></aside></div>')
     books = ''.join(
         f'<li><a href="/ramayana/{book["slug"]}/"><span class="parva-number">{book["number"]:02}</span>'
@@ -163,7 +163,7 @@ def build_ramayana(page):
          '<section class="page-intro ramayana-hero"><div class="ramayana-hero-copy"><p class="eyebrow">The timeless Itihāsa · Seven kāṇḍas</p>'
          '<h1>Vālmīki Rāmāyaṇa</h1><p class="native-title" lang="sa">रामायणम्</p>'
          '<p>A chapter-by-chapter journey through Rāma’s story. Read the Sanskrit, word-to-word meanings and English together, and reveal the Roman transliteration when you need it.</p>'
-         '<p class="reading-index-note">Where no individual Sarga title is attested in this edition’s project data, English headings are descriptive editorial reading aids, not titles attributed to Vālmīki. Kāṇḍa and Sarga numbering follow the selected edition.</p>'
+         '<p class="reading-index-note">Where no individual Sarga title is attested in this edition, English headings are descriptive editorial reading aids, not titles attributed to Vālmīki. Kāṇḍa and Sarga numbering follow the selected edition.</p>'
          '<div class="ramayana-hero-actions"><a class="primary" href="/ramayana/bala/sarga-001/">Begin reading <span aria-hidden="true">→</span></a>'
          '<a class="text-link" href="#ramayana-kandas">Explore the seven kāṇḍas ↓</a></div>'
          '<dl class="ramayana-stats" aria-label="Rāmāyaṇa coverage"><div><dt>Kāṇḍas</dt><dd>7</dd></div>'

@@ -1,6 +1,7 @@
 """Build a static reader for the licensed, source-linked Vedic translation batch."""
 from __future__ import annotations
 
+from edition_notes import vedic_note
 import gzip
 import json
 import re
@@ -8,6 +9,11 @@ import unicodedata
 from collections import Counter, defaultdict
 from html import escape
 from pathlib import Path
+
+def natural(value):
+    return tuple((0, int(part)) if part.isdigit() else (1, part)
+                 for part in re.split(r'(\d+)', str(value)))
+
 
 PACKAGE = Path('content/translations/vedas-publication.json.gz')
 SLUGS = {
@@ -86,11 +92,17 @@ def build_vedas(page, root: Path) -> dict:
             groups=defaultdict(list)
             for r in rs: groups[grouping_values(r['location'])].append(r)
             page(root_path,f'{text} · {recension}',_text_index(veda,text,recension,rs,groups,root_path,sources))
-            for values,group in sorted(groups.items(),key=lambda kv: tuple((k,slug(v)) for k,v in kv[0])):
-                suffix='/'.join(f'{slug(k)}-{slug(v)}' for k,v in values) if values else 'text-units'
-                gp=f'{root_path}/{suffix}'
+            ordered = sorted(groups.items(), key=lambda kv: tuple((k, natural(v)) for k,v in kv[0]))
+            paths = [root_path + '/' + ('/'.join(f'{slug(k)}-{slug(v)}' for k,v in vals) or 'text-units')
+                     for vals, _ in ordered]
+            for index, (values, group) in enumerate(ordered):
+                gp = paths[index]
+                previous = f'<a href="/{paths[index-1]}/">← Previous</a>' if index else ''
+                following = f'<a href="/{paths[index+1]}/">Next →</a>' if index+1 < len(paths) else ''
+                pager = (f'<nav class="pager" aria-label="Text divisions">{previous}'
+                         f'<a href="/{root_path}/">All divisions</a>{following}</nav>')
                 title=' · '.join(f'{LABELS.get(k,k.title())} {v}' for k,v in values) if values else text
-                page(gp,f'{text} · {title}',_section_page(veda,text,recension,group,gp,sources))
+                page(gp,f'{text} · {title}',_section_page(veda,text,recension,group,gp,sources) + pager)
                 generated+=1
     return {'records':len(records),'sections':generated,'texts':sum(len(x) for x in by_veda.values())}
 
@@ -116,7 +128,7 @@ def _coverage_note(rs):
 
 def _text_index(veda,text,rec,rs,groups,root_path,sources):
     rows=[]
-    for vals,group in sorted(groups.items(),key=lambda kv: tuple((k,slug(v)) for k,v in kv[0])):
+    for vals,group in sorted(groups.items(),key=lambda kv: tuple((k,natural(v)) for k,v in kv[0])):
         suffix='/'.join(f'{slug(k)}-{slug(v)}' for k,v in vals) if vals else 'text-units'
         label=' · '.join(f'{LABELS.get(k,k.title())} {v}' for k,v in vals) if vals else 'Text units'
         rows.append(f'<li><a href="/{root_path}/{suffix}/">{escape(label)}</a><span>{len(group)} records</span></li>')
@@ -130,31 +142,31 @@ def _text_index(veda,text,rec,rs,groups,root_path,sources):
 def _section_page(veda,text,rec,records,path,sources):
     bread=f'<nav class="breadcrumbs"><a href="/vedas/">Vedic texts</a> · <a href="/vedas/{SLUGS.get(veda,slug(veda))}/">{escape(veda)}</a> · <a href="/vedas/{SLUGS.get(veda,slug(veda))}/{slug(text)}/{slug(rec)}/">{escape(text)}</a></nav>'
     cards=[];source_ids=set()
-    for r in sorted(records,key=lambda r:tuple(str(r['location'].get(k,'')) for k in DIVISIONS+('mantra','ṛc','passage','unit'))):
+    for r in sorted(records,key=lambda r:tuple(natural(r['location'].get(k,'')) for k in DIVISIONS+('mantra','ṛc','passage','unit'))):
         f=r['fields']; rid=slug(r['id']); source_ids.add(r.get('source_ref'))
         synonyms=''.join(f'<li><b lang="sa-Latn">{escape(s["form"])}</b><span> — {escape(s["contextual_meaning"])}</span></li>' for s in f['synonyms'])
         flags=r.get('review_flags') or []
         accent_note=r.get('accent_status') or r.get('source_representation') or ''
         source_note=r.get('source_note') or ''
-        source_note_html=f'<p class="vedic-accent-note">Textual note: {escape(source_note)}</p>' if source_note else ''
-        accent_html=f'<p class="vedic-accent-note">Source/script note: {escape(accent_note)}</p>' if accent_note else ''
-        review=(f'<details class="vedic-review"><summary>Review notes ({len(flags)})</summary><ul>'+''.join(f'<li>{escape(x)}</li>' for x in flags)+'</ul></details>') if flags else ''
-        cards.append(f'<article class="vedic-record" id="{rid}" data-search="{escape((r["id"]+" "+f["roman_transliteration"]+" "+f["english_translation"]).casefold(),quote=True)}"><p class="vedic-locator">{escape(location_label(r["location"]))} · {escape(r["id"])}</p><div class="vedic-field"><h3>Original Sanskrit</h3><p class="vedic-sanskrit" lang="sa">{escape(f["original_sanskrit"])}</p></div><div class="vedic-field"><h3>Roman transliteration</h3><p class="vedic-iast" lang="sa-Latn">{escape(f["roman_transliteration"])}</p></div><div class="vedic-field"><h3>Contextual synonyms</h3><ul class="vedic-synonyms">{synonyms}</ul></div><div class="vedic-field vedic-translation"><h3>English translation</h3><p>{escape(f["english_translation"])}</p></div>{accent_html}{source_note_html}{review}</article>')
+        source_note_html=f'<p class="vedic-accent-note">Textual note: {escape(vedic_note(source_note))}</p>' if source_note else ''
+        accent_html=f'<p class="vedic-accent-note">Source/script note: {escape(vedic_note(accent_note))}</p>' if accent_note else ''
+        review=(f'<details class="vedic-review"><summary>Review notes ({len(flags)})</summary><ul>'+''.join(f'<li>{escape(vedic_note(x))}</li>' for x in flags)+'</ul></details>') if flags else ''
+        cards.append(f'<article class="vedic-record" id="{rid}"><h2 class="vedic-locator"><a href="#{rid}">{escape(location_label(r["location"]))} · {escape(r["id"])}</a></h2><div class="vedic-field"><h3>Original Sanskrit</h3><p class="vedic-sanskrit" lang="sa">{escape(f["original_sanskrit"])}</p></div><div class="vedic-field"><h3>Roman transliteration</h3><p class="vedic-iast" lang="sa-Latn">{escape(f["roman_transliteration"])}</p></div><div class="vedic-field"><h3>Contextual synonyms</h3><ul class="vedic-synonyms">{synonyms}</ul></div><div class="vedic-field vedic-translation"><h3>English translation</h3><p>{escape(f["english_translation"])}</p></div>{accent_html}{source_note_html}{review}</article>')
     source_html=''.join(_source_citation(sources[sid]) for sid in sorted(source_ids) if sid in sources)
     search='<label class="vedic-search">Find within this division <input type="search" data-vedic-filter placeholder="Sanskrit, IAST, or English"></label><p data-vedic-count aria-live="polite"></p>' if len(records)>5 else ''
     return f'{bread}<section class="page-intro"><p class="eyebrow">{escape(veda)} · {escape(rec)}</p><h1>{escape(text)}</h1><p>{len(records)} source-linked records; the original numbering is shown above each passage. English is first-pass and specialist review is pending.</p></section>{search}<section class="vedic-reader">'+''.join(cards)+'</section><section><h2>Source and license</h2>'+source_html+'</section>'
 
 def _source_citation(source, extended=False):
-    title=escape(source_title(source)); url=source.get('url'); lic=escape(source.get('license','Rights status documented in source record.')); license_url=source.get('license_url')
+    title=escape(vedic_note(source_title(source))); url=source.get('url'); lic=escape(source.get('license','Rights status documented in source record.')); license_url=source.get('license_url')
     cite=f'<a href="{escape(url,quote=True)}" rel="noreferrer">{title}</a>' if url else title
     license_html=f'<a href="{escape(license_url,quote=True)}" rel="noreferrer">{lic}</a>' if license_url else lic
-    edition=escape(source.get('edition',''))
-    credit=escape(source.get('credit','')) if extended else ''
+    edition=escape(vedic_note(source.get('edition','')))
+    credit=escape(vedic_note(source.get('credit',''))) if extended else ''
     return f'<p class="source-citation">{cite}. {edition + ". " if edition else ""}{credit + ". " if credit else ""}License: {license_html}.</p>'
 
 def _sources_page(sources, exclusions):
     rows=[]
     for s in sources:
         rows.append(f'<li>{_source_citation(s,extended=True)}</li>')
-    hidden=''.join(f'<li><code>{escape(x.get("id",""))}</code>: {escape(x.get("reason","Not included in this publication snapshot."))}</li>' for x in exclusions)
-    return ('<nav class="breadcrumbs"><a href="/vedas/">Vedic texts</a></nav><section class="page-intro"><p class="eyebrow">Attribution and reuse terms</p><h1>Sources &amp; licensing</h1><p>Each listed work is linked to its digital or printed edition and the reuse terms recorded for the edition used. Source status is not a claim of complete textual coverage or independent scholarly review. Generated Devanāgarī is identified as a script conversion where the source does not supply it; available accents are preserved in the IAST field.</p></section><ol class="source-list">'+''.join(rows)+'</ol>'+('<details><summary>Records withheld from this publication batch</summary><ul>'+hidden+'</ul></details>' if exclusions else ''))
+    hidden=''.join(f'<li><code>{escape(x.get("id",""))}</code>: {escape(vedic_note(x.get("reason","Not included in this edition.")))}</li>' for x in exclusions)
+    return ('<nav class="breadcrumbs"><a href="/vedas/">Vedic texts</a></nav><section class="page-intro"><p class="eyebrow">Attribution and reuse terms</p><h1>Sources &amp; licensing</h1><p>Each listed work is linked to its digital or printed edition and the reuse terms recorded for the edition used. Source status is not a claim of complete textual coverage or independent scholarly review. Generated Devanāgarī is identified as a script conversion where the source does not supply it; available accents are preserved in the IAST field.</p></section><ol class="source-list">'+''.join(rows)+'</ol>'+('<details><summary>Passages excluded from this edition</summary><ul>'+hidden+'</ul></details>' if exclusions else ''))

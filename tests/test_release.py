@@ -105,7 +105,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertIn('id="planned-title">Upapurāṇas, Upaniṣads &amp; Vedas', home)
         self.assertIn('class="book book--ramayana" href="/ramayana/"', home)
         home_gallery = home.split('<section class="shelf-section purana-cover-gallery', 1)[1].split('</section>', 1)[0]
-        self.assertEqual(home_gallery.count('<a class=book href='), 18)
+        self.assertEqual(home_gallery.count('<a class="book" href='), 18)
         self.assertEqual(home_gallery.count('class="book-summary"'), 18)
         self.assertIn('href="/puranas/brahma/"', home_gallery)
         puranas = (root / 'puranas/index.html').read_text()
@@ -117,7 +117,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertLess(home.index('id="catalog-title">Itihāsas'), home.index('id="mahapurana-title">The 18 Mahāpurāṇas'))
         self.assertLess(home.index('id="mahapurana-title">The 18 Mahāpurāṇas'), home.index('id="planned-title">Upapurāṇas'))
         self.assertNotIn('Two great epics', home)
-        self.assertEqual(home.count('class="status">Planned</span>'), 2)
+        self.assertEqual(home.count('class="status">Planned</span>'), 1)
         self.assertTrue((root / 'optimized/images/vyasa-ganesha-240.webp').stat().st_size > 0)
         self.assertFalse((root / 'ramayana-cover.jpg').exists())
         self.assertFalse((root / 'ramayana-cover.png').exists())

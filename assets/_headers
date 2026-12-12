@@ -5,3 +5,24 @@
 
 /optimized/images/*
   Cache-Control: public, max-age=3600
+
+/style.css
+  Cache-Control: public, max-age=3600
+
+/design.css
+  Cache-Control: public, max-age=3600
+
+/reader.js
+  Cache-Control: public, max-age=3600
+
+/discovery.js
+  Cache-Control: public, max-age=3600
+
+/veda.css
+  Cache-Control: public, max-age=3600
+
+/veda-reader.js
+  Cache-Control: public, max-age=3600
+
+/titles.js
+  Cache-Control: public, max-age=3600

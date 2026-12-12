@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from edition_notes import upanishad_note
 import html
 import json
 import re
@@ -65,12 +66,12 @@ def text_page(book: dict) -> str:
             for item in record["synonyms"]
         )
         glosses = f'<ul class="upanishad-glosses">{synonyms}</ul>' if synonyms else ""
-        flags = "".join(f"<li>{e(flag)}</li>" for flag in record.get("review_flags", []))
+        flags = "".join(f"<li>{e(upanishad_note(flag))}</li>" for flag in record.get("review_flags", []))
         review = (f'<details class="upanishad-review"><summary>Editorial review notes</summary><ul>{flags}</ul></details>'
                   if flags else "")
         sections.append(
             f'<section class="ramayana-passage upanishad-passage" id="{e(rid)}">'
-            f'<small>{e(record["locator"])}</small>'
+            f'<h2 class="passage-number"><a href="#{e(rid)}">{e(record["locator"])}</a></h2>'
             f'<div class="ramayana-layer upanishad-layer upanishad-layer--sa ramayana-layer--sa"><h3>Original Sanskrit</h3>'
             f'<p lang="sa">{e(record["original_sanskrit"]).replace(chr(10), "<br>")}</p></div>'
             f'<div class="ramayana-layer upanishad-layer upanishad-layer--iast ramayana-layer--iast"><h3>Roman transliteration</h3>'
@@ -86,8 +87,8 @@ def text_page(book: dict) -> str:
         f'<header class="reader-title upanishad-title"><p class="eyebrow">Muktikā canon · {e(book["veda"])}</p>'
         f'<h1>{e(book["name_iast"])}</h1><p class="native-title" lang="sa">{e(book["name_devanagari"])}</p>'
         f'<p>First-pass English translation · source collation and editorial review status are shown below.</p>'
-        f'<p><strong>Source:</strong> {e(source["edition"])}</p>'
-        f'<details class="upanishad-review upanishad-source-notes"><summary>Source and collation notes</summary><p>{e(verify_note)}</p></details></header>'
+        f'<p><strong>Source:</strong> {e(upanishad_note(source["edition"]))}</p>'
+        f'<details class="upanishad-review upanishad-source-notes"><summary>Source and collation notes</summary><p>{e(upanishad_note(verify_note))}</p></details></header>'
         f'<nav class="quick-index upanishad-index" aria-label="Sections in this Upaniṣad"><h2>Contents</h2><ol>'
         + "".join(f'<li><a href="#{e(re.sub(r"[^a-z0-9-]+", "-", r.get("id", f"unit-{i}").lower()).strip("-"))}">{e(r["locator"])}</a></li>'
                   for i, r in enumerate(book["records"], 1))
@@ -123,6 +124,13 @@ def collection_page(canonical: dict, completed: dict[str, dict]) -> str:
     )
 
 
+def search_titles(paths):
+    """Use catalogue anchors while a reading text awaits publication."""
+    inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
+    return [[item["iast"] + " Upaniṣad", ("/upanishads/" + item["id"] + "/" if "upanishads/" + item["id"] in paths else "/upanishads/#" + item["id"]), item["devanagari"]]
+            for item in inventory["upanishads"]]
+
+
 def build_upanishads(page) -> list[str]:
     canonical = json.loads(INVENTORY.read_text(encoding="utf-8"))
     publication = json.loads(PUBLICATION.read_text(encoding="utf-8"))
@@ -137,6 +145,12 @@ def build_upanishads(page) -> list[str]:
             '<p>The Sanskrit source editions and publication permissions are being verified. '
             'The reading texts will be published after that review is complete.</p></section>'
         )
+        rows = ''.join(
+            f'<li id="{e(item["id"])}" data-search="{e(item["iast"] + " " + item["devanagari"] + " " + item["id"])}">'
+            f'<span class="parva-number">{item["order"]:03}</span><span>{e(item["iast"])} · '
+            f'<span lang="sa">{e(item["devanagari"])}</span></span><span>{e(item["veda"])}</span></li>'
+            for item in canonical["upanishads"])
+        content += f'<section class="upanishad-collection"><h2>108 titles in canonical order</h2><ol class="upanishad-list">{rows}</ol></section>'
         page("upanishads", "Muktikā Upaniṣads", content)
         return ["upanishads"]
 

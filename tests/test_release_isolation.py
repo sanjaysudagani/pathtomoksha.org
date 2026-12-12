@@ -164,7 +164,7 @@ class ReleaseIsolationTests(unittest.TestCase):
 
     def test_public_output_contains_only_allowed_data_and_bundled_assets(self):
         html_files = sorted(DIST.rglob('*.html'))
-        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'veda-reader.js', 'veda.css', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
+        allowed = {'_headers', 'style.css', 'design.css', 'reader.js', 'veda-reader.js', 'veda.css', 'favicon.svg', 'discovery.js', 'titles.js', 'robots.txt', 'sitemap.xml', 'downloads/mahabharata-source-batches.zip'}
         allowed.update(
             f'optimized/images/{path.relative_to(Path("assets/optimized/images")).as_posix()}'
             for path in Path('assets/optimized/images').rglob('*.webp')
@@ -190,7 +190,7 @@ class ReleaseIsolationTests(unittest.TestCase):
         self.assertIn('/optimized/images/*', headers)
 
     def test_public_reader_payload_budget(self):
-        budgets = {'style.css': 24_500, 'design.css': 17_000, 'veda.css': 3_500, 'reader.js': 24_000, 'veda-reader.js': 3_000, 'index.html': 18_000,
+        budgets = {'style.css': 24_500, 'design.css': 21_504, 'discovery.js': 4000, 'titles.js': 15000, 'veda.css': 3_500, 'reader.js': 24_000, 'veda-reader.js': 3_000, 'index.html': 24_576,
                    'mahabharata/sarit/6/section-26/index.html': 125_000}
         for name, ceiling in budgets.items():
             count = (DIST / name).stat().st_size

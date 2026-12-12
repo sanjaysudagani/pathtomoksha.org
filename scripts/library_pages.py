@@ -59,7 +59,7 @@ def collection_cards():
 
 def ramayana_home_card():
     return (f'<li><a class="book book--ramayana" href="/ramayana/"><span class="book-art">'
-            '<img src="/optimized/images/covers/valmiki-ramayana-240.webp" width="1024" height="1536" srcset="/optimized/images/covers/valmiki-ramayana-240.webp 240w, /optimized/images/covers/valmiki-ramayana-400.webp 400w" sizes="(max-width: 700px) 45vw, 200px" loading="lazy" decoding="async" alt="">'
+            '<img src="/optimized/images/covers/valmiki-ramayana-240.webp" width="1024" height="1536" srcset="/optimized/images/covers/valmiki-ramayana-240.webp 240w, /optimized/images/covers/valmiki-ramayana-400.webp 400w" sizes="(max-width: 700px) 45vw, 200px" fetchpriority="high" decoding="async" alt="">'
             '</span><span class="book-copy">'
             '<span class="book-meta">Itihāsa · Seven kāṇḍas</span><span class="book-title">Vālmīki Rāmāyaṇa</span>'
             '<span class="book-sanskrit" lang="sa">रामायणम्</span>'
@@ -119,54 +119,62 @@ MAHAPURANA_COVERS = (
 
 
 def mahapurana_gallery():
-    cards = ''.join(
-        f'<li><a class=book href="{("/garuda-purana/" if route == "garuda" else f"/puranas/{route}/")}">'
-        f'<span class="book-art"><img src="/optimized/images/covers/{slug}-240.webp" loading="lazy" alt=""></span>'
-        f'<span class="book-copy"><span>{escape(name)}</span><span lang="sa">{escape(script)}</span>'
-        f'<span class="book-summary">{escape(summary)}</span></span></a></li>'
-        for name, slug, script, summary, route in MAHAPURANA_COVERS)
-    return ('<section class="shelf-section purana-cover-gallery books-available" aria-labelledby="mahapurana-title" id="mahapuranas">'
-            '<div class="section-title"><div><p class="eyebrow">Explore the collection</p>'
+    cards = []
+    for number, (name, slug, script, summary, route) in enumerate(MAHAPURANA_COVERS, 1):
+        url = {'garuda': '/garuda-purana/', 'skanda': '/puranas/skanda/'}.get(route, f'/puranas/{route}/')
+        action = {'garuda': 'Begin reading'}.get(route, 'Explore text')
+        image = f'/optimized/images/covers/{slug}'
+        status = f'{number:02} of 18'
+        cards.append(
+            f'<li class="purana-cover-card"><a class="book" href="{url}">'
+            f'<span class="book-art"><img src="{image}-240.webp" width="240" height="360" '
+            f'srcset="{image}-240.webp 240w, {image}-400.webp 400w" sizes="134px" loading="lazy" alt=""></span>'
+            f'<span class="book-copy"><span class="book-meta">Mahāpurāṇa</span>'
+            f'<span class="book-title">{escape(name)}</span><span class="book-sanskrit" lang="sa">{script}</span>'
+            f'<span class="book-summary">{escape(summary)}</span>'
+            f'<span class="book-cta">{action} →</span> <span class="status">{status}</span></span></a></li>')
+    return ('<section class="shelf-section purana-cover-gallery" id="mahapuranas" aria-labelledby="mahapurana-title">'
+            '<div class="section-title"><div><p class="eyebrow">Purāṇas</p>'
             '<h2 id="mahapurana-title">The 18 Mahāpurāṇas</h2></div>'
-            '<p>Creation, devotion and sacred places across eighteen collections.</p></div>'
-            f'<h3 class="shelf-label">Source collections</h3><ul class="book-grid" role="list">{cards}</ul></section>')
+            '<p>Creation, devotion and pilgrimage. <a href="/puranas/">Browse all sources →</a></p></div>'
+            '<div class="books-available"><h3 class="shelf-label">Explore the collection</h3>'
+            f'<ul class="book-grid" role="list">{"".join(cards)}</ul></div></section>')
 
 
 def planned_collections():
     planned = ''
     for theme, title, script, meta in ROADMAP:
-        active = theme == 'upanishads'
+        active = theme in ('upanishads', 'vedas')
         entry = (f'<span class="roadmap-script" lang="sa">{escape(script)}</span>'
                  f'<h3 class="book-title">{escape(title)}</h3><span class="book-meta">{escape(meta)}</span>'
-                 f'<span class="status">{"Research underway" if active else "Planned"}</span>')
+                 f'<span class="status">{"Explore" if active else "Planned"}</span>')
         if active:
-            url = '/upanishads/'
-            planned += (f'<li class="roadmap-entry roadmap-entry--{theme}"><a class="book" href="{url}">'
-                        + entry + '<span class="book-cta">Explore the available texts →</span></a></li>')
+            planned += (f'<li class="roadmap-entry roadmap-entry--{theme}"><a class="book" href="/{theme}/">'
+                        + entry + '<span class="book-cta">Explore the collection →</span></a></li>')
         else:
             planned += f'<li class="roadmap-entry roadmap-entry--{theme}"><article class="book">{entry}</article></li>'
     return f'''<section class="roadmap" aria-labelledby="planned-title" id="later-collections">
       <div class="section-title"><div><p class="eyebrow">The wider canon</p><h2 id="planned-title">Upapurāṇas, Upaniṣads &amp; Vedas</h2></div>
       <p>Continue from the Purāṇas into the shorter Purāṇa traditions, philosophical teachings and Vedic collections.</p></div>
-      <section class="books-planned" aria-label="Planned texts"><ul class="book-grid" role="list">{planned}</ul></section></section>'''
+      <section class="books-planned" aria-label="Other collections"><ul class="book-grid" role="list">{planned}</ul></section></section>'''
 
 
 def works_in_progress_page():
     return '''<nav class="crumbs" aria-label="Breadcrumb"><a href="/#library">Library</a><span aria-hidden="true">/</span>
       <span aria-current="page">Works in progress</span></nav>
       <section class="page-intro"><p class="eyebrow">Research, source work &amp; review</p>
-      <h1>Works in progress</h1><p>Source gathering, indexing and independent review continue across several collections. Public source records and first-pass translations are identified separately in the library.</p>
-      <p class="progress-notice"><strong>Reading status:</strong> all seven kāṇḍas are available with independently selectable Sanskrit, Roman transliteration, word meanings and English. The English is a first-pass draft; the supplied Sanskrit transcription has not been independently corrected.</p></section>
-      <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Active source projects</h2>
+      <h1>Works in progress</h1><p>Some collections offer Sanskrit alone. Others include English drafts awaiting independent review. Public source records and first-pass translations are identified separately in the library.</p>
+      <p class="progress-notice"><strong>Reading status:</strong> all seven Rāmāyaṇa kāṇḍas are available with independently selectable Sanskrit, Roman transliteration, word meanings and English. The English is a first-pass draft; the supplied Sanskrit transcription has not been independently corrected.</p></section>
+      <section class="section-block progress-projects" aria-labelledby="progress-projects-title"><h2 id="progress-projects-title">Available editions</h2>
       <article class="progress-project"><p class="eyebrow">Purāṇa · Source inventory</p><h3>Mahāpurāṇas</h3>
-      <p>The catalog lists the traditional 18 Mahāpurāṇas, including Garuḍa Purāṇa, and keeps Vāyu Purāṇa in a separate section. The supplied Sanskrit archive has 6,257 indexed records and 357,846 numbered-block candidates across its 18 source collections (17 Mahāpurāṇas plus Vāyu). These are source-corpus counts, not confirmed chapter or verse totals.</p>
+      <p>The source catalogue follows individual Wikisource revisions. Chapter divisions and numbering may vary between editions. See each passage for its source and any notes on sequence.</p>
       <p><a href="/puranas/">Browse the Purāṇa Sanskrit source records →</a></p><p><span class="status">Source corpus · not a certified complete edition</span></p></article>
       <article class="progress-project"><p class="eyebrow">Itihāsa · English translation</p><h3>Mahābhārata</h3>
       <p>The complete first-pass English draft and contextual word meanings cover all 109,105 Sanskrit-bearing source units across all eighteen parvas. Two English editorial annotations remain preserved in their original source text.</p>
       <p><a href="/mahabharata/translations/">See translation coverage →</a></p><p><span class="status">First-pass draft · specialist review pending</span></p></article>
       </section>
-      <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>Preparation is not publication.</h2>
-      <p>Counts describe the supplied project manifests. They do not certify textual completeness or accuracy. The Rāmāyaṇa and Garuḍa Purāṇa English translations are first-pass drafts; source text and independent review status remain separate.</p>
+      <section class="edition-panel progress-method"><p class="eyebrow">How to read these counts</p><h2>How to interpret coverage</h2>
+      <p>The counts describe available material. They do not establish the completeness or accuracy of an edition. The Rāmāyaṇa and Garuḍa Purāṇa English translations are first-pass drafts; source text and independent review status remain separate.</p>
       <a href="/sources/">Read the library’s source and verification notes →</a></section>'''
 
 
@@ -176,7 +184,7 @@ def epic_index(parvas):
     cards = ''.join(f'<li><a href="{escape(url, quote=True)}"><span class="parva-number">{number:02}</span>'
                     f'<span>{escape(name)} Parva</span><span aria-hidden="true">→</span></a></li>' for number, name, url in parvas)
     return f'''<section class="quick-index" aria-labelledby="epic-index-title">
-      <div class="section-title"><div><p class="eyebrow">02 / Inside the epic</p><h2 id="epic-index-title">Find a parva</h2></div>
+      <div class="section-title"><div><p class="eyebrow">Inside the epic</p><h2 id="epic-index-title">Find a parva</h2></div>
       <p>Eighteen books, in the order they appear in the Kumbhakonam edition.</p></div>
       <details><summary>Browse all {len(parvas)} parvas <span aria-hidden="true">+</span></summary>
       <ol class="quick-parvas" role="list">{cards}</ol></details></section>'''
@@ -184,18 +192,13 @@ def epic_index(parvas):
 
 def home(book_count, chapter_count, line_count, *, parvas=()):
     return f'''<section class="page-intro library-heading" aria-labelledby="library-hero-heading" id="library-top" tabindex="-1">
-      <p class="eyebrow">An open digital collection</p><h1 id="library-hero-heading">Explore the Itihāsas</h1>
-      <p>Begin with the great epics, then continue through the Purāṇas, Upaniṣads and Vedas.</p>
+      <h1 id="library-hero-heading">Explore the scriptures</h1>
+      <p>Read Sanskrit alongside transliteration, word meanings and English study translations.</p>
+      <div id="discovery"></div><script src="/titles.js" defer></script><script src="/discovery.js" defer></script>
+      <nav aria-label="Collections"><a href="#library">Itihāsas</a> · <a href="#mahapuranas">18 Mahāpurāṇas</a> · <a href="#later-collections">Other collections</a></nav>
       </section>
       {shelves()}{mahapurana_gallery()}{planned_collections()}{epic_index(parvas)}
-      <dl class="collection-totals" aria-label="Mahābhārata source coverage"><div><dd>{book_count}</dd><dt>Parvas</dt></div>
-      <div><dd>{chapter_count:,}</dd><dt>Chapter divisions</dt></div><div><dd>{line_count:,}</dd><dt>Sanskrit line groups</dt></div></dl>
-      <dl class="collection-totals collection-totals--ramayana" aria-label="Rāmāyaṇa translation coverage"><div><dd>7</dd><dt>Kāṇḍas</dt></div>
-      <div><dd>606</dd><dt>Sargas</dt></div><div><dd>18,761</dd><dt>Passage translations</dt></div></dl>
-      <section class="edition-panel" aria-labelledby="edition-title"><div><p class="eyebrow">Text &amp; provenance</p>
-      <h2 id="edition-title">Know what you’re reading.</h2>
-      <p>The Mahābhārata reader follows the pinned SARIT Kumbhakonam edition and displays Sanskrit, Roman transliteration, contextual word meanings and first-pass English throughout all eighteen parvas. The Rāmāyaṇa and Garuḍa Purāṇa offer Sanskrit, Roman transliteration, word meanings and English as separate reading layers. Their translations are first-pass drafts.</p>
-      <a href="/sources/">Read the source and verification notes <span aria-hidden="true">→</span></a></div></section>'''
+      <p id="edition-title"><a href="/sources/">Sources and editions</a> · <a href="/editorial-standards/">Editorial standards</a></p>'''
 
 
 def gita_page(chapters):
@@ -218,7 +221,8 @@ def source_page(book_count, chapter_count, line_count, draft_count, sha):
       <span aria-current="page">Sources &amp; method</span></nav><div class="page-intro"><p class="eyebrow">Text &amp; provenance</p>
       <h1>Sources &amp; method</h1><p>The reader keeps the Sanskrit transcription, Roman transliteration and English drafts distinct.</p></div>
       <div class="method-grid">
-      <section><h2>The edition</h2><p>The Southern recension’s Kumbhakonam edition is reproduced from the <a href="https://github.com/sarit/SARIT-corpus/blob/master/mahabharata-devanagari.xml">SARIT TEI transcription</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p></section>
-      <section><h2>What the build checks</h2><p>The build checks the decompressed source against a pinned hash. The release tests compare the Sanskrit line groups to that source in order. Independent collation with a separate witness is still pending.</p><details><summary>Source SHA-256</summary><code>{escape(sha)}</code></details></section>
+      <section><h2>Mahābhārata and Bhagavad Gītā</h2><p>The Southern recension’s Kumbhakonam edition is reproduced from the <a href="https://github.com/sarit/SARIT-corpus/blob/master/mahabharata-devanagari.xml">SARIT TEI transcription</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Shrinivasa Varakhedi led the Sansknet transcription team. Dominik Wujastyk and Patrick McAllister contributed digital conversion and TEI preparation. We adapted the layout and added Roman transliteration.</p></section>
+      <section><h2>Other editions</h2><p>See the individual collections for source witnesses and available reading layers. <a href="/ramayana/">Rāmāyaṇa</a> and <a href="/garuda-purana/">Garuḍa Purāṇa</a> include first-pass translations. Coverage varies across the <a href="/puranas/">Purāṇas</a>, <a href="/upanishads/">Upaniṣads</a> and <a href="/vedas/">Vedas</a>.</p><p>English drafts include AI assistance. See our <a href="/translation-method/">translation methodology</a> and <a href="/editorial-standards/">review standards</a>.</p></section>
+      <section><h2>Textual verification</h2><p>We verify the transcription against a pinned hash and compare Sanskrit line groups in order. Independent collation with a separate witness is still pending.</p><details><summary>Source SHA-256</summary><code>{escape(sha)}</code></details></section>
       <section><h2>What’s in the library</h2><p>{book_count} parvas, {chapter_count:,} direct chapter divisions and {line_count:,} Sanskrit line groups. The Gītā index links to chapters already included in those counts.</p></section>
-      <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in this build. No independent editorial approval is recorded. Mahābhārata transliteration is preserved from its source-linked translation records.</p></section></div>'''
+      <section><h2>English and transliteration</h2><p>There are {draft_count:,} English study drafts in the Mahābhārata. No independent editorial approval is recorded. Mahābhārata transliteration is preserved from its source-linked translation records.</p></section></div>'''

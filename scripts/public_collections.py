@@ -11,6 +11,7 @@ from io import BytesIO
 import json
 from pathlib import Path
 import re
+from edition_notes import SOURCE_FLAGS
 from zipfile import ZipFile
 import gzip
 import shutil
@@ -60,12 +61,11 @@ def build_puranas(page):
         record_index_data = package.read('record-index.json')
         records = json.loads(record_index_data)
         corpus_data = package.read('path-to-moksha-sanskrit-v7.zip')
-        handouts_data = package.read('18-purana-translation-handouts.zip')
     if manifest.get('publication_ready') is not False or manifest.get('records') != len(records):
         raise ValueError('Purāṇa source package manifest is inconsistent')
     if digest(record_index_data) != manifest['record_index_sha256']:
         raise ValueError('Purāṇa source record index checksum mismatch')
-    with ZipFile(BytesIO(corpus_data)) as corpus, ZipFile(BytesIO(handouts_data)) as handouts:
+    with ZipFile(BytesIO(corpus_data)) as corpus:
         checked = checked_records(corpus)
         if len(checked) != len(records) or {r['revision'] for r in checked} != {r['revision'] for r in records}:
             raise ValueError('Purāṇa source records do not match their index')
@@ -102,7 +102,7 @@ def build_puranas(page):
                     title = f'{name} Purāṇa · {range_label(row["range"])}'
                     if key == 'markandeya':
                         title += ' · Sanskrit source record'
-                    flags = ''.join(f'<li>{escape(flag)}</li>' for flag in source.get('review_flags', []))
+                    flags = ''.join(f'<li>{escape(SOURCE_FLAGS.get(flag,flag))}</li>' for flag in source.get('review_flags', []))
                     warning = (f'<p class="reader-note">This source record has {row["sequence_warning_count"]} sequence warning(s).</p>'
                                if row['sequence_warning_count'] else '')
                     if flags:
@@ -137,17 +137,12 @@ def build_puranas(page):
                 record_items.append(f'<section class="section-block"><div class="section-title"><div><p class="eyebrow">Source section</p>'
                                     f'<h2 lang="sa">{escape(section)}</h2></div><p>{len(section_rows)} source records</p></div>'
                                     f'<ol class="chapter-grid {"markandeya-list" if key == "markandeya" else "ramayana-sarga-list"}" role="list">{"".join(section_items)}</ol></section>')
-            handout_name = f'{info["handout"]}'
-            handout = handouts.read(handout_name)
-            # Keep assignments readable while making clear that they are not translations.
-            assignment_route = f'{route}/translation-assignment'
-            assignment_body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/puranas/">Purāṇa sources</a> / '
-                               f'<a href="/{route}/">{escape(name)} Purāṇa</a></nav>'
-                               f'<div class="page-intro"><p class="eyebrow">Translation assignment</p>'
-                               f'<h1>{escape(name)} Purāṇa</h1><p>This file is a translation assignment, not a completed translation.</p></div>'
-                               f'<pre class="source-batch">{escape(handout.decode("utf-8"))}</pre>')
-            page(assignment_route, f'{name} Purāṇa · translation assignment', assignment_body)
-            assignment_link = f'<p><a href="/{assignment_route}/">Read the translation assignment</a>. It is not a completed translation.</p>'
+            # Keep old bookmarks useful without distributing translation instructions.
+            page(f'{route}/translation-assignment', f'{name} Purāṇa · Edition notes',
+                 f'<article class="reading-text"><h1>{escape(name)} Purāṇa</h1>'
+                 '<p>The Sanskrit follows Wikisource in source order. Each passage links to its revision. '
+                 'Independent collation is pending. English translations are listed separately where available.</p>'
+                 f'<a href="/{route}/">Browse the Sanskrit edition →</a></article>')
             translation_link = ('<p class="markandeya-translation-cta"><a class="primary" href="/puranas/markandeya/translation/">Read the English first-pass translation →</a></p>'
                                 if key == 'markandeya' else '')
             body = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/puranas/">Purāṇa sources</a> / {escape(name)} Purāṇa</nav>'
@@ -156,9 +151,9 @@ def build_puranas(page):
                     f'{info["sections"]} source sections.</p></div>'
                     '<div class="edition-panel"><p>This collection is a retrieved source corpus, not a certified complete edition. '
                     'The Sanskrit records are displayed in their source order and each record links to its source revision. '
-                    'A translation assignment is available; no English translation is included in this corpus.</p>'
+                    'Available translations are linked separately.</p>'
                     '<p>Wikisource source text is distributed under CC BY-SA terms. See each source revision for contributor attribution and the exact license notice.</p>'
-                    + translation_link + assignment_link + '</div>' + ''.join(record_items))
+                    + translation_link + '</div>' + ''.join(record_items))
             page(route, f'{name} Purāṇa Sanskrit sources', body)
 
     title = 'The eighteen Mahāpurāṇas'
@@ -187,7 +182,7 @@ def build_puranas(page):
             f'<p>Browse the traditional eighteen-title collection, including Garuḍa Purāṇa. The supplied Sanskrit source archive has '
             f'{manifest["records"]:,} indexed records and {manifest["numbered_block_candidates"]:,} candidate numbered blocks across its 17 other Purāṇas and a separately listed Vāyu Purāṇa.</p>'
             '</div><div class="edition-panel"><p>The source archive is unverified; its Sanskrit records are not certified as complete or independently collated. '
-            'Garuḍa Purāṇa has a separate supplied first-pass English translation. The other listed source collections have translation assignments, not completed translations.</p>'
+            'Garuḍa Purāṇa has a separate supplied first-pass English translation. Mārkaṇḍeya also has a first-pass English translation.</p>'
             '<p>Each source page links to its revision and reuse terms. Source-record counts describe the supplied archive, not canonical verse totals.</p></div>'
             '<section class="section-block" aria-labelledby="mahapurana-list"><div class="section-title"><div><p class="eyebrow">Canonical collection</p>'
             f'<h2 id="mahapurana-list">18 Mahāpurāṇas</h2></div><p>Garuḍa Purāṇa is included here.</p></div>'
@@ -245,7 +240,7 @@ def build_garuda(page):
                     markers = ', '.join(escape(item) for item in entry.get('source_markers', []))
                     passages.append(
                         f'<article class="ramayana-passage" id="{escape(entry["locator"], quote=True)}">'
-                        f'<small>{escape(entry["locator"])} · {escape(entry["kind"])}</small>'
+                        f'<h2 class="passage-number"><a href="#{escape(entry["locator"])}">{escape(entry["locator"])}</a> · {escape(entry["kind"])}</h2>'
                         f'<div class="ramayana-layer ramayana-layer--sa" lang="sa">{lines(entry["source"].encode())}</div>'
                         f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn"><p>{lines(entry["iast"].encode())}</p></div>'
                         f'<section class="ramayana-layer ramayana-layer--glosses"><h3>Selected word meanings</h3>{gloss_items}</section>'
@@ -263,7 +258,7 @@ def build_garuda(page):
                         f'<h1>{escape(book_title)} · Chapter {chapter_number}</h1>'
                         '<p class="reader-note">First-pass translation draft · specialist review pending.</p></div>'
                         + (f'<div class="edition-panel"><p>{escape(note)}</p></div>' if note else '')
-                        + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passages) + '</div>' + pager
+                        + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passages) + '</div>' + pager.replace('Chapter navigation', 'After this chapter')
                         + '<footer class="reader-provenance"><p>Source notes: ' + escape(work['source']) + '</p>'
                         '<p>First-pass work has not undergone independent specialist proofreading. Source numbering irregularities are retained.</p></footer>')
                 page(chapter_route, f'Garuḍa Purāṇa · {book_title} · Chapter {chapter_number}',
@@ -319,7 +314,7 @@ def build_mahabharata_translation_index(page):
         excluded = report['excluded_by_reason']
     held_out = 0 if complete else sum(excluded.values())
     coverage_note = (
-        'The completed source-linked package includes all applicable translated units in the assembled corpus.'
+        'The draft covers all applicable passages of this edition.'
         if complete else
         'Only passages that matched a source locator, Sanskrit text and edition fingerprint are shown in the chapter readers.'
     )
@@ -332,10 +327,10 @@ def build_mahabharata_translation_index(page):
          f'{len(by_book)} of 18 parvas.</p></div>'
          '<div class="edition-panel"><p>These are first-pass, unreviewed translations with contextual word meanings. '
          f'{coverage_note} {held_out_note}'
-         'The supplied translation batches and checkpoints are preserved in the source download.</p>'
-         '<p><a href="/downloads/mahabharata-source-batches.zip" download>Download all supplied translation batches</a></p>'
+         'Download the English drafts and word meanings by passage identifier.</p>'
+         '<p><a href="/downloads/mahabharata-source-batches.zip" download>Download study translations (ZIP)</a></p>'
          '<p>Sanskrit source: SARIT / Sansknet, Southern Kumbhakonam edition, CC BY-SA 3.0. '
-         'English translations were supplied by the project owner.</p></div>'
+         'English study drafts include AI assistance.</p></div>'
          '<ol class="parva-grid ramayana-kanda-list" role="list">' + ''.join(
              f'<li><a href="/mahabharata/sarit/{number}/"><span class="parva-number">{number:02}</span>'
              f'<span><strong>{escape(PARVAS[number-1])} Parva</strong><small>{by_book.get(number, 0):,} mapped translation passages</small></span>'
@@ -343,11 +338,21 @@ def build_mahabharata_translation_index(page):
     return entries
 
 
-def install_downloads(destination):
+def install_downloads(destination, entries):
     destination.mkdir(parents=True, exist_ok=True)
     if not MAHABHARATA_BATCHES.is_file():
         raise ValueError(f'Missing Mahābhārata source batches: {MAHABHARATA_BATCHES}')
     data = MAHABHARATA_BATCHES.read_bytes()
     if MAHABHARATA_BATCH_SHA256.is_file() and digest(data) != MAHABHARATA_BATCH_SHA256.read_text().split()[0]:
         raise ValueError('Mahābhārata source-batch archive checksum mismatch')
-    (destination / 'mahabharata-source-batches.zip').write_bytes(data)
+    # The original archive includes private editorial handouts. Export only
+    # public reading fields, grouped by book for offline reference.
+    from zipfile import ZIP_DEFLATED
+    with ZipFile(destination / 'mahabharata-source-batches.zip', 'w', ZIP_DEFLATED) as archive:
+        archive.writestr('README.txt', 'Path to Moksha — Mahābhārata. AI-assisted first-pass drafts, unreviewed. '
+                         'Southern Kumbhakonam edition. SARIT / Sansknet. See https://pathtomoksha.org/sources/ '
+                         'and https://pathtomoksha.org/licensing/ for credits and terms.')
+        for book in range(1, 19):
+            rows = (row for row in entries if row['book'] == book)
+            archive.writestr(f'parva-{book:02}.txt', ''.join(
+                f"{row['unit_id']}\n{row['synonyms']}\n{row['english']}\n\n" for row in rows))

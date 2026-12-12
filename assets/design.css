@@ -257,3 +257,42 @@ a { color: var(--accent); }
 /* Upaniṣad. */
 .upanishad-passage .upanishad-layer{display:block}
 @media(max-width:700px){.section-title{display:block}}
+/* Shared library and reading proportions */
+.frame,.shelf-section,.roadmap,.quick-index{max-width:80rem;margin-inline:auto}
+.books-available .book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.books-available .book{display:flex;flex-direction:column;align-items:start;box-shadow:none}
+.books-available .book-art{width:min(100%,12rem);aspect-ratio:192/226;box-shadow:0 4px 12px #35190720}
+.books-available .book-art img{height:100%;padding:.8rem;object-fit:contain;box-shadow:none;border-radius:0}
+.book-copy{display:flex;flex:1;flex-direction:column;align-items:start;width:100%;gap:.35rem}
+.book-copy .book-cta{margin-top:auto;padding-top:.7rem}
+.book-copy .book-summary{margin-bottom:.4rem}
+.library-heading.page-intro{background:none;border:none;padding:1.5rem 0;margin:0}
+.library-heading h1,.section-title h2,article.reading-text h1{font-size:clamp(1.85rem,4vw,2.8rem)}
+#discovery{max-width:42rem;margin:1rem 0;scroll-margin:5rem}
+#discovery input{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--muted);padding:.8rem 1rem;border-radius:.5rem;width:100%}
+#discovery a{display:block;padding:.55rem;border-bottom:1px solid var(--line)}
+article.reading-text{max-width:66ch;margin:2rem auto;line-height:1.75}
+article.reading-text h2{font-size:1.4rem;margin-top:1.6rem}
+.reading-text .verse:target{border-inline-start:3px solid var(--gold);padding-inline:.7rem}
+.reading-text .verse .sanskrit{line-height:1.9;font-family:"Kohinoor Devanagari","Noto Serif Devanagari",Mangal,serif}
+.reading-text .study p{line-height:1.75;max-width:68ch;margin-inline:auto}
+.site-footer .frame{justify-content:flex-start;padding-block:1.5rem}
+.site-footer a{padding-block:.35rem}
+@media(max-width:900px){.books-available .book-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.books-available .book-grid,.books-planned .book-grid{grid-template-columns:1fr}.books-available .book{padding:1rem}.book-copy .book-summary{font-size:.95rem}}
+.upanishad-layer,.ramayana-layer,.reading-text{overflow-wrap:anywhere}
+#discovery{min-height:3.3rem}
+.library-heading+.shelf-section{margin-top:1.3rem}
+.books-available .purana-cover-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:1200px){.books-available .purana-cover-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.books-available .purana-cover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.purana-cover-grid .book-copy{padding:.3rem}}
+.study-tools{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:1rem auto;max-width:48rem}
+.study-large :is(.ramayana-passage,.vedic-record) :is(p,li,.ramayana-layer--english){font-size:1.35rem;line-height:1.8}
+.study-large :is(.ramayana-layer--sa,.ramayana-layer--sa p,.vedic-sanskrit){font-size:1.85rem;line-height:1.85}
+@media print{.study-tools{display:none}}
+.page-intro h1,.reader-title h1{font-size:clamp(1.9rem,4vw,3rem)}
+.book-copy{flex-flow:row wrap;align-content:start;align-items:center;column-gap:.5rem}
+.book-copy>:not(.book-cta,.status){flex-basis:100%}
+.book-copy .status{margin-top:.7rem}
+
+.purana-cover-gallery .book-title{display:block}.upanishad-list li:target{outline:2px solid var(--accent)}

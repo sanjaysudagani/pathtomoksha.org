@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 from sarit import transliterate
+from edition_notes import purana_note
 
 ROOT = Path(__file__).resolve().parents[1]
 TRANSLATION_ROOT = ROOT / 'local-translation' / 'markandeya-purana-translation'
@@ -203,11 +204,11 @@ def build_markandeya(page):
                          escape(str(raw_unit_type).replace('_', ' ')))
             synonyms = ''.join(f'<li>{escape(str(item))}</li>' for item in row['synonyms'])
             editorial_notes = row.get('editorial_notes') or []
-            note_html = ('<aside class="reader-note">' + '<br>'.join(escape(str(note)) for note in editorial_notes) + '</aside>') if editorial_notes else ''
+            note_html = ('<aside class="reader-note">' + '<br>'.join(escape(purana_note(str(note))) for note in editorial_notes) + '</aside>') if editorial_notes else ''
             source_url = escape(str(row.get('source_url', '')), quote=True)
             source_ref_label = escape(str(row.get('source_label') or f'Wikisource revision {row.get("source_revision", "")}'))
             passage_html.append(
-                f'<article class="ramayana-passage" id="{rid}"><small>{unit_type}{marker_label} · '
+                f'<article class="ramayana-passage" id="{rid}"><h2 class="passage-number"><a href="#{rid}">{unit_type}{marker_label}</a> · '
                 f'<a href="{source_url}">{source_ref_label}</a></small>'
                 f'<div class="ramayana-layer ramayana-layer--sa" lang="sa">{html_lines(row["sanskrit_original"])}</div>'
                 f'<div class="ramayana-layer ramayana-layer--iast" lang="sa-Latn">{html_lines(row["iast"])}</div>'
@@ -238,7 +239,7 @@ def build_markandeya(page):
             f'<p>The V7 archive carries a general CC BY-SA notice; check the source revision for its exact license terms. '
             f'<a rel="license" href="{LICENSE_URL}">Wikisource CC BY-SA 4.0 reference</a>. '
             'Rights for underlying print editions and alternate-witness editorial sources have not been independently verified.</p></div>'
-            + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passage_html) + '</div>' + pager + '</div>')
+            + controls + pager + '<div class="reading-text ramayana-text">' + ''.join(passage_html) + '</div>' + pager.replace('Chapter navigation', 'After this chapter') + '</div>')
         page(f'{BASE_ROUTE}/chapter-{chapter:03d}', f'Mārkaṇḍeya Purāṇa · Chapter {chapter}', body)
 
     return {'chapters': len(by_chapter), 'records': total, 'structural_units': structural_total,
